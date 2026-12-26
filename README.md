@@ -48,7 +48,7 @@ Details in [`LICENSE`](LICENSE).
 
 ## How to cite
 
-Pui, Marius. *Graphlist: curated best-of lists as open data*. https://graphlist.net. Data licensed CC BY 4.0.
+Graphlist. *Graphlist: curated best-of lists as open data*. https://graphlist.net. Data licensed CC BY 4.0.
 
 Each release of this repository is archived on Zenodo with its own DOI.
 
