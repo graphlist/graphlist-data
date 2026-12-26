@@ -1,5 +1,7 @@
 # graphlist-data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668465.svg)](https://doi.org/10.5281/zenodo.25668465)
+
 The data behind [Graphlist](https://graphlist.net): curated best-of lists, listed A–Z, as an open knowledge graph in RDF (Turtle), described with Schema.org. Every page of the website is built from these files.
 
 - Browse the lists: https://graphlist.net
@@ -48,9 +50,9 @@ Details in [`LICENSE`](LICENSE).
 
 ## How to cite
 
-Graphlist. *Graphlist: curated best-of lists as open data*. https://graphlist.net. Data licensed CC BY 4.0.
+Graphlist. *Graphlist: curated best-of lists as open data* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25668465. Data licensed CC BY 4.0.
 
-Each release of this repository is archived on Zenodo with its own DOI.
+DOI (always the latest version): [10.5281/zenodo.25668465](https://doi.org/10.5281/zenodo.25668465). Each release of this repository is archived on Zenodo with its own version DOI.
 
 ## Changing the data
 
