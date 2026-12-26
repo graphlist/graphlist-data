@@ -1,6 +1,11 @@
 # graphlist-data
 
-Data_Repository for the Graphlist (Graphlist). The data is the source of truth for the website at graphlist.net (placeholder domain).
+The data behind [Graphlist](https://graphlist.net): curated best-of lists, listed A–Z, as an open knowledge graph in RDF (Turtle), described with Schema.org. Every page of the website is built from these files.
+
+- Browse the lists: https://graphlist.net
+- Download the whole dataset as one file: [dump.ttl](https://graphlist.net/data/dump.ttl) · [dump.jsonld](https://graphlist.net/data/dump.jsonld) · [dataset description](https://graphlist.net/dataset)
+- Query it: [SPARQL endpoint](https://graphlist.net/sparql)
+- Suggest a correction: [open an issue](https://github.com/graphlist/graphlist-data/issues/new/choose)
 
 | Folder | Contents |
 |---|---|
@@ -35,7 +40,17 @@ Topics (plural) and thing types (singular) are listed in `config/graphlist.confi
 
 ## License
 
-See `LICENSE`. Data and vocabulary are CC BY 4.0.
+- Data and vocabulary (`data/`, `ontology/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit: "Data from Graphlist, licensed CC BY 4.0".
+- Tools and configuration: MIT.
+- Facts copied from Wikidata (`facts/`): CC0.
+
+Details in [`LICENSE`](LICENSE).
+
+## How to cite
+
+Graphlist. *Graphlist: curated best-of lists as open data*. https://graphlist.net. Data licensed CC BY 4.0.
+
+Each release of this repository is archived on Zenodo with its own DOI.
 
 ## Changing the data
 
