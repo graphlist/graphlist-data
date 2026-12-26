@@ -6,13 +6,14 @@
  *   2xx                    ok (not reported)
  *   301, 308               moved (+ target)
  *   302, 303, 307          followed up to 5 hops; the final response is classified
- *   401, 403, 429          manual-check (sites that refuse automated visitors)
+ *   401, 403               manual-check (sites that refuse automated visitors)
+ *   429                    waited out (Retry-After, else 30 s doubling) up to 3 times, then manual-check
  *   404, 410               broken
  *   5xx after one retry    broken
  *   no answer in 10 s after one retry   unreachable
  */
 import type { Quad } from 'n3';
-import { USER_AGENT, runLimited, type Fetch } from './http.ts';
+import { USER_AGENT, retryAfterMs, runLimited, type Fetch } from './http.ts';
 
 export type LinkKind = 'broken' | 'unreachable' | 'manual-check' | 'moved';
 
@@ -27,9 +28,25 @@ export type LinkFinding = {
   message: string;
 };
 
-export type LinkCheckOptions = { fetch?: Fetch; timeoutMs?: number; concurrency?: number; retryDelayMs?: number };
+export type LinkCheckOptions = {
+  fetch?: Fetch; timeoutMs?: number; concurrency?: number; retryDelayMs?: number;
+  /** Waits on HTTP 429 before classifying (default 3), and the wait without a Retry-After header (default 30 s, doubling). */
+  rateLimitRetries?: number; rateLimitDelayMs?: number;
+  /** Pause after each request to a Wikimedia host (default 250 ms), so a long run is not throttled. */
+  wikimediaGapMs?: number;
+  /**
+   * Per-host memory across one run: a host still answering 429 after the waits for
+   * GIVE_UP_AFTER links in a row is not waited for again in that run.
+   */
+  hosts?: Map<string, HostState>;
+};
 
-type Probe = { status?: number; location?: string; timedOut?: boolean; error?: string };
+export type HostState = { limitedInARow: number; gaveUp: boolean };
+/** Consecutive links still rate-limited after waiting before a host's waits stop for the run. */
+export const GIVE_UP_AFTER = 3;
+const WIKIMEDIA = /(^|\.)(wikipedia|wikimedia|wikidata)\.org$/;
+
+type Probe = { status?: number; location?: string; retryAfter?: Headers; timedOut?: boolean; error?: string };
 
 const TEMPORARY_REDIRECT = new Set([302, 303, 307]);
 const PERMANENT_REDIRECT = new Set([301, 308]);
@@ -44,7 +61,7 @@ async function probe(fetchFn: Fetch, url: string, method: 'HEAD' | 'GET', timeou
     });
     // Discard the body without waiting: a stalled stream must never hang the run.
     void res.body?.cancel().catch(() => undefined);
-    return { status: res.status, ...(res.headers.get('location') ? { location: res.headers.get('location')! } : {}) };
+    return { status: res.status, retryAfter: res.headers, ...(res.headers.get('location') ? { location: res.headers.get('location')! } : {}) };
   } catch (e) {
     const name = (e as Error).name;
     return name === 'TimeoutError' || name === 'AbortError' ? { timedOut: true } : { error: (e as Error).message };
@@ -70,6 +87,17 @@ export async function checkUrl(url: string, opts: LinkCheckOptions = {}): Promis
       await sleep(opts.retryDelayMs ?? 1000);
       r = await request(fetchFn, current, timeoutMs); // one retry (Req 11.12, 11.13)
     }
+    // "Too many requests": wait as asked (Retry-After), then try again, before calling it a manual check.
+    // A host that kept refusing after waiting is not waited for again in this run.
+    const host = opts.hosts ? (opts.hosts.get(new URL(current).host) ?? opts.hosts.set(new URL(current).host, { limitedInARow: 0, gaveUp: false }).get(new URL(current).host)!) : undefined;
+    for (let wait = 0; r.status === 429 && !host?.gaveUp && wait < (opts.rateLimitRetries ?? 3); wait++) {
+      await sleep(retryAfterMs(r.retryAfter ?? new Headers(), (opts.rateLimitDelayMs ?? 30_000) * 2 ** wait));
+      r = await request(fetchFn, current, timeoutMs);
+    }
+    if (host && r.status !== undefined) {
+      if (r.status === 429) { host.limitedInARow++; if (host.limitedInARow >= GIVE_UP_AFTER) host.gaveUp = true; }
+      else host.limitedInARow = 0;
+    }
     if (r.timedOut || r.error) return { kind: 'unreachable', message: r.timedOut ? `No response within ${timeoutMs / 1000} s (after one retry).` : `Request failed: ${r.error} (after one retry).` };
     const status = r.status!;
     if (status >= 200 && status < 300) return null;
@@ -81,7 +109,10 @@ export async function checkUrl(url: string, opts: LinkCheckOptions = {}): Promis
       current = new URL(r.location, current).href;
       continue;
     }
-    if (status === 401 || status === 403 || status === 429) {
+    if (status === 429) {
+      return { kind: 'manual-check', status, message: 'The site limited our requests (429) even after waiting; usually temporary. Open it in a browser to confirm.' };
+    }
+    if (status === 401 || status === 403) {
       return { kind: 'manual-check', status, message: `The site answered ${status}; it may block automated checks. Open it in a browser to confirm.` };
     }
     if (status === 404 || status === 410) return { kind: 'broken', status, message: `Source not found (${status}).` };
@@ -101,13 +132,20 @@ export function sourcesOf(quads: Quad[], vocabularyNamespace: string): Map<strin
   return new Map([...out].sort(([a], [b]) => (a < b ? -1 : 1)));
 }
 
-/** Checks every distinct Source IRI: 4 in flight at most, 1 per host (Req 11.11). */
+/**
+ * Checks every distinct Source IRI: 4 in flight at most, 1 per host (Req 11.11),
+ * with a short pause between requests to Wikimedia hosts and one per-host
+ * rate-limit memory for the whole run.
+ */
 export async function checkSources(quads: Quad[], vocabularyNamespace: string, opts: LinkCheckOptions = {}): Promise<LinkFinding[]> {
   const sources = [...sourcesOf(quads, vocabularyNamespace)];
+  const run = { ...opts, hosts: opts.hosts ?? new Map<string, HostState>() };
+  const gap = opts.wikimediaGapMs ?? 250;
   const results = await runLimited(sources.map(([source, citations]) => ({
     key: new URL(source).host,
     run: async () => {
-      const r = await checkUrl(source, opts);
+      const r = await checkUrl(source, run);
+      if (gap > 0 && WIKIMEDIA.test(new URL(source).host)) await new Promise((res) => setTimeout(res, gap));
       return r ? ({ ...r, severity: 'warning', source, citations } satisfies LinkFinding) : null;
     },
   })), opts.concurrency ?? 4);
