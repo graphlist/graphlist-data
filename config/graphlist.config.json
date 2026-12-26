@@ -55,8 +55,8 @@
   ],
   "stalenessThresholdDays": 180,
   "jargonList": ["ontology", "IRI", "triple", "RDF", "SPARQL", "Selection"],
-  "dataRepositoryVisibility": "private",
-  "dataRepositoryUrl": "",
+  "dataRepositoryVisibility": "public",
+  "dataRepositoryUrl": "https://github.com/graphlist/graphlist-data",
   "correctionEmail": "hello@graphlist.net",
   "titleReviewDate": true
 }
