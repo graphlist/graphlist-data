@@ -6,7 +6,7 @@
  * Wikidata data is CC0. The file is generated: never edit it by hand.
  */
 import type { Quad } from 'n3';
-import { USER_AGENT, type Fetch } from './http.ts';
+import { USER_AGENT, fetchRetrying, type Fetch } from './http.ts';
 
 const WD_PREFIX = 'http://www.wikidata.org/entity/';
 const SAME_AS = 'http://www.w3.org/2002/07/owl#sameAs';
@@ -129,7 +129,8 @@ async function getEntities(ids: string[], props: string, fetchFn: Fetch, batchSi
   for (let i = 0; i < ids.length; i += batchSize) {
     const batch = ids.slice(i, i + batchSize);
     const url = `${API}?action=wbgetentities&format=json&props=${props}&languages=en&ids=${batch.join('|')}`;
-    const res = await fetchFn(url, { headers: { 'user-agent': USER_AGENT, accept: 'application/json' }, signal: AbortSignal.timeout(30_000) });
+    // Busy answers (429, 503) are waited out and retried before giving up.
+    const res = await fetchRetrying(fetchFn, url, () => ({ headers: { 'user-agent': USER_AGENT, accept: 'application/json' }, signal: AbortSignal.timeout(30_000) }));
     if (!res.ok) throw new Error(`Wikidata API answered ${res.status} for ${url}`);
     const body = (await res.json()) as { entities?: Record<string, ApiEntity> };
     for (const [key, ent] of Object.entries(body.entities ?? {})) out.set(ent.redirects?.from ?? ent.id ?? key, ent);

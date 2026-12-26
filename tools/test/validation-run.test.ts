@@ -37,7 +37,7 @@ function fakeFetch(script: Record<string, readonly Step[]>) {
   return { fn, calls };
 }
 const res = (status: number, headers: Record<string, string> = {}, body = ''): Spec => ({ status, headers, body });
-const OPTS = { retryDelayMs: 0, timeoutMs: 50 };
+const OPTS = { retryDelayMs: 0, timeoutMs: 50, rateLimitDelayMs: 0, wikimediaGapMs: 0 };
 
 describe('Link_Checker classification (Req 11.11–11.16)', () => {
   const U = 'https://example.org/a';
@@ -49,7 +49,9 @@ describe('Link_Checker classification (Req 11.11–11.16)', () => {
     ['500 then 200 → ok after retry', { [`HEAD ${U}`]: [res(500), res(200)] }, null],
     ['timeout twice → unreachable', { [`HEAD ${U}`]: ['timeout'] }, { kind: 'unreachable' }],
     ['401 → manual-check', { [`HEAD ${U}`]: [res(401)] }, { kind: 'manual-check', status: 401 }],
-    ['429 → manual-check', { [`HEAD ${U}`]: [res(429)] }, { kind: 'manual-check', status: 429 }],
+    ['429 every time → manual-check after waiting', { [`HEAD ${U}`]: [res(429)] }, { kind: 'manual-check', status: 429 }],
+    ['429 then 200 → ok after waiting', { [`HEAD ${U}`]: [res(429), res(200)] }, null],
+    ['429, 429 then 404 → broken after waiting', { [`HEAD ${U}`]: [res(429), res(429), res(404)] }, { kind: 'broken', status: 404 }],
     ['HEAD 403, GET 403 → manual-check', { [`HEAD ${U}`]: [res(403)], [`GET ${U}`]: [res(403)] }, { kind: 'manual-check', status: 403 }],
     ['HEAD 405, GET 200 → ok', { [`HEAD ${U}`]: [res(405)], [`GET ${U}`]: [res(200)] }, null],
     ['301 → moved with target', { [`HEAD ${U}`]: [res(301, { location: '/b' })] }, { kind: 'moved', status: 301, target: 'https://example.org/b' }],
@@ -61,6 +63,37 @@ describe('Link_Checker classification (Req 11.11–11.16)', () => {
     const r = await checkUrl(U, { ...OPTS, fetch: fn });
     if (expected === null) expect(r).toBeNull();
     else expect(r).toMatchObject(expected);
+  });
+
+  it('waits on 429 at most 3 times per link, and stops waiting for a host that keeps refusing', async () => {
+    const urls = ['a', 'b', 'c', 'd'].map((x) => `https://busy.example/${x}`);
+    const { fn, calls } = fakeFetch(Object.fromEntries(urls.map((u) => [`HEAD ${u}`, [res(429)]])));
+    const hosts = new Map();
+    for (const u of urls) expect(await checkUrl(u, { ...OPTS, fetch: fn, hosts })).toMatchObject({ kind: 'manual-check', status: 429 });
+    // Links 1–3: first try + 3 waits each; link 4: the host gave up, so one try only.
+    expect(calls.length).toBe(3 * 4 + 1);
+    expect(hosts.get('busy.example')).toMatchObject({ gaveUp: true });
+  });
+
+  it('reads Retry-After as seconds or a date, capped at 2 minutes', async () => {
+    const { retryAfterMs } = await import('../src/http.ts');
+    const now = Date.parse('2026-12-26T12:00:00Z');
+    expect(retryAfterMs(new Headers({ 'retry-after': '7' }), 1, now)).toBe(7000);
+    expect(retryAfterMs(new Headers({ 'retry-after': 'Sat, 26 Dec 2026 12:00:30 GMT' }), 1, now)).toBe(30_000);
+    expect(retryAfterMs(new Headers({ 'retry-after': '3600' }), 1, now)).toBe(120_000);
+    expect(retryAfterMs(new Headers(), 1234, now)).toBe(1234);
+  });
+
+  it('Wikidata: a busy answer (429) is waited out and retried, not a failed run', async () => {
+    const api = 'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids=Q1';
+    const ok = res(200, { 'content-type': 'application/json' }, JSON.stringify({ entities: { Q1: { id: 'Q1', labels: { en: { value: 'Acme' } } } } }));
+    const { fn, calls } = fakeFetch({ [`GET ${api}`]: [res(429, { 'retry-after': '0' }), ok] });
+    const quads = [
+      q(n('https://graphlist.net/company/acme#id'), n('http://www.w3.org/2002/07/owl#sameAs'), n('http://www.wikidata.org/entity/Q1')),
+      q(n('https://graphlist.net/company/acme#id'), n('https://schema.org/name'), l('Acme')),
+    ];
+    expect(await checkWikidata(quads, { fetch: fn, retry: { wait: async () => undefined } })).toEqual([]);
+    expect(calls).toHaveLength(2);
   });
 
   it('identifies itself with the Graphlist user agent and does not follow redirects automatically', async () => {

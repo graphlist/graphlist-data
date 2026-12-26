@@ -4,7 +4,7 @@
  * wbgetentities API in batches of 50, with an identifying User-Agent.
  */
 import type { Quad } from 'n3';
-import { USER_AGENT, type Fetch } from './http.ts';
+import { USER_AGENT, fetchRetrying, type Fetch, type RetryOptions } from './http.ts';
 
 const WD_PREFIX = 'http://www.wikidata.org/entity/';
 const SAME_AS = 'http://www.w3.org/2002/07/owl#sameAs';
@@ -29,7 +29,7 @@ export function normalizeLabel(s: string): string {
   return s.normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' ').trim();
 }
 
-export async function checkWikidata(quads: Quad[], opts: { fetch?: Fetch; batchSize?: number } = {}): Promise<WikidataFinding[]> {
+export async function checkWikidata(quads: Quad[], opts: { fetch?: Fetch; batchSize?: number; retry?: RetryOptions } = {}): Promise<WikidataFinding[]> {
   const fetchFn = opts.fetch ?? fetch;
   const links = new Map<string, { entity: string; name?: string }[]>(); // Q-id → entities
   for (const q of quads) {
@@ -45,7 +45,8 @@ export async function checkWikidata(quads: Quad[], opts: { fetch?: Fetch; batchS
   for (let i = 0; i < ids.length; i += size) {
     const batch = ids.slice(i, i + size);
     const url = `${API}?action=wbgetentities&format=json&props=labels&languages=en&ids=${batch.join('|')}`;
-    const res = await fetchFn(url, { headers: { 'user-agent': USER_AGENT, accept: 'application/json' }, signal: AbortSignal.timeout(30_000) });
+    // Busy answers (429, 503) are waited out and retried before the run gives up.
+    const res = await fetchRetrying(fetchFn, url, () => ({ headers: { 'user-agent': USER_AGENT, accept: 'application/json' }, signal: AbortSignal.timeout(30_000) }), opts.retry);
     if (!res.ok) throw new Error(`Wikidata API answered ${res.status} for ${url}`);
     const body = (await res.json()) as { entities?: Record<string, ApiEntity> };
     const byRequested = new Map<string, ApiEntity>();
