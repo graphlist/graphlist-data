@@ -1,0 +1,102 @@
+</books/popular-science#id> a graphlist:Category ;
+    skos:prefLabel "Popular Science Books"@en ;
+    schema:description "Science books for general readers that won major prizes or reached millions of readers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1129795> ;
+    graphlist:memberType schema:Book .
+
+</books/popular-science#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/popular-science#id> ;
+    graphlist:inclusionCriteria "Science books written for general readers that won a major prize such as the Pulitzer Prize for General Nonfiction or a science book award, or that are widely recognised in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/popular-science#entry-a-brief-history-of-time> ,
+                 </books/popular-science#entry-cosmos> ,
+                 </books/popular-science#entry-godel-escher-bach> ,
+                 </books/popular-science#entry-guns-germs-and-steel> ,
+                 </books/popular-science#entry-the-emperor-of-all-maladies> ,
+                 </books/popular-science#entry-the-immortal-life-of-henrietta-lacks> ,
+                 </books/popular-science#entry-the-sixth-extinction> ,
+                 </books/popular-science#entry-thinking-fast-and-slow> .
+
+</books/popular-science#entry-a-brief-history-of-time> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-brief-history-of-time#id> ;
+    graphlist:rationale "Stephen Hawking's 1988 book on cosmology in non-technical terms, which sold more than 25 million copies and is on Time's list of the 100 best nonfiction books."@en ;
+    graphlist:citation </books/popular-science#citation-a-brief-history-of-time-1> .
+
+</books/popular-science#citation-a-brief-history-of-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Brief_History_of_Time> ;
+    dcterms:title "A Brief History of Time - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-cosmos> a graphlist:SelectionEntry ;
+    graphlist:entity </book/cosmos#id> ;
+    graphlist:rationale "Carl Sagan's 1980 companion book to the PBS series, which became the best-selling science book ever published at the time and won the 1981 Hugo Award for Best Non-Fiction Book."@en ;
+    graphlist:citation </books/popular-science#citation-cosmos-1> .
+
+</books/popular-science#citation-cosmos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cosmos_(Sagan_book)> ;
+    dcterms:title "Cosmos (Sagan book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-godel-escher-bach> a graphlist:SelectionEntry ;
+    graphlist:entity </book/godel-escher-bach#id> ;
+    graphlist:rationale "Douglas Hofstadter's 1979 book on themes shared by Gödel, Escher and Bach, which won the Pulitzer Prize for General Nonfiction and the National Book Award for Science."@en ;
+    graphlist:citation </books/popular-science#citation-godel-escher-bach-1> .
+
+</books/popular-science#citation-godel-escher-bach-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach> ;
+    dcterms:title "Gödel, Escher, Bach - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-guns-germs-and-steel> a graphlist:SelectionEntry ;
+    graphlist:entity </book/guns-germs-and-steel#id> ;
+    graphlist:rationale "Jared Diamond's 1997 book on why some human societies came to dominate others, which won the 1998 Pulitzer Prize for general nonfiction and the Aventis Prize for Best Science Book."@en ;
+    graphlist:citation </books/popular-science#citation-guns-germs-and-steel-1> .
+
+</books/popular-science#citation-guns-germs-and-steel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Guns,_Germs,_and_Steel> ;
+    dcterms:title "Guns, Germs, and Steel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-the-emperor-of-all-maladies> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-emperor-of-all-maladies#id> ;
+    graphlist:rationale "Siddhartha Mukherjee's biography of cancer, which won the Pulitzer Prize for General Nonfiction."@en ;
+    graphlist:citation </books/popular-science#citation-the-emperor-of-all-maladies-1> .
+
+</books/popular-science#citation-the-emperor-of-all-maladies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Emperor_of_All_Maladies> ;
+    dcterms:title "The Emperor of All Maladies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-the-immortal-life-of-henrietta-lacks> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-immortal-life-of-henrietta-lacks#id> ;
+    graphlist:rationale "Rebecca Skloot's 2010 book, winner of the 2011 National Academies Communication Award for helping the public understand science."@en ;
+    graphlist:citation </books/popular-science#citation-the-immortal-life-of-henrietta-lacks-1> .
+
+</books/popular-science#citation-the-immortal-life-of-henrietta-lacks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Immortal_Life_of_Henrietta_Lacks> ;
+    dcterms:title "The Immortal Life of Henrietta Lacks - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-the-sixth-extinction> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-sixth-extinction#id> ;
+    graphlist:rationale "Elizabeth Kolbert's 2014 book arguing that Earth is in a man-made sixth extinction, which won the 2015 Pulitzer Prize for General Nonfiction."@en ;
+    graphlist:citation </books/popular-science#citation-the-sixth-extinction-1> .
+
+</books/popular-science#citation-the-sixth-extinction-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Sixth_Extinction:_An_Unnatural_History> ;
+    dcterms:title "The Sixth Extinction: An Unnatural History - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/popular-science#entry-thinking-fast-and-slow> a graphlist:SelectionEntry ;
+    graphlist:entity </book/thinking-fast-and-slow#id> ;
+    graphlist:rationale "Daniel Kahneman's 2011 book on two modes of thought, which won the 2012 National Academies Communication Award."@en ;
+    graphlist:citation </books/popular-science#citation-thinking-fast-and-slow-1> .
+
+</books/popular-science#citation-thinking-fast-and-slow-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow> ;
+    dcterms:title "Thinking, Fast and Slow - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

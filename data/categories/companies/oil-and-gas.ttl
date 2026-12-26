@@ -1,0 +1,81 @@
+</companies/oil-and-gas#id> a graphlist:Category ;
+    skos:prefLabel "Oil and Gas Companies"@en ;
+    schema:description "Companies that explore for, produce, refine and sell oil and natural gas."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/0610> ;
+    graphlist:memberType schema:Organization .
+
+</companies/oil-and-gas#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/oil-and-gas#id> ;
+    graphlist:inclusionCriteria "Integrated oil and gas companies active across exploration, production and refining in many countries, described as oil and gas companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/oil-and-gas#entry-bp> ,
+                 </companies/oil-and-gas#entry-chevron> ,
+                 </companies/oil-and-gas#entry-exxonmobil> ,
+                 </companies/oil-and-gas#entry-saudi-aramco> ,
+                 </companies/oil-and-gas#entry-shell> ,
+                 </companies/oil-and-gas#entry-totalenergies> .
+
+</companies/oil-and-gas#entry-bp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bp#id> ;
+    graphlist:rationale "A British multinational oil and gas company in London, with origins in the Anglo-Persian Oil Company of 1909, operating in 61 countries as of 2024."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-bp-1> .
+
+</companies/oil-and-gas#citation-bp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BP> ;
+    dcterms:title "BP - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/oil-and-gas#entry-chevron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chevron#id> ;
+    graphlist:rationale "An American multinational energy corporation specializing in oil and gas and a direct descendant of Standard Oil, founded in Southern California in the 1870s."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-chevron-1> .
+
+</companies/oil-and-gas#citation-chevron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chevron_Corporation> ;
+    dcterms:title "Chevron Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/oil-and-gas#entry-exxonmobil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/exxonmobil#id> ;
+    graphlist:rationale "An American multinational oil and gas corporation headquartered in Spring, Texas, near Houston."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-exxonmobil-1> .
+
+</companies/oil-and-gas#citation-exxonmobil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ExxonMobil> ;
+    dcterms:title "ExxonMobil - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/oil-and-gas#entry-saudi-aramco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/saudi-aramco#id> ;
+    graphlist:rationale "The majority state-owned national oil company of Saudi Arabia, which produced 12.7 million barrels of oil equivalent per day in 2024."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-saudi-aramco-1> .
+
+</companies/oil-and-gas#citation-saudi-aramco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saudi_Aramco> ;
+    dcterms:title "Saudi Aramco - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/oil-and-gas#entry-shell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/shell#id> ;
+    graphlist:rationale "A British multinational oil and gas company in London, formed in April 1907 by the merger of Royal Dutch Petroleum and the \"Shell\" Transport and Trading Company."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-shell-1> .
+
+</companies/oil-and-gas#citation-shell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shell_plc> ;
+    dcterms:title "Shell plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/oil-and-gas#entry-totalenergies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/totalenergies#id> ;
+    graphlist:rationale "A French multinational integrated energy and petroleum company founded in 1924, with its head office in La Défense near Paris."@en ;
+    graphlist:citation </companies/oil-and-gas#citation-totalenergies-1> .
+
+</companies/oil-and-gas#citation-totalenergies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TotalEnergies> ;
+    dcterms:title "TotalEnergies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

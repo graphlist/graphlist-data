@@ -1,0 +1,4 @@
+</company/wrightbus#id> a schema:Organization ;
+    schema:name "Wrightbus"@en ;
+    schema:url <https://wrightbus.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2356498> .

@@ -1,0 +1,4 @@
+</company/natus-vincere#id> a schema:Organization ;
+    schema:name "Natus Vincere"@en ;
+    schema:url <https://navi.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q647793> .

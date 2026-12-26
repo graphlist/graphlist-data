@@ -1,0 +1,114 @@
+</books/young-adult#id> a graphlist:Category ;
+    skos:prefLabel "Young Adult Novels"@en ;
+    schema:description "Novels for teenagers that won the Printz Award or other major young adult prizes."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Children's and young adult"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1233720> ;
+    skos:related </books/childrens-novels#id> ;
+    graphlist:memberType schema:Book .
+
+</books/young-adult#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/young-adult#id> ;
+    graphlist:inclusionCriteria "Young adult novels that won a major prize such as the Michael L. Printz Award, the William C. Morris Award or the Carnegie Medal, or that topped the New York Times young adult list, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/young-adult#entry-a-step-from-heaven> ,
+                 </books/young-adult#entry-how-i-live-now> ,
+                 </books/young-adult#entry-ill-give-you-the-sun> ,
+                 </books/young-adult#entry-looking-for-alaska> ,
+                 </books/young-adult#entry-monster> ,
+                 </books/young-adult#entry-simon-vs-the-homo-sapiens-agenda> ,
+                 </books/young-adult#entry-the-hate-u-give> ,
+                 </books/young-adult#entry-the-poet-x> ,
+                 </books/young-adult#entry-where-things-come-back> .
+
+</books/young-adult#entry-a-step-from-heaven> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-step-from-heaven#id> ;
+    graphlist:rationale "An Na's 2001 first novel, which won the 2002 Michael L. Printz Award and an Asian/Pacific American Award for Literature."@en ;
+    graphlist:citation </books/young-adult#citation-a-step-from-heaven-1> .
+
+</books/young-adult#citation-a-step-from-heaven-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Step_from_Heaven> ;
+    dcterms:title "A Step from Heaven - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-how-i-live-now> a graphlist:SelectionEntry ;
+    graphlist:entity </book/how-i-live-now#id> ;
+    graphlist:rationale "Meg Rosoff's 2004 novel, which won the Guardian Children's Fiction Prize and the American Printz Award."@en ;
+    graphlist:citation </books/young-adult#citation-how-i-live-now-1> .
+
+</books/young-adult#citation-how-i-live-now-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/How_I_Live_Now> ;
+    dcterms:title "How I Live Now - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-ill-give-you-the-sun> a graphlist:SelectionEntry ;
+    graphlist:entity </book/ill-give-you-the-sun#id> ;
+    graphlist:rationale "Jandy Nelson's 2014 novel, winner of the 2015 Printz Award for Excellence in Young Adult Literature."@en ;
+    graphlist:citation </books/young-adult#citation-ill-give-you-the-sun-1> .
+
+</books/young-adult#citation-ill-give-you-the-sun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I'll_Give_You_the_Sun> ;
+    dcterms:title "I'll Give You the Sun - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-looking-for-alaska> a graphlist:SelectionEntry ;
+    graphlist:entity </book/looking-for-alaska#id> ;
+    graphlist:rationale "John Green's 2005 novel, winner of the 2006 Michael L. Printz Award from the American Library Association."@en ;
+    graphlist:citation </books/young-adult#citation-looking-for-alaska-1> .
+
+</books/young-adult#citation-looking-for-alaska-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Looking_for_Alaska> ;
+    dcterms:title "Looking for Alaska - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-monster> a graphlist:SelectionEntry ;
+    graphlist:entity </book/monster#id> ;
+    graphlist:rationale "Walter Dean Myers's 1999 novel, nominated for the National Book Award for Young People's Literature and winner of the Printz Award in 2000."@en ;
+    graphlist:citation </books/young-adult#citation-monster-1> .
+
+</books/young-adult#citation-monster-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monster_(Myers_novel)> ;
+    dcterms:title "Monster (Myers novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-simon-vs-the-homo-sapiens-agenda> a graphlist:SelectionEntry ;
+    graphlist:entity </book/simon-vs-the-homo-sapiens-agenda#id> ;
+    graphlist:rationale "Becky Albertalli's 2015 debut novel, winner of the William C. Morris Award and the German Youth Literature Prize."@en ;
+    graphlist:citation </books/young-adult#citation-simon-vs-the-homo-sapiens-agenda-1> .
+
+</books/young-adult#citation-simon-vs-the-homo-sapiens-agenda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Simon_vs._the_Homo_Sapiens_Agenda> ;
+    dcterms:title "Simon vs. the Homo Sapiens Agenda - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-the-hate-u-give> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hate-u-give#id> ;
+    graphlist:rationale "Angie Thomas's 2017 debut novel, which spent 50 weeks at number one on the New York Times young adult best-seller list."@en ;
+    graphlist:citation </books/young-adult#citation-the-hate-u-give-1> .
+
+</books/young-adult#citation-the-hate-u-give-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hate_U_Give> ;
+    dcterms:title "The Hate U Give - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-the-poet-x> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-poet-x#id> ;
+    graphlist:rationale "Elizabeth Acevedo's 2018 novel in verse, a New York Times bestseller that won the Carnegie Medal for Writing."@en ;
+    graphlist:citation </books/young-adult#citation-the-poet-x-1> .
+
+</books/young-adult#citation-the-poet-x-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Poet_X> ;
+    dcterms:title "The Poet X - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/young-adult#entry-where-things-come-back> a graphlist:SelectionEntry ;
+    graphlist:entity </book/where-things-come-back#id> ;
+    graphlist:rationale "John Corey Whaley's 2011 novel, winner of both the Michael L. Printz Award and the William C. Morris Award in 2012."@en ;
+    graphlist:citation </books/young-adult#citation-where-things-come-back-1> .
+
+</books/young-adult#citation-where-things-come-back-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Where_Things_Come_Back> ;
+    dcterms:title "Where Things Come Back - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

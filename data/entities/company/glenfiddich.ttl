@@ -1,0 +1,4 @@
+</company/glenfiddich#id> a schema:Organization ;
+    schema:name "Glenfiddich"@en ;
+    schema:url <https://www.glenfiddich.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q911587> .

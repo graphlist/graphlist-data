@@ -1,0 +1,81 @@
+</companies/private-banks#id> a graphlist:Category ;
+    skos:prefLabel "Private Banks"@en ;
+    schema:description "Banks that manage wealth and investments for wealthy individuals and families."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    skos:related </companies/banks#id> , </companies/asset-managers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/private-banks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/private-banks#id> ;
+    graphlist:inclusionCriteria "Private banks and wealth managers with an international client base, described as private banks in independent reference sources. Company facts only, not financial advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/private-banks#entry-coutts> ,
+                 </companies/private-banks#entry-j-safra-sarasin> ,
+                 </companies/private-banks#entry-julius-baer> ,
+                 </companies/private-banks#entry-lombard-odier> ,
+                 </companies/private-banks#entry-pictet> ,
+                 </companies/private-banks#entry-ubs> .
+
+</companies/private-banks#entry-coutts> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coutts#id> ;
+    graphlist:rationale "A British private bank and wealth manager in London, founded in 1692 and part of NatWest Group's wealth management division."@en ;
+    graphlist:citation </companies/private-banks#citation-coutts-1> .
+
+</companies/private-banks#citation-coutts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coutts> ;
+    dcterms:title "Coutts - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-banks#entry-j-safra-sarasin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/j-safra-sarasin#id> ;
+    graphlist:rationale "A Swiss private bank founded in 1841 and headquartered in Basel, owned by the Safra Group."@en ;
+    graphlist:citation </companies/private-banks#citation-j-safra-sarasin-1> .
+
+</companies/private-banks#citation-j-safra-sarasin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/J._Safra_Sarasin> ;
+    dcterms:title "J. Safra Sarasin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-banks#entry-julius-baer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/julius-baer#id> ;
+    graphlist:rationale "A Swiss private banking and financial services firm in Zurich, founded in 1890, operating in 28 countries with more than 7,500 staff."@en ;
+    graphlist:citation </companies/private-banks#citation-julius-baer-1> .
+
+</companies/private-banks#citation-julius-baer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Julius_Baer_Group> ;
+    dcterms:title "Julius Baer Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-banks#entry-lombard-odier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lombard-odier#id> ;
+    graphlist:rationale "An independent Swiss banking group in Geneva with divisions for private banking, asset management and technology."@en ;
+    graphlist:citation </companies/private-banks#citation-lombard-odier-1> .
+
+</companies/private-banks#citation-lombard-odier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lombard_Odier> ;
+    dcterms:title "Lombard Odier - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-banks#entry-pictet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pictet#id> ;
+    graphlist:rationale "A Swiss private bank and financial services company in Geneva with more than 5,500 employees and CHF 757 billion of assets under management in 2025."@en ;
+    graphlist:citation </companies/private-banks#citation-pictet-1> .
+
+</companies/private-banks#citation-pictet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pictet_Group> ;
+    dcterms:title "Pictet Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-banks#entry-ubs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ubs#id> ;
+    graphlist:rationale "A Swiss multinational investment bank and financial services firm with headquarters in Zurich and Basel, known for private banking."@en ;
+    graphlist:citation </companies/private-banks#citation-ubs-1> .
+
+</companies/private-banks#citation-ubs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UBS> ;
+    dcterms:title "UBS - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

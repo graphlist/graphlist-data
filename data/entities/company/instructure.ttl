@@ -1,0 +1,4 @@
+</company/instructure#id> a schema:Organization ;
+    schema:name "Instructure"@en ;
+    schema:url <https://www.instructure.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3019900> .

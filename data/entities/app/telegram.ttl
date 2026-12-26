@@ -1,0 +1,4 @@
+</app/telegram#id> a schema:SoftwareApplication ;
+    schema:name "Telegram"@en ;
+    schema:url <https://telegram.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15616276> .

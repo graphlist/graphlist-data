@@ -1,0 +1,4 @@
+</company/jabil#id> a schema:Organization ;
+    schema:name "Jabil"@en ;
+    schema:url <http://www.jabil.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2171646> .

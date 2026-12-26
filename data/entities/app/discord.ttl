@@ -1,0 +1,4 @@
+</app/discord#id> a schema:SoftwareApplication ;
+    schema:name "Discord"@en ;
+    schema:url <https://discord.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22907849> .

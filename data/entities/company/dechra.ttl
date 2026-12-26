@@ -1,0 +1,4 @@
+</company/dechra#id> a schema:Organization ;
+    schema:name "Dechra Pharmaceuticals"@en ;
+    schema:url <http://www.dechra.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5249133> .

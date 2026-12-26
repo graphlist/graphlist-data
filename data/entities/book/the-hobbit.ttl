@@ -1,0 +1,3 @@
+</book/the-hobbit#id> a schema:Book ;
+    schema:name "The Hobbit"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q74287> .

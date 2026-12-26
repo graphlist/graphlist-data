@@ -1,0 +1,3 @@
+</film/the-exorcist#id> a schema:Movie ;
+    schema:name "The Exorcist"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q274167> .

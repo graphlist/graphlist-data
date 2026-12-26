@@ -1,0 +1,4 @@
+</company/klabin#id> a schema:Organization ;
+    schema:name "Klabin"@en ;
+    schema:url <http://www.klabin.com.br> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1474718> .

@@ -1,0 +1,3 @@
+</film/the-godfather-part-ii#id> a schema:Movie ;
+    schema:name "The Godfather Part II"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q184768> .

@@ -1,0 +1,4 @@
+</company/merge#id> a schema:Organization ;
+    schema:name "Merge Records"@en ;
+    schema:url <http://www.mergerecords.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1921640> .

@@ -1,0 +1,4 @@
+</company/capcom#id> a schema:Organization ;
+    schema:name "Capcom"@en ;
+    schema:url <https://www.capcom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14428> .

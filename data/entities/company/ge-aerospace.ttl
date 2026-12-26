@@ -1,0 +1,4 @@
+</company/ge-aerospace#id> a schema:Organization ;
+    schema:name "GE Aerospace"@en ;
+    schema:url <https://www.geaerospace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1485061> .

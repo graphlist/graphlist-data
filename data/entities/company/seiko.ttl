@@ -1,0 +1,4 @@
+</company/seiko#id> a schema:Organization ;
+    schema:name "Seiko"@en ;
+    schema:url <https://www.seiko.co.jp/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q322601> .

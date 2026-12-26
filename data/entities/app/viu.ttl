@@ -1,0 +1,4 @@
+</app/viu#id> a schema:SoftwareApplication ;
+    schema:name "Viu"@en ;
+    schema:url <https://www.viu.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23697711> .

@@ -1,0 +1,4 @@
+</company/jack-daniels#id> a schema:Organization ;
+    schema:name "Jack Daniel's"@en ;
+    schema:url <https://www.jackdaniels.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q371068> .

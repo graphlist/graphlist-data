@@ -1,0 +1,3 @@
+</book/the-power-broker#id> a schema:Book ;
+    schema:name "The Power Broker"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7757917> .

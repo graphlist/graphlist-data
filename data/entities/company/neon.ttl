@@ -1,0 +1,4 @@
+</company/neon#id> a schema:Organization ;
+    schema:name "Neon"@en ;
+    schema:url <https://neonrated.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30603559> .

@@ -1,0 +1,4 @@
+</company/goto#id> a schema:Organization ;
+    schema:name "GoTo"@en ;
+    schema:url <https://www.goto.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q823303> .

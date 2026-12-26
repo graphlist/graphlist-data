@@ -1,0 +1,3 @@
+</book/gunnerkrigg-court#id> a schema:Book ;
+    schema:name "Gunnerkrigg Court"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5619219> .

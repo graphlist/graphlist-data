@@ -1,0 +1,4 @@
+</company/signet#id> a schema:Organization ;
+    schema:name "Signet Jewelers"@en ;
+    schema:url <https://www.signetjewelers.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7512923> .

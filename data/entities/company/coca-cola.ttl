@@ -1,0 +1,4 @@
+</company/coca-cola#id> a schema:Organization ;
+    schema:name "The Coca-Cola Company"@en ;
+    schema:url <https://www.coca-colacompany.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3295867> .

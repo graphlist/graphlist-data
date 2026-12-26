@@ -1,0 +1,4 @@
+</company/kia#id> a schema:Organization ;
+    schema:name "Kuwait Investment Authority"@en ;
+    schema:url <http://www.kia.gov.kw> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1794766> .

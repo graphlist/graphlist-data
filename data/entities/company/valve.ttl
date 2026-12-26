@@ -1,0 +1,4 @@
+</company/valve#id> a schema:Organization ;
+    schema:name "Valve Corporation"@en ;
+    schema:url <https://www.valvesoftware.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193559> .

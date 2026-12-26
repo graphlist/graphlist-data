@@ -1,0 +1,2 @@
+</about#curator-marius-pui> a prov:Person ;
+    schema:name "Marius Pui" .

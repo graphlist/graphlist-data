@@ -1,0 +1,4 @@
+</company/mueller-water-products#id> a schema:Organization ;
+    schema:name "Mueller Water Products"@en ;
+    schema:url <https://www.muellerwaterproducts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16982326> .

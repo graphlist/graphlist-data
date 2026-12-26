@@ -1,0 +1,4 @@
+</company/ssab#id> a schema:Organization ;
+    schema:name "SSAB"@en ;
+    schema:url <http://www.ssab.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54075> .

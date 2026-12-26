@@ -1,0 +1,3 @@
+</book/i-am-legend#id> a schema:Book ;
+    schema:name "I Am Legend"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q734493> .

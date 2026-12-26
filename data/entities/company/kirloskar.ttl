@@ -1,0 +1,4 @@
+</company/kirloskar#id> a schema:Organization ;
+    schema:name "Kirloskar Brothers"@en ;
+    schema:url <http://www.kirloskarpumps.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6415912> .

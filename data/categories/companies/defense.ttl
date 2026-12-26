@@ -1,0 +1,104 @@
+</companies/defense#id> a graphlist:Category ;
+    skos:prefLabel "Defense Companies"@en ;
+    schema:description "Companies that make military aircraft, vehicles, ships, missiles and defense electronics."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3040> ;
+    skos:related </companies/aerospace#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/defense#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/defense#id> ;
+    graphlist:inclusionCriteria "Aerospace and defense manufacturers whose main business is military equipment and systems, described as defense companies or contractors in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/defense#entry-bae-systems> ,
+                 </companies/defense#entry-general-dynamics> ,
+                 </companies/defense#entry-leonardo> ,
+                 </companies/defense#entry-lockheed-martin> ,
+                 </companies/defense#entry-northrop-grumman> ,
+                 </companies/defense#entry-rheinmetall> ,
+                 </companies/defense#entry-rtx> ,
+                 </companies/defense#entry-thales> .
+
+</companies/defense#entry-bae-systems> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bae-systems#id> ;
+    graphlist:rationale "A British multinational aerospace, arms and information security company in London, formed in 1999."@en ;
+    graphlist:citation </companies/defense#citation-bae-systems-1> .
+
+</companies/defense#citation-bae-systems-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BAE_Systems> ;
+    dcterms:title "BAE Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-general-dynamics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/general-dynamics#id> ;
+    graphlist:rationale "An American industrial and technology company in Reston, Virginia, formed in 1952, that primarily develops and produces military equipment."@en ;
+    graphlist:citation </companies/defense#citation-general-dynamics-1> .
+
+</companies/defense#citation-general-dynamics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/General_Dynamics> ;
+    dcterms:title "General Dynamics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-leonardo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/leonardo#id> ;
+    graphlist:rationale "An Italian multinational in aerospace, defence and security headquartered in Rome, with 180 sites worldwide."@en ;
+    graphlist:citation </companies/defense#citation-leonardo-1> .
+
+</companies/defense#citation-leonardo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leonardo_S.p.A.> ;
+    dcterms:title "Leonardo S.p.A. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-lockheed-martin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lockheed-martin#id> ;
+    graphlist:rationale "An American defense and aerospace manufacturer in North Bethesda, Maryland, and the top contractor of the US federal government as of 2023."@en ;
+    graphlist:citation </companies/defense#citation-lockheed-martin-1> .
+
+</companies/defense#citation-lockheed-martin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lockheed_Martin> ;
+    dcterms:title "Lockheed Martin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-northrop-grumman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/northrop-grumman#id> ;
+    graphlist:rationale "An American aerospace and defense company in West Falls Church, Virginia, formed in 1994 by the merger of Northrop and Grumman."@en ;
+    graphlist:citation </companies/defense#citation-northrop-grumman-1> .
+
+</companies/defense#citation-northrop-grumman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Northrop_Grumman> ;
+    dcterms:title "Northrop Grumman - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-rheinmetall> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rheinmetall#id> ;
+    graphlist:rationale "A German arms manufacturer headquartered in Düsseldorf."@en ;
+    graphlist:citation </companies/defense#citation-rheinmetall-1> .
+
+</companies/defense#citation-rheinmetall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rheinmetall> ;
+    dcterms:title "Rheinmetall - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-rtx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rtx#id> ;
+    graphlist:rationale "An American aerospace and defense conglomerate in Arlington, Virginia, formed in 2020 by the merger of United Technologies' aerospace businesses and Raytheon."@en ;
+    graphlist:citation </companies/defense#citation-rtx-1> .
+
+</companies/defense#citation-rtx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/RTX_Corporation> ;
+    dcterms:title "RTX Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/defense#entry-thales> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thales#id> ;
+    graphlist:rationale "A French aerospace and defence corporation specialising in electronics, founded as Thomson-CSF in 1968 and operating in more than 68 countries."@en ;
+    graphlist:citation </companies/defense#citation-thales-1> .
+
+</companies/defense#citation-thales-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thales_Group> ;
+    dcterms:title "Thales Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

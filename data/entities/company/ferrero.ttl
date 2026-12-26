@@ -1,0 +1,4 @@
+</company/ferrero#id> a schema:Organization ;
+    schema:name "Ferrero"@en ;
+    schema:url <https://www.ferrero.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q269792> .

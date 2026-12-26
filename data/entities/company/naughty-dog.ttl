@@ -1,0 +1,4 @@
+</company/naughty-dog#id> a schema:Organization ;
+    schema:name "Naughty Dog"@en ;
+    schema:url <https://www.naughtydog.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q720871> .

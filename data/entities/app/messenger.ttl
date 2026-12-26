@@ -1,0 +1,5 @@
+</app/messenger#id> a schema:SoftwareApplication ;
+    schema:name "Messenger"@en ;
+    schema:url <https://www.messenger.com/> ;
+    schema:provider </company/meta-platforms#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q116947> .

@@ -1,0 +1,70 @@
+</companies/hvac#id> a graphlist:Category ;
+    skos:prefLabel "HVAC Companies"@en ;
+    schema:description "Companies that make heating, ventilation and air conditioning systems."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2825> ;
+    graphlist:memberType schema:Organization .
+
+</companies/hvac#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hvac#id> ;
+    graphlist:inclusionCriteria "Manufacturers of heating, ventilation and air conditioning equipment, described as HVAC companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/hvac#entry-carrier> ,
+                 </companies/hvac#entry-daikin> ,
+                 </companies/hvac#entry-johnson-controls> ,
+                 </companies/hvac#entry-lennox> ,
+                 </companies/hvac#entry-trane-technologies> .
+
+</companies/hvac#entry-carrier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/carrier#id> ;
+    graphlist:rationale "An American multinational HVAC, refrigeration and fire and security equipment corporation, with over 52,000 employees in 160 countries as of 2022."@en ;
+    graphlist:citation </companies/hvac#citation-carrier-1> .
+
+</companies/hvac#citation-carrier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carrier_Global> ;
+    dcterms:title "Carrier Global - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hvac#entry-daikin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/daikin#id> ;
+    graphlist:rationale "A Japanese multinational in Osaka whose core products are HVAC equipment."@en ;
+    graphlist:citation </companies/hvac#citation-daikin-1> .
+
+</companies/hvac#citation-daikin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Daikin> ;
+    dcterms:title "Daikin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hvac#entry-johnson-controls> a graphlist:SelectionEntry ;
+    graphlist:entity </company/johnson-controls#id> ;
+    graphlist:rationale "A multinational headquartered in Cork, Ireland, that makes fire, HVAC and security equipment for buildings, formed by the 2016 merger with Tyco International."@en ;
+    graphlist:citation </companies/hvac#citation-johnson-controls-1> .
+
+</companies/hvac#citation-johnson-controls-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Johnson_Controls> ;
+    dcterms:title "Johnson Controls - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hvac#entry-lennox> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lennox#id> ;
+    graphlist:rationale "An American provider of climate control products for the HVAC and refrigeration markets."@en ;
+    graphlist:citation </companies/hvac#citation-lennox-1> .
+
+</companies/hvac#citation-lennox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lennox_International> ;
+    dcterms:title "Lennox International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hvac#entry-trane-technologies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trane-technologies#id> ;
+    graphlist:rationale "An American company domiciled in Ireland focused on HVAC and refrigeration systems."@en ;
+    graphlist:citation </companies/hvac#citation-trane-technologies-1> .
+
+</companies/hvac#citation-trane-technologies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trane_Technologies> ;
+    dcterms:title "Trane Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/formlabs#id> a schema:Organization ;
+    schema:name "Formlabs"@en ;
+    schema:url <https://formlabs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18148514> .

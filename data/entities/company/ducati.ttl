@@ -1,0 +1,4 @@
+</company/ducati#id> a schema:Organization ;
+    schema:name "Ducati"@en ;
+    schema:url <https://www.ducati.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q271812> .

@@ -1,0 +1,4 @@
+</company/kerastase#id> a schema:Organization ;
+    schema:name "Kérastase"@en ;
+    schema:url <https://www.kerastase.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1999812> .

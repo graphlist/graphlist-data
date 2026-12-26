@@ -1,0 +1,3 @@
+</book/the-woman-warrior#id> a schema:Book ;
+    schema:name "The Woman Warrior"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14981259> .

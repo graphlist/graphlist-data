@@ -1,0 +1,126 @@
+</companies/paper#id> a graphlist:Category ;
+    skos:prefLabel "Pulp and Paper Companies"@en ;
+    schema:description "Forest industry companies that make pulp, paper, board and packaging."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Glass, paper & packaging"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/171> ;
+    skos:related </companies/packaging#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/paper#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/paper#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is pulp, paper or paperboard, described as pulp and paper or forest industry companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/paper#entry-billerud> ,
+                 </companies/paper#entry-domtar> ,
+                 </companies/paper#entry-international-paper> ,
+                 </companies/paper#entry-klabin> ,
+                 </companies/paper#entry-metsa> ,
+                 </companies/paper#entry-mondi> ,
+                 </companies/paper#entry-nippon-paper> ,
+                 </companies/paper#entry-sappi> ,
+                 </companies/paper#entry-stora-enso> ,
+                 </companies/paper#entry-upm> .
+
+</companies/paper#entry-billerud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/billerud#id> ;
+    graphlist:rationale "A Swedish pulp and paper manufacturer headquartered in Solna that shortened its name from BillerudKorsnäs after acquiring the American coated paper producer Verso in 2022."@en ;
+    graphlist:citation </companies/paper#citation-billerud-1> .
+
+</companies/paper#citation-billerud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Billerud> ;
+    dcterms:title "Billerud - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-domtar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/domtar#id> ;
+    graphlist:rationale "A North American manufacturer of pulp, paper, packaging, tissue and wood products with approximately 14,000 employees and more than 60 manufacturing and converting facilities in the United States and Canada."@en ;
+    graphlist:citation </companies/paper#citation-domtar-1> .
+
+</companies/paper#citation-domtar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Domtar> ;
+    dcterms:title "Domtar - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-international-paper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/international-paper#id> ;
+    graphlist:rationale "An American pulp and paper company with approximately 39,000 employees, headquartered in Memphis, Tennessee."@en ;
+    graphlist:citation </companies/paper#citation-international-paper-1> .
+
+</companies/paper#citation-international-paper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/International_Paper> ;
+    dcterms:title "International Paper - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-klabin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/klabin#id> ;
+    graphlist:rationale "A Brazilian paper producing, exporting and recycling company headquartered in São Paulo, focusing on pulp, packaging paper and board, corrugated cardboard packaging and industrial sacks."@en ;
+    graphlist:citation </companies/paper#citation-klabin-1> .
+
+</companies/paper#citation-klabin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Klabin> ;
+    dcterms:title "Klabin - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-metsa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/metsa#id> ;
+    graphlist:rationale "A Finnish forest industry group present in about 30 countries, with core businesses in tissue and cooking papers, board, pulp, wood products and forestry services."@en ;
+    graphlist:citation </companies/paper#citation-metsa-1> .
+
+</companies/paper#citation-metsa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mets%C3%A4_Group> ;
+    dcterms:title "Metsä Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-mondi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mondi#id> ;
+    graphlist:rationale "A multinational packaging and paper group based in Weybridge, England, with listings on the Johannesburg and London stock exchanges."@en ;
+    graphlist:citation </companies/paper#citation-mondi-1> .
+
+</companies/paper#citation-mondi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mondi> ;
+    dcterms:title "Mondi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-nippon-paper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nippon-paper#id> ;
+    graphlist:rationale "A Japanese paper manufacturing company listed on the Tokyo Stock Exchange, with 33 subsidiaries and 11 associate companies as of April 2013."@en ;
+    graphlist:citation </companies/paper#citation-nippon-paper-1> .
+
+</companies/paper#citation-nippon-paper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Paper_Industries> ;
+    dcterms:title "Nippon Paper Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-sappi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sappi#id> ;
+    graphlist:rationale "A South African pulp and paper company with global operations, originally incorporated as South African Pulp and Paper Industries Limited in 1936."@en ;
+    graphlist:citation </companies/paper#citation-sappi-1> .
+
+</companies/paper#citation-sappi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sappi> ;
+    dcterms:title "Sappi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-stora-enso> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stora-enso#id> ;
+    graphlist:rationale "A Finnish and Swedish forest industry company that develops and produces materials, mostly based on wood, for a range of industries and applications worldwide."@en ;
+    graphlist:citation </companies/paper#citation-stora-enso-1> .
+
+</companies/paper#citation-stora-enso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stora_Enso> ;
+    dcterms:title "Stora Enso - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/paper#entry-upm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/upm#id> ;
+    graphlist:rationale "A Finnish forest industry company formed in 1996 by the merger of Kymmene Corporation with Repola Oy and its subsidiary United Paper Mills, with six business areas."@en ;
+    graphlist:citation </companies/paper#citation-upm-1> .
+
+</companies/paper#citation-upm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UPM_(company)> ;
+    dcterms:title "UPM (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

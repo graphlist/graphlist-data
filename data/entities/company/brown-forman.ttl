@@ -1,0 +1,4 @@
+</company/brown-forman#id> a schema:Organization ;
+    schema:name "Brown-Forman"@en ;
+    schema:url <http://www.brown-forman.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q392221> .

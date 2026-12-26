@@ -1,0 +1,60 @@
+{
+  "title": "Graphlist link report, version 1",
+  "description": "JSON Schema (draft-07). Findings of the Link_Checker and the Wikidata checks. Every finding is a warning. A breaking change means a new v2 file; v1 stays.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "report", "dataCommit", "runDate", "summary", "findings"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "report": { "const": "link" },
+    "dataCommit": { "type": "string" },
+    "runDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourcesChecked", "wikidataItemsChecked", "findings", "byKind"],
+      "properties": {
+        "sourcesChecked": { "type": "integer", "minimum": 0 },
+        "wikidataItemsChecked": { "type": "integer", "minimum": 0 },
+        "findings": { "type": "integer", "minimum": 0 },
+        "byKind": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "severity", "source", "citations", "message"],
+            "properties": {
+              "kind": { "enum": ["broken", "unreachable", "manual-check", "moved"] },
+              "severity": { "const": "warning" },
+              "source": { "type": "string", "format": "uri" },
+              "citations": { "type": "array", "items": { "type": "string" } },
+              "status": { "type": "integer" },
+              "target": { "type": "string" },
+              "message": { "type": "string" }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "severity", "entity", "wikidata", "message"],
+            "properties": {
+              "kind": { "enum": ["wikidata-missing", "wikidata-redirected", "wikidata-label-mismatch"] },
+              "severity": { "const": "warning" },
+              "entity": { "type": "string" },
+              "wikidata": { "type": "string" },
+              "redirectTo": { "type": "string" },
+              "name": { "type": "string" },
+              "wikidataLabel": { "type": "string" },
+              "message": { "type": "string" }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

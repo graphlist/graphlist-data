@@ -1,0 +1,3 @@
+</book/pachinko#id> a schema:Book ;
+    schema:name "Pachinko"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55641363> .

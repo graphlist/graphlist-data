@@ -1,0 +1,4 @@
+</company/crispr-therapeutics#id> a schema:Organization ;
+    schema:name "CRISPR Therapeutics"@en ;
+    schema:url <http://www.crisprtx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104480207> .

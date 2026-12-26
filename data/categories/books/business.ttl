@@ -1,0 +1,113 @@
+</books/business#id> a graphlist:Category ;
+    skos:prefLabel "Business Books"@en ;
+    schema:description "Business and economics books that won the Financial Times Business Book of the Year or other major prizes."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q123512553> ;
+    graphlist:memberType schema:Book .
+
+</books/business#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/business#id> ;
+    graphlist:inclusionCriteria "Business and economics books that won a major prize such as the Financial Times Business Book of the Year or the Gerald Loeb Award, or that independent sources document as best-sellers or standard references. Entries state facts about the books only and give no advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/business#entry-bad-blood> ,
+                 </books/business#entry-capital-in-the-twenty-first-century> ,
+                 </books/business#entry-chip-war> ,
+                 </books/business#entry-good-to-great> ,
+                 </books/business#entry-in-search-of-excellence> ,
+                 </books/business#entry-liars-poker> ,
+                 </books/business#entry-poor-economics> ,
+                 </books/business#entry-the-big-short> ,
+                 </books/business#entry-too-big-to-fail> .
+
+</books/business#entry-bad-blood> a graphlist:SelectionEntry ;
+    graphlist:entity </book/bad-blood#id> ;
+    graphlist:rationale "John Carreyrou's 2018 account of the rise and fall of Theranos, winner of the 2018 Financial Times and McKinsey Business Book of the Year Award."@en ;
+    graphlist:citation </books/business#citation-bad-blood-1> .
+
+</books/business#citation-bad-blood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bad_Blood:_Secrets_and_Lies_in_a_Silicon_Valley_Startup> ;
+    dcterms:title "Bad Blood: Secrets and Lies in a Silicon Valley Startup - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-capital-in-the-twenty-first-century> a graphlist:SelectionEntry ;
+    graphlist:entity </book/capital-in-the-twenty-first-century#id> ;
+    graphlist:rationale "Thomas Piketty's book on wealth and income inequality, which reached number one on the New York Times hardcover nonfiction list in 2014 and sold over 2.5 million copies by the end of 2017."@en ;
+    graphlist:citation </books/business#citation-capital-in-the-twenty-first-century-1> .
+
+</books/business#citation-capital-in-the-twenty-first-century-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century> ;
+    dcterms:title "Capital in the Twenty-First Century - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-chip-war> a graphlist:SelectionEntry ;
+    graphlist:entity </book/chip-war#id> ;
+    graphlist:rationale "Chris Miller's 2022 book on the semiconductor industry, which won the 2022 Financial Times Business Book of the Year and the Council on Foreign Relations Arthur Ross Book Award."@en ;
+    graphlist:citation </books/business#citation-chip-war-1> .
+
+</books/business#citation-chip-war-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chip_War> ;
+    dcterms:title "Chip War - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-good-to-great> a graphlist:SelectionEntry ;
+    graphlist:entity </book/good-to-great#id> ;
+    graphlist:rationale "Jim Collins's management book on how companies move from good to great, which sold four million copies."@en ;
+    graphlist:citation </books/business#citation-good-to-great-1> .
+
+</books/business#citation-good-to-great-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Good_to_Great> ;
+    dcterms:title "Good to Great - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-in-search-of-excellence> a graphlist:SelectionEntry ;
+    graphlist:entity </book/in-search-of-excellence#id> ;
+    graphlist:rationale "Tom Peters and Robert H. Waterman Jr.'s 1982 book, which sold three million copies in its first four years and was the most widely held monograph in US OCLC libraries from 1989 to 2006."@en ;
+    graphlist:citation </books/business#citation-in-search-of-excellence-1> .
+
+</books/business#citation-in-search-of-excellence-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/In_Search_of_Excellence> ;
+    dcterms:title "In Search of Excellence - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-liars-poker> a graphlist:SelectionEntry ;
+    graphlist:entity </book/liars-poker#id> ;
+    graphlist:rationale "Michael Lewis's 1989 account of his time as a bond salesman on Wall Street in the late 1980s, considered one of the books that defined Wall Street in that decade."@en ;
+    graphlist:citation </books/business#citation-liars-poker-1> .
+
+</books/business#citation-liars-poker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Liar's_Poker> ;
+    dcterms:title "Liar's Poker - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-poor-economics> a graphlist:SelectionEntry ;
+    graphlist:entity </book/poor-economics#id> ;
+    graphlist:rationale "Abhijit Banerjee and Esther Duflo's 2011 book on fighting global poverty, winner of the 2011 Financial Times and Goldman Sachs Business Book of the Year Award."@en ;
+    graphlist:citation </books/business#citation-poor-economics-1> .
+
+</books/business#citation-poor-economics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Poor_Economics> ;
+    dcterms:title "Poor Economics - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-the-big-short> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-big-short#id> ;
+    graphlist:rationale "Michael Lewis's 2010 book on the build-up of the US housing bubble, which spent 28 weeks on the New York Times best-seller list."@en ;
+    graphlist:citation </books/business#citation-the-big-short-1> .
+
+</books/business#citation-the-big-short-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Big_Short> ;
+    dcterms:title "The Big Short - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/business#entry-too-big-to-fail> a graphlist:SelectionEntry ;
+    graphlist:entity </book/too-big-to-fail#id> ;
+    graphlist:rationale "Andrew Ross Sorkin's account of how Wall Street and Washington fought to save the financial system, which won the 2010 Gerald Loeb Award for Best Business Book."@en ;
+    graphlist:citation </books/business#citation-too-big-to-fail-1> .
+
+</books/business#citation-too-big-to-fail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Too_Big_to_Fail_(book)> ;
+    dcterms:title "Too Big to Fail (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

@@ -1,0 +1,4 @@
+</app/uber#id> a schema:Service ;
+    schema:name "Uber"@en ;
+    schema:url <https://www.uber.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q780442> .

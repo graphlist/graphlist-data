@@ -1,0 +1,4 @@
+</company/bridgewater#id> a schema:Organization ;
+    schema:name "Bridgewater Associates"@en ;
+    schema:url <https://www.bridgewater.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q652431> .

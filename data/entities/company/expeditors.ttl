@@ -1,0 +1,4 @@
+</company/expeditors#id> a schema:Organization ;
+    schema:name "Expeditors International"@en ;
+    schema:url <https://www.expeditors.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1384324> .

@@ -1,0 +1,4 @@
+</company/sevres#id> a schema:Organization ;
+    schema:name "Manufacture nationale de Sèvres"@en ;
+    schema:url <https://www.sevresciteceramique.fr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q653307> .

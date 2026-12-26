@@ -1,0 +1,148 @@
+</companies/sovereign-wealth-funds#id> a graphlist:Category ;
+    skos:prefLabel "Sovereign Wealth Funds"@en ;
+    schema:description "State-owned investment funds that invest national reserves and resource revenues on behalf of a government."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/643> ;
+    skos:related </companies/asset-managers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/sovereign-wealth-funds#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/sovereign-wealth-funds#id> ;
+    graphlist:inclusionCriteria "State-owned investment funds that independent reference sources describe as sovereign wealth funds or sovereign investment arms. Entries state facts only and give no financial advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/sovereign-wealth-funds#entry-adia> ,
+                 </companies/sovereign-wealth-funds#entry-alaska-permanent-fund> ,
+                 </companies/sovereign-wealth-funds#entry-cic> ,
+                 </companies/sovereign-wealth-funds#entry-gic> ,
+                 </companies/sovereign-wealth-funds#entry-khazanah> ,
+                 </companies/sovereign-wealth-funds#entry-kia> ,
+                 </companies/sovereign-wealth-funds#entry-kic> ,
+                 </companies/sovereign-wealth-funds#entry-mubadala> ,
+                 </companies/sovereign-wealth-funds#entry-norway-gpf> ,
+                 </companies/sovereign-wealth-funds#entry-nz-super-fund> ,
+                 </companies/sovereign-wealth-funds#entry-qia> ,
+                 </companies/sovereign-wealth-funds#entry-temasek> .
+
+</companies/sovereign-wealth-funds#entry-adia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/adia#id> ;
+    graphlist:rationale "A sovereign wealth fund owned by the Emirate of Abu Dhabi in the United Arab Emirates, founded to invest funds on behalf of the Government of Abu Dhabi and manage the emirate's excess oil reserves."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-adia-1> .
+
+</companies/sovereign-wealth-funds#citation-adia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Abu_Dhabi_Investment_Authority> ;
+    dcterms:title "Abu Dhabi Investment Authority - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-alaska-permanent-fund> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alaska-permanent-fund#id> ;
+    graphlist:rationale "A constitutionally established permanent fund and sovereign wealth fund managed by the state-owned Alaska Permanent Fund Corporation, established in Alaska in 1976."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-alaska-permanent-fund-1> .
+
+</companies/sovereign-wealth-funds#citation-alaska-permanent-fund-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alaska_Permanent_Fund> ;
+    dcterms:title "Alaska Permanent Fund - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-cic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cic#id> ;
+    graphlist:rationale "A sovereign wealth fund that manages part of China's foreign exchange reserves, established in 2007 with about US$200 billion of assets under management."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-cic-1> .
+
+</companies/sovereign-wealth-funds#citation-cic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Investment_Corporation> ;
+    dcterms:title "China Investment Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-gic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gic#id> ;
+    graphlist:rationale "A Singaporean sovereign wealth fund that manages the country's foreign reserves, established by the Government of Singapore in 1981 as the Government of Singapore Investment Corporation."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-gic-1> .
+
+</companies/sovereign-wealth-funds#citation-gic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GIC_(sovereign_wealth_fund)> ;
+    dcterms:title "GIC (sovereign wealth fund) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-khazanah> a graphlist:SelectionEntry ;
+    graphlist:entity </company/khazanah#id> ;
+    graphlist:rationale "The sovereign wealth fund of the Government of Malaysia, established to invest surplus revenues for Malaysia and to deliver long-term risk-adjusted returns and societal benefit."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-khazanah-1> .
+
+</companies/sovereign-wealth-funds#citation-khazanah-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Khazanah_Nasional> ;
+    dcterms:title "Khazanah Nasional - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-kia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kia#id> ;
+    graphlist:rationale "The state-owned sovereign wealth fund of Kuwait, founded in 1953, which manages the state's reserve and its future generation fund, the Ajyal Fund."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-kia-1> .
+
+</companies/sovereign-wealth-funds#citation-kia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kuwait_Investment_Authority> ;
+    dcterms:title "Kuwait Investment Authority - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-kic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kic#id> ;
+    graphlist:rationale "A sovereign wealth fund established by the government of South Korea in 2005 to preserve and enhance the long-term purchasing power of the country's foreign reserves through management of public funds."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-kic-1> .
+
+</companies/sovereign-wealth-funds#citation-kic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Korea_Investment_Corporation> ;
+    dcterms:title "Korea Investment Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-mubadala> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mubadala#id> ;
+    graphlist:rationale "A state-owned global investment firm acting as one of the sovereign wealth funds of the Government of Abu Dhabi, established in 2017 through the merger of Mubadala Development Company and the International Petroleum Investment Company."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-mubadala-1> .
+
+</companies/sovereign-wealth-funds#citation-mubadala-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mubadala_Investment_Company> ;
+    dcterms:title "Mubadala Investment Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-norway-gpf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/norway-gpf#id> ;
+    graphlist:rationale "The sovereign wealth fund collectively owned by the Government of Norway, made up of the Government Pension Fund Global, established in 1990 to invest the surplus revenues of the Norwegian petroleum sector, and the Government Pension Fund Norway."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-norway-gpf-1> .
+
+</companies/sovereign-wealth-funds#citation-norway-gpf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway> ;
+    dcterms:title "Government Pension Fund of Norway - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-nz-super-fund> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nz-super-fund#id> ;
+    graphlist:rationale "A sovereign wealth fund of New Zealand whose purpose is to partially pre-fund the future cost of New Zealand Superannuation, with withdrawals expected to begin around 2035."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-nz-super-fund-1> .
+
+</companies/sovereign-wealth-funds#citation-nz-super-fund-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Zealand_Superannuation_Fund> ;
+    dcterms:title "New Zealand Superannuation Fund - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-qia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/qia#id> ;
+    graphlist:rationale "Qatar's sovereign wealth fund, founded by the State of Qatar in 2005 to strengthen the country's economy by diversifying into new asset classes."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-qia-1> .
+
+</companies/sovereign-wealth-funds#citation-qia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qatar_Investment_Authority> ;
+    dcterms:title "Qatar Investment Authority - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/sovereign-wealth-funds#entry-temasek> a graphlist:SelectionEntry ;
+    graphlist:entity </company/temasek#id> ;
+    graphlist:rationale "A Singaporean state-owned multinational investment firm incorporated on 25 June 1974, headquartered on Orchard Road, with 13 offices in nine countries."@en ;
+    graphlist:citation </companies/sovereign-wealth-funds#citation-temasek-1> .
+
+</companies/sovereign-wealth-funds#citation-temasek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Temasek_Holdings> ;
+    dcterms:title "Temasek Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

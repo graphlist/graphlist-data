@@ -1,0 +1,5 @@
+# FIXTURE: test data.
+
+</companies#id> a graphlist:Topic ;
+    skos:prefLabel "Companies"@en ;
+    schema:description "The best companies and providers, grouped by industry and service, worldwide and by country."@en .

@@ -1,0 +1,4 @@
+</company/skanska#id> a schema:Organization ;
+    schema:name "Skanska"@en ;
+    schema:url <https://www.skanska.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1537811> .

@@ -1,0 +1,81 @@
+</companies/bicycles#id> a graphlist:Category ;
+    skos:prefLabel "Bicycle Makers"@en ;
+    schema:description "Companies that design and make road, mountain, folding and electric bicycles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3092> ;
+    graphlist:memberType schema:Organization .
+
+</companies/bicycles#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/bicycles#id> ;
+    graphlist:inclusionCriteria "Bicycle makers whose bikes are sold in many countries, described as bicycle manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/bicycles#entry-brompton> ,
+                 </companies/bicycles#entry-cannondale> ,
+                 </companies/bicycles#entry-canyon> ,
+                 </companies/bicycles#entry-giant> ,
+                 </companies/bicycles#entry-specialized> ,
+                 </companies/bicycles#entry-trek> .
+
+</companies/bicycles#entry-brompton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brompton#id> ;
+    graphlist:rationale "A British maker of folding bicycles in Greenford, London, and the largest volume bicycle manufacturer in Britain, producing about 50,000 bicycles a year."@en ;
+    graphlist:citation </companies/bicycles#citation-brompton-1> .
+
+</companies/bicycles#citation-brompton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brompton_Bicycle> ;
+    dcterms:title "Brompton Bicycle - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/bicycles#entry-cannondale> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cannondale#id> ;
+    graphlist:rationale "An American division of Pon Holdings in Wilton, Connecticut, that supplies bicycles and electric bicycles."@en ;
+    graphlist:citation </companies/bicycles#citation-cannondale-1> .
+
+</companies/bicycles#citation-cannondale-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cannondale> ;
+    dcterms:title "Cannondale - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/bicycles#entry-canyon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/canyon#id> ;
+    graphlist:rationale "A German distributor and partly manufacturer of road, gravel, mountain, hybrid, triathlon and electric bikes."@en ;
+    graphlist:citation </companies/bicycles#citation-canyon-1> .
+
+</companies/bicycles#citation-canyon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canyon_Bicycles> ;
+    dcterms:title "Canyon Bicycles - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/bicycles#entry-giant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/giant#id> ;
+    graphlist:rationale "A Taiwanese bicycle manufacturer, described as the world's largest bicycle designer and manufacturer."@en ;
+    graphlist:citation </companies/bicycles#citation-giant-1> .
+
+</companies/bicycles#citation-giant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Giant_Manufacturing> ;
+    dcterms:title "Giant Manufacturing - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/bicycles#entry-specialized> a graphlist:SelectionEntry ;
+    graphlist:entity </company/specialized#id> ;
+    graphlist:rationale "An American company in Morgan Hill, California, founded in 1974 by Mike Sinyard, that designs, makes and markets bicycles and components."@en ;
+    graphlist:citation </companies/bicycles#citation-specialized-1> .
+
+</companies/bicycles#citation-specialized-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Specialized_Bicycle_Components> ;
+    dcterms:title "Specialized Bicycle Components - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/bicycles#entry-trek> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trek#id> ;
+    graphlist:rationale "An American bicycle and accessory maker in Waterloo, Wisconsin, whose brands include Trek and Electra."@en ;
+    graphlist:citation </companies/bicycles#citation-trek-1> .
+
+</companies/bicycles#citation-trek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trek_Bicycle_Corporation> ;
+    dcterms:title "Trek Bicycle Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

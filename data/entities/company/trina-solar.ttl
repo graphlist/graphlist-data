@@ -1,0 +1,4 @@
+</company/trina-solar#id> a schema:Organization ;
+    schema:name "Trina Solar"@en ;
+    schema:url <https://www.trinasolar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2453426> .

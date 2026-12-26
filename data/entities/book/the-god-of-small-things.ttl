@@ -1,0 +1,3 @@
+</book/the-god-of-small-things#id> a schema:Book ;
+    schema:name "The God of Small Things"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q378786> .

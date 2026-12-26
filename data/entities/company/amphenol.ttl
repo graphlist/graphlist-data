@@ -1,0 +1,4 @@
+</company/amphenol#id> a schema:Organization ;
+    schema:name "Amphenol"@en ;
+    schema:url <http://www.amphenol.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q474621> .

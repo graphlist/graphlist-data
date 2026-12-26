@@ -1,0 +1,4 @@
+</company/blue-origin#id> a schema:Organization ;
+    schema:name "Blue Origin"@en ;
+    schema:url <https://www.blueorigin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q885836> .

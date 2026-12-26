@@ -1,0 +1,4 @@
+</company/coty#id> a schema:Organization ;
+    schema:name "Coty"@en ;
+    schema:url <https://www.coty.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1104787> .

@@ -1,0 +1,4 @@
+</company/kao#id> a schema:Organization ;
+    schema:name "Kao Corporation"@en ;
+    schema:url <https://www.kao.com/global/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q902855> .

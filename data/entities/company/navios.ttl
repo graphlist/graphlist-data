@@ -1,0 +1,4 @@
+</company/navios#id> a schema:Organization ;
+    schema:name "Navios Maritime Holdings"@en ;
+    schema:url <http://www.navios.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6982488> .

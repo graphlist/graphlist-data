@@ -1,0 +1,4 @@
+</company/invista#id> a schema:Organization ;
+    schema:name "Invista"@en ;
+    schema:url <https://www.invista.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4041558> .

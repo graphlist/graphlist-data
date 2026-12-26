@@ -1,0 +1,4 @@
+</company/schiphol#id> a schema:Organization ;
+    schema:name "Royal Schiphol Group"@en ;
+    schema:url <https://www.schipholgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4290932> .

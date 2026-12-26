@@ -1,0 +1,4 @@
+</company/abertis#id> a schema:Organization ;
+    schema:name "Abertis"@en ;
+    schema:url <https://www.abertis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q319730> .

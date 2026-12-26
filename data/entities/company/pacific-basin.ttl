@@ -1,0 +1,4 @@
+</company/pacific-basin#id> a schema:Organization ;
+    schema:name "Pacific Basin Shipping"@en ;
+    schema:url <http://www.pacificbasin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7122305> .

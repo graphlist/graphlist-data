@@ -1,0 +1,4 @@
+</company/chubb#id> a schema:Organization ;
+    schema:name "Chubb"@en ;
+    schema:url <http://www.chubb.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1089060> .

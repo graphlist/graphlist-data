@@ -1,0 +1,4 @@
+</company/kinder-morgan#id> a schema:Organization ;
+    schema:name "Kinder Morgan"@en ;
+    schema:url <http://www.kindermorgan.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q931032> .

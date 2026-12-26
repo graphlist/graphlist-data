@@ -1,0 +1,4 @@
+</company/sub-pop#id> a schema:Organization ;
+    schema:name "Sub Pop"@en ;
+    schema:url <https://www.subpop.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q778673> .

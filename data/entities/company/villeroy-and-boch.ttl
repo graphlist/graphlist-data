@@ -1,0 +1,4 @@
+</company/villeroy-and-boch#id> a schema:Organization ;
+    schema:name "Villeroy & Boch"@en ;
+    schema:url <https://www.villeroyboch-group.com/de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q705042> .

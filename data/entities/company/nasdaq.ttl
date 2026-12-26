@@ -1,0 +1,4 @@
+</company/nasdaq#id> a schema:Organization ;
+    schema:name "Nasdaq"@en ;
+    schema:url <https://www.nasdaq.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1472929> .

@@ -1,0 +1,70 @@
+</companies/advertising-agencies#id> a graphlist:Category ;
+    skos:prefLabel "Advertising Agencies"@en ;
+    schema:description "Advertising and communications groups that run agency networks in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Marketing & communications"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7311> ;
+    graphlist:memberType schema:Organization .
+
+</companies/advertising-agencies#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/advertising-agencies#id> ;
+    graphlist:inclusionCriteria "Advertising and communications holding groups with agency networks in many countries, described as advertising companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/advertising-agencies#entry-dentsu> ,
+                 </companies/advertising-agencies#entry-havas> ,
+                 </companies/advertising-agencies#entry-omnicom> ,
+                 </companies/advertising-agencies#entry-publicis> ,
+                 </companies/advertising-agencies#entry-wpp> .
+
+</companies/advertising-agencies#entry-dentsu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dentsu#id> ;
+    graphlist:rationale "A Japanese advertising and public relations company in Tokyo, reorganized into a holding company with the change taking effect on January 1, 2020."@en ;
+    graphlist:citation </companies/advertising-agencies#citation-dentsu-1> .
+
+</companies/advertising-agencies#citation-dentsu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dentsu_Inc.> ;
+    dcterms:title "Dentsu Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/advertising-agencies#entry-havas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/havas#id> ;
+    graphlist:rationale "A French advertising and public relations company in Puteaux that operates in more than 100 countries."@en ;
+    graphlist:citation </companies/advertising-agencies#citation-havas-1> .
+
+</companies/advertising-agencies#citation-havas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Havas> ;
+    dcterms:title "Havas - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/advertising-agencies#entry-omnicom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/omnicom#id> ;
+    graphlist:rationale "An American media, marketing and corporate communications company in New York City that completed its acquisition of Interpublic Group on November 26, 2025."@en ;
+    graphlist:citation </companies/advertising-agencies#citation-omnicom-1> .
+
+</companies/advertising-agencies#citation-omnicom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Omnicom_Group> ;
+    dcterms:title "Omnicom Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/advertising-agencies#entry-publicis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/publicis#id> ;
+    graphlist:rationale "A French advertising and public relations company in Paris, one of the \"Big Three\" advertising companies alongside WPP and Omnicom."@en ;
+    graphlist:citation </companies/advertising-agencies#citation-publicis-1> .
+
+</companies/advertising-agencies#citation-publicis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Publicis_Groupe> ;
+    dcterms:title "Publicis Groupe - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/advertising-agencies#entry-wpp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wpp#id> ;
+    graphlist:rationale "A British communications, advertising and public relations holding company in London that owns networks such as AKQA, Burson, Hogarth, Landor, Ogilvy and VML."@en ;
+    graphlist:citation </companies/advertising-agencies#citation-wpp-1> .
+
+</companies/advertising-agencies#citation-wpp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WPP_plc> ;
+    dcterms:title "WPP plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,104 @@
+</companies/animal-health#id> a graphlist:Category ;
+    skos:prefLabel "Animal Health Companies"@en ;
+    schema:description "Companies that make medicines, vaccines and diagnostics for pets and livestock."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Pharma & biotech"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/750> ;
+    skos:related </companies/pharmaceuticals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/animal-health#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/animal-health#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is animal health products and services, such as veterinary medicines, vaccines, diagnostics and distribution, described as animal health or veterinary companies in independent reference sources. Entries state facts only and give no medical advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/animal-health#entry-ceva> ,
+                 </companies/animal-health#entry-covetrus> ,
+                 </companies/animal-health#entry-dechra> ,
+                 </companies/animal-health#entry-elanco> ,
+                 </companies/animal-health#entry-idexx> ,
+                 </companies/animal-health#entry-phibro> ,
+                 </companies/animal-health#entry-virbac> ,
+                 </companies/animal-health#entry-zoetis> .
+
+</companies/animal-health#entry-ceva> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ceva#id> ;
+    graphlist:rationale "A multinational animal health company based in Libourne, France, established in 1999, which researches, develops, produces and markets pharmaceutical products and vaccines for companion animals, poultry, ruminants and swine."@en ;
+    graphlist:citation </companies/animal-health#citation-ceva-1> .
+
+</companies/animal-health#citation-ceva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ceva_Sant%C3%A9_Animale> ;
+    dcterms:title "Ceva Santé Animale - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-covetrus> a graphlist:SelectionEntry ;
+    graphlist:entity </company/covetrus#id> ;
+    graphlist:rationale "An American company providing animal health products and related services, which until 2019 was the animal health business of Henry Schein."@en ;
+    graphlist:citation </companies/animal-health#citation-covetrus-1> .
+
+</companies/animal-health#citation-covetrus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Covetrus> ;
+    dcterms:title "Covetrus - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-dechra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dechra#id> ;
+    graphlist:rationale "A business that develops and markets veterinary products, based in Boston, Massachusetts and listed on the London Stock Exchange until it was acquired by EQT in January 2024."@en ;
+    graphlist:citation </companies/animal-health#citation-dechra-1> .
+
+</companies/animal-health#citation-dechra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dechra_Pharmaceuticals> ;
+    dcterms:title "Dechra Pharmaceuticals - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-elanco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/elanco#id> ;
+    graphlist:rationale "An American pharmaceutical company that produces medicines and vaccinations for pets and livestock, a subsidiary of Eli Lilly and Company until 2019."@en ;
+    graphlist:citation </companies/animal-health#citation-elanco-1> .
+
+</companies/animal-health#citation-elanco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Elanco> ;
+    dcterms:title "Elanco - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-idexx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/idexx#id> ;
+    graphlist:rationale "An American multinational corporation that develops, manufactures and distributes products and services for the companion animal veterinary, livestock and poultry, water testing and dairy markets, incorporated in 1983 and headquartered in Westbrook, Maine."@en ;
+    graphlist:citation </companies/animal-health#citation-idexx-1> .
+
+</companies/animal-health#citation-idexx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IDEXX_Laboratories> ;
+    dcterms:title "IDEXX Laboratories - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-phibro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/phibro#id> ;
+    graphlist:rationale "An American animal health and mineral nutrition company whose products include antibacterials, anticoccidials and anthelmintics, as well as animal nutrition and vaccines for livestock."@en ;
+    graphlist:citation </companies/animal-health#citation-phibro-1> .
+
+</companies/animal-health#citation-phibro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Phibro_Animal_Health> ;
+    dcterms:title "Phibro Animal Health - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-virbac> a graphlist:SelectionEntry ;
+    graphlist:entity </company/virbac#id> ;
+    graphlist:rationale "A French company dedicated to animal health, located in Carros near Nice and founded in 1968 by the veterinarian Pierre-Richard Dick, with a turnover of 1,465 million euros in 2025."@en ;
+    graphlist:citation </companies/animal-health#citation-virbac-1> .
+
+</companies/animal-health#citation-virbac-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Virbac> ;
+    dcterms:title "Virbac - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/animal-health#entry-zoetis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zoetis#id> ;
+    graphlist:rationale "An American producer of medicine and vaccinations for pets and livestock headquartered in Parsippany, New Jersey, with products including antiparasitics, vaccines, anti-infectives and animal health diagnostics."@en ;
+    graphlist:citation </companies/animal-health#citation-zoetis-1> .
+
+</companies/animal-health#citation-zoetis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zoetis> ;
+    dcterms:title "Zoetis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</app/citymapper#id> a schema:SoftwareApplication ;
+    schema:name "Citymapper"@en ;
+    schema:url <https://citymapper.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23818238> .

@@ -1,0 +1,4 @@
+</company/legrand#id> a schema:Organization ;
+    schema:name "Legrand"@en ;
+    schema:url <https://www.legrandgroup.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q636755> .

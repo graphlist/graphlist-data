@@ -1,0 +1,4 @@
+</company/mowi#id> a schema:Organization ;
+    schema:name "Mowi"@en ;
+    schema:url <https://mowi.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q776750> .

@@ -1,0 +1,4 @@
+</company/autodesk#id> a schema:Organization ;
+    schema:name "Autodesk"@en ;
+    schema:url <https://www.autodesk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q628051> .

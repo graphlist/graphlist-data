@@ -1,0 +1,3 @@
+</book/silent-spring#id> a schema:Book ;
+    schema:name "Silent Spring"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q591623> .

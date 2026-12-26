@@ -1,0 +1,92 @@
+</companies/toys#id> a graphlist:Category ;
+    skos:prefLabel "Toy Companies"@en ;
+    schema:description "Companies that design and make toys, games and puzzles, and sell them in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3240> , <http://data.europa.eu/cpv/cpv/37520000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/toys#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/toys#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is making toys, games or puzzles, among the largest or best known in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/toys#entry-bandai-namco> ,
+                 </companies/toys#entry-hasbro> ,
+                 </companies/toys#entry-lego-group> ,
+                 </companies/toys#entry-mattel> ,
+                 </companies/toys#entry-ravensburger> ,
+                 </companies/toys#entry-spin-master> ,
+                 </companies/toys#entry-tomy> .
+
+</companies/toys#entry-bandai-namco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bandai-namco#id> ;
+    graphlist:rationale "A Japanese entertainment company formed in 2005 by the merger of Namco and Bandai, specializing in toys, video games, arcades, anime, restaurants and amusement parks."@en ;
+    graphlist:citation </companies/toys#citation-bandai-namco-1> .
+
+</companies/toys#citation-bandai-namco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bandai_Namco_Holdings> ;
+    dcterms:title "Bandai Namco Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-hasbro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hasbro#id> ;
+    graphlist:rationale "An American company founded in 1923 that develops and sells toys, games and entertainment properties, with brands such as Transformers, Monopoly, Nerf and My Little Pony."@en ;
+    graphlist:citation </companies/toys#citation-hasbro-1> .
+
+</companies/toys#citation-hasbro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hasbro> ;
+    dcterms:title "Hasbro - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-lego-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lego-group#id> ;
+    graphlist:rationale "A Danish construction toy maker founded in 1932 that, in the first half of 2015, became the world's largest toy company by revenue, ahead of Mattel."@en ;
+    graphlist:citation </companies/toys#citation-lego-group-1> .
+
+</companies/toys#citation-lego-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lego_Group> ;
+    dcterms:title "The Lego Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-mattel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mattel#id> ;
+    graphlist:rationale "An American company founded in 1945 and the world's second-largest toy maker by revenue, whose Barbie and Hot Wheels were named the top global toy property and top-selling toy by the NPD Group in 2020 and 2021."@en ;
+    graphlist:citation </companies/toys#citation-mattel-1> .
+
+</companies/toys#citation-mattel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mattel> ;
+    dcterms:title "Mattel - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-ravensburger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ravensburger#id> ;
+    graphlist:rationale "A German game, puzzle and toy company founded in 1883 in Ravensburg and the market leader in jigsaw puzzles."@en ;
+    graphlist:citation </companies/toys#citation-ravensburger-1> .
+
+</companies/toys#citation-ravensburger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ravensburger> ;
+    dcterms:title "Ravensburger - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-spin-master> a graphlist:SelectionEntry ;
+    graphlist:entity </company/spin-master#id> ;
+    graphlist:rationale "A Canadian toy and entertainment company based in Toronto, that received the \"Toy of the Year\" and \"Action Figure of the Year\" awards at the 2026 Toy of the Year Awards."@en ;
+    graphlist:citation </companies/toys#citation-spin-master-1> .
+
+</companies/toys#citation-spin-master-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spin_Master> ;
+    dcterms:title "Spin Master - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/toys#entry-tomy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tomy#id> ;
+    graphlist:rationale "A Japanese toy and entertainment company founded in 1924, with major franchises including Tomica, Plarail, Licca-chan and Beyblade."@en ;
+    graphlist:citation </companies/toys#citation-tomy-1> .
+
+</companies/toys#citation-tomy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tomy> ;
+    dcterms:title "Tomy - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

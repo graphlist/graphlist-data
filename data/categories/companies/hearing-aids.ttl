@@ -1,0 +1,70 @@
+</companies/hearing-aids#id> a graphlist:Category ;
+    skos:prefLabel "Hearing Aid Makers"@en ;
+    schema:description "Companies that make hearing aids and other hearing care products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Medical devices"@en ;
+    skos:related </companies/medical-devices#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/hearing-aids#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hearing-aids#id> ;
+    graphlist:inclusionCriteria "Manufacturers of hearing aids sold in many countries, described as hearing aid makers or hearing care companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/hearing-aids#entry-demant> ,
+                 </companies/hearing-aids#entry-gn-store-nord> ,
+                 </companies/hearing-aids#entry-sonova> ,
+                 </companies/hearing-aids#entry-starkey> ,
+                 </companies/hearing-aids#entry-ws-audiology> .
+
+</companies/hearing-aids#entry-demant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/demant#id> ;
+    graphlist:rationale "A Danish international company in hearing care, hearing aids and audiometric equipment, headquartered in Smørum near Copenhagen."@en ;
+    graphlist:citation </companies/hearing-aids#citation-demant-1> .
+
+</companies/hearing-aids#citation-demant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Demant> ;
+    dcterms:title "Demant - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hearing-aids#entry-gn-store-nord> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gn-store-nord#id> ;
+    graphlist:rationale "A Danish manufacturer of hearing aids under GN ReSound, as well as headsets and speakerphones under Jabra."@en ;
+    graphlist:citation </companies/hearing-aids#citation-gn-store-nord-1> .
+
+</companies/hearing-aids#citation-gn-store-nord-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GN_Store_Nord> ;
+    dcterms:title "GN Store Nord - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hearing-aids#entry-sonova> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sonova#id> ;
+    graphlist:rationale "A Swiss group of companies in Stäfa that specializes in hearing care, known as Phonak Holding until 1 August 2007."@en ;
+    graphlist:citation </companies/hearing-aids#citation-sonova-1> .
+
+</companies/hearing-aids#citation-sonova-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sonova> ;
+    dcterms:title "Sonova - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hearing-aids#entry-starkey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/starkey#id> ;
+    graphlist:rationale "An American privately owned company in Eden Prairie, Minnesota, that makes hearing aids."@en ;
+    graphlist:citation </companies/hearing-aids#citation-starkey-1> .
+
+</companies/hearing-aids#citation-starkey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Starkey_Hearing_Technologies> ;
+    dcterms:title "Starkey Hearing Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/hearing-aids#entry-ws-audiology> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ws-audiology#id> ;
+    graphlist:rationale "A Danish manufacturer of hearing aids, formerly Sivantos Group and Widex, headquartered in Lynge and Singapore, with roots going back to 1878."@en ;
+    graphlist:citation </companies/hearing-aids#citation-ws-audiology-1> .
+
+</companies/hearing-aids#citation-ws-audiology-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WS_Audiology> ;
+    dcterms:title "WS Audiology - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

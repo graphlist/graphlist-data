@@ -1,0 +1,4 @@
+</company/clariant#id> a schema:Organization ;
+    schema:name "Clariant"@en ;
+    schema:url <http://www.clariant.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q667505> .

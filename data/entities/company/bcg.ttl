@@ -1,0 +1,4 @@
+</company/bcg#id> a schema:Organization ;
+    schema:name "Boston Consulting Group"@en ;
+    schema:url <https://www.bcg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q135635> .

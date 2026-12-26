@@ -1,0 +1,103 @@
+</companies/asset-managers#id> a graphlist:Category ;
+    skos:prefLabel "Asset Managers"@en ;
+    schema:description "Investment firms that manage funds and portfolios for individuals, pension funds and institutions."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6630> , <http://data.europa.eu/cpv/cpv/66140000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/asset-managers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/asset-managers#id> ;
+    graphlist:inclusionCriteria "Asset managers among the largest in the world by assets under management, documented in independent reference sources. Listing a firm is not a recommendation to invest with it."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/asset-managers#entry-amundi> ,
+                 </companies/asset-managers#entry-blackrock> ,
+                 </companies/asset-managers#entry-capital-group> ,
+                 </companies/asset-managers#entry-fidelity> ,
+                 </companies/asset-managers#entry-invesco> ,
+                 </companies/asset-managers#entry-pimco> ,
+                 </companies/asset-managers#entry-state-street> ,
+                 </companies/asset-managers#entry-vanguard> .
+
+</companies/asset-managers#entry-amundi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amundi#id> ;
+    graphlist:rationale "A French asset manager formed in 2010 by merging the asset management arms of Crédit Agricole and Société Générale, among the ten biggest investment managers in the world with €2.38 trillion in 2025."@en ;
+    graphlist:citation </companies/asset-managers#citation-amundi-1> .
+
+</companies/asset-managers#citation-amundi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amundi> ;
+    dcterms:title "Amundi - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-blackrock> a graphlist:SelectionEntry ;
+    graphlist:entity </company/blackrock#id> ;
+    graphlist:rationale "An American investment company that is the largest asset manager in the world, with $15.3 trillion under management as of 2026, and the manager of the iShares funds."@en ;
+    graphlist:citation </companies/asset-managers#citation-blackrock-1> .
+
+</companies/asset-managers#citation-blackrock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BlackRock> ;
+    dcterms:title "BlackRock - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-capital-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/capital-group#id> ;
+    graphlist:rationale "An American investment management company founded in Los Angeles in 1931, privately held, with over $3.0 trillion in assets under management."@en ;
+    graphlist:citation </companies/asset-managers#citation-capital-group-1> .
+
+</companies/asset-managers#citation-capital-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Capital_Group_Companies> ;
+    dcterms:title "Capital Group Companies - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-fidelity> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fidelity#id> ;
+    graphlist:rationale "An American financial services company with $7.8 trillion under management as of June 2026, offering a brokerage, mutual funds, wealth management and retirement services."@en ;
+    graphlist:citation </companies/asset-managers#citation-fidelity-1> .
+
+</companies/asset-managers#citation-fidelity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fidelity_Investments> ;
+    dcterms:title "Fidelity Investments - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-invesco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/invesco#id> ;
+    graphlist:rationale "An investment management company with principal offices in Atlanta, with clients in 120 countries and $2.2 trillion under management as of December 2025."@en ;
+    graphlist:citation </companies/asset-managers#citation-invesco-1> .
+
+</companies/asset-managers#citation-invesco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Invesco> ;
+    dcterms:title "Invesco - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-pimco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pimco#id> ;
+    graphlist:rationale "An American investment management firm in Newport Beach, California, with a focus on active fixed income management and more than $2 trillion under management."@en ;
+    graphlist:citation </companies/asset-managers#citation-pimco-1> .
+
+</companies/asset-managers#citation-pimco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PIMCO> ;
+    dcterms:title "PIMCO - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-state-street> a graphlist:SelectionEntry ;
+    graphlist:entity </company/state-street#id> ;
+    graphlist:rationale "An American financial services company in Boston, tracing its roots to 1792, with about $5.4 trillion under management and $51.7 trillion under custody as of the third quarter of 2025."@en ;
+    graphlist:citation </companies/asset-managers#citation-state-street-1> .
+
+</companies/asset-managers#citation-state-street-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/State_Street_Corporation> ;
+    dcterms:title "State Street Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/asset-managers#entry-vanguard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vanguard#id> ;
+    graphlist:rationale "An American investment adviser founded in 1975 and owned by the funds it manages, with about $13.3 trillion under management in 2025."@en ;
+    graphlist:citation </companies/asset-managers#citation-vanguard-1> .
+
+</companies/asset-managers#citation-vanguard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Vanguard_Group> ;
+    dcterms:title "The Vanguard Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

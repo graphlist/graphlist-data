@@ -1,0 +1,3 @@
+</film/the-best-years-of-our-lives#id> a schema:Movie ;
+    schema:name "The Best Years of Our Lives"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q645094> .

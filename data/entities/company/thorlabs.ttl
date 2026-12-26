@@ -1,0 +1,4 @@
+</company/thorlabs#id> a schema:Organization ;
+    schema:name "Thorlabs"@en ;
+    schema:url <https://www.thorlabs.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22060929> .

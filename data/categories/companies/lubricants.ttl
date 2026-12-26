@@ -1,0 +1,104 @@
+</companies/lubricants#id> a graphlist:Category ;
+    skos:prefLabel "Lubricant Makers"@en ;
+    schema:description "Companies and brands that make motor oils, industrial lubricants and lubricant additives."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/09211000> ;
+    skos:related </companies/oil-and-gas#id> , </companies/chemicals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/lubricants#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/lubricants#id> ;
+    graphlist:inclusionCriteria "Companies and brands that formulate, make or market motor oils, industrial lubricants or lubricant additives, described as lubricant makers or motor oil brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/lubricants#entry-amsoil> ,
+                 </companies/lubricants#entry-castrol> ,
+                 </companies/lubricants#entry-fuchs> ,
+                 </companies/lubricants#entry-liqui-moly> ,
+                 </companies/lubricants#entry-lubrizol> ,
+                 </companies/lubricants#entry-mobil-1> ,
+                 </companies/lubricants#entry-pennzoil> ,
+                 </companies/lubricants#entry-valvoline> .
+
+</companies/lubricants#entry-amsoil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amsoil#id> ;
+    graphlist:rationale "An American corporation based in Superior, Wisconsin, that primarily formulates and packages synthetic lubricants, fuel additives and filters, founded by Albert J. Amatuzio, who developed synthetic motor oil formulations in the 1960s."@en ;
+    graphlist:citation </companies/lubricants#citation-amsoil-1> .
+
+</companies/lubricants#citation-amsoil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amsoil> ;
+    dcterms:title "Amsoil - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-castrol> a graphlist:SelectionEntry ;
+    graphlist:entity </company/castrol#id> ;
+    graphlist:rationale "A British oil company that markets industrial and automotive lubricants, offering a wide range of oils, greases and similar products, originally the brand name for motor oils of the company CC Wakefield."@en ;
+    graphlist:citation </companies/lubricants#citation-castrol-1> .
+
+</companies/lubricants#citation-castrol-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Castrol> ;
+    dcterms:title "Castrol - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-fuchs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fuchs#id> ;
+    graphlist:rationale "A German multinational manufacturer of lubricants and related specialty products, founded in 1931 and headquartered in Mannheim, listed on the Frankfurt Stock Exchange."@en ;
+    graphlist:citation </companies/lubricants#citation-fuchs-1> .
+
+</companies/lubricants#citation-fuchs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fuchs_Petrolub> ;
+    dcterms:title "Fuchs Petrolub - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-liqui-moly> a graphlist:SelectionEntry ;
+    graphlist:entity </company/liqui-moly#id> ;
+    graphlist:rationale "A German company specializing in oils, lubricants and additives, part of the Würth Group since 2018."@en ;
+    graphlist:citation </companies/lubricants#citation-liqui-moly-1> .
+
+</companies/lubricants#citation-liqui-moly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Liqui_Moly> ;
+    dcterms:title "Liqui Moly - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-lubrizol> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lubrizol#id> ;
+    graphlist:rationale "A global provider of specialty chemicals for transportation, industrial and consumer markets, including additives for engine oils and other transportation-related fluids and for industrial lubricants."@en ;
+    graphlist:citation </companies/lubricants#citation-lubrizol-1> .
+
+</companies/lubricants#citation-lubrizol-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lubrizol> ;
+    dcterms:title "Lubrizol - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-mobil-1> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mobil-1#id> ;
+    graphlist:rationale "An American brand of synthetic motor oil and other automotive lubrication products, originally developed by the Mobil Oil Corporation, introduced in 1974 and now sold by ExxonMobil."@en ;
+    graphlist:citation </companies/lubricants#citation-mobil-1-1> .
+
+</companies/lubricants#citation-mobil-1-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mobil_1> ;
+    dcterms:title "Mobil 1 - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-pennzoil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pennzoil#id> ;
+    graphlist:rationale "An American motor oil brand now owned by Shell plc, formerly the Pennzoil Company established in 1913 in Pennsylvania and acquired by Shell in 2002."@en ;
+    graphlist:citation </companies/lubricants#citation-pennzoil-1> .
+
+</companies/lubricants#citation-pennzoil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pennzoil> ;
+    dcterms:title "Pennzoil - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lubricants#entry-valvoline> a graphlist:SelectionEntry ;
+    graphlist:entity </company/valvoline#id> ;
+    graphlist:rationale "An American retail and automotive services company based in Lexington, Kentucky, that licenses the Valvoline name for automotive oils, additives and lubricants and owns Valvoline Instant Oil Change."@en ;
+    graphlist:citation </companies/lubricants#citation-valvoline-1> .
+
+</companies/lubricants#citation-valvoline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Valvoline> ;
+    dcterms:title "Valvoline - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

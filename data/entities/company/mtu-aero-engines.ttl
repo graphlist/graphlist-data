@@ -1,0 +1,4 @@
+</company/mtu-aero-engines#id> a schema:Organization ;
+    schema:name "MTU Aero Engines"@en ;
+    schema:url <https://www.mtu.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q128929> .

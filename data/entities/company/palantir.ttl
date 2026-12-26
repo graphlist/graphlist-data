@@ -1,0 +1,4 @@
+</company/palantir#id> a schema:Organization ;
+    schema:name "Palantir Technologies"@en ;
+    schema:url <https://www.palantir.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2047336> .

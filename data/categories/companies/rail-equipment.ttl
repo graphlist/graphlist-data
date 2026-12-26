@@ -1,0 +1,81 @@
+</companies/rail-equipment#id> a graphlist:Category ;
+    skos:prefLabel "Rail Equipment Makers"@en ;
+    schema:description "Manufacturers of trains, locomotives, trams and railway signalling."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Ships & rail"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3020> ;
+    graphlist:memberType schema:Organization .
+
+</companies/rail-equipment#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/rail-equipment#id> ;
+    graphlist:inclusionCriteria "Manufacturers of rolling stock, locomotives or railway systems, described as rail equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/rail-equipment#entry-alstom> ,
+                 </companies/rail-equipment#entry-crrc> ,
+                 </companies/rail-equipment#entry-hitachi-rail> ,
+                 </companies/rail-equipment#entry-siemens-mobility> ,
+                 </companies/rail-equipment#entry-stadler-rail> ,
+                 </companies/rail-equipment#entry-wabtec> .
+
+</companies/rail-equipment#entry-alstom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alstom#id> ;
+    graphlist:rationale "A French multinational rail transport systems manufacturer active in passenger transportation, rail services, signalling and locomotives."@en ;
+    graphlist:citation </companies/rail-equipment#citation-alstom-1> .
+
+</companies/rail-equipment#citation-alstom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alstom> ;
+    dcterms:title "Alstom - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-equipment#entry-crrc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crrc#id> ;
+    graphlist:rationale "A Chinese state-owned and publicly traded rolling stock manufacturer formed on 1 June 2015 by the merger of CNR and CSR."@en ;
+    graphlist:citation </companies/rail-equipment#citation-crrc-1> .
+
+</companies/rail-equipment#citation-crrc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CRRC> ;
+    dcterms:title "CRRC - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-equipment#entry-hitachi-rail> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hitachi-rail#id> ;
+    graphlist:rationale "The rolling stock and railway signalling manufacturing division of Hitachi outside Japan."@en ;
+    graphlist:citation </companies/rail-equipment#citation-hitachi-rail-1> .
+
+</companies/rail-equipment#citation-hitachi-rail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hitachi_Rail> ;
+    dcterms:title "Hitachi Rail - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-equipment#entry-siemens-mobility> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens-mobility#id> ;
+    graphlist:rationale "A division of Siemens in Munich that specializes in rail transport."@en ;
+    graphlist:citation </companies/rail-equipment#citation-siemens-mobility-1> .
+
+</companies/rail-equipment#citation-siemens-mobility-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens_Mobility> ;
+    dcterms:title "Siemens Mobility - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-equipment#entry-stadler-rail> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stadler-rail#id> ;
+    graphlist:rationale "A Swiss manufacturer of railway rolling stock in Bussnang, operating through 50 subsidiaries across 23 countries."@en ;
+    graphlist:citation </companies/rail-equipment#citation-stadler-rail-1> .
+
+</companies/rail-equipment#citation-stadler-rail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stadler_Rail> ;
+    dcterms:title "Stadler Rail - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-equipment#entry-wabtec> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wabtec#id> ;
+    graphlist:rationale "An American rail equipment company that makes products for locomotives, freight cars and transit vehicles, and bought GE Transportation on February 25, 2019."@en ;
+    graphlist:citation </companies/rail-equipment#citation-wabtec-1> .
+
+</companies/rail-equipment#citation-wabtec-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wabtec> ;
+    dcterms:title "Wabtec - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

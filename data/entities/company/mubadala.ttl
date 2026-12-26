@@ -1,0 +1,4 @@
+</company/mubadala#id> a schema:Organization ;
+    schema:name "Mubadala Investment Company"@en ;
+    schema:url <https://www.mubadala.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55645212> .

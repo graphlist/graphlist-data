@@ -1,0 +1,69 @@
+</companies/art-supplies#id> a graphlist:Category ;
+    skos:prefLabel "Art Supply Makers"@en ;
+    schema:description "Companies that make paints, pencils, crayons, brushes and other art materials."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/art-supplies#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/art-supplies#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is manufacturing art supplies and artists' materials, described as art supply or art materials manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/art-supplies#entry-crayola> ,
+                 </companies/art-supplies#entry-daler-rowney> ,
+                 </companies/art-supplies#entry-faber-castell> ,
+                 </companies/art-supplies#entry-staedtler> ,
+                 </companies/art-supplies#entry-winsor-and-newton> .
+
+</companies/art-supplies#entry-crayola> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crayola#id> ;
+    graphlist:rationale "An American manufacturing and retail company specializing in art supplies, best known for its crayons and a wholly owned subsidiary of Hallmark Cards since 1984."@en ;
+    graphlist:citation </companies/art-supplies#citation-crayola-1> .
+
+</companies/art-supplies#citation-crayola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crayola> ;
+    dcterms:title "Crayola - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/art-supplies#entry-daler-rowney> a graphlist:SelectionEntry ;
+    graphlist:entity </company/daler-rowney#id> ;
+    graphlist:rationale "An English art materials manufacturer based in Bracknell that makes acrylic, oil, watercolor, brushes, charcoal, pastel, color pencils and papers."@en ;
+    graphlist:citation </companies/art-supplies#citation-daler-rowney-1> .
+
+</companies/art-supplies#citation-daler-rowney-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Daler-Rowney> ;
+    dcterms:title "Daler-Rowney - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/art-supplies#entry-faber-castell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/faber-castell#id> ;
+    graphlist:rationale "A German privately held multinational manufacturer of pens, pencils, office supplies and art supplies, headquartered in Stein, Bavaria."@en ;
+    graphlist:citation </companies/art-supplies#citation-faber-castell-1> .
+
+</companies/art-supplies#citation-faber-castell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Faber-Castell> ;
+    dcterms:title "Faber-Castell - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/art-supplies#entry-staedtler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/staedtler#id> ;
+    graphlist:rationale "A German multinational stationery manufacturer based in Nuremberg, founded by J.S. Staedtler in 1835, producing writing implements, art materials and office supplies."@en ;
+    graphlist:citation </companies/art-supplies#citation-staedtler-1> .
+
+</companies/art-supplies#citation-staedtler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Staedtler> ;
+    dcterms:title "Staedtler - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/art-supplies#entry-winsor-and-newton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/winsor-and-newton#id> ;
+    graphlist:rationale "A manufacturer of fine art products including brushes, paints and mediums, founded by William Winsor and Henry Newton in London in 1832."@en ;
+    graphlist:citation </companies/art-supplies#citation-winsor-and-newton-1> .
+
+</companies/art-supplies#citation-winsor-and-newton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Winsor_%26_Newton> ;
+    dcterms:title "Winsor & Newton - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

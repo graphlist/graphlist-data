@@ -1,0 +1,4 @@
+</company/airbus-defence-and-space#id> a schema:Organization ;
+    schema:name "Airbus Defence and Space"@en ;
+    schema:url <https://www.airbus.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15529123> .

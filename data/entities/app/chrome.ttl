@@ -1,0 +1,5 @@
+</app/chrome#id> a schema:SoftwareApplication ;
+    schema:name "Google Chrome"@en ;
+    schema:url <https://www.google.com/chrome/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q777> .

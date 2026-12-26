@@ -1,0 +1,5 @@
+</app/proton-mail#id> a schema:Service ;
+    schema:name "Proton Mail"@en ;
+    schema:url <https://proton.me/mail> ;
+    schema:provider </company/proton#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17355735> .

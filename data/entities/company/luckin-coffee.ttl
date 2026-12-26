@@ -1,0 +1,4 @@
+</company/luckin-coffee#id> a schema:Organization ;
+    schema:name "Luckin Coffee"@en ;
+    schema:url <https://www.luckincoffee.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56811344> .

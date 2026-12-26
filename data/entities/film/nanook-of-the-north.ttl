@@ -1,0 +1,3 @@
+</film/nanook-of-the-north#id> a schema:Movie ;
+    schema:name "Nanook of the North"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q918401> .

@@ -1,0 +1,4 @@
+</company/eat-just#id> a schema:Organization ;
+    schema:name "Eat Just"@en ;
+    schema:url <https://www.ju.st/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16994745> .

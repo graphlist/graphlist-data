@@ -1,0 +1,4 @@
+</company/ptc#id> a schema:Organization ;
+    schema:name "PTC"@en ;
+    schema:url <https://www.ptc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1760641> .

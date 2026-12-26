@@ -1,0 +1,4 @@
+</company/dr-martens#id> a schema:Organization ;
+    schema:name "Dr. Martens"@en ;
+    schema:url <https://www.drmartens.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1126126> .

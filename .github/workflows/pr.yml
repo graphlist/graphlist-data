@@ -1,0 +1,99 @@
+# Data checks on every pull request (Req 2.17, 10.21, 11.21, 17.5, 17.6).
+# Blocking: load/validation errors, removed vocabulary terms, failing example queries.
+# Non-blocking: link, Wikidata and staleness warnings.
+name: Data checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: data-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # history for the ontology diff against the base branch
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install tools
+        working-directory: tools
+        run: npm ci --no-audit --no-fund
+
+      - name: Tool tests
+        working-directory: tools
+        run: npm test
+
+      - name: Validate data
+        id: validate
+        continue-on-error: true
+        working-directory: tools
+        run: npm run --silent graphlist -- validate
+
+      - name: Vocabulary diff against the base branch
+        continue-on-error: true
+        working-directory: tools
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          mkdir -p ../reports
+          npm run --silent graphlist -- ontology-diff --base "origin/${BASE_REF}" | tee ../reports/ontology-diff.txt
+
+      - name: Example queries
+        continue-on-error: true
+        working-directory: tools
+        run: npm run --silent graphlist -- examples
+
+      - name: Link and Wikidata check (warnings only)
+        if: steps.validate.outcome == 'success'
+        continue-on-error: true
+        working-directory: tools
+        run: npm run --silent graphlist -- link-check
+
+      - name: Staleness (warnings only)
+        if: steps.validate.outcome == 'success'
+        continue-on-error: true
+        working-directory: tools
+        run: npm run --silent graphlist -- staleness
+
+      - name: Summary
+        if: always()
+        working-directory: tools
+        run: npm run --silent graphlist -- summary --title "Data checks" --out ../reports/summary.md
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: data-check-reports
+          path: reports/
+          retention-days: 30
+
+      - name: Comment on the pull request
+        if: always()
+        # Fork pull requests get a read-only token; the reports are still in the artifact.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr comment "$PR" --body-file reports/summary.md --edit-last --create-if-none \
+            || gh pr comment "$PR" --body-file reports/summary.md
+
+      - name: Fail on blocking problems
+        if: always()
+        working-directory: tools
+        run: npm run --silent graphlist -- summary --blocking-exit > /dev/null

@@ -1,0 +1,92 @@
+</companies/renewable-energy#id> a graphlist:Category ;
+    skos:prefLabel "Renewable Energy Companies"@en ;
+    schema:description "Companies that generate electricity from wind, solar, water and other renewable sources at a large scale."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Renewable energy"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3512> ;
+    graphlist:memberType schema:Organization .
+
+</companies/renewable-energy#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/renewable-energy#id> ;
+    graphlist:inclusionCriteria "Companies that own and operate power plants generating electricity mainly or at very large scale from renewable sources, documented in independent reference sources. Makers of turbines and panels are not included."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/renewable-energy#entry-brookfield-renewable> ,
+                 </companies/renewable-energy#entry-edp-renewables> ,
+                 </companies/renewable-energy#entry-enel-green-power> ,
+                 </companies/renewable-energy#entry-iberdrola> ,
+                 </companies/renewable-energy#entry-nextera-energy> ,
+                 </companies/renewable-energy#entry-orsted> ,
+                 </companies/renewable-energy#entry-statkraft> .
+
+</companies/renewable-energy#entry-brookfield-renewable> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brookfield-renewable#id> ;
+    graphlist:rationale "A Toronto-based partnership that owns and operates renewable power plants, building on Brookfield's long history in hydroelectric power."@en ;
+    graphlist:citation </companies/renewable-energy#citation-brookfield-renewable-1> .
+
+</companies/renewable-energy#citation-brookfield-renewable-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brookfield_Renewable_Partners> ;
+    dcterms:title "Brookfield Renewable Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-edp-renewables> a graphlist:SelectionEntry ;
+    graphlist:entity </company/edp-renewables#id> ;
+    graphlist:rationale "The renewable energy arm of Portugal's EDP Group, and the fourth-largest generator of wind energy in the world, active in 13 markets."@en ;
+    graphlist:citation </companies/renewable-energy#citation-edp-renewables-1> .
+
+</companies/renewable-energy#citation-edp-renewables-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EDP_Renov%C3%A1veis> ;
+    dcterms:title "EDP Renováveis - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-enel-green-power> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enel-green-power#id> ;
+    graphlist:rationale "Enel's renewable energy company, generating power from solar, geothermal, wind and hydropower at over 1,400 plants on five continents."@en ;
+    graphlist:citation </companies/renewable-energy#citation-enel-green-power-1> .
+
+</companies/renewable-energy#citation-enel-green-power-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enel_Green_Power> ;
+    dcterms:title "Enel Green Power - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-iberdrola> a graphlist:SelectionEntry ;
+    graphlist:entity </company/iberdrola#id> ;
+    graphlist:rationale "A Spanish utility that is the largest producer of wind power, with about two-thirds of its generating capacity from renewable sources."@en ;
+    graphlist:citation </companies/renewable-energy#citation-iberdrola-1> .
+
+</companies/renewable-energy#citation-iberdrola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Iberdrola> ;
+    dcterms:title "Iberdrola - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-nextera-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nextera-energy#id> ;
+    graphlist:rationale "Its subsidiary NextEra Energy Resources is the world's largest generator of renewable energy from wind and solar."@en ;
+    graphlist:citation </companies/renewable-energy#citation-nextera-energy-1> .
+
+</companies/renewable-energy#citation-nextera-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NextEra_Energy> ;
+    dcterms:title "NextEra Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-orsted> a graphlist:SelectionEntry ;
+    graphlist:entity </company/orsted#id> ;
+    graphlist:rationale "The world's largest developer of offshore wind power by number of wind farms built, producing about 90% of its energy from renewable sources."@en ;
+    graphlist:citation </companies/renewable-energy#citation-orsted-1> .
+
+</companies/renewable-energy#citation-orsted-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%98rsted_(company)> ;
+    dcterms:title "Ørsted (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/renewable-energy#entry-statkraft> a graphlist:SelectionEntry ;
+    graphlist:entity </company/statkraft#id> ;
+    graphlist:rationale "A hydropower company owned by the Norwegian state, and Europe's largest generator of renewable energy."@en ;
+    graphlist:citation </companies/renewable-energy#citation-statkraft-1> .
+
+</companies/renewable-energy#citation-statkraft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Statkraft> ;
+    dcterms:title "Statkraft - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

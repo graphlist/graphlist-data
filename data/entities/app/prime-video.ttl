@@ -1,0 +1,5 @@
+</app/prime-video#id> a schema:SoftwareApplication ;
+    schema:name "Prime Video"@en ;
+    schema:url <https://www.primevideo.com/> ;
+    schema:provider </company/amazon#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4740856> .

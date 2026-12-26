@@ -1,0 +1,3 @@
+</film/psycho#id> a schema:Movie ;
+    schema:name "Psycho"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q163038> .

@@ -1,0 +1,4 @@
+</company/take-two#id> a schema:Organization ;
+    schema:name "Take-Two Interactive"@en ;
+    schema:url <https://www.take2games.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q94933> .

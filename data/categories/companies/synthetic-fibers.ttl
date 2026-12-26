@@ -1,0 +1,80 @@
+</companies/synthetic-fibers#id> a graphlist:Category ;
+    skos:prefLabel "Synthetic and Man-Made Fiber Producers"@en ;
+    schema:description "Companies that produce synthetic, viscose, nylon and high-performance fibers for textiles and industry."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/synthetic-fibers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/synthetic-fibers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business includes producing synthetic or man-made fibers such as polyester, nylon, viscose, carbon or aramid fibers, described as fiber or textile producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/synthetic-fibers#entry-far-eastern-new-century> ,
+                 </companies/synthetic-fibers#entry-invista> ,
+                 </companies/synthetic-fibers#entry-kolon> ,
+                 </companies/synthetic-fibers#entry-lenzing> ,
+                 </companies/synthetic-fibers#entry-teijin> ,
+                 </companies/synthetic-fibers#entry-toray> .
+
+</companies/synthetic-fibers#entry-far-eastern-new-century> a graphlist:SelectionEntry ;
+    graphlist:entity </company/far-eastern-new-century#id> ;
+    graphlist:rationale "A Taiwanese conglomerate formerly known as Far Eastern Textile, whose main activity is the production and finishing of synthetic fibres and other textiles."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-far-eastern-new-century-1> .
+
+</companies/synthetic-fibers#citation-far-eastern-new-century-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Far_Eastern_New_Century> ;
+    dcterms:title "Far Eastern New Century - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/synthetic-fibers#entry-invista> a graphlist:SelectionEntry ;
+    graphlist:entity </company/invista#id> ;
+    graphlist:rationale "A fiber, resin and intermediates company headquartered in Wichita, Kansas, formed from DuPont's textile fibers division and sold to Koch Industries in 2004."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-invista-1> .
+
+</companies/synthetic-fibers#citation-invista-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Invista> ;
+    dcterms:title "Invista - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/synthetic-fibers#entry-kolon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kolon#id> ;
+    graphlist:rationale "A Korean chemical and textile manufacturing company founded in 1957 as Korea Nylon Inc., an early manufacturer in the Korean nylon industry."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-kolon-1> .
+
+</companies/synthetic-fibers#citation-kolon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kolon_Industries> ;
+    dcterms:title "Kolon Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/synthetic-fibers#entry-lenzing> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lenzing#id> ;
+    graphlist:rationale "An Austrian group that produces wood-based viscose, modal and lyocell fibers and filament yarn for the textile and nonwovens industries, under brands including Tencel."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-lenzing-1> .
+
+</companies/synthetic-fibers#citation-lenzing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lenzing_AG> ;
+    dcterms:title "Lenzing AG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/synthetic-fibers#entry-teijin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/teijin#id> ;
+    graphlist:rationale "A Japanese chemical, pharmaceutical and information technology company whose main fields include high-performance fibers such as aramid and carbon fibers, and polyester fibers."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-teijin-1> .
+
+</companies/synthetic-fibers#citation-teijin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Teijin> ;
+    dcterms:title "Teijin - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/synthetic-fibers#entry-toray> a graphlist:SelectionEntry ;
+    graphlist:entity </company/toray#id> ;
+    graphlist:rationale "A multinational corporation headquartered in Japan that specializes in organic synthetic chemistry, polymer chemistry and biochemistry, and whose founding business areas were fibers and textiles."@en ;
+    graphlist:citation </companies/synthetic-fibers#citation-toray-1> .
+
+</companies/synthetic-fibers#citation-toray-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Toray_Industries> ;
+    dcterms:title "Toray Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

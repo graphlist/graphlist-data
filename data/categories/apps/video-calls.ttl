@@ -1,0 +1,81 @@
+</apps/video-calls#id> a graphlist:Category ;
+    skos:prefLabel "Video Call Apps"@en ;
+    schema:description "Apps and services for video meetings, web conferencing and group calls."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Communication"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q28051323> ;
+    skos:related </apps/messaging#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/video-calls#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/video-calls#id> ;
+    graphlist:inclusionCriteria "Video calling and web conferencing apps used by individuals or businesses, described as videotelephony or video conferencing software in independent reference sources, and actively offered."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/video-calls#entry-google-meet> ,
+                 </apps/video-calls#entry-goto-meeting> ,
+                 </apps/video-calls#entry-jitsi> ,
+                 </apps/video-calls#entry-microsoft-teams> ,
+                 </apps/video-calls#entry-webex> ,
+                 </apps/video-calls#entry-zoom> .
+
+</apps/video-calls#entry-google-meet> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-meet#id> ;
+    graphlist:rationale "A video communication service developed by Google, one of the two apps that replaced Google Hangouts."@en ;
+    graphlist:citation </apps/video-calls#citation-google-meet-1> .
+
+</apps/video-calls#citation-google-meet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Meet> ;
+    dcterms:title "Google Meet - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-calls#entry-goto-meeting> a graphlist:SelectionEntry ;
+    graphlist:entity </app/goto-meeting#id> ;
+    graphlist:rationale "A web conferencing tool developed by GoTo for business and professional use, with screen sharing and audio and video meetings."@en ;
+    graphlist:citation </apps/video-calls#citation-goto-meeting-1> .
+
+</apps/video-calls#citation-goto-meeting-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GoTo_Meeting> ;
+    dcterms:title "GoTo Meeting - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-calls#entry-jitsi> a graphlist:SelectionEntry ;
+    graphlist:entity </app/jitsi#id> ;
+    graphlist:rationale "A collection of free and open-source voice, video conferencing and instant messaging applications for the web, Windows, Linux, macOS, iOS and Android."@en ;
+    graphlist:citation </apps/video-calls#citation-jitsi-1> .
+
+</apps/video-calls#citation-jitsi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jitsi> ;
+    dcterms:title "Jitsi - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-calls#entry-microsoft-teams> a graphlist:SelectionEntry ;
+    graphlist:entity </app/microsoft-teams#id> ;
+    graphlist:rationale "A team collaboration platform developed by Microsoft as part of Microsoft 365, with workspace chat, video conferencing and file storage."@en ;
+    graphlist:citation </apps/video-calls#citation-microsoft-teams-1> .
+
+</apps/video-calls#citation-microsoft-teams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_Teams> ;
+    dcterms:title "Microsoft Teams - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-calls#entry-webex> a graphlist:SelectionEntry ;
+    graphlist:entity </app/webex#id> ;
+    graphlist:rationale "An American subsidiary of Cisco Systems that develops and sells web conferencing and videoconferencing applications, founded in 1995 as WebEx Communications."@en ;
+    graphlist:citation </apps/video-calls#citation-webex-1> .
+
+</apps/video-calls#citation-webex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Webex> ;
+    dcterms:title "Webex - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-calls#entry-zoom> a graphlist:SelectionEntry ;
+    graphlist:entity </app/zoom#id> ;
+    graphlist:rationale "A proprietary videotelephony program developed by Zoom Communications, with a free plan and paid plans for larger and longer meetings."@en ;
+    graphlist:citation </apps/video-calls#citation-zoom-1> .
+
+</apps/video-calls#citation-zoom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zoom_(software)> ;
+    dcterms:title "Zoom (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

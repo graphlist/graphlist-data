@@ -1,0 +1,4 @@
+</company/crayola#id> a schema:Organization ;
+    schema:name "Crayola"@en ;
+    schema:url <https://www.crayola.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1139197> .

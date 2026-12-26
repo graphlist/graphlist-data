@@ -1,0 +1,3 @@
+</book/a-wizard-of-earthsea#id> a schema:Book ;
+    schema:name "A Wizard of Earthsea"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1771810> .

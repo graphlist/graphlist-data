@@ -1,0 +1,4 @@
+</company/bayern-munich#id> a schema:Organization ;
+    schema:name "FC Bayern Munich"@en ;
+    schema:url <https://fcbayern.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15789> .

@@ -1,0 +1,4 @@
+</company/castrol#id> a schema:Organization ;
+    schema:name "Castrol"@en ;
+    schema:url <http://www.castrol.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1049970> .

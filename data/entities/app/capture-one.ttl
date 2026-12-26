@@ -1,0 +1,4 @@
+</app/capture-one#id> a schema:SoftwareApplication ;
+    schema:name "Capture One"@en ;
+    schema:url <http://www.phaseone.com/captureone/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3658057> .

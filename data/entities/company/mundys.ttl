@@ -1,0 +1,4 @@
+</company/mundys#id> a schema:Organization ;
+    schema:name "Mundys"@en ;
+    schema:url <https://www.mundys.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q756243> .

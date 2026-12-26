@@ -1,0 +1,81 @@
+</companies/m-and-a-advisory#id> a graphlist:Category ;
+    skos:prefLabel "M&A Advisory Firms"@en ;
+    schema:description "Independent advisory banks that advise companies on mergers, acquisitions and restructurings."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    skos:related </companies/investment-banks#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/m-and-a-advisory#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/m-and-a-advisory#id> ;
+    graphlist:inclusionCriteria "Advisory firms and independent investment banks whose main business is advice on mergers, acquisitions and restructurings, described as such in independent reference sources. Company facts only, not advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/m-and-a-advisory#entry-evercore> ,
+                 </companies/m-and-a-advisory#entry-houlihan-lokey> ,
+                 </companies/m-and-a-advisory#entry-lazard> ,
+                 </companies/m-and-a-advisory#entry-moelis> ,
+                 </companies/m-and-a-advisory#entry-pjt-partners> ,
+                 </companies/m-and-a-advisory#entry-rothschild-and-co> .
+
+</companies/m-and-a-advisory#entry-evercore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evercore#id> ;
+    graphlist:rationale "A global independent investment banking advisory firm founded in 1995 that advises on mergers and acquisitions, divestitures and restructurings, with 28 offices in 11 countries."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-evercore-1> .
+
+</companies/m-and-a-advisory#citation-evercore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evercore> ;
+    dcterms:title "Evercore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/m-and-a-advisory#entry-houlihan-lokey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/houlihan-lokey#id> ;
+    graphlist:rationale "An American multinational independent investment bank whose main service lines include mergers and acquisitions advice."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-houlihan-lokey-1> .
+
+</companies/m-and-a-advisory#citation-houlihan-lokey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Houlihan_Lokey> ;
+    dcterms:title "Houlihan Lokey - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/m-and-a-advisory#entry-lazard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lazard#id> ;
+    graphlist:rationale "A multinational financial advisory and asset management firm founded in 1848, operating in 23 countries."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-lazard-1> .
+
+</companies/m-and-a-advisory#citation-lazard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lazard> ;
+    dcterms:title "Lazard - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/m-and-a-advisory#entry-moelis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moelis#id> ;
+    graphlist:rationale "A global investment bank founded in 2007 in New York City that provides financial advisory services, with over 1,400 employees in 24 locations."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-moelis-1> .
+
+</companies/m-and-a-advisory#citation-moelis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moelis_%26_Company> ;
+    dcterms:title "Moelis & Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/m-and-a-advisory#entry-pjt-partners> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pjt-partners#id> ;
+    graphlist:rationale "A global advisory-focused investment bank founded in October 2015 in the spin-off of Blackstone's financial advisory business."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-pjt-partners-1> .
+
+</companies/m-and-a-advisory#citation-pjt-partners-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PJT_Partners> ;
+    dcterms:title "PJT Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/m-and-a-advisory#entry-rothschild-and-co> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rothschild-and-co#id> ;
+    graphlist:rationale "A multinational investor headquartered in Paris and London whose banking business covers investment banking and restructuring."@en ;
+    graphlist:citation </companies/m-and-a-advisory#citation-rothschild-and-co-1> .
+
+</companies/m-and-a-advisory#citation-rothschild-and-co-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rothschild_%26_Co> ;
+    dcterms:title "Rothschild & Co - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

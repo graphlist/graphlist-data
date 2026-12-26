@@ -1,0 +1,4 @@
+</company/sanlorenzo#id> a schema:Organization ;
+    schema:name "Sanlorenzo"@en ;
+    schema:url <https://www.sanlorenzoyacht.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27580296> .

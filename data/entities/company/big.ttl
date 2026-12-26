@@ -1,0 +1,4 @@
+</company/big#id> a schema:Organization ;
+    schema:name "Bjarke Ingels Group"@en ;
+    schema:url <https://big.dk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2481701> .

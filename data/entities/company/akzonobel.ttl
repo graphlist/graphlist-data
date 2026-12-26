@@ -1,0 +1,4 @@
+</company/akzonobel#id> a schema:Organization ;
+    schema:name "AkzoNobel"@en ;
+    schema:url <https://www.akzonobel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q50912> .

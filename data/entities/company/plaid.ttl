@@ -1,0 +1,4 @@
+</company/plaid#id> a schema:Organization ;
+    schema:name "Plaid"@en ;
+    schema:url <https://plaid.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30610132> .

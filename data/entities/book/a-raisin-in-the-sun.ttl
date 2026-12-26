@@ -1,0 +1,3 @@
+</book/a-raisin-in-the-sun#id> a schema:Book ;
+    schema:name "A Raisin in the Sun"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q300532> .

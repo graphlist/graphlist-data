@@ -1,0 +1,4 @@
+</company/toei-animation#id> a schema:Organization ;
+    schema:name "Toei Animation"@en ;
+    schema:url <https://toei-anim.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q730179> .

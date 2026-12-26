@@ -1,0 +1,92 @@
+</companies/investment-banks#id> a graphlist:Category ;
+    skos:prefLabel "Investment Banks"@en ;
+    schema:description "Banks and advisory firms that arrange mergers, public offerings and trading for companies and governments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    skos:related </companies/banks#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/investment-banks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/investment-banks#id> ;
+    graphlist:inclusionCriteria "Investment banks and advisory firms that advise on mergers and acquisitions and raise capital for institutional clients, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/investment-banks#entry-citigroup> ,
+                 </companies/investment-banks#entry-evercore> ,
+                 </companies/investment-banks#entry-goldman-sachs> ,
+                 </companies/investment-banks#entry-jpmorgan-chase> ,
+                 </companies/investment-banks#entry-lazard> ,
+                 </companies/investment-banks#entry-morgan-stanley> ,
+                 </companies/investment-banks#entry-rothschild-and-co> .
+
+</companies/investment-banks#entry-citigroup> a graphlist:SelectionEntry ;
+    graphlist:entity </company/citigroup#id> ;
+    graphlist:rationale "An American multinational investment bank and financial services company, formed in 1998 by the merger of Citicorp and Travelers."@en ;
+    graphlist:citation </companies/investment-banks#citation-citigroup-1> .
+
+</companies/investment-banks#citation-citigroup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Citigroup> ;
+    dcterms:title "Citigroup - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-evercore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evercore#id> ;
+    graphlist:rationale "A global independent investment banking advisory firm founded in 1995, with 28 offices in 11 countries."@en ;
+    graphlist:citation </companies/investment-banks#citation-evercore-1> .
+
+</companies/investment-banks#citation-evercore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evercore> ;
+    dcterms:title "Evercore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-goldman-sachs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/goldman-sachs#id> ;
+    graphlist:rationale "An American multinational investment bank and financial services company founded in 1869 and headquartered in New York City."@en ;
+    graphlist:citation </companies/investment-banks#citation-goldman-sachs-1> .
+
+</companies/investment-banks#citation-goldman-sachs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Goldman_Sachs> ;
+    dcterms:title "Goldman Sachs - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-jpmorgan-chase> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jpmorgan-chase#id> ;
+    graphlist:rationale "An American multinational banking institution created in 2000 by the merger of J.P. Morgan & Co. and Chase Manhattan, with predecessors traced back to 1799."@en ;
+    graphlist:citation </companies/investment-banks#citation-jpmorgan-chase-1> .
+
+</companies/investment-banks#citation-jpmorgan-chase-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JPMorgan_Chase> ;
+    dcterms:title "JPMorgan Chase - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-lazard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lazard#id> ;
+    graphlist:rationale "A multinational financial advisory and asset management firm founded in 1848, operating in 23 countries."@en ;
+    graphlist:citation </companies/investment-banks#citation-lazard-1> .
+
+</companies/investment-banks#citation-lazard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lazard> ;
+    dcterms:title "Lazard - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-morgan-stanley> a graphlist:SelectionEntry ;
+    graphlist:entity </company/morgan-stanley#id> ;
+    graphlist:rationale "An American banking institution founded in 1935 with three divisions: institutional services, wealth management and investment management."@en ;
+    graphlist:citation </companies/investment-banks#citation-morgan-stanley-1> .
+
+</companies/investment-banks#citation-morgan-stanley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Morgan_Stanley> ;
+    dcterms:title "Morgan Stanley - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/investment-banks#entry-rothschild-and-co> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rothschild-and-co#id> ;
+    graphlist:rationale "A multinational private and alternative assets investor in Paris and London, whose banking business covers investment banking, restructuring and private banking."@en ;
+    graphlist:citation </companies/investment-banks#citation-rothschild-and-co-1> .
+
+</companies/investment-banks#citation-rothschild-and-co-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rothschild_%26_Co> ;
+    dcterms:title "Rothschild & Co - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/aecom#id> a schema:Organization ;
+    schema:name "AECOM"@en ;
+    schema:url <https://aecom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2825507> .

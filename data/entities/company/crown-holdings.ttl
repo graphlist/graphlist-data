@@ -1,0 +1,4 @@
+</company/crown-holdings#id> a schema:Organization ;
+    schema:name "Crown Holdings"@en ;
+    schema:url <https://www.crowncork.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5189378> .

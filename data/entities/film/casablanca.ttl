@@ -1,0 +1,3 @@
+</film/casablanca#id> a schema:Movie ;
+    schema:name "Casablanca"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132689> .

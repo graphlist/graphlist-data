@@ -1,0 +1,4 @@
+</company/te-connectivity#id> a schema:Organization ;
+    schema:name "TE Connectivity"@en ;
+    schema:url <http://www.te.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q663452> .

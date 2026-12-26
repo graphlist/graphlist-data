@@ -1,0 +1,4 @@
+</company/yamaha#id> a schema:Organization ;
+    schema:name "Yamaha"@en ;
+    schema:url <https://www.yamaha.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188454> .

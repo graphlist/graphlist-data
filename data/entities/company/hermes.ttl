@@ -1,0 +1,4 @@
+</company/hermes#id> a schema:Organization ;
+    schema:name "Hermès"@en ;
+    schema:url <https://www.hermes.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q843887> .

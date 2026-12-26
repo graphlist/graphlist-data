@@ -1,0 +1,4 @@
+</company/lubrizol#id> a schema:Organization ;
+    schema:name "Lubrizol"@en ;
+    schema:url <http://www.lubrizol.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3610112> .

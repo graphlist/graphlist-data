@@ -1,0 +1,126 @@
+</books/science-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Science Fiction Novels"@en ;
+    schema:description "Novels that imagined other worlds, minds and futures, and changed what science fiction could be."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026529> ;
+    graphlist:memberType schema:Book .
+
+</books/science-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/science-fiction#id> ;
+    graphlist:inclusionCriteria "Science fiction novels that won a major genre award such as the Hugo or Nebula, or that are widely recognised as founding or defining works of the genre."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-10-22"^^xsd:date ;
+    schema:lastReviewed "2026-12-12"^^xsd:date ;
+    graphlist:hasEntry </books/science-fiction#entry-dune> ,
+                 </books/science-fiction#entry-foundation> ,
+                 </books/science-fiction#entry-frankenstein> ,
+                 </books/science-fiction#entry-hyperion> ,
+                 </books/science-fiction#entry-neuromancer> ,
+                 </books/science-fiction#entry-solaris> ,
+                 </books/science-fiction#entry-the-hitchhikers-guide-to-the-galaxy> ,
+                 </books/science-fiction#entry-the-left-hand-of-darkness> ,
+                 </books/science-fiction#entry-the-three-body-problem> .
+
+</books/science-fiction#entry-dune> a graphlist:SelectionEntry ;
+    graphlist:entity </book/dune#id> ;
+    graphlist:rationale "Frank Herbert's novel of the desert planet Arrakis, which shared the 1966 Hugo Award for Best Novel."@en ;
+    graphlist:citation </books/science-fiction#citation-dune-1> .
+
+</books/science-fiction#citation-dune-1> a graphlist:Citation ;
+    graphlist:source <https://www.thehugoawards.org/hugo-history/1966-hugo-awards/> ;
+    dcterms:title "1966 Hugo Awards - The Hugo Awards" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-foundation> a graphlist:SelectionEntry ;
+    graphlist:entity </book/foundation#id> ;
+    graphlist:rationale "Opens Isaac Asimov's Foundation series, which won the one-time 1966 Hugo Award for Best All-Time Series, ahead of The Lord of the Rings."@en ;
+    graphlist:citation </books/science-fiction#citation-foundation-1> .
+
+</books/science-fiction#citation-foundation-1> a graphlist:Citation ;
+    graphlist:source <https://www.thehugoawards.org/hugo-history/1966-hugo-awards/> ;
+    dcterms:title "1966 Hugo Awards - The Hugo Awards" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-frankenstein> a graphlist:SelectionEntry ;
+    graphlist:entity </book/frankenstein#id> ;
+    graphlist:rationale "Mary Shelley's 1818 novel of a young scientist who creates a living creature; one of the best-known works of English literature."@en ;
+    graphlist:citation </books/science-fiction#citation-frankenstein-1> .
+
+</books/science-fiction#citation-frankenstein-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frankenstein> ;
+    dcterms:title "Frankenstein - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-hyperion> a graphlist:SelectionEntry ;
+    graphlist:entity </book/hyperion#id> ;
+    graphlist:rationale "Seven pilgrims tell their stories on the way to a mysterious creature, in a structure borrowed from Chaucer; it won the 1990 Hugo Award."@en ;
+    graphlist:citation </books/science-fiction#citation-hyperion-1> ,
+                 </books/science-fiction#citation-hyperion-2> .
+
+</books/science-fiction#citation-hyperion-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)> ;
+    dcterms:title "Hyperion (Simmons novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#citation-hyperion-1> a graphlist:Citation ;
+    graphlist:source <https://www.thehugoawards.org/hugo-history/1990-hugo-awards/> ;
+    dcterms:title "1990 Hugo Awards - The Hugo Awards" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-neuromancer> a graphlist:SelectionEntry ;
+    graphlist:entity </book/neuromancer#id> ;
+    graphlist:rationale "A foundational cyberpunk novel that defined the genre's conventions, and the only novel to win the Hugo, Nebula and Philip K. Dick awards."@en ;
+    graphlist:citation </books/science-fiction#citation-neuromancer-2> .
+
+
+</books/science-fiction#citation-neuromancer-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Neuromancer> ;
+    dcterms:title "Neuromancer - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-solaris> a graphlist:SelectionEntry ;
+    graphlist:entity </book/solaris#id> ;
+    graphlist:rationale "Scientists try and fail to understand an alien intelligence that takes the form of a vast ocean, in Stanisław Lem's study of the limits of human reason."@en ;
+    graphlist:citation </books/science-fiction#citation-solaris-1> .
+
+</books/science-fiction#citation-solaris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Solaris_(novel)> ;
+    dcterms:title "Solaris (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-the-hitchhikers-guide-to-the-galaxy> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hitchhikers-guide-to-the-galaxy#id> ;
+    graphlist:rationale "Douglas Adams's comic novel, adapted from his radio series, which sold 250,000 copies in three months and is often regarded as a classic."@en ;
+    graphlist:citation </books/science-fiction#citation-the-hitchhikers-guide-to-the-galaxy-1> .
+
+</books/science-fiction#citation-the-hitchhikers-guide-to-the-galaxy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)> ;
+    dcterms:title "The Hitchhiker's Guide to the Galaxy (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-the-left-hand-of-darkness> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-left-hand-of-darkness#id> ;
+    graphlist:rationale "An envoy on a world whose people have no fixed sex, in Ursula K. Le Guin's landmark novel; it won both the Hugo and the Nebula."@en ;
+    graphlist:citation </books/science-fiction#citation-the-left-hand-of-darkness-1> ,
+                 </books/science-fiction#citation-the-left-hand-of-darkness-2> .
+
+</books/science-fiction#citation-the-left-hand-of-darkness-1> a graphlist:Citation ;
+    graphlist:source <https://www.thehugoawards.org/hugo-history/1970-hugo-awards/> ;
+    dcterms:title "1970 Hugo Awards - The Hugo Awards" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#citation-the-left-hand-of-darkness-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Left_Hand_of_Darkness> ;
+    dcterms:title "The Left Hand of Darkness - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/science-fiction#entry-the-three-body-problem> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-three-body-problem#id> ;
+    graphlist:rationale "Liu Cixin's novel, first published in Chinese in 2008, whose English translation by Ken Liu won the 2015 Hugo Award for Best Novel."@en ;
+    graphlist:citation </books/science-fiction#citation-the-three-body-problem-1> .
+
+</books/science-fiction#citation-the-three-body-problem-1> a graphlist:Citation ;
+    graphlist:source <https://www.thehugoawards.org/hugo-history/2015-hugo-awards/> ;
+    dcterms:title "2015 Hugo Awards - The Hugo Awards" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .

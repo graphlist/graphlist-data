@@ -1,0 +1,4 @@
+</company/pixar#id> a schema:Organization ;
+    schema:name "Pixar"@en ;
+    schema:url <https://www.pixar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127552> .

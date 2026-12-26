@@ -1,0 +1,125 @@
+</companies/dairy#id> a graphlist:Category ;
+    skos:prefLabel "Dairy Companies"@en ;
+    schema:description "Dairy producers and cooperatives that process milk into dairy products on a global scale."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/105> , <http://data.europa.eu/cpv/cpv/15500000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/dairy#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/dairy#id> ;
+    graphlist:inclusionCriteria "Companies and cooperatives that process milk into dairy products, described as dairy companies or dairy cooperatives in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/dairy#entry-amul> ,
+                 </companies/dairy#entry-arla> ,
+                 </companies/dairy#entry-dairy-farmers-of-america> ,
+                 </companies/dairy#entry-fonterra> ,
+                 </companies/dairy#entry-frieslandcampina> ,
+                 </companies/dairy#entry-lactalis> ,
+                 </companies/dairy#entry-land-olakes> ,
+                 </companies/dairy#entry-mengniu> ,
+                 </companies/dairy#entry-muller> ,
+                 </companies/dairy#entry-yili> .
+
+</companies/dairy#entry-amul> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amul#id> ;
+    graphlist:rationale "An Indian dairy brand owned by the Gujarat Cooperative Milk Marketing Federation, which is controlled by 3.6 million milk producers, formally registered in 1946 as the Kaira District Co-operative Milk Producers' Union."@en ;
+    graphlist:citation </companies/dairy#citation-amul-1> .
+
+</companies/dairy#citation-amul-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amul> ;
+    dcterms:title "Amul - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-arla> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arla#id> ;
+    graphlist:rationale "A Danish-Swedish multinational dairy co-operative based in Viby, Denmark, formed in 2000 by the merger of the Swedish dairy co-operative Arla and the Danish dairy company MD Foods."@en ;
+    graphlist:citation </companies/dairy#citation-arla-1> .
+
+</companies/dairy#citation-arla-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arla_Foods> ;
+    dcterms:title "Arla Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-dairy-farmers-of-america> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dairy-farmers-of-america#id> ;
+    graphlist:rationale "A national milk marketing cooperative in the United States that markets members' raw milk and sells dairy products and ingredients, with net sales of $13.5 billion in 2016, about 22 percent of US raw milk production."@en ;
+    graphlist:citation </companies/dairy#citation-dairy-farmers-of-america-1> .
+
+</companies/dairy#citation-dairy-farmers-of-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dairy_Farmers_of_America> ;
+    dcterms:title "Dairy Farmers of America - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-fonterra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fonterra#id> ;
+    graphlist:rationale "A New Zealand multinational dairy co-operative owned by New Zealand farmers, responsible for approximately 30% of the world's dairy exports, with revenue above NZ$22 billion and New Zealand's largest company."@en ;
+    graphlist:citation </companies/dairy#citation-fonterra-1> .
+
+</companies/dairy#citation-fonterra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fonterra> ;
+    dcterms:title "Fonterra - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-frieslandcampina> a graphlist:SelectionEntry ;
+    graphlist:entity </company/frieslandcampina#id> ;
+    graphlist:rationale "A Dutch multinational dairy cooperative based in Amersfoort, formed on 30 December 2008 by the merger of Friesland Foods and Campina."@en ;
+    graphlist:citation </companies/dairy#citation-frieslandcampina-1> .
+
+</companies/dairy#citation-frieslandcampina-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FrieslandCampina> ;
+    dcterms:title "FrieslandCampina - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-lactalis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lactalis#id> ;
+    graphlist:rationale "A French multinational dairy products corporation owned by the Besnier family and based in Laval, Mayenne, which owns brands such as Parmalat and Président."@en ;
+    graphlist:citation </companies/dairy#citation-lactalis-1> .
+
+</companies/dairy#citation-lactalis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lactalis> ;
+    dcterms:title "Lactalis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-land-olakes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/land-olakes#id> ;
+    graphlist:rationale "An American member-owned agricultural cooperative based in Arden Hills, Minnesota, focusing on the dairy industry, with 1,959 direct producer-members and about 9,000 employees, handling 12 billion pounds of milk a year."@en ;
+    graphlist:citation </companies/dairy#citation-land-olakes-1> .
+
+</companies/dairy#citation-land-olakes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Land_O'Lakes> ;
+    dcterms:title "Land O'Lakes - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-mengniu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mengniu#id> ;
+    graphlist:rationale "A Chinese manufacturer and distributor of dairy products and ice cream headquartered in Hohhot, Inner Mongolia, whose main competitor in China is the Yili Group and whose largest strategic shareholder is COFCO."@en ;
+    graphlist:citation </companies/dairy#citation-mengniu-1> .
+
+</companies/dairy#citation-mengniu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mengniu_Dairy> ;
+    dcterms:title "Mengniu Dairy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-muller> a graphlist:SelectionEntry ;
+    graphlist:entity </company/muller#id> ;
+    graphlist:rationale "A German dairy company headquartered in Fischach, Bavaria, active across Europe, with a turnover of €5.7 billion in 2019 and one of the best-selling yogurt brands in the United Kingdom."@en ;
+    graphlist:citation </companies/dairy#citation-muller-1> .
+
+</companies/dairy#citation-muller-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/M%C3%BCller_(company)> ;
+    dcterms:title "Müller (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dairy#entry-yili> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yili#id> ;
+    graphlist:rationale "A Chinese dairy products producer headquartered in Hohhot, Inner Mongolia and listed on the Shanghai Stock Exchange, making milk, ice cream, milk tea powder and fresh milk."@en ;
+    graphlist:citation </companies/dairy#citation-yili-1> .
+
+</companies/dairy#citation-yili-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yili_Group> ;
+    dcterms:title "Yili Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

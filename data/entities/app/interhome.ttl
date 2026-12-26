@@ -1,0 +1,4 @@
+</app/interhome#id> a schema:Service ;
+    schema:name "Interhome"@en ;
+    schema:url <http://www.interhome.ch/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1666090> .

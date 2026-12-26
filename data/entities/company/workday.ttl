@@ -1,0 +1,4 @@
+</company/workday#id> a schema:Organization ;
+    schema:name "Workday, Inc."@en ;
+    schema:url <https://www.workday.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8034666> .

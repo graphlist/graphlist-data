@@ -1,0 +1,4 @@
+</company/goldman-sachs#id> a schema:Organization ;
+    schema:name "Goldman Sachs"@en ;
+    schema:url <https://www.goldmansachs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193326> .

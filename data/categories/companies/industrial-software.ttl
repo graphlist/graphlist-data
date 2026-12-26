@@ -1,0 +1,93 @@
+</companies/industrial-software#id> a graphlist:Category ;
+    skos:prefLabel "Industrial and Engineering Software Companies"@en ;
+    schema:description "Software companies whose design, simulation and engineering tools are used to build products, plants and infrastructure."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software companies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5829> ;
+    skos:related </companies/enterprise-software#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/industrial-software#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/industrial-software#id> ;
+    graphlist:inclusionCriteria "Developers of design, engineering and industrial software, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/industrial-software#entry-autodesk> ,
+                 </companies/industrial-software#entry-aveva> ,
+                 </companies/industrial-software#entry-bentley-systems> ,
+                 </companies/industrial-software#entry-dassault-systemes> ,
+                 </companies/industrial-software#entry-hexagon> ,
+                 </companies/industrial-software#entry-ptc> ,
+                 </companies/industrial-software#entry-siemens-digital-industries-software> .
+
+</companies/industrial-software#entry-autodesk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/autodesk#id> ;
+    graphlist:rationale "An American software corporation founded in 1982 whose flagship product is the computer-aided design software AutoCAD."@en ;
+    graphlist:citation </companies/industrial-software#citation-autodesk-1> .
+
+</companies/industrial-software#citation-autodesk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Autodesk> ;
+    dcterms:title "Autodesk - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-aveva> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aveva#id> ;
+    graphlist:rationale "A British multinational information technology consulting company in Cambridge, England, acquired by Schneider Electric on 18 January 2023."@en ;
+    graphlist:citation </companies/industrial-software#citation-aveva-1> .
+
+</companies/industrial-software#citation-aveva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AVEVA> ;
+    dcterms:title "AVEVA - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-bentley-systems> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bentley-systems#id> ;
+    graphlist:rationale "A US-based software developer in Exton, Pennsylvania, with development and sales departments in 45 countries."@en ;
+    graphlist:citation </companies/industrial-software#citation-bentley-systems-1> .
+
+</companies/industrial-software#citation-bentley-systems-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bentley_Systems> ;
+    dcterms:title "Bentley Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-dassault-systemes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dassault-systemes#id> ;
+    graphlist:rationale "A French software corporation founded in 1981 that develops software for 3D product design, with 25,000 employees across 184 offices."@en ;
+    graphlist:citation </companies/industrial-software#citation-dassault-systemes-1> .
+
+</companies/industrial-software#citation-dassault-systemes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes> ;
+    dcterms:title "Dassault Systèmes - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-hexagon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hexagon#id> ;
+    graphlist:rationale "A multinational industrial technology company headquartered in Stockholm and listed on Nasdaq Stockholm."@en ;
+    graphlist:citation </companies/industrial-software#citation-hexagon-1> .
+
+</companies/industrial-software#citation-hexagon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hexagon_AB> ;
+    dcterms:title "Hexagon AB - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-ptc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ptc#id> ;
+    graphlist:rationale "An American computer software and services company founded in 1985 and headquartered in Boston."@en ;
+    graphlist:citation </companies/industrial-software#citation-ptc-1> .
+
+</companies/industrial-software#citation-ptc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PTC_Inc.> ;
+    dcterms:title "PTC Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/industrial-software#entry-siemens-digital-industries-software> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens-digital-industries-software#id> ;
+    graphlist:rationale "An American software company, formerly UGS and Siemens PLM Software, specializing in 3D and 2D product lifecycle management software."@en ;
+    graphlist:citation </companies/industrial-software#citation-siemens-digital-industries-software-1> .
+
+</companies/industrial-software#citation-siemens-digital-industries-software-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens_Digital_Industries_Software> ;
+    dcterms:title "Siemens Digital Industries Software - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

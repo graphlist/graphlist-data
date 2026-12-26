@@ -1,0 +1,4 @@
+</company/wawa#id> a schema:Organization ;
+    schema:name "Wawa"@en ;
+    schema:url <https://www.wawa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5936320> .

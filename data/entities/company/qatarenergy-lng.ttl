@@ -1,0 +1,4 @@
+</company/qatarenergy-lng#id> a schema:Organization ;
+    schema:name "QatarEnergy LNG"@en ;
+    schema:url <http://www.qatargas.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q973930> .

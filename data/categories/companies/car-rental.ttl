@@ -1,0 +1,70 @@
+</companies/car-rental#id> a graphlist:Category ;
+    skos:prefLabel "Car Rental Companies"@en ;
+    schema:description "Companies that rent cars and vans by the day or week at airports and city locations around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Rail & road passenger transport"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7711> ;
+    graphlist:memberType schema:Organization .
+
+</companies/car-rental#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/car-rental#id> ;
+    graphlist:inclusionCriteria "Car rental companies among the largest in the world or in their home region by locations or fleet, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/car-rental#entry-avis-budget-group> ,
+                 </companies/car-rental#entry-enterprise-holdings> ,
+                 </companies/car-rental#entry-europcar> ,
+                 </companies/car-rental#entry-hertz> ,
+                 </companies/car-rental#entry-sixt> .
+
+</companies/car-rental#entry-avis-budget-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/avis-budget-group#id> ;
+    graphlist:rationale "An American car rental holding company in Parsippany, New Jersey, and one of the three big rental car holding companies in the United States, with brands including Avis, Budget and Zipcar."@en ;
+    graphlist:citation </companies/car-rental#citation-avis-budget-group-1> .
+
+</companies/car-rental#citation-avis-budget-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Avis_Budget_Group> ;
+    dcterms:title "Avis Budget Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-rental#entry-enterprise-holdings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enterprise-holdings#id> ;
+    graphlist:rationale "An American private holding company in Clayton, Missouri, parent of Enterprise Rent-A-Car, National and Alamo, and the largest of the three big US car rental holding companies."@en ;
+    graphlist:citation </companies/car-rental#citation-enterprise-holdings-1> .
+
+</companies/car-rental#citation-enterprise-holdings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enterprise_Holdings> ;
+    dcterms:title "Enterprise Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-rental#entry-europcar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/europcar#id> ;
+    graphlist:rationale "A French car rental company founded in 1949 in Paris, operating in 140 countries across Europe, North America, Western Asia and Africa."@en ;
+    graphlist:citation </companies/car-rental#citation-europcar-1> .
+
+</companies/car-rental#citation-europcar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Europcar> ;
+    dcterms:title "Europcar - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-rental#entry-hertz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hertz#id> ;
+    graphlist:rationale "An American car rental company in Estero, Florida, operating the Hertz, Dollar, Firefly and Thrifty brands in 160 countries."@en ;
+    graphlist:citation </companies/car-rental#citation-hertz-1> .
+
+</companies/car-rental#citation-hertz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hertz_Global_Holdings> ;
+    dcterms:title "Hertz Global Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-rental#entry-sixt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sixt#id> ;
+    graphlist:rationale "A German car rental and mobility service provider with about 2,000 locations in more than 100 countries, majority owned by the Sixt family."@en ;
+    graphlist:citation </companies/car-rental#citation-sixt-1> .
+
+</companies/car-rental#citation-sixt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sixt> ;
+    dcterms:title "Sixt - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

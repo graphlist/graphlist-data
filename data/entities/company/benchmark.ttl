@@ -1,0 +1,4 @@
+</company/benchmark#id> a schema:Organization ;
+    schema:name "Benchmark"@en ;
+    schema:url <http://www.benchmark.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3534309> .

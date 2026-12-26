@@ -1,0 +1,4 @@
+</company/lowes#id> a schema:Organization ;
+    schema:name "Lowe's"@en ;
+    schema:url <https://www.lowes.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1373493> .

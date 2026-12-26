@@ -1,0 +1,4 @@
+</company/vale#id> a schema:Organization ;
+    schema:name "Vale"@en ;
+    schema:url <http://www.vale.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q583268> .

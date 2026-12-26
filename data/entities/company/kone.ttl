@@ -1,0 +1,4 @@
+</company/kone#id> a schema:Organization ;
+    schema:name "Kone"@en ;
+    schema:url <https://www.kone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1146592> .

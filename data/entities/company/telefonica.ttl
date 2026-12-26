@@ -1,0 +1,4 @@
+</company/telefonica#id> a schema:Organization ;
+    schema:name "Telefónica"@en ;
+    schema:url <https://www.telefonica.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q160229> .

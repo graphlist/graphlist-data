@@ -1,0 +1,3 @@
+</book/the-glass-castle#id> a schema:Book ;
+    schema:name "The Glass Castle"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7736704> .

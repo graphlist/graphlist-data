@@ -1,0 +1,4 @@
+</company/technipfmc#id> a schema:Organization ;
+    schema:name "TechnipFMC"@en ;
+    schema:url <http://www.technipfmc.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30324333> .

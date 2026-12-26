@@ -1,0 +1,103 @@
+</companies/public-transport-operators#id> a graphlist:Category ;
+    skos:prefLabel "Public Transport Operators"@en ;
+    schema:description "Companies that run buses, trams, trains and metros for cities and regions."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Rail & road passenger transport"@en ;
+    skos:related </companies/rail-operators#id> , </companies/bus-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/public-transport-operators#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/public-transport-operators#id> ;
+    graphlist:inclusionCriteria "Companies that operate public transport services such as buses, trams, rail or metro systems, described as public transport operators or transport groups in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/public-transport-operators#entry-arriva> ,
+                 </companies/public-transport-operators#entry-firstgroup> ,
+                 </companies/public-transport-operators#entry-go-ahead> ,
+                 </companies/public-transport-operators#entry-keolis> ,
+                 </companies/public-transport-operators#entry-mtr> ,
+                 </companies/public-transport-operators#entry-national-express> ,
+                 </companies/public-transport-operators#entry-stagecoach> ,
+                 </companies/public-transport-operators#entry-transdev> .
+
+</companies/public-transport-operators#entry-arriva> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arriva#id> ;
+    graphlist:rationale "A British multinational public transport company headquartered in Sunderland, England, established on 24 October 1938 as T Cowie Ltd, initially focused on the sale of motorcycles."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-arriva-1> .
+
+</companies/public-transport-operators#citation-arriva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arriva> ;
+    dcterms:title "Arriva - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-firstgroup> a graphlist:SelectionEntry ;
+    graphlist:entity </company/firstgroup#id> ;
+    graphlist:rationale "A British multi-national transport group based in Aberdeen, Scotland, operating transport services in the United Kingdom and Ireland and listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-firstgroup-1> .
+
+</companies/public-transport-operators#citation-firstgroup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FirstGroup> ;
+    dcterms:title "FirstGroup - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-go-ahead> a graphlist:SelectionEntry ;
+    graphlist:entity </company/go-ahead#id> ;
+    graphlist:rationale "A multi-national transport group based in Newcastle upon Tyne, England, with most operations in Great Britain and services also in Ireland, Australia, Singapore and Norway."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-go-ahead-1> .
+
+</companies/public-transport-operators#citation-go-ahead-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Go-Ahead_Group> ;
+    dcterms:title "Go-Ahead Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-keolis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/keolis#id> ;
+    graphlist:rationale "A French transportation company based in Paris that operates public transport systems all over the world, managing bus, rapid transit, tram, coach, rental bike, car park, water taxi, cable car, trolleybus and funicular services."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-keolis-1> .
+
+</companies/public-transport-operators#citation-keolis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Keolis> ;
+    dcterms:title "Keolis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-mtr> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mtr#id> ;
+    graphlist:rationale "A majority government-owned public transport operator and property developer in Hong Kong that operates the Mass Transit Railway and is listed on the Hong Kong Exchange."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-mtr-1> .
+
+</companies/public-transport-operators#citation-mtr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MTR_Corporation> ;
+    dcterms:title "MTR Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-national-express> a graphlist:SelectionEntry ;
+    graphlist:entity </company/national-express#id> ;
+    graphlist:rationale "A long and medium-distance intercity coach operator running services throughout Great Britain, a subsidiary of the British public transport company Mobico Group."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-national-express-1> .
+
+</companies/public-transport-operators#citation-national-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Express> ;
+    dcterms:title "National Express - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-stagecoach> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stagecoach#id> ;
+    graphlist:rationale "A British transport group based in Perth, Scotland, that operates buses and express coaches throughout the United Kingdom, founded in 1976 as Gloagtrotter."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-stagecoach-1> .
+
+</companies/public-transport-operators#citation-stagecoach-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stagecoach_Group> ;
+    dcterms:title "Stagecoach Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/public-transport-operators#entry-transdev> a graphlist:SelectionEntry ;
+    graphlist:entity </company/transdev#id> ;
+    graphlist:rationale "A French multinational corporation that operates public transport services, formerly Veolia Transdev, with operations in 17 countries and territories as of November 2020."@en ;
+    graphlist:citation </companies/public-transport-operators#citation-transdev-1> .
+
+</companies/public-transport-operators#citation-transdev-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Transdev> ;
+    dcterms:title "Transdev - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

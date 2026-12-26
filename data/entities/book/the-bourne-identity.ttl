@@ -1,0 +1,3 @@
+</book/the-bourne-identity#id> a schema:Book ;
+    schema:name "The Bourne Identity"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q592078> .

@@ -1,0 +1,3 @@
+</book/holes#id> a schema:Book ;
+    schema:name "Holes"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q175421> .

@@ -1,0 +1,4 @@
+</company/girocard#id> a schema:Organization ;
+    schema:name "girocard"@en ;
+    schema:url <https://www.girocard.eu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1406930> .

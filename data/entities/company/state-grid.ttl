@@ -1,0 +1,4 @@
+</company/state-grid#id> a schema:Organization ;
+    schema:name "State Grid Corporation of China"@en ;
+    schema:url <http://www.sgcc.com.cn/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q209078> .

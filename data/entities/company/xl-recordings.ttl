@@ -1,0 +1,4 @@
+</company/xl-recordings#id> a schema:Organization ;
+    schema:name "XL Recordings"@en ;
+    schema:url <http://www.xlrecordings.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1123947> .

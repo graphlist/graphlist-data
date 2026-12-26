@@ -1,0 +1,4 @@
+</company/sp-global-ratings#id> a schema:Organization ;
+    schema:name "S&P Global Ratings"@en ;
+    schema:url <https://www.spglobal.com/ratings/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106158> .

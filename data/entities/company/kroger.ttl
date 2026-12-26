@@ -1,0 +1,4 @@
+</company/kroger#id> a schema:Organization ;
+    schema:name "Kroger"@en ;
+    schema:url <https://www.kroger.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q153417> .

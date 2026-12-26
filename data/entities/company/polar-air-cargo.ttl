@@ -1,0 +1,4 @@
+</company/polar-air-cargo#id> a schema:Organization ;
+    schema:name "Polar Air Cargo"@en ;
+    schema:url <https://www.polaraircargo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1186574> .

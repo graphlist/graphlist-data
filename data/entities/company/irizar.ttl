@@ -1,0 +1,4 @@
+</company/irizar#id> a schema:Organization ;
+    schema:name "Irizar"@en ;
+    schema:url <https://irizar.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2418054> .

@@ -1,0 +1,4 @@
+</company/bank-of-america#id> a schema:Organization ;
+    schema:name "Bank of America"@en ;
+    schema:url <https://www.bankofamerica.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q487907> .

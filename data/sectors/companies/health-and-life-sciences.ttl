@@ -1,0 +1,5 @@
+</companies/health-and-life-sciences#id> a graphlist:Sector ;
+    skos:prefLabel "Health & life sciences"@en ;
+    schema:description "Pharmaceutical, biotechnology and medical device companies, and healthcare providers."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/R> .

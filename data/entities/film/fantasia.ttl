@@ -1,0 +1,3 @@
+</film/fantasia#id> a schema:Movie ;
+    schema:name "Fantasia"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q943192> .

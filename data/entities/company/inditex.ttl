@@ -1,0 +1,4 @@
+</company/inditex#id> a schema:Organization ;
+    schema:name "Inditex"@en ;
+    schema:url <https://www.inditex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q44504> .

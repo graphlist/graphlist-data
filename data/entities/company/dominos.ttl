@@ -1,0 +1,4 @@
+</company/dominos#id> a schema:Organization ;
+    schema:name "Domino's Pizza"@en ;
+    schema:url <https://www.dominos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q839466> .

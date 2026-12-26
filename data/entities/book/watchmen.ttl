@@ -1,0 +1,3 @@
+</book/watchmen#id> a schema:Book ;
+    schema:name "Watchmen"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q128444> .

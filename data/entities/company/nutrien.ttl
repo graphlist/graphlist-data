@@ -1,0 +1,4 @@
+</company/nutrien#id> a schema:Organization ;
+    schema:name "Nutrien"@en ;
+    schema:url <https://www.nutrien.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48742870> .

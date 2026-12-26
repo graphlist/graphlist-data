@@ -1,0 +1,4 @@
+</company/amer-sports#id> a schema:Organization ;
+    schema:name "Amer Sports"@en ;
+    schema:url <https://www.amersports.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152695> .

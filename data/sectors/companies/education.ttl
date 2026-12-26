@@ -1,0 +1,5 @@
+</companies/education#id> a graphlist:Sector ;
+    skos:prefLabel "Education"@en ;
+    schema:description "Companies and providers that teach, from online learning platforms to education technology."@en ;
+    graphlist:topic </companies#id> ;
+    skos:exactMatch <http://data.europa.eu/ux2/nace2.1/Q> .

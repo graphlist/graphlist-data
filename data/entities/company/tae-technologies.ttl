@@ -1,0 +1,4 @@
+</company/tae-technologies#id> a schema:Organization ;
+    schema:name "TAE Technologies"@en ;
+    schema:url <https://tae.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17117397> .

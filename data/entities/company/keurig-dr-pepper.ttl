@@ -1,0 +1,4 @@
+</company/keurig-dr-pepper#id> a schema:Organization ;
+    schema:name "Keurig Dr Pepper"@en ;
+    schema:url <https://www.keurigdrpepper.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3116111> .

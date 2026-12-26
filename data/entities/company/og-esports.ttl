@@ -1,0 +1,4 @@
+</company/og-esports#id> a schema:Organization ;
+    schema:name "OG"@en ;
+    schema:url <http://ogs.gg> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25223187> .

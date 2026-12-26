@@ -1,0 +1,4 @@
+</company/safestore#id> a schema:Organization ;
+    schema:name "Safestore"@en ;
+    schema:url <https://www.safestore.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20713915> .

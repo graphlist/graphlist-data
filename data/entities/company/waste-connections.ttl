@@ -1,0 +1,4 @@
+</company/waste-connections#id> a schema:Organization ;
+    schema:name "Waste Connections"@en ;
+    schema:url <http://www.wasteconnections.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7972797> .

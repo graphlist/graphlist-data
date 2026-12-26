@@ -1,0 +1,69 @@
+</companies/quantum-computing#id> a graphlist:Category ;
+    skos:prefLabel "Quantum Computing Companies"@en ;
+    schema:description "Companies that build quantum computers and quantum software."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Emerging technology"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/quantum-computing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/quantum-computing#id> ;
+    graphlist:inclusionCriteria "Companies that build quantum computing hardware or software, described as quantum computing companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/quantum-computing#entry-d-wave> ,
+                 </companies/quantum-computing#entry-ionq> ,
+                 </companies/quantum-computing#entry-psiquantum> ,
+                 </companies/quantum-computing#entry-quantinuum> ,
+                 </companies/quantum-computing#entry-rigetti> .
+
+</companies/quantum-computing#entry-d-wave> a graphlist:SelectionEntry ;
+    graphlist:entity </company/d-wave#id> ;
+    graphlist:rationale "A quantum computing company in Palo Alto and Burnaby whose computers implement specialized quantum annealing."@en ;
+    graphlist:citation </companies/quantum-computing#citation-d-wave-1> .
+
+</companies/quantum-computing#citation-d-wave-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/D-Wave_Systems> ;
+    dcterms:title "D-Wave Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/quantum-computing#entry-ionq> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ionq#id> ;
+    graphlist:rationale "An American quantum computing hardware and software company in College Park, Maryland, that develops trapped ion quantum computers."@en ;
+    graphlist:citation </companies/quantum-computing#citation-ionq-1> .
+
+</companies/quantum-computing#citation-ionq-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IonQ> ;
+    dcterms:title "IonQ - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/quantum-computing#entry-psiquantum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/psiquantum#id> ;
+    graphlist:rationale "An American quantum computing company in Palo Alto developing fault-tolerant quantum computers using silicon photonics."@en ;
+    graphlist:citation </companies/quantum-computing#citation-psiquantum-1> .
+
+</companies/quantum-computing#citation-psiquantum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PsiQuantum> ;
+    dcterms:title "PsiQuantum - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/quantum-computing#entry-quantinuum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/quantinuum#id> ;
+    graphlist:rationale "A quantum computing company formed by the merger of Cambridge Quantum and Honeywell Quantum Solutions, with trapped-ion H-Series computers."@en ;
+    graphlist:citation </companies/quantum-computing#citation-quantinuum-1> .
+
+</companies/quantum-computing#citation-quantinuum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Quantinuum> ;
+    dcterms:title "Quantinuum - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/quantum-computing#entry-rigetti> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rigetti#id> ;
+    graphlist:rationale "An American developer in Berkeley, California, of superconducting quantum integrated circuits used for quantum computers."@en ;
+    graphlist:citation </companies/quantum-computing#citation-rigetti-1> .
+
+</companies/quantum-computing#citation-rigetti-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rigetti_Computing> ;
+    dcterms:title "Rigetti Computing - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

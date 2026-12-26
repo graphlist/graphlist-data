@@ -1,0 +1,4 @@
+</company/indigo#id> a schema:Organization ;
+    schema:name "IndiGo"@en ;
+    schema:url <https://www.goindigo.in/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1057110> .

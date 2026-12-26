@@ -1,0 +1,3 @@
+</book/team-of-rivals#id> a schema:Book ;
+    schema:name "Team of Rivals"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7691655> .

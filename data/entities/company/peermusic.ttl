@@ -1,0 +1,4 @@
+</company/peermusic#id> a schema:Organization ;
+    schema:name "Peermusic"@en ;
+    schema:url <http://www.peermusic.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7160457> .

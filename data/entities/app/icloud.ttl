@@ -1,0 +1,5 @@
+</app/icloud#id> a schema:Service ;
+    schema:name "iCloud"@en ;
+    schema:url <https://icloud.com> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q283469> .

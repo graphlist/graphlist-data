@@ -1,0 +1,4 @@
+</company/cavalia#id> a schema:Organization ;
+    schema:name "Cavalia"@en ;
+    schema:url <http://www.cavalia.net> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2943216> .

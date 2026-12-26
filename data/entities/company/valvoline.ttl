@@ -1,0 +1,4 @@
+</company/valvoline#id> a schema:Organization ;
+    schema:name "Valvoline"@en ;
+    schema:url <https://www.valvoline.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16531742> .

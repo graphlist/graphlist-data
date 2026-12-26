@@ -1,0 +1,4 @@
+</app/pocket-casts#id> a schema:SoftwareApplication ;
+    schema:name "Pocket Casts"@en ;
+    schema:url <https://www.pocketcasts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q99620573> .

@@ -1,0 +1,82 @@
+</companies/waste-management#id> a graphlist:Category ;
+    skos:prefLabel "Waste Management Companies"@en ;
+    schema:description "Companies that collect, treat, recycle and dispose of household and commercial waste."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Waste & recycling"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3811> ;
+    skos:related </companies/recycling#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/waste-management#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/waste-management#id> ;
+    graphlist:inclusionCriteria "Companies that collect, transfer, treat, recycle or dispose of waste, described as waste management companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/waste-management#entry-biffa> ,
+                 </companies/waste-management#entry-remondis> ,
+                 </companies/waste-management#entry-republic-services> ,
+                 </companies/waste-management#entry-veolia> ,
+                 </companies/waste-management#entry-waste-connections> ,
+                 </companies/waste-management#entry-wm> .
+
+</companies/waste-management#entry-biffa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/biffa#id> ;
+    graphlist:rationale "A UK waste management company in High Wycombe that provides collection, landfill, recycling and special waste services, and went private in January 2023."@en ;
+    graphlist:citation </companies/waste-management#citation-biffa-1> .
+
+</companies/waste-management#citation-biffa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Biffa> ;
+    dcterms:title "Biffa - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/waste-management#entry-remondis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/remondis#id> ;
+    graphlist:rationale "A German multinational in recycling, water resource management and industrial services, with over 800 locations in more than 30 countries."@en ;
+    graphlist:citation </companies/waste-management#citation-remondis-1> .
+
+</companies/waste-management#citation-remondis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Remondis> ;
+    dcterms:title "Remondis - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/waste-management#entry-republic-services> a graphlist:SelectionEntry ;
+    graphlist:entity </company/republic-services#id> ;
+    graphlist:rationale "An American waste disposal company that collects, transfers, disposes of and recycles non-hazardous solid waste, with 208 active landfills as of 2024."@en ;
+    graphlist:citation </companies/waste-management#citation-republic-services-1> .
+
+</companies/waste-management#citation-republic-services-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Republic_Services> ;
+    dcterms:title "Republic Services - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/waste-management#entry-veolia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veolia#id> ;
+    graphlist:rationale "A French company active in water management, waste management and energy services, with 215,000 employees in 56 countries in 2025."@en ;
+    graphlist:citation </companies/waste-management#citation-veolia-1> .
+
+</companies/waste-management#citation-veolia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veolia> ;
+    dcterms:title "Veolia - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/waste-management#entry-waste-connections> a graphlist:SelectionEntry ;
+    graphlist:entity </company/waste-connections#id> ;
+    graphlist:rationale "A North American integrated waste services company in The Woodlands, Texas, that collects, transfers, disposes of and recycles waste in the United States and Canada."@en ;
+    graphlist:citation </companies/waste-management#citation-waste-connections-1> .
+
+</companies/waste-management#citation-waste-connections-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waste_Connections> ;
+    dcterms:title "Waste Connections - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/waste-management#entry-wm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wm#id> ;
+    graphlist:rationale "An American waste management company founded in 1968 in Houston, with 254 active landfills and 97 recycling plants, serving about 21 million customers."@en ;
+    graphlist:citation </companies/waste-management#citation-wm-1> .
+
+</companies/waste-management#citation-wm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waste_Management,_Inc.> ;
+    dcterms:title "Waste Management, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/kuehne-nagel#id> a schema:Organization ;
+    schema:name "Kuehne + Nagel"@en ;
+    schema:url <https://home.kuehne-nagel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q671267> .

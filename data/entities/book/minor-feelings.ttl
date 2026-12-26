@@ -1,0 +1,3 @@
+</book/minor-feelings#id> a schema:Book ;
+    schema:name "Minor Feelings"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105847110> .

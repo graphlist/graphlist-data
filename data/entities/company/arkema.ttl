@@ -1,0 +1,4 @@
+</company/arkema#id> a schema:Organization ;
+    schema:name "Arkema"@en ;
+    schema:url <http://www.arkema.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q673327> .

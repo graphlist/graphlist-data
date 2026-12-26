@@ -1,0 +1,4 @@
+</company/electrolux#id> a schema:Organization ;
+    schema:name "Electrolux"@en ;
+    schema:url <https://www.electroluxgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q505922> .

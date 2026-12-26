@@ -1,0 +1,4 @@
+</company/deepseek#id> a schema:Organization ;
+    schema:name "DeepSeek"@en ;
+    schema:url <https://www.deepseek.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131577453> .

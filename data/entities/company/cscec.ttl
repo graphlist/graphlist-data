@@ -1,0 +1,4 @@
+</company/cscec#id> a schema:Organization ;
+    schema:name "China State Construction Engineering Corporation"@en ;
+    schema:url <https://english.cscec.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1073519> .

@@ -1,0 +1,3 @@
+</book/the-rise-and-fall-of-the-third-reich#id> a schema:Book ;
+    schema:name "The Rise and Fall of the Third Reich"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q655921> .

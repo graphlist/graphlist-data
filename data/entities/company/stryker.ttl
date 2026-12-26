@@ -1,0 +1,4 @@
+</company/stryker#id> a schema:Organization ;
+    schema:name "Stryker Corporation"@en ;
+    schema:url <https://www.stryker.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2357515> .

@@ -1,0 +1,4 @@
+</company/bytedance#id> a schema:Organization ;
+    schema:name "ByteDance"@en ;
+    schema:url <https://bytedance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55606242> .

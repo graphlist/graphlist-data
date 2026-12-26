@@ -1,0 +1,3 @@
+</book/solaris#id> a schema:Book ;
+    schema:name "Solaris"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q261281> .

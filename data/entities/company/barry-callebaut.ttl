@@ -1,0 +1,4 @@
+</company/barry-callebaut#id> a schema:Organization ;
+    schema:name "Barry Callebaut"@en ;
+    schema:url <https://www.barry-callebaut.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q809018> .

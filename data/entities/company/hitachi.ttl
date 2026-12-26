@@ -1,0 +1,4 @@
+</company/hitachi#id> a schema:Organization ;
+    schema:name "Hitachi"@en ;
+    schema:url <https://www.hitachi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53238> .

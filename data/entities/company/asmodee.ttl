@@ -1,0 +1,4 @@
+</company/asmodee#id> a schema:Organization ;
+    schema:name "Asmodee"@en ;
+    schema:url <http://corporate.asmodee.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2866722> .

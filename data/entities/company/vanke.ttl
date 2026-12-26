@@ -1,0 +1,4 @@
+</company/vanke#id> a schema:Organization ;
+    schema:name "Vanke"@en ;
+    schema:url <http://www.vanke.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q861340> .

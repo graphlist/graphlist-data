@@ -1,0 +1,70 @@
+</companies/ehr#id> a graphlist:Category ;
+    skos:prefLabel "Electronic Health Record Vendors"@en ;
+    schema:description "Software companies that make electronic health record systems for hospitals and clinics."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Healthtech"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5829> ;
+    graphlist:memberType schema:Organization .
+
+</companies/ehr#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ehr#id> ;
+    graphlist:inclusionCriteria "Software companies that develop electronic health record and health information systems, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/ehr#entry-athenahealth> ,
+                 </companies/ehr#entry-epic> ,
+                 </companies/ehr#entry-meditech> ,
+                 </companies/ehr#entry-oracle-health> ,
+                 </companies/ehr#entry-veradigm> .
+
+</companies/ehr#entry-athenahealth> a graphlist:SelectionEntry ;
+    graphlist:entity </company/athenahealth#id> ;
+    graphlist:rationale "A privately held American company in Boston, founded in 1997, that provides cloud-based healthcare technology and services."@en ;
+    graphlist:citation </companies/ehr#citation-athenahealth-1> .
+
+</companies/ehr#citation-athenahealth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Athenahealth> ;
+    dcterms:title "Athenahealth - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ehr#entry-epic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/epic#id> ;
+    graphlist:rationale "An American privately held healthcare software company in Verona, Wisconsin, founded in 1979."@en ;
+    graphlist:citation </companies/ehr#citation-epic-1> .
+
+</companies/ehr#citation-epic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Epic_Systems> ;
+    dcterms:title "Epic Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ehr#entry-meditech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/meditech#id> ;
+    graphlist:rationale "A privately held Massachusetts software company that develops and sells information systems for healthcare organizations."@en ;
+    graphlist:citation </companies/ehr#citation-meditech-1> .
+
+</companies/ehr#citation-meditech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Meditech> ;
+    dcterms:title "Meditech - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ehr#entry-oracle-health> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oracle-health#id> ;
+    graphlist:rationale "An American provider of health information technology platforms, formerly Cerner Corporation, acquired by Oracle."@en ;
+    graphlist:citation </companies/ehr#citation-oracle-health-1> .
+
+</companies/ehr#citation-oracle-health-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oracle_Health> ;
+    dcterms:title "Oracle Health - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ehr#entry-veradigm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veradigm#id> ;
+    graphlist:rationale "A publicly traded American company, formerly Allscripts, that provides software to physician practices and hospitals."@en ;
+    graphlist:citation </companies/ehr#citation-veradigm-1> .
+
+</companies/ehr#citation-veradigm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veradigm> ;
+    dcterms:title "Veradigm - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/the-underground-railroad#id> a schema:Book ;
+    schema:name "The Underground Railroad"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27957817> .

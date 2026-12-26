@@ -1,0 +1,4 @@
+</company/bayliner#id> a schema:Organization ;
+    schema:name "Bayliner"@en ;
+    schema:url <http://www.bayliner.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4874582> .

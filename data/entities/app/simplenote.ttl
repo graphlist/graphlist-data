@@ -1,0 +1,4 @@
+</app/simplenote#id> a schema:SoftwareApplication ;
+    schema:name "Simplenote"@en ;
+    schema:url <https://simplenote.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7520867> .

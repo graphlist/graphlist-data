@@ -1,0 +1,3 @@
+</book/speech-and-language-processing#id> a schema:Book ;
+    schema:name "Speech and Language Processing"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110698008> .

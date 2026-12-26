@@ -1,0 +1,4 @@
+</company/iss#id> a schema:Organization ;
+    schema:name "ISS"@en ;
+    schema:url <http://www.issworld.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q689791> .

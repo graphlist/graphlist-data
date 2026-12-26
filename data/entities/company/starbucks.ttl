@@ -1,0 +1,4 @@
+</company/starbucks#id> a schema:Organization ;
+    schema:name "Starbucks"@en ;
+    schema:url <https://www.starbucks.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37158> .

@@ -1,0 +1,3 @@
+</book/batman-the-killing-joke#id> a schema:Book ;
+    schema:name "Batman: The Killing Joke"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q240358> .

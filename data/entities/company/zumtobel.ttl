@@ -1,0 +1,4 @@
+</company/zumtobel#id> a schema:Organization ;
+    schema:name "Zumtobel Group"@en ;
+    schema:url <http://www.zumtobelgroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q229752> .

@@ -1,0 +1,4 @@
+</company/pennon#id> a schema:Organization ;
+    schema:name "Pennon Group"@en ;
+    schema:url <http://www.pennon-group.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q278810> .

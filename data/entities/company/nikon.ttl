@@ -1,0 +1,4 @@
+</company/nikon#id> a schema:Organization ;
+    schema:name "Nikon"@en ;
+    schema:url <https://www.nikon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1218180> .

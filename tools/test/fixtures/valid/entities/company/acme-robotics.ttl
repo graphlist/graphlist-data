@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/acme-robotics#id> a schema:Organization ;
+    schema:name "Acme Robotics"@en ;
+    schema:url <https://acme-robotics.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900101> .

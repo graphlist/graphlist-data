@@ -1,0 +1,3 @@
+</book/eye-of-the-needle#id> a schema:Book ;
+    schema:name "Eye of the Needle"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1215095> .

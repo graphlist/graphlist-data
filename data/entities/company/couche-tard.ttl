@@ -1,0 +1,4 @@
+</company/couche-tard#id> a schema:Organization ;
+    schema:name "Alimentation Couche-Tard"@en ;
+    schema:url <https://www.couche-tard.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2836957> .

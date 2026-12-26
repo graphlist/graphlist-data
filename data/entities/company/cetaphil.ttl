@@ -1,0 +1,4 @@
+</company/cetaphil#id> a schema:Organization ;
+    schema:name "Cetaphil"@en ;
+    schema:url <https://www.cetaphil.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5065628> .

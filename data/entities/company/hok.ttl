@@ -1,0 +1,4 @@
+</company/hok#id> a schema:Organization ;
+    schema:name "HOK"@en ;
+    schema:url <https://www.hok.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1602991> .

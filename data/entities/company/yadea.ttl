@@ -1,0 +1,4 @@
+</company/yadea#id> a schema:Organization ;
+    schema:name "Yadea"@en ;
+    schema:url <https://www.yadea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q111342125> .

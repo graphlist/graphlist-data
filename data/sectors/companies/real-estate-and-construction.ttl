@@ -1,0 +1,5 @@
+</companies/real-estate-and-construction#id> a graphlist:Sector ;
+    skos:prefLabel "Real estate & construction"@en ;
+    schema:description "Builders, building-product makers, property developers and real estate companies."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/F> , <http://data.europa.eu/ux2/nace2.1/M> .

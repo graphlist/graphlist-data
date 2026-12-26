@@ -1,0 +1,4 @@
+</company/accel#id> a schema:Organization ;
+    schema:name "Accel"@en ;
+    schema:url <http://www.accel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2578125> .

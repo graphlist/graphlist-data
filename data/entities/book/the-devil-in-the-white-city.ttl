@@ -1,0 +1,3 @@
+</book/the-devil-in-the-white-city#id> a schema:Book ;
+    schema:name "The Devil in the White City"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q283445> .

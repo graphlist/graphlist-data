@@ -1,0 +1,4 @@
+</company/electronic-arts#id> a schema:Organization ;
+    schema:name "Electronic Arts"@en ;
+    schema:url <https://www.ea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q173941> .

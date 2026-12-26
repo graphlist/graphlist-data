@@ -1,0 +1,141 @@
+# Weekly Validation_Run (Req 11.21, 11.22): the staleness check on main, plus the
+# Facts_Cache refresh (job "facts", below). Link and Wikidata checks run every day in
+# daily.yml since December 2026. Findings go into one tracking issue labeled "validation-report",
+# which is updated in place and closed when everything is clean. Future
+# fact-checking agents read this issue and the JSON reports.
+name: Weekly validation
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: weekly-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install tools
+        working-directory: tools
+        run: npm ci --no-audit --no-fund
+
+      # Links and Wikidata items are checked every day by daily.yml (the "daily-check" issue).
+      - name: Staleness
+        continue-on-error: true
+        working-directory: tools
+        run: npm run --silent graphlist -- staleness
+
+      - name: Summary
+        working-directory: tools
+        run: npm run --silent graphlist -- summary --title "Weekly validation report" --out ../reports/summary.md
+
+      - name: Upload reports
+        uses: actions/upload-artifact@v7
+        with:
+          name: weekly-validation-reports
+          path: reports/
+          retention-days: 90
+
+      - name: Update the tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          count=$(jq '.summary.findings // 0' reports/staleness-report.json 2>/dev/null || echo 0)
+          gh label create validation-report --color B60205 --description "Weekly data validation findings" 2>/dev/null || true
+          issue=$(gh issue list --label validation-report --state open --json number --jq '.[0].number // empty')
+          printf '\n\n---\nRun: %s · JSON reports are in the run artifacts.\n' "$RUN_URL" >> reports/summary.md
+          if [ "$count" -gt 0 ]; then
+            if [ -n "$issue" ]; then
+              gh issue edit "$issue" --body-file reports/summary.md
+            else
+              gh issue create --title "Validation report: data needs attention" --label validation-report --body-file reports/summary.md
+            fi
+          elif [ -n "$issue" ]; then
+            gh issue comment "$issue" --body "All checks are clean as of $(date -u +%F). Closing. ($RUN_URL)"
+            gh issue close "$issue"
+          fi
+          echo "$count finding(s)"
+
+  # Facts_Cache refresh (Req 7.15, task 24.2): fetch the Wikidata facts again and,
+  # if any changed, open or update one pull request on the branch "facts-refresh"
+  # for the curator to review. Needs the repository setting "Allow GitHub Actions
+  # to create and approve pull requests". Pull requests opened by this workflow's
+  # token don't start other workflows, so the checks run here first.
+  facts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install tools
+        working-directory: tools
+        run: npm ci --no-audit --no-fund
+
+      - name: Refresh facts from Wikidata
+        working-directory: tools
+        run: npm run --silent graphlist -- facts | tee ../reports-facts.txt
+
+      - name: Check the result
+        working-directory: tools
+        run: |
+          npm run --silent graphlist -- validate
+          npx vitest run test/facts.test.ts
+
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- facts/; then
+            echo "No facts changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C facts-refresh
+          git add facts/wikidata.json
+          git commit -q -m "Refresh facts from Wikidata ($(date -u +%F))"
+          git push -f origin facts-refresh
+          {
+            echo "Weekly refresh of \`facts/wikidata.json\` from Wikidata. These facts appear on thing pages as \"Facts from Wikidata\"."
+            echo
+            echo "Review the changed things below, then merge. The validator and the facts tests passed in the workflow run."
+            echo
+            echo '```'
+            grep -E '^(changed|warning)' reports-facts.txt || true
+            echo '```'
+          } > pr-body.md
+          pr=$(gh pr list --head facts-refresh --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file pr-body.md
+          elif ! gh pr create --head facts-refresh --base main --title "Refresh facts from Wikidata" --body-file pr-body.md; then
+            echo "::error::Could not open the pull request. Turn on Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests', or open it by hand from the facts-refresh branch."
+            exit 1
+          fi

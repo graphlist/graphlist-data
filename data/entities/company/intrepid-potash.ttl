@@ -1,0 +1,4 @@
+</company/intrepid-potash#id> a schema:Organization ;
+    schema:name "Intrepid Potash"@en ;
+    schema:url <http://www.intrepidpotash.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6058618> .

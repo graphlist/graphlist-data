@@ -1,0 +1,4 @@
+</company/codelco#id> a schema:Organization ;
+    schema:name "Codelco"@en ;
+    schema:url <https://www.codelco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1105695> .

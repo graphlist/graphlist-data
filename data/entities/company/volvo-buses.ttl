@@ -1,0 +1,4 @@
+</company/volvo-buses#id> a schema:Organization ;
+    schema:name "Volvo Buses"@en ;
+    schema:url <http://www.volvobuses.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2373435> .

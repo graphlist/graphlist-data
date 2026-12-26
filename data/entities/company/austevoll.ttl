@@ -1,0 +1,4 @@
+</company/austevoll#id> a schema:Organization ;
+    schema:name "Austevoll Seafood"@en ;
+    schema:url <https://www.auss.no/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11959708> .

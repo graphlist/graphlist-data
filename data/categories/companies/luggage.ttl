@@ -1,0 +1,70 @@
+</companies/luggage#id> a graphlist:Category ;
+    skos:prefLabel "Luggage Brands"@en ;
+    schema:description "Brands that make suitcases, travel bags and travel accessories."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1512> ;
+    graphlist:memberType schema:Organization .
+
+</companies/luggage#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/luggage#id> ;
+    graphlist:inclusionCriteria "Luggage and travel goods brands sold in many countries, described as luggage manufacturers or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/luggage#entry-away> ,
+                 </companies/luggage#entry-delsey> ,
+                 </companies/luggage#entry-rimowa> ,
+                 </companies/luggage#entry-samsonite> ,
+                 </companies/luggage#entry-tumi> .
+
+</companies/luggage#entry-away> a graphlist:SelectionEntry ;
+    graphlist:entity </company/away#id> ;
+    graphlist:rationale "An American luggage and travel accessories brand founded in 2015 by Jen Rubio and Steph Korey, based in Lower Manhattan."@en ;
+    graphlist:citation </companies/luggage#citation-away-1> .
+
+</companies/luggage#citation-away-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Away_(luggage)> ;
+    dcterms:title "Away (luggage) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luggage#entry-delsey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/delsey#id> ;
+    graphlist:rationale "A French company in Tremblay-en-France, near Paris, that makes luggage and travel accessories."@en ;
+    graphlist:citation </companies/luggage#citation-delsey-1> .
+
+</companies/luggage#citation-delsey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Delsey> ;
+    dcterms:title "Delsey - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luggage#entry-rimowa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rimowa#id> ;
+    graphlist:rationale "A German luxury luggage maker founded in 1898 in Cologne, known for suitcases with parallel aluminium grooves, with LVMH agreeing to buy an 80% stake in October 2016."@en ;
+    graphlist:citation </companies/luggage#citation-rimowa-1> .
+
+</companies/luggage#citation-rimowa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rimowa> ;
+    dcterms:title "Rimowa - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luggage#entry-samsonite> a graphlist:SelectionEntry ;
+    graphlist:entity </company/samsonite#id> ;
+    graphlist:rationale "A Luxembourg-based multinational luggage manufacturer and retailer, listed on the Hong Kong Stock Exchange."@en ;
+    graphlist:citation </companies/luggage#citation-samsonite-1> .
+
+</companies/luggage#citation-samsonite-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Samsonite> ;
+    dcterms:title "Samsonite - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luggage#entry-tumi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tumi#id> ;
+    graphlist:rationale "A maker of high-end suitcases and bags for travel based in Edison, New Jersey, with over 120 flagship stores."@en ;
+    graphlist:citation </companies/luggage#citation-tumi-1> .
+
+</companies/luggage#citation-tumi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tumi_Inc.> ;
+    dcterms:title "Tumi Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

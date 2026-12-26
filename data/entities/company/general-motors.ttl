@@ -1,0 +1,4 @@
+</company/general-motors#id> a schema:Organization ;
+    schema:name "General Motors"@en ;
+    schema:url <https://www.gm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q81965> .

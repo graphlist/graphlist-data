@@ -1,0 +1,4 @@
+</company/tomra#id> a schema:Organization ;
+    schema:name "Tomra"@en ;
+    schema:url <https://www.tomra.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q469732> .

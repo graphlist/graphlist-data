@@ -1,0 +1,4 @@
+</company/boc-aviation#id> a schema:Organization ;
+    schema:name "BOC Aviation"@en ;
+    schema:url <https://www.bocaviation.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4263139> .

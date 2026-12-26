@@ -1,0 +1,4 @@
+</app/jitsi#id> a schema:SoftwareApplication ;
+    schema:name "Jitsi"@en ;
+    schema:url <https://jitsi.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q58427> .

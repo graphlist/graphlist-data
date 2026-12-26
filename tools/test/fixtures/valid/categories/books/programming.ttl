@@ -1,0 +1,70 @@
+# FIXTURE: fictional test data, not real recommendations.
+# Curated by a software agent, to cover prov:SoftwareAgent.
+
+</books/programming#id> a graphlist:Category ;
+    skos:prefLabel "Programming Books"@en ;
+    schema:description "Books that teach durable programming skills, from fundamentals to system design."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:memberType schema:Book .
+
+</books/programming#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/programming#id> ;
+    graphlist:inclusionCriteria "Programming books still in print that are recommended by at least two independent reviewers or university reading lists."@en ;
+    prov:wasAttributedTo </about#curator-graphlist-assistant> ;
+    dcterms:created "2026-08-20"^^xsd:date ;
+    schema:lastReviewed "2026-10-01"^^xsd:date ;
+    graphlist:hasEntry </books/programming#entry-clean-pipelines> ,
+                 </books/programming#entry-graphs-in-practice> ,
+                 </books/programming#entry-linked-by-design> ,
+                 </books/programming#entry-the-quiet-compiler> ,
+                 </books/programming#entry-types-and-tea> .
+
+</books/programming#entry-clean-pipelines> a graphlist:SelectionEntry ;
+    graphlist:entity </book/clean-pipelines#id> ;
+    graphlist:rationale "Explains data pipeline design through small, testable stages."@en ;
+    graphlist:citation </books/programming#citation-clean-pipelines-1> .
+
+</books/programming#citation-clean-pipelines-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/reviews/clean-pipelines> ;
+    dcterms:title "Example Review: Clean Pipelines" ;
+    graphlist:accessed "2026-10-01"^^xsd:date .
+
+</books/programming#entry-graphs-in-practice> a graphlist:SelectionEntry ;
+    graphlist:entity </book/graphs-in-practice#id> ;
+    graphlist:rationale "The most practical introduction to graph data modeling and querying."@en ;
+    graphlist:citation </books/programming#citation-graphs-in-practice-1> .
+
+</books/programming#citation-graphs-in-practice-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/university/reading-list> ;
+    dcterms:title "Example University Reading List" ;
+    graphlist:accessed "2026-10-01"^^xsd:date .
+
+</books/programming#entry-linked-by-design> a graphlist:SelectionEntry ;
+    graphlist:entity </book/linked-by-design#id> ;
+    graphlist:rationale "Teaches API and data design with linked data principles from the ground up."@en ;
+    graphlist:citation </books/programming#citation-linked-by-design-1> .
+
+</books/programming#citation-linked-by-design-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/university/reading-list> ;
+    dcterms:title "Example University Reading List" ;
+    graphlist:accessed "2026-10-01"^^xsd:date .
+
+</books/programming#entry-the-quiet-compiler> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-quiet-compiler#id> ;
+    graphlist:rationale "Demystifies how compilers work by building a small one chapter by chapter."@en ;
+    graphlist:citation </books/programming#citation-the-quiet-compiler-1> .
+
+</books/programming#citation-the-quiet-compiler-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/reviews/the-quiet-compiler> ;
+    dcterms:title "Example Review: The Quiet Compiler" ;
+    graphlist:accessed "2026-10-01"^^xsd:date .
+
+</books/programming#entry-types-and-tea> a graphlist:SelectionEntry ;
+    graphlist:entity </book/types-and-tea#id> ;
+    graphlist:rationale "A gentle, rigorous introduction to type systems for working developers."@en ;
+    graphlist:citation </books/programming#citation-types-and-tea-1> .
+
+</books/programming#citation-types-and-tea-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/university/reading-list> ;
+    dcterms:title "Example University Reading List" ;
+    graphlist:accessed "2026-10-01"^^xsd:date .

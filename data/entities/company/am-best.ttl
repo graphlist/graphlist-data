@@ -1,0 +1,4 @@
+</company/am-best#id> a schema:Organization ;
+    schema:name "A.M. Best"@en ;
+    schema:url <http://www.ambest.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q278346> .

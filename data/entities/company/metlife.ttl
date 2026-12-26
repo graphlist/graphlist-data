@@ -1,0 +1,4 @@
+</company/metlife#id> a schema:Organization ;
+    schema:name "MetLife"@en ;
+    schema:url <https://www.metlife.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q607131> .

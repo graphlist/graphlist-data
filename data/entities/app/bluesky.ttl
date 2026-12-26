@@ -1,0 +1,5 @@
+</app/bluesky#id> a schema:SoftwareApplication ;
+    schema:name "Bluesky"@en ;
+    schema:url <https://bsky.app/> ;
+    schema:provider </company/bluesky-social#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78194383> .

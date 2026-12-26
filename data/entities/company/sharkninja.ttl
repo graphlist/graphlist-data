@@ -1,0 +1,4 @@
+</company/sharkninja#id> a schema:Organization ;
+    schema:name "SharkNinja"@en ;
+    schema:url <https://www.sharkninja.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q97164583> .

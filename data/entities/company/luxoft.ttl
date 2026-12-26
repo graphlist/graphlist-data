@@ -1,0 +1,4 @@
+</company/luxoft#id> a schema:Organization ;
+    schema:name "Luxoft"@en ;
+    schema:url <https://www.luxoft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1435010> .

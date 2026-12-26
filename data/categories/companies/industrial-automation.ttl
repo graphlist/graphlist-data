@@ -1,0 +1,103 @@
+</companies/industrial-automation#id> a graphlist:Category ;
+    skos:prefLabel "Industrial Automation Companies"@en ;
+    schema:description "Companies that make the control systems, drives and software that automate factories, plants and buildings."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/38800000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/industrial-automation#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/industrial-automation#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is industrial automation and control systems, used in factories and process plants in many countries, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/industrial-automation#entry-abb> ,
+                 </companies/industrial-automation#entry-emerson> ,
+                 </companies/industrial-automation#entry-mitsubishi-electric> ,
+                 </companies/industrial-automation#entry-omron> ,
+                 </companies/industrial-automation#entry-rockwell-automation> ,
+                 </companies/industrial-automation#entry-schneider-electric> ,
+                 </companies/industrial-automation#entry-siemens> ,
+                 </companies/industrial-automation#entry-yokogawa> .
+
+</companies/industrial-automation#entry-abb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abb#id> ;
+    graphlist:rationale "A Swedish-Swiss technology company in electrification and automation, formed in 1988 by merging ASEA of Sweden and Brown, Boveri & Cie of Switzerland."@en ;
+    graphlist:citation </companies/industrial-automation#citation-abb-1> .
+
+</companies/industrial-automation#citation-abb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ABB_Group> ;
+    dcterms:title "ABB Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-emerson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/emerson#id> ;
+    graphlist:rationale "An American company based in St. Louis that makes industrial automation and control systems, climate control solutions and measurement and analytical instruments."@en ;
+    graphlist:citation </companies/industrial-automation#citation-emerson-1> .
+
+</companies/industrial-automation#citation-emerson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emerson_Electric> ;
+    dcterms:title "Emerson Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-mitsubishi-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mitsubishi-electric#id> ;
+    graphlist:rationale "A Japanese company founded in 1921 whose products include factory automation systems, electric motors, elevators and train systems."@en ;
+    graphlist:citation </companies/industrial-automation#citation-mitsubishi-electric-1> .
+
+</companies/industrial-automation#citation-mitsubishi-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mitsubishi_Electric> ;
+    dcterms:title "Mitsubishi Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-omron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/omron#id> ;
+    graphlist:rationale "A Japanese company founded in Kyoto in 1933 whose primary business is making and selling automation components, equipment and systems."@en ;
+    graphlist:citation </companies/industrial-automation#citation-omron-1> .
+
+</companies/industrial-automation#citation-omron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Omron> ;
+    dcterms:title "Omron - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-rockwell-automation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rockwell-automation#id> ;
+    graphlist:rationale "An American provider of industrial automation and digital transformation technologies, with brands such as Allen-Bradley and FactoryTalk and customers in over 100 countries."@en ;
+    graphlist:citation </companies/industrial-automation#citation-rockwell-automation-1> .
+
+</companies/industrial-automation#citation-rockwell-automation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rockwell_Automation> ;
+    dcterms:title "Rockwell Automation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-schneider-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schneider-electric#id> ;
+    graphlist:rationale "A French company specializing in energy technology, covering electrification, automation and digitalization for industry and homes."@en ;
+    graphlist:citation </companies/industrial-automation#citation-schneider-electric-1> .
+
+</companies/industrial-automation#citation-schneider-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schneider_Electric> ;
+    dcterms:title "Schneider Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-siemens> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens#id> ;
+    graphlist:rationale "A German company focused on industrial automation, building automation, rail transport and health technology, and the largest engineering company in Europe."@en ;
+    graphlist:citation </companies/industrial-automation#citation-siemens-1> .
+
+</companies/industrial-automation#citation-siemens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens> ;
+    dcterms:title "Siemens - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/industrial-automation#entry-yokogawa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yokogawa#id> ;
+    graphlist:rationale "A Japanese company that pioneered distributed control systems and introduced its Centum series in 1975, with measurement, control and information technologies."@en ;
+    graphlist:citation </companies/industrial-automation#citation-yokogawa-1> .
+
+</companies/industrial-automation#citation-yokogawa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yokogawa_Electric> ;
+    dcterms:title "Yokogawa Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

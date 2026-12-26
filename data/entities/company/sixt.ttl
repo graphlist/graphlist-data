@@ -1,0 +1,4 @@
+</company/sixt#id> a schema:Organization ;
+    schema:name "SIXT"@en ;
+    schema:url <https://www.sixt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q705664> .

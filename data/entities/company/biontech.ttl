@@ -1,0 +1,4 @@
+</company/biontech#id> a schema:Organization ;
+    schema:name "BioNTech"@en ;
+    schema:url <https://biontech.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30256699> .

@@ -1,0 +1,4 @@
+</company/microsoft#id> a schema:Organization ;
+    schema:name "Microsoft"@en ;
+    schema:url <https://www.microsoft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2283> .

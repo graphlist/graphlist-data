@@ -1,0 +1,4 @@
+</company/birkenstock#id> a schema:Organization ;
+    schema:name "Birkenstock"@en ;
+    schema:url <https://www.birkenstock.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q648458> .

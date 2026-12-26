@@ -1,0 +1,4 @@
+</company/ups#id> a schema:Organization ;
+    schema:name "United Parcel Service"@en ;
+    schema:url <https://www.ups.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q155026> .

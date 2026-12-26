@@ -1,0 +1,70 @@
+</companies/fusion#id> a graphlist:Category ;
+    skos:prefLabel "Fusion Energy Companies"@en ;
+    schema:description "Companies that are developing fusion power technology."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Nuclear"@en ;
+    skos:related </companies/nuclear-energy#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/fusion#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/fusion#id> ;
+    graphlist:inclusionCriteria "Companies that are developing fusion power plants or fusion reactor technology, described as fusion energy companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/fusion#entry-commonwealth-fusion-systems> ,
+                 </companies/fusion#entry-general-fusion> ,
+                 </companies/fusion#entry-helion-energy> ,
+                 </companies/fusion#entry-tae-technologies> ,
+                 </companies/fusion#entry-tokamak-energy> .
+
+</companies/fusion#entry-commonwealth-fusion-systems> a graphlist:SelectionEntry ;
+    graphlist:entity </company/commonwealth-fusion-systems#id> ;
+    graphlist:rationale "An American fusion power company founded in 2018 in Cambridge, Massachusetts, as a spin-off from MIT, whose approach is a high field tokamak."@en ;
+    graphlist:citation </companies/fusion#citation-commonwealth-fusion-systems-1> .
+
+</companies/fusion#citation-commonwealth-fusion-systems-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Commonwealth_Fusion_Systems> ;
+    dcterms:title "Commonwealth Fusion Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fusion#entry-general-fusion> a graphlist:SelectionEntry ;
+    graphlist:entity </company/general-fusion#id> ;
+    graphlist:rationale "A Canadian company in Richmond, British Columbia, founded in 2002 by Michel Laberge, that is developing fusion power based on magnetized target fusion."@en ;
+    graphlist:citation </companies/fusion#citation-general-fusion-1> .
+
+</companies/fusion#citation-general-fusion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/General_Fusion> ;
+    dcterms:title "General Fusion - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fusion#entry-helion-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/helion-energy#id> ;
+    graphlist:rationale "An American fusion energy research company in Everett, Washington, developing magneto-inertial fusion technology based on a field-reversed configuration."@en ;
+    graphlist:citation </companies/fusion#citation-helion-energy-1> .
+
+</companies/fusion#citation-helion-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Helion_Energy> ;
+    dcterms:title "Helion Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fusion#entry-tae-technologies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tae-technologies#id> ;
+    graphlist:rationale "An American company in Foothill Ranch, California, formerly Tri Alpha Energy, developing aneutronic fusion power reactors, with six generations of fusion platforms built."@en ;
+    graphlist:citation </companies/fusion#citation-tae-technologies-1> .
+
+</companies/fusion#citation-tae-technologies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TAE_Technologies> ;
+    dcterms:title "TAE Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fusion#entry-tokamak-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tokamak-energy#id> ;
+    graphlist:rationale "A fusion power and superconducting technologies company near Oxford in the United Kingdom, established in 2009."@en ;
+    graphlist:citation </companies/fusion#citation-tokamak-energy-1> .
+
+</companies/fusion#citation-tokamak-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tokamak_Energy> ;
+    dcterms:title "Tokamak Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

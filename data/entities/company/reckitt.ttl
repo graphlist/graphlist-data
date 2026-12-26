@@ -1,0 +1,4 @@
+</company/reckitt#id> a schema:Organization ;
+    schema:name "Reckitt"@en ;
+    schema:url <https://www.reckitt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1190881> .

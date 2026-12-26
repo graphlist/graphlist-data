@@ -1,0 +1,4 @@
+</company/xcmg#id> a schema:Organization ;
+    schema:name "XCMG"@en ;
+    schema:url <http://www.xcmg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1353472> .

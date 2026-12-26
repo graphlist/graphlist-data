@@ -1,0 +1,4 @@
+</app/gimp#id> a schema:SoftwareApplication ;
+    schema:name "GIMP"@en ;
+    schema:url <https://gimp.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8038> .

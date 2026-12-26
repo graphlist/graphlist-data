@@ -1,0 +1,4 @@
+</company/capgemini#id> a schema:Organization ;
+    schema:name "Capgemini"@en ;
+    schema:url <https://www.capgemini.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1034621> .

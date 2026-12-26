@@ -1,0 +1,3 @@
+</book/no-good-duke-goes-unpunished#id> a schema:Book ;
+    schema:name "No Good Duke Goes Unpunished"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19364473> .

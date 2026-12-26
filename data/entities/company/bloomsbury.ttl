@@ -1,0 +1,4 @@
+</company/bloomsbury#id> a schema:Organization ;
+    schema:name "Bloomsbury Publishing"@en ;
+    schema:url <https://www.bloomsbury.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q568642> .

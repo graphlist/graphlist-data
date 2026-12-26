@@ -1,0 +1,71 @@
+</companies/industrial-gases#id> a graphlist:Category ;
+    skos:prefLabel "Industrial Gas Companies"@en ;
+    schema:description "Companies that supply oxygen, nitrogen, hydrogen and other gases to industry, medicine and electronics."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2011> , <http://data.europa.eu/cpv/cpv/24110000> ;
+    skos:related </companies/chemicals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/industrial-gases#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/industrial-gases#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is supplying industrial gases, described as industrial gas suppliers or manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/industrial-gases#entry-air-liquide> ,
+                 </companies/industrial-gases#entry-air-products> ,
+                 </companies/industrial-gases#entry-linde> ,
+                 </companies/industrial-gases#entry-messer> ,
+                 </companies/industrial-gases#entry-nippon-sanso> .
+
+</companies/industrial-gases#entry-air-liquide> a graphlist:SelectionEntry ;
+    graphlist:entity </company/air-liquide#id> ;
+    graphlist:rationale "A French multinational company founded in 1902 that supplies industrial gases and services to industries including medical, chemical and electronic manufacturers, operating in over 70 countries."@en ;
+    graphlist:citation </companies/industrial-gases#citation-air-liquide-1> .
+
+</companies/industrial-gases#citation-air-liquide-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Air_Liquide> ;
+    dcterms:title "Air Liquide - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-gases#entry-air-products> a graphlist:SelectionEntry ;
+    graphlist:entity </company/air-products#id> ;
+    graphlist:rationale "A US-based international corporation whose principal business is selling gases and chemicals for industrial use, headquartered in Trexlertown, Pennsylvania."@en ;
+    graphlist:citation </companies/industrial-gases#citation-air-products-1> .
+
+</companies/industrial-gases#citation-air-products-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Air_Products> ;
+    dcterms:title "Air Products - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-gases#entry-linde> a graphlist:SelectionEntry ;
+    graphlist:entity </company/linde#id> ;
+    graphlist:rationale "A multinational chemical company founded by Carl von Linde in 1879 in Wiesbaden, headquartered in Woking, United Kingdom and registered in Ireland as Linde plc, formed in 2018 through the merger of Linde AG and Praxair."@en ;
+    graphlist:citation </companies/industrial-gases#citation-linde-1> .
+
+</companies/industrial-gases#citation-linde-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Linde_plc> ;
+    dcterms:title "Linde plc - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-gases#entry-messer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/messer#id> ;
+    graphlist:rationale "A supplier of industrial gases headquartered in Bad Soden, Germany, with Stefan Messer, grandson of the founder Adolf Messer, chairing its supervisory board, active in Europe, Asia and the Americas."@en ;
+    graphlist:citation </companies/industrial-gases#citation-messer-1> .
+
+</companies/industrial-gases#citation-messer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Messer_Group> ;
+    dcterms:title "Messer Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-gases#entry-nippon-sanso> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nippon-sanso#id> ;
+    graphlist:rationale "A Japanese holding company that oversees group companies including the major industrial gas manufacturer Taiyo Nippon Sanso and the stainless steel thermos maker Thermos, a consolidated subsidiary of the Mitsubishi Chemical Group."@en ;
+    graphlist:citation </companies/industrial-gases#citation-nippon-sanso-1> .
+
+</companies/industrial-gases#citation-nippon-sanso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Sanso_Holdings_Corporation> ;
+    dcterms:title "Nippon Sanso Holdings Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

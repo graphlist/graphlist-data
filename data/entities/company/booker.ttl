@@ -1,0 +1,4 @@
+</company/booker#id> a schema:Organization ;
+    schema:name "Booker Group"@en ;
+    schema:url <https://www.booker.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4943180> .

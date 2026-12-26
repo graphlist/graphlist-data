@@ -1,0 +1,92 @@
+</companies/payments#id> a graphlist:Category ;
+    skos:prefLabel "Payment Providers"@en ;
+    schema:description "Companies that let businesses accept card, online and in-store payments, and that run the networks those payments travel on."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Payments & fintech"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/66172000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/payments#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/payments#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is processing payments for merchants or running payment networks, operating in many countries and documented in independent reference sources. Lenders and buy-now-pay-later credit are not included."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/payments#entry-adyen> ,
+                 </companies/payments#entry-block> ,
+                 </companies/payments#entry-checkout-com> ,
+                 </companies/payments#entry-mastercard> ,
+                 </companies/payments#entry-paypal> ,
+                 </companies/payments#entry-stripe> ,
+                 </companies/payments#entry-visa> .
+
+</companies/payments#entry-adyen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/adyen#id> ;
+    graphlist:rationale "A Dutch payment company with the status of an acquiring bank, letting businesses accept e-commerce, mobile and point-of-sale payments."@en ;
+    graphlist:citation </companies/payments#citation-adyen-1> .
+
+</companies/payments#citation-adyen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adyen> ;
+    dcterms:title "Adyen - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-block> a graphlist:SelectionEntry ;
+    graphlist:entity </company/block#id> ;
+    graphlist:rationale "The US market leader in point-of-sale systems with Square, which also makes Cash App, a digital wallet for sending and receiving money."@en ;
+    graphlist:citation </companies/payments#citation-block-1> .
+
+</companies/payments#citation-block-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Block,_Inc.> ;
+    dcterms:title "Block, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-checkout-com> a graphlist:SelectionEntry ;
+    graphlist:entity </company/checkout-com#id> ;
+    graphlist:rationale "A London payment processor acting as gateway, acquirer and processor for large online businesses such as Netflix, eBay and Uber Eats."@en ;
+    graphlist:citation </companies/payments#citation-checkout-com-1> .
+
+</companies/payments#citation-checkout-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Checkout.com> ;
+    dcterms:title "Checkout.com - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-mastercard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mastercard#id> ;
+    graphlist:rationale "Processes payments between the banks of merchants and the banks that issue its debit, credit and prepaid cards to shoppers."@en ;
+    graphlist:citation </companies/payments#citation-mastercard-1> .
+
+</companies/payments#citation-mastercard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mastercard> ;
+    dcterms:title "Mastercard - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-paypal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/paypal#id> ;
+    graphlist:rationale "Runs an online payments system in most countries that support online money transfers, and processes payments for online sellers."@en ;
+    graphlist:citation </companies/payments#citation-paypal-1> .
+
+</companies/payments#citation-paypal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PayPal> ;
+    dcterms:title "PayPal - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-stripe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stripe#id> ;
+    graphlist:rationale "Offers payment-processing software and programming interfaces for websites and apps, and processed payments for 5 million businesses in 2025."@en ;
+    graphlist:citation </companies/payments#citation-stripe-1> .
+
+</companies/payments#citation-stripe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stripe,_LLC> ;
+    dcterms:title "Stripe, LLC - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/payments#entry-visa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/visa#id> ;
+    graphlist:rationale "Its VisaNet network processed 257.5 billion transactions in 2025; banks use Visa-branded products to offer cards to their own customers."@en ;
+    graphlist:citation </companies/payments#citation-visa-1> .
+
+</companies/payments#citation-visa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Visa_Inc.> ;
+    dcterms:title "Visa Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

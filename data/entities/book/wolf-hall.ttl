@@ -1,0 +1,3 @@
+</book/wolf-hall#id> a schema:Book ;
+    schema:name "Wolf Hall"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2657795> .

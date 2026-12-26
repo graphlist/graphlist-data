@@ -1,0 +1,3 @@
+</book/to-kill-a-mockingbird#id> a schema:Book ;
+    schema:name "To Kill a Mockingbird"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q212340> .

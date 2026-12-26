@@ -1,0 +1,4 @@
+</company/lazard#id> a schema:Organization ;
+    schema:name "Lazard"@en ;
+    schema:url <https://lazard.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q637440> .

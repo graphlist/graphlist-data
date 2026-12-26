@@ -1,0 +1,3 @@
+</book/one-piece#id> a schema:Book ;
+    schema:name "One Piece"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28667972> .

@@ -1,0 +1,3 @@
+</book/bone#id> a schema:Book ;
+    schema:name "Bone"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q162235> .

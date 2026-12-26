@@ -1,0 +1,3 @@
+</film/it-happened-one-night#id> a schema:Movie ;
+    schema:name "It Happened One Night"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208632> .

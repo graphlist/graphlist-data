@@ -1,0 +1,4 @@
+</company/kkr#id> a schema:Organization ;
+    schema:name "KKR"@en ;
+    schema:url <https://www.kkr.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1570773> .

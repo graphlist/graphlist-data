@@ -1,0 +1,4 @@
+</company/oracle#id> a schema:Organization ;
+    schema:name "Oracle Corporation"@en ;
+    schema:url <https://www.oracle.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19900> .

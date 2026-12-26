@@ -1,0 +1,4 @@
+</company/jd-sports#id> a schema:Organization ;
+    schema:name "JD Sports"@en ;
+    schema:url <https://www.jdplc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6108019> .

@@ -1,0 +1,4 @@
+</company/kinross#id> a schema:Organization ;
+    schema:name "Kinross Gold"@en ;
+    schema:url <http://www.kinross.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q546880> .

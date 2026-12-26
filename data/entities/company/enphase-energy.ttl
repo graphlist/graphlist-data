@@ -1,0 +1,4 @@
+</company/enphase-energy#id> a schema:Organization ;
+    schema:name "Enphase Energy"@en ;
+    schema:url <https://enphase.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17012234> .

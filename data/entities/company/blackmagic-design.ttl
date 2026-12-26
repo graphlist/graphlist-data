@@ -1,0 +1,4 @@
+</company/blackmagic-design#id> a schema:Organization ;
+    schema:name "Blackmagic Design"@en ;
+    schema:url <https://www.blackmagicdesign.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2498553> .

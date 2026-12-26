@@ -1,0 +1,4 @@
+</company/smurfit-westrock#id> a schema:Organization ;
+    schema:name "Smurfit Westrock"@en ;
+    schema:url <https://www.smurfitwestrock.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1536176> .

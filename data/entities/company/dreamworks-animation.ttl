@@ -1,0 +1,4 @@
+</company/dreamworks-animation#id> a schema:Organization ;
+    schema:name "DreamWorks Animation"@en ;
+    schema:url <https://www.dreamworks.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q500088> .

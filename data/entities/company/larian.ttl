@@ -1,0 +1,4 @@
+</company/larian#id> a schema:Organization ;
+    schema:name "Larian Studios"@en ;
+    schema:url <https://larian.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4042609> .

@@ -1,0 +1,4 @@
+</company/redwood-materials#id> a schema:Organization ;
+    schema:name "Redwood Materials"@en ;
+    schema:url <https://www.redwoodmaterials.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q108555014> .

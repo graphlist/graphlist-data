@@ -1,0 +1,4 @@
+</company/z-man-games#id> a schema:Organization ;
+    schema:name "Z-Man Games"@en ;
+    schema:url <http://www.zmangames.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3574322> .

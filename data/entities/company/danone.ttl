@@ -1,0 +1,4 @@
+</company/danone#id> a schema:Organization ;
+    schema:name "Danone"@en ;
+    schema:url <https://www.danone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q329426> .

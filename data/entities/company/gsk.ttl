@@ -1,0 +1,4 @@
+</company/gsk#id> a schema:Organization ;
+    schema:name "GSK"@en ;
+    schema:url <https://www.gsk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q212322> .

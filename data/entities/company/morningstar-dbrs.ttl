@@ -1,0 +1,4 @@
+</company/morningstar-dbrs#id> a schema:Organization ;
+    schema:name "Morningstar DBRS"@en ;
+    schema:url <http://dbrs.morningstar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1152008> .

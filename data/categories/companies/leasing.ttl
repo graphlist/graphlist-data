@@ -1,0 +1,113 @@
+</companies/leasing#id> a graphlist:Category ;
+    skos:prefLabel "Leasing Companies"@en ;
+    schema:description "Companies that lease aircraft, vehicles, railcars, containers and other equipment to businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/leasing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/leasing#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is leasing equipment such as aircraft, vehicles, railcars or containers, or which offer leasing as a main service, described as leasing companies or lessors in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/leasing#entry-aercap> ,
+                 </companies/leasing#entry-avolon> ,
+                 </companies/leasing#entry-ayvens> ,
+                 </companies/leasing#entry-boc-aviation> ,
+                 </companies/leasing#entry-gatx> ,
+                 </companies/leasing#entry-orix> ,
+                 </companies/leasing#entry-penske-truck-leasing> ,
+                 </companies/leasing#entry-smbc-aviation-capital> ,
+                 </companies/leasing#entry-triton-international> .
+
+</companies/leasing#entry-aercap> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aercap#id> ;
+    graphlist:rationale "An Irish aviation leasing company based in Dublin and listed on the NYSE, which acquired ILFC in 2014 and GECAS from GE in 2021."@en ;
+    graphlist:citation </companies/leasing#citation-aercap-1> .
+
+</companies/leasing#citation-aercap-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AerCap> ;
+    dcterms:title "AerCap - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-avolon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/avolon#id> ;
+    graphlist:rationale "An aircraft leasing company based in Dublin, founded in May 2010 by Dómhnal Slattery and a team from RBS Aviation Capital."@en ;
+    graphlist:citation </companies/leasing#citation-avolon-1> .
+
+</companies/leasing#citation-avolon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Avolon> ;
+    dcterms:title "Avolon - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-ayvens> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ayvens#id> ;
+    graphlist:rationale "A French fleet management and operational car leasing company, formerly ALD Automotive, and a majority-owned subsidiary of Société Générale."@en ;
+    graphlist:citation </companies/leasing#citation-ayvens-1> .
+
+</companies/leasing#citation-ayvens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ayvens> ;
+    dcterms:title "Ayvens - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-boc-aviation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boc-aviation#id> ;
+    graphlist:rationale "A global aircraft operating leasing company based in Singapore, listed on the Hong Kong Stock Exchange, with offices in Dublin, London, New York and Tianjin."@en ;
+    graphlist:citation </companies/leasing#citation-boc-aviation-1> .
+
+</companies/leasing#citation-boc-aviation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BOC_Aviation> ;
+    dcterms:title "BOC Aviation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-gatx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gatx#id> ;
+    graphlist:rationale "A railcar lessor that owns fleets in North America, Europe and Asia and, jointly with Rolls-Royce, an aircraft spare engine lease portfolio."@en ;
+    graphlist:citation </companies/leasing#citation-gatx-1> .
+
+</companies/leasing#citation-gatx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GATX> ;
+    dcterms:title "GATX - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-orix> a graphlist:SelectionEntry ;
+    graphlist:entity </company/orix#id> ;
+    graphlist:rationale "A Japanese diversified financial services group headquartered in Tokyo and Osaka that offers leasing, lending, rentals, life insurance and real estate financing."@en ;
+    graphlist:citation </companies/leasing#citation-orix-1> .
+
+</companies/leasing#citation-orix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Orix> ;
+    dcterms:title "Orix - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-penske-truck-leasing> a graphlist:SelectionEntry ;
+    graphlist:entity </company/penske-truck-leasing#id> ;
+    graphlist:rationale "A joint venture of Penske Corporation, Penske Automotive Group and Mitsui & Co., headquartered in Reading, Pennsylvania and founded by Roger Penske in 1969."@en ;
+    graphlist:citation </companies/leasing#citation-penske-truck-leasing-1> .
+
+</companies/leasing#citation-penske-truck-leasing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Penske_Truck_Leasing> ;
+    dcterms:title "Penske Truck Leasing - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-smbc-aviation-capital> a graphlist:SelectionEntry ;
+    graphlist:entity </company/smbc-aviation-capital#id> ;
+    graphlist:rationale "An aircraft leasing company domiciled in Dublin, owned by a Japanese consortium of SMBC, Sumitomo Corporation and Sumitomo Mitsui Financial Lease."@en ;
+    graphlist:citation </companies/leasing#citation-smbc-aviation-capital-1> .
+
+</companies/leasing#citation-smbc-aviation-capital-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SMBC_Aviation_Capital> ;
+    dcterms:title "SMBC Aviation Capital - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/leasing#entry-triton-international> a graphlist:SelectionEntry ;
+    graphlist:entity </company/triton-international#id> ;
+    graphlist:rationale "A leasing company based in Hamilton, Bermuda, specializing in intermodal freight equipment leasing and maritime container management services."@en ;
+    graphlist:citation </companies/leasing#citation-triton-international-1> .
+
+</companies/leasing#citation-triton-international-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Triton_International> ;
+    dcterms:title "Triton International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

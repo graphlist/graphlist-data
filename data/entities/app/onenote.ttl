@@ -1,0 +1,5 @@
+</app/onenote#id> a schema:SoftwareApplication ;
+    schema:name "Microsoft OneNote"@en ;
+    schema:url <https://products.office.com/onenote> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q706480> .

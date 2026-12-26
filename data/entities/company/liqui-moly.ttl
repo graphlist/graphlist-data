@@ -1,0 +1,4 @@
+</company/liqui-moly#id> a schema:Organization ;
+    schema:name "Liqui Moly"@en ;
+    schema:url <http://www.liqui-moly.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q475619> .

@@ -1,0 +1,4 @@
+</company/land-olakes#id> a schema:Organization ;
+    schema:name "Land O'Lakes"@en ;
+    schema:url <https://www.landolakesinc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6483918> .

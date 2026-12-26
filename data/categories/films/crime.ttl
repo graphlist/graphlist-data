@@ -1,0 +1,147 @@
+</films/crime#id> a graphlist:Category ;
+    skos:prefLabel "Crime and Gangster Films"@en ;
+    schema:description "Crime, gangster and neo-noir films that won major awards such as Best Picture or the Palme d’Or."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q959790> ;
+    skos:related </films/thrillers#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/crime#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/crime#id> ;
+    graphlist:inclusionCriteria "Feature-length crime and gangster films recognized years after release, with major awards (such as the Academy Award for Best Picture or the Palme d’Or) or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/crime#entry-bonnie-and-clyde> ,
+                 </films/crime#entry-chinatown> ,
+                 </films/crime#entry-city-of-god> ,
+                 </films/crime#entry-fargo> ,
+                 </films/crime#entry-goodfellas> ,
+                 </films/crime#entry-no-country-for-old-men> ,
+                 </films/crime#entry-pulp-fiction> ,
+                 </films/crime#entry-the-departed> ,
+                 </films/crime#entry-the-french-connection> ,
+                 </films/crime#entry-the-godfather> ,
+                 </films/crime#entry-the-godfather-part-ii> ,
+                 </films/crime#entry-the-usual-suspects> .
+
+</films/crime#entry-bonnie-and-clyde> a graphlist:SelectionEntry ;
+    graphlist:entity </film/bonnie-and-clyde#id> ;
+    graphlist:rationale "A 1967 biographical crime drama directed by Arthur Penn, nominated for 10 Academy Awards and selected for the National Film Registry in 1992."@en ;
+    graphlist:citation </films/crime#citation-bonnie-and-clyde-1> .
+
+</films/crime#citation-bonnie-and-clyde-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bonnie_and_Clyde_(film)> ;
+    dcterms:title "Bonnie and Clyde (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-chinatown> a graphlist:SelectionEntry ;
+    graphlist:entity </film/chinatown#id> ;
+    graphlist:rationale "A 1974 neo-noir mystery directed by Roman Polanski and written by Robert Towne, which led the 47th Academy Awards with 12 nominations."@en ;
+    graphlist:citation </films/crime#citation-chinatown-1> .
+
+</films/crime#citation-chinatown-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chinatown_(1974_film)> ;
+    dcterms:title "Chinatown (1974 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-city-of-god> a graphlist:SelectionEntry ;
+    graphlist:entity </film/city-of-god#id> ;
+    graphlist:rationale "A 2002 Brazilian epic crime film directed by Fernando Meirelles that earned four nominations at the 76th Academy Awards."@en ;
+    graphlist:citation </films/crime#citation-city-of-god-1> .
+
+</films/crime#citation-city-of-god-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/City_of_God_(2002_film)> ;
+    dcterms:title "City of God (2002 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-fargo> a graphlist:SelectionEntry ;
+    graphlist:entity </film/fargo#id> ;
+    graphlist:rationale "A 1996 crime comedy by Joel and Ethan Coen that won Academy Awards for Best Actress and Best Original Screenplay."@en ;
+    graphlist:citation </films/crime#citation-fargo-1> .
+
+</films/crime#citation-fargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fargo_(1996_film)> ;
+    dcterms:title "Fargo (1996 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-goodfellas> a graphlist:SelectionEntry ;
+    graphlist:entity </film/goodfellas#id> ;
+    graphlist:rationale "A 1990 biographical gangster film directed by Martin Scorsese, nominated for six Academy Awards and winner of five BAFTAs, including Best Film."@en ;
+    graphlist:citation </films/crime#citation-goodfellas-1> .
+
+</films/crime#citation-goodfellas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Goodfellas> ;
+    dcterms:title "Goodfellas - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-no-country-for-old-men> a graphlist:SelectionEntry ;
+    graphlist:entity </film/no-country-for-old-men#id> ;
+    graphlist:rationale "A 2007 neo-Western crime thriller that won four Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/crime#citation-no-country-for-old-men-1> .
+
+</films/crime#citation-no-country-for-old-men-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/No_Country_for_Old_Men> ;
+    dcterms:title "No Country for Old Men - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-pulp-fiction> a graphlist:SelectionEntry ;
+    graphlist:entity </film/pulp-fiction#id> ;
+    graphlist:rationale "A 1994 crime film written and directed by Quentin Tarantino that won the Palme d'Or at Cannes and the Academy Award for Best Original Screenplay."@en ;
+    graphlist:citation </films/crime#citation-pulp-fiction-1> .
+
+</films/crime#citation-pulp-fiction-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pulp_Fiction> ;
+    dcterms:title "Pulp Fiction - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-the-departed> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-departed#id> ;
+    graphlist:rationale "A 2006 crime thriller directed by Martin Scorsese that won Best Picture, Best Director, Best Adapted Screenplay and Best Editing at the 79th Academy Awards."@en ;
+    graphlist:citation </films/crime#citation-the-departed-1> .
+
+</films/crime#citation-the-departed-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Departed> ;
+    dcterms:title "The Departed - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-the-french-connection> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-french-connection#id> ;
+    graphlist:rationale "A 1971 neo-noir action thriller directed by William Friedkin that won five Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/crime#citation-the-french-connection-1> .
+
+</films/crime#citation-the-french-connection-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_French_Connection_(film)> ;
+    dcterms:title "The French Connection (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-the-godfather> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-godfather#id> ;
+    graphlist:rationale "A 1972 epic gangster film directed by Francis Ford Coppola that won the Academy Award for Best Picture."@en ;
+    graphlist:citation </films/crime#citation-the-godfather-1> .
+
+</films/crime#citation-the-godfather-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Godfather> ;
+    dcterms:title "The Godfather - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-the-godfather-part-ii> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-godfather-part-ii#id> ;
+    graphlist:rationale "A 1974 epic gangster film directed by Francis Ford Coppola, the first sequel to win Best Picture."@en ;
+    graphlist:citation </films/crime#citation-the-godfather-part-ii-1> .
+
+</films/crime#citation-the-godfather-part-ii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Godfather_Part_II> ;
+    dcterms:title "The Godfather Part II - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/crime#entry-the-usual-suspects> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-usual-suspects#id> ;
+    graphlist:rationale "A 1995 crime thriller directed by Bryan Singer and written by Christopher McQuarrie, who won the Academy Award for Best Original Screenplay."@en ;
+    graphlist:citation </films/crime#citation-the-usual-suspects-1> .
+
+</films/crime#citation-the-usual-suspects-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Usual_Suspects> ;
+    dcterms:title "The Usual Suspects - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

@@ -1,0 +1,125 @@
+</companies/telecom#id> a graphlist:Category ;
+    skos:prefLabel "Telecom Operators"@en ;
+    schema:description "Companies that run mobile and fixed phone, broadband and internet networks for people and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Telecom"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6110> ;
+    graphlist:memberType schema:Organization .
+
+</companies/telecom#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/telecom#id> ;
+    graphlist:inclusionCriteria "Telecommunications operators among the largest in the world or in their home region by customers or revenue, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/telecom#entry-america-movil> ,
+                 </companies/telecom#entry-att> ,
+                 </companies/telecom#entry-bharti-airtel> ,
+                 </companies/telecom#entry-china-mobile> ,
+                 </companies/telecom#entry-deutsche-telekom> ,
+                 </companies/telecom#entry-ntt> ,
+                 </companies/telecom#entry-orange> ,
+                 </companies/telecom#entry-telefonica> ,
+                 </companies/telecom#entry-verizon> ,
+                 </companies/telecom#entry-vodafone> .
+
+</companies/telecom#entry-america-movil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/america-movil#id> ;
+    graphlist:rationale "A Mexican telecommunications company in Mexico City and the seventh-largest mobile network operator in the world by equity subscribers, with 310.1 million wireless subscribers at the end of 2023."@en ;
+    graphlist:citation </companies/telecom#citation-america-movil-1> .
+
+</companies/telecom#citation-america-movil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Am%C3%A9rica_M%C3%B3vil> ;
+    dcterms:title "América Móvil - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-att> a graphlist:SelectionEntry ;
+    graphlist:entity </company/att#id> ;
+    graphlist:rationale "An American telecommunications holding company in Dallas, with over 240 million subscribers worldwide and operations in wireless, broadband and business services."@en ;
+    graphlist:citation </companies/telecom#citation-att-1> .
+
+</companies/telecom#citation-att-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AT%26T> ;
+    dcterms:title "AT&T - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-bharti-airtel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bharti-airtel#id> ;
+    graphlist:rationale "An Indian telecommunications company in New Delhi operating in 18 countries, and the largest mobile network operator in India."@en ;
+    graphlist:citation </companies/telecom#citation-bharti-airtel-1> .
+
+</companies/telecom#citation-bharti-airtel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bharti_Airtel> ;
+    dcterms:title "Bharti Airtel - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-china-mobile> a graphlist:SelectionEntry ;
+    graphlist:entity </company/china-mobile#id> ;
+    graphlist:rationale "A Chinese state-owned telecommunications company and the world's largest mobile network operator by number of subscribers."@en ;
+    graphlist:citation </companies/telecom#citation-china-mobile-1> .
+
+</companies/telecom#citation-china-mobile-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Mobile> ;
+    dcterms:title "China Mobile - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-deutsche-telekom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deutsche-telekom#id> ;
+    graphlist:rationale "A partially state-owned German telecommunications company in Bonn, formed in 1995, and the largest telecommunications company from Europe; it operates the T-Mobile brand."@en ;
+    graphlist:citation </companies/telecom#citation-deutsche-telekom-1> .
+
+</companies/telecom#citation-deutsche-telekom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deutsche_Telekom> ;
+    dcterms:title "Deutsche Telekom - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-ntt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ntt#id> ;
+    graphlist:rationale "A Japanese telecommunications holding company in Tokyo, renamed from Nippon Telegraph and Telephone in July 2025, tracing its origin to a national telegraph service established in 1868."@en ;
+    graphlist:citation </companies/telecom#citation-ntt-1> .
+
+</companies/telecom#citation-ntt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NTT_Inc.> ;
+    dcterms:title "NTT Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-orange> a graphlist:SelectionEntry ;
+    graphlist:entity </company/orange#id> ;
+    graphlist:rationale "A French telecommunications corporation founded in 1988, formerly France Télécom, with about 340 million customers and €40.4 billion in revenue in 2025."@en ;
+    graphlist:citation </companies/telecom#citation-orange-1> .
+
+</companies/telecom#citation-orange-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Orange_Group> ;
+    dcterms:title "Orange Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-telefonica> a graphlist:SelectionEntry ;
+    graphlist:entity </company/telefonica#id> ;
+    graphlist:rationale "A Spanish telecommunications company in Madrid and one of the largest telephone operators and mobile network providers in the world, also trading as Movistar, O2 and Vivo."@en ;
+    graphlist:citation </companies/telecom#citation-telefonica-1> .
+
+</companies/telecom#citation-telefonica-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Telef%C3%B3nica> ;
+    dcterms:title "Telefónica - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-verizon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/verizon#id> ;
+    graphlist:rationale "An American telecommunications company in New York City whose mobile network is the largest wireless carrier in the United States, with 146.8 million subscribers as of March 2026."@en ;
+    graphlist:citation </companies/telecom#citation-verizon-1> .
+
+</companies/telecom#citation-verizon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Verizon> ;
+    dcterms:title "Verizon - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/telecom#entry-vodafone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vodafone#id> ;
+    graphlist:rationale "A British telecommunications company founded in 1984, operating networks in 17 countries as of August 2026, with partner networks in 42 further countries."@en ;
+    graphlist:citation </companies/telecom#citation-vodafone-1> .
+
+</companies/telecom#citation-vodafone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vodafone> ;
+    dcterms:title "Vodafone - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

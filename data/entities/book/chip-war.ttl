@@ -1,0 +1,3 @@
+</book/chip-war#id> a schema:Book ;
+    schema:name "Chip War"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q119039649> .

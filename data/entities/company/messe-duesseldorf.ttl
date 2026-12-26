@@ -1,0 +1,4 @@
+</company/messe-duesseldorf#id> a schema:Organization ;
+    schema:name "Messe Düsseldorf"@en ;
+    schema:url <http://www.messe-duesseldorf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1924014> .

@@ -1,0 +1,4 @@
+</company/booking-holdings#id> a schema:Organization ;
+    schema:name "Booking Holdings"@en ;
+    schema:url <https://bookingholdings.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18674747> .

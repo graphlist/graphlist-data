@@ -1,0 +1,4 @@
+</company/steelcase#id> a schema:Organization ;
+    schema:name "Steelcase"@en ;
+    schema:url <http://www.steelcase.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q479167> .

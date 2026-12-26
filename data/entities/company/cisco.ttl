@@ -1,0 +1,4 @@
+</company/cisco#id> a schema:Organization ;
+    schema:name "Cisco"@en ;
+    schema:url <https://www.cisco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q173395> .

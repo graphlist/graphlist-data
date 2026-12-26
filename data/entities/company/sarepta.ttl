@@ -1,0 +1,4 @@
+</company/sarepta#id> a schema:Organization ;
+    schema:name "Sarepta Therapeutics"@en ;
+    schema:url <http://www.sarepta.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15109846> .

@@ -1,0 +1,4 @@
+</company/avnet#id> a schema:Organization ;
+    schema:name "Avnet"@en ;
+    schema:url <https://www.avnet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4829076> .

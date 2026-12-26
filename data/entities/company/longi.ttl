@@ -1,0 +1,4 @@
+</company/longi#id> a schema:Organization ;
+    schema:name "LONGi Green Energy Technology"@en ;
+    schema:url <https://www.longi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28207127> .

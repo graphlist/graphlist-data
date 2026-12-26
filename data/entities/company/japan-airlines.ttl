@@ -1,0 +1,4 @@
+</company/japan-airlines#id> a schema:Organization ;
+    schema:name "Japan Airlines"@en ;
+    schema:url <https://www.jal.co.jp/jp/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213140> .

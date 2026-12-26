@@ -1,0 +1,4 @@
+</company/cubesmart#id> a schema:Organization ;
+    schema:name "CubeSmart"@en ;
+    schema:url <https://www.cubesmart.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5192200> .

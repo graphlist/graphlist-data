@@ -1,0 +1,3 @@
+</book/designing-data-intensive-applications#id> a schema:Book ;
+    schema:name "Designing Data-Intensive Applications"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q140600870> .

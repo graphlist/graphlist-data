@@ -1,0 +1,81 @@
+</apps/ebooks-and-audiobooks#id> a graphlist:Category ;
+    skos:prefLabel "E-book and Audiobook Apps"@en ;
+    schema:description "Apps and services for reading e-books and listening to audiobooks, including store, subscription and library options."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Entertainment"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q5155687> ;
+    skos:related </apps/podcast-apps#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/ebooks-and-audiobooks#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/ebooks-and-audiobooks#id> ;
+    graphlist:inclusionCriteria "Apps and services for buying, borrowing or subscribing to e-books or audiobooks, described as e-book or audiobook services in independent reference sources, and actively offered."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/ebooks-and-audiobooks#entry-apple-books> ,
+                 </apps/ebooks-and-audiobooks#entry-audible> ,
+                 </apps/ebooks-and-audiobooks#entry-google-play-books> ,
+                 </apps/ebooks-and-audiobooks#entry-libro-fm> ,
+                 </apps/ebooks-and-audiobooks#entry-overdrive> ,
+                 </apps/ebooks-and-audiobooks#entry-storytel> .
+
+</apps/ebooks-and-audiobooks#entry-apple-books> a graphlist:SelectionEntry ;
+    graphlist:entity </app/apple-books#id> ;
+    graphlist:rationale "An e-book reading and store application by Apple for iOS, iPadOS and macOS, announced as iBooks with the iPad on January 27, 2010."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-apple-books-1> .
+
+</apps/ebooks-and-audiobooks#citation-apple-books-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_Books> ;
+    dcterms:title "Apple Books - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ebooks-and-audiobooks#entry-audible> a graphlist:SelectionEntry ;
+    graphlist:entity </app/audible#id> ;
+    graphlist:rationale "An American online audiobook and podcast company headquartered in Newark, New Jersey, sold individually or by subscription, and a wholly owned subsidiary of Amazon."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-audible-1> .
+
+</apps/ebooks-and-audiobooks#citation-audible-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Audible,_Inc.> ;
+    dcterms:title "Audible, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ebooks-and-audiobooks#entry-google-play-books> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-play-books#id> ;
+    graphlist:rationale "An e-book digital distribution service operated by Google as part of Google Play, for buying and downloading e-books and audiobooks."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-google-play-books-1> .
+
+</apps/ebooks-and-audiobooks#citation-google-play-books-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Play_Books> ;
+    dcterms:title "Google Play Books - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ebooks-and-audiobooks#entry-libro-fm> a graphlist:SelectionEntry ;
+    graphlist:entity </app/libro-fm#id> ;
+    graphlist:rationale "An audiobook app that splits its profits with an independent bookstore of the customer's choosing, with apps for Android, iPhone and Apple Watch."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-libro-fm-1> .
+
+</apps/ebooks-and-audiobooks#citation-libro-fm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Libro.fm> ;
+    dcterms:title "Libro.fm - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ebooks-and-audiobooks#entry-overdrive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/overdrive#id> ;
+    graphlist:rationale "A worldwide digital distributor of e-books, audiobooks, online magazines and streaming video for publishers, public libraries, schools and universities."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-overdrive-1> .
+
+</apps/ebooks-and-audiobooks#citation-overdrive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OverDrive,_Inc.> ;
+    dcterms:title "OverDrive, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ebooks-and-audiobooks#entry-storytel> a graphlist:SelectionEntry ;
+    graphlist:entity </app/storytel#id> ;
+    graphlist:rationale "A Swedish e-book and audiobook subscription service based in Stockholm, available in more than 25 countries."@en ;
+    graphlist:citation </apps/ebooks-and-audiobooks#citation-storytel-1> .
+
+</apps/ebooks-and-audiobooks#citation-storytel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Storytel> ;
+    dcterms:title "Storytel - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

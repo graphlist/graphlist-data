@@ -1,0 +1,93 @@
+</companies/container-shipping#id> a graphlist:Category ;
+    skos:prefLabel "Container Shipping Lines"@en ;
+    schema:description "Shipping lines that carry cargo in containers across the world's oceans."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Shipping & ports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5020> ;
+    skos:related </companies/logistics#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/container-shipping#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/container-shipping#id> ;
+    graphlist:inclusionCriteria "Container shipping lines that operate fleets of container ships on international routes, described as container transportation companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/container-shipping#entry-cma-cgm> ,
+                 </companies/container-shipping#entry-cosco-shipping> ,
+                 </companies/container-shipping#entry-evergreen> ,
+                 </companies/container-shipping#entry-hapag-lloyd> ,
+                 </companies/container-shipping#entry-maersk> ,
+                 </companies/container-shipping#entry-msc> ,
+                 </companies/container-shipping#entry-one> .
+
+</companies/container-shipping#entry-cma-cgm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cma-cgm#id> ;
+    graphlist:rationale "A French ocean transportation and logistics company in Marseille, founded in 1978, with 155,000 employees and a fleet of 593 vessels."@en ;
+    graphlist:citation </companies/container-shipping#citation-cma-cgm-1> .
+
+</companies/container-shipping#citation-cma-cgm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CMA_CGM> ;
+    dcterms:title "CMA CGM - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-cosco-shipping> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cosco-shipping#id> ;
+    graphlist:rationale "A Chinese state-owned marine transportation conglomerate in Shanghai, established in 2016 by the merger of China Ocean Shipping Company and China Shipping Group."@en ;
+    graphlist:citation </companies/container-shipping#citation-cosco-shipping-1> .
+
+</companies/container-shipping#citation-cosco-shipping-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/COSCO_Shipping> ;
+    dcterms:title "COSCO Shipping - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-evergreen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evergreen#id> ;
+    graphlist:rationale "A Taiwanese container transportation and shipping company in Taoyuan City with over 150 container ships."@en ;
+    graphlist:citation </companies/container-shipping#citation-evergreen-1> .
+
+</companies/container-shipping#citation-evergreen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evergreen_Marine> ;
+    dcterms:title "Evergreen Marine - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-hapag-lloyd> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hapag-lloyd#id> ;
+    graphlist:rationale "A German container transportation company formed in 1970 through a merger of two German maritime transportation companies."@en ;
+    graphlist:citation </companies/container-shipping#citation-hapag-lloyd-1> .
+
+</companies/container-shipping#citation-hapag-lloyd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hapag-Lloyd> ;
+    dcterms:title "Hapag-Lloyd - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-maersk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/maersk#id> ;
+    graphlist:rationale "A Danish shipping and logistics company founded in 1904, with offices in approximately 130 countries and more than 100,000 employees in 2025."@en ;
+    graphlist:citation </companies/container-shipping#citation-maersk-1> .
+
+</companies/container-shipping#citation-maersk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maersk> ;
+    dcterms:title "Maersk - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-msc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/msc#id> ;
+    graphlist:rationale "An Italian-Swiss shipping line founded in 1970 by Gianluigi Aponte and his wife, operating about 900 cargo vessels as of September 2025."@en ;
+    graphlist:citation </companies/container-shipping#citation-msc-1> .
+
+</companies/container-shipping#citation-msc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mediterranean_Shipping_Company> ;
+    dcterms:title "Mediterranean Shipping Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/container-shipping#entry-one> a graphlist:SelectionEntry ;
+    graphlist:entity </company/one#id> ;
+    graphlist:rationale "A Japanese container shipping company launched in 2017 as a joint venture of Nippon Yusen Kaisha, Mitsui O.S.K. Lines and K Line."@en ;
+    graphlist:citation </companies/container-shipping#citation-one-1> .
+
+</companies/container-shipping#citation-one-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ocean_Network_Express> ;
+    dcterms:title "Ocean Network Express - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

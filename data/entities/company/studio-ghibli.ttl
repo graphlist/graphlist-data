@@ -1,0 +1,4 @@
+</company/studio-ghibli#id> a schema:Organization ;
+    schema:name "Studio Ghibli"@en ;
+    schema:url <https://www.ghibli.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q182950> .

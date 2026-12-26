@@ -1,0 +1,4 @@
+</company/chargepoint#id> a schema:Organization ;
+    schema:name "ChargePoint"@en ;
+    schema:url <https://www.chargepoint.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5176149> .

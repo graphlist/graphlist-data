@@ -1,0 +1,4 @@
+</app/doordash#id> a schema:Service ;
+    schema:name "DoorDash"@en ;
+    schema:url <https://www.doordash.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20714323> .

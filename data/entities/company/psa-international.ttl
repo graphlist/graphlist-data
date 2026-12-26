@@ -1,0 +1,4 @@
+</company/psa-international#id> a schema:Organization ;
+    schema:name "PSA International"@en ;
+    schema:url <https://www.globalpsa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1012832> .

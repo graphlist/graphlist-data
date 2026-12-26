@@ -1,0 +1,4 @@
+</company/energy-vault#id> a schema:Organization ;
+    schema:name "Energy Vault"@en ;
+    schema:url <https://www.energyvault.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q57060073> .

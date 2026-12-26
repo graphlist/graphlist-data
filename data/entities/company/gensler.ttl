@@ -1,0 +1,4 @@
+</company/gensler#id> a schema:Organization ;
+    schema:name "Gensler"@en ;
+    schema:url <https://www.gensler.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3100834> .

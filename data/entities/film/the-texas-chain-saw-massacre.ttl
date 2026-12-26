@@ -1,0 +1,3 @@
+</film/the-texas-chain-saw-massacre#id> a schema:Movie ;
+    schema:name "The Texas Chain Saw Massacre"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q886597> .

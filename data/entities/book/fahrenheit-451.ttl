@@ -1,0 +1,3 @@
+</book/fahrenheit-451#id> a schema:Book ;
+    schema:name "Fahrenheit 451"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q202009> .

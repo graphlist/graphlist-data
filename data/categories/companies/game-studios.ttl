@@ -1,0 +1,103 @@
+</companies/game-studios#id> a graphlist:Category ;
+    skos:prefLabel "Video Game Studios"@en ;
+    schema:description "Studios and publishers that make video games and have shaped the industry with their own games and franchises."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Games"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5821> ;
+    graphlist:memberType schema:Organization .
+
+</companies/game-studios#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/game-studios#id> ;
+    graphlist:inclusionCriteria "Video game developers and publishers best known for games they develop themselves, with major franchises or awards documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/game-studios#entry-cd-projekt> ,
+                 </companies/game-studios#entry-fromsoftware> ,
+                 </companies/game-studios#entry-larian> ,
+                 </companies/game-studios#entry-naughty-dog> ,
+                 </companies/game-studios#entry-nintendo> ,
+                 </companies/game-studios#entry-rockstar-games> ,
+                 </companies/game-studios#entry-santa-monica-studio> ,
+                 </companies/game-studios#entry-valve> .
+
+</companies/game-studios#entry-cd-projekt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cd-projekt#id> ;
+    graphlist:rationale "A Polish video game company in Warsaw, founded in 1994, whose CD Projekt Red division developed The Witcher series and Cyberpunk 2077."@en ;
+    graphlist:citation </companies/game-studios#citation-cd-projekt-1> .
+
+</companies/game-studios#citation-cd-projekt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CD_Projekt_Red> ;
+    dcterms:title "CD Projekt Red - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-fromsoftware> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fromsoftware#id> ;
+    graphlist:rationale "A Japanese video game developer founded in 1986, behind Demon's Souls, the Dark Souls trilogy, Bloodborne, Sekiro and Elden Ring."@en ;
+    graphlist:citation </companies/game-studios#citation-fromsoftware-1> .
+
+</companies/game-studios#citation-fromsoftware-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FromSoftware> ;
+    dcterms:title "FromSoftware - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-larian> a graphlist:SelectionEntry ;
+    graphlist:entity </company/larian#id> ;
+    graphlist:rationale "A Belgian independent video game developer and publisher founded in 1996 in Ghent, best known for the Divinity series and Baldur's Gate 3."@en ;
+    graphlist:citation </companies/game-studios#citation-larian-1> .
+
+</companies/game-studios#citation-larian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Larian_Studios> ;
+    dcterms:title "Larian Studios - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-naughty-dog> a graphlist:SelectionEntry ;
+    graphlist:entity </company/naughty-dog#id> ;
+    graphlist:rationale "An American developer in Santa Monica, founded in 1984 and acquired by Sony in 2001, which created Crash Bandicoot, Jak and Daxter and Uncharted."@en ;
+    graphlist:citation </companies/game-studios#citation-naughty-dog-1> .
+
+</companies/game-studios#citation-naughty-dog-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Naughty_Dog> ;
+    dcterms:title "Naughty Dog - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-nintendo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nintendo#id> ;
+    graphlist:rationale "A Japanese company in Kyoto, founded in 1889 to make playing cards, whose game consoles have sold over 870 million units worldwide as of November 2026."@en ;
+    graphlist:citation </companies/game-studios#citation-nintendo-1> .
+
+</companies/game-studios#citation-nintendo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nintendo> ;
+    dcterms:title "Nintendo - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-rockstar-games> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rockstar-games#id> ;
+    graphlist:rationale "An American video game publisher in New York City, founded in 1998, whose Grand Theft Auto V has sold over 235 million copies."@en ;
+    graphlist:citation </companies/game-studios#citation-rockstar-games-1> .
+
+</companies/game-studios#citation-rockstar-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rockstar_Games> ;
+    dcterms:title "Rockstar Games - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-santa-monica-studio> a graphlist:SelectionEntry ;
+    graphlist:entity </company/santa-monica-studio#id> ;
+    graphlist:rationale "An American developer owned by Sony Interactive Entertainment, founded in 1999 and best known for the God of War series."@en ;
+    graphlist:citation </companies/game-studios#citation-santa-monica-studio-1> .
+
+</companies/game-studios#citation-santa-monica-studio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Santa_Monica_Studio> ;
+    dcterms:title "Santa Monica Studio - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/game-studios#entry-valve> a graphlist:SelectionEntry ;
+    graphlist:entity </company/valve#id> ;
+    graphlist:rationale "An American developer, publisher and digital distribution company founded in 1996, behind Half-Life, Counter-Strike and the Steam service."@en ;
+    graphlist:citation </companies/game-studios#citation-valve-1> .
+
+</companies/game-studios#citation-valve-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Valve_Corporation> ;
+    dcterms:title "Valve Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

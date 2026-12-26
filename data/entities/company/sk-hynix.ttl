@@ -1,0 +1,4 @@
+</company/sk-hynix#id> a schema:Organization ;
+    schema:name "SK Hynix"@en ;
+    schema:url <https://www.skhynix.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q370719> .

@@ -1,0 +1,4 @@
+</company/ohb#id> a schema:Organization ;
+    schema:name "OHB"@en ;
+    schema:url <https://www.ohb.de/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q471019> .

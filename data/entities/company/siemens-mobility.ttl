@@ -1,0 +1,4 @@
+</company/siemens-mobility#id> a schema:Organization ;
+    schema:name "Siemens Mobility"@en ;
+    schema:url <https://www.mobility.siemens.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q391895> .

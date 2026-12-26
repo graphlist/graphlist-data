@@ -1,0 +1,3 @@
+</book/flights#id> a schema:Book ;
+    schema:name "Flights"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9171173> .

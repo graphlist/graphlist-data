@@ -1,0 +1,81 @@
+</books/graphic-novels#id> a graphlist:Category ;
+    skos:prefLabel "Graphic Novels"@en ;
+    schema:description "Graphic novels and comics works that won major awards or changed how comics are read."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Comics and graphic novels"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026362> ;
+    skos:related </companies/comics-publishers#id> ;
+    graphlist:memberType schema:Book .
+
+</books/graphic-novels#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/graphic-novels#id> ;
+    graphlist:inclusionCriteria "Graphic novels and collected comics that won major awards such as the Pulitzer, Eisner or Harvey, or that are widely recognised as landmark works of the medium in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/graphic-novels#entry-blankets> ,
+                 </books/graphic-novels#entry-bone> ,
+                 </books/graphic-novels#entry-fun-home> ,
+                 </books/graphic-novels#entry-maus> ,
+                 </books/graphic-novels#entry-persepolis> ,
+                 </books/graphic-novels#entry-watchmen> .
+
+</books/graphic-novels#entry-blankets> a graphlist:SelectionEntry ;
+    graphlist:entity </book/blankets#id> ;
+    graphlist:rationale "Craig Thompson's 2003 autobiographical graphic novel, ranked first in Time magazine's 2003 Best Comics list."@en ;
+    graphlist:citation </books/graphic-novels#citation-blankets-1> .
+
+</books/graphic-novels#citation-blankets-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blankets_(comics)> ;
+    dcterms:title "Blankets (comics) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/graphic-novels#entry-bone> a graphlist:SelectionEntry ;
+    graphlist:entity </book/bone#id> ;
+    graphlist:rationale "Jeff Smith's fantasy comic, serialized from 1991 to 2004, which received ten Eisner Awards and eleven Harvey Awards."@en ;
+    graphlist:citation </books/graphic-novels#citation-bone-1> .
+
+</books/graphic-novels#citation-bone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bone_(comics)> ;
+    dcterms:title "Bone (comics) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/graphic-novels#entry-fun-home> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fun-home#id> ;
+    graphlist:rationale "Alison Bechdel's 2006 graphic memoir about her childhood in rural Pennsylvania, which won the Eisner Award for Best Reality-Based Work."@en ;
+    graphlist:citation </books/graphic-novels#citation-fun-home-1> .
+
+</books/graphic-novels#citation-fun-home-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fun_Home> ;
+    dcterms:title "Fun Home - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/graphic-novels#entry-maus> a graphlist:SelectionEntry ;
+    graphlist:entity </book/maus#id> ;
+    graphlist:rationale "Art Spiegelman's graphic novel about his father's experiences as a Holocaust survivor, which in 1992 became the first graphic novel to win a Pulitzer Prize."@en ;
+    graphlist:citation </books/graphic-novels#citation-maus-1> .
+
+</books/graphic-novels#citation-maus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maus> ;
+    dcterms:title "Maus - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/graphic-novels#entry-persepolis> a graphlist:SelectionEntry ;
+    graphlist:entity </book/persepolis#id> ;
+    graphlist:rationale "Marjane Satrapi's autobiographical graphic novels about her childhood in Iran during and after the Iranian Revolution, translated from French into many languages."@en ;
+    graphlist:citation </books/graphic-novels#citation-persepolis-1> .
+
+</books/graphic-novels#citation-persepolis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Persepolis_(comics)> ;
+    dcterms:title "Persepolis (comics) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/graphic-novels#entry-watchmen> a graphlist:SelectionEntry ;
+    graphlist:entity </book/watchmen#id> ;
+    graphlist:rationale "Alan Moore and Dave Gibbons's 1986–87 comic series, recognized in Time's list of the 100 best English-language novels published since 1923."@en ;
+    graphlist:citation </books/graphic-novels#citation-watchmen-1> .
+
+</books/graphic-novels#citation-watchmen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Watchmen> ;
+    dcterms:title "Watchmen - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

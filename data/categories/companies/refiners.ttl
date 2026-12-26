@@ -1,0 +1,126 @@
+</companies/refiners#id> a graphlist:Category ;
+    skos:prefLabel "Oil Refiners"@en ;
+    schema:description "Companies that refine crude oil into fuels and other petroleum products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/192> ;
+    skos:related </companies/oil-and-gas#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/refiners#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/refiners#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is refining crude oil into fuels and petroleum products, described as refiners or refining companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/refiners#entry-hf-sinclair> ,
+                 </companies/refiners#entry-indian-oil> ,
+                 </companies/refiners#entry-marathon-petroleum> ,
+                 </companies/refiners#entry-neste> ,
+                 </companies/refiners#entry-orlen> ,
+                 </companies/refiners#entry-pbf-energy> ,
+                 </companies/refiners#entry-phillips-66> ,
+                 </companies/refiners#entry-s-oil> ,
+                 </companies/refiners#entry-sinopec> ,
+                 </companies/refiners#entry-valero> .
+
+</companies/refiners#entry-hf-sinclair> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hf-sinclair#id> ;
+    graphlist:rationale "An American energy company based in Dallas that makes and sells gasoline, diesel fuel, jet fuel, renewable diesel, specialty lubricants and asphalt, and operates seven complex oil refineries."@en ;
+    graphlist:citation </companies/refiners#citation-hf-sinclair-1> .
+
+</companies/refiners#citation-hf-sinclair-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HF_Sinclair> ;
+    dcterms:title "HF Sinclair - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-indian-oil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/indian-oil#id> ;
+    graphlist:rationale "An Indian multinational oil and gas company under the ownership of the Government of India and the administrative control of the Ministry of Petroleum and Natural Gas, registered in Mumbai and headquartered in New Delhi."@en ;
+    graphlist:citation </companies/refiners#citation-indian-oil-1> .
+
+</companies/refiners#citation-indian-oil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Indian_Oil_Corporation> ;
+    dcterms:title "Indian Oil Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-marathon-petroleum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marathon-petroleum#id> ;
+    graphlist:rationale "An American petroleum refining, marketing and transportation company headquartered in Findlay, Ohio, spun off from Marathon Oil in 2011 and tracing its origin to oil companies in Ohio that banded together in 1887."@en ;
+    graphlist:citation </companies/refiners#citation-marathon-petroleum-1> .
+
+</companies/refiners#citation-marathon-petroleum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marathon_Petroleum> ;
+    dcterms:title "Marathon Petroleum - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-neste> a graphlist:SelectionEntry ;
+    graphlist:entity </company/neste#id> ;
+    graphlist:rationale "An oil refining and marketing company in Espoo, Finland, that produces, refines and markets oil products, provides engineering services and licenses production technologies, with operations in 14 countries."@en ;
+    graphlist:citation </companies/refiners#citation-neste-1> .
+
+</companies/refiners#citation-neste-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Neste> ;
+    dcterms:title "Neste - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-orlen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/orlen#id> ;
+    graphlist:rationale "A Polish multinational oil refiner, petrol retailer and natural gas trader headquartered in Płock, whose subsidiaries include the main oil and gas companies of Czechia and Lithuania."@en ;
+    graphlist:citation </companies/refiners#citation-orlen-1> .
+
+</companies/refiners#citation-orlen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Orlen> ;
+    dcterms:title "Orlen - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-pbf-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pbf-energy#id> ;
+    graphlist:rationale "An American petroleum refining and logistics company that produces transportation fuels, heating oils, lubricants and petrochemical feedstocks and owns and operates six refineries in the United States."@en ;
+    graphlist:citation </companies/refiners#citation-pbf-energy-1> .
+
+</companies/refiners#citation-pbf-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PBF_Energy> ;
+    dcterms:title "PBF Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-phillips-66> a graphlist:SelectionEntry ;
+    graphlist:entity </company/phillips-66#id> ;
+    graphlist:rationale "An American multinational energy company headquartered in Houston, whose name dates back to 1927 as a trademark of the Phillips Petroleum Company."@en ;
+    graphlist:citation </companies/refiners#citation-phillips-66-1> .
+
+</companies/refiners#citation-phillips-66-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Phillips_66> ;
+    dcterms:title "Phillips 66 - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-s-oil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/s-oil#id> ;
+    graphlist:rationale "A petroleum and refinery company headquartered in Seoul, established in 1976 as the Iran-Korea petroleum company, producing petroleum, petrochemical and lubricant products."@en ;
+    graphlist:citation </companies/refiners#citation-s-oil-1> .
+
+</companies/refiners#citation-s-oil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S-Oil> ;
+    dcterms:title "S-Oil - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-sinopec> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sinopec#id> ;
+    graphlist:rationale "A Chinese oil and gas enterprise based in Beijing and administered by SASAC for the State Council, operating a publicly traded subsidiary listed in Hong Kong and Shanghai."@en ;
+    graphlist:citation </companies/refiners#citation-sinopec-1> .
+
+</companies/refiners#citation-sinopec-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sinopec> ;
+    dcterms:title "Sinopec - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/refiners#entry-valero> a graphlist:SelectionEntry ;
+    graphlist:entity </company/valero#id> ;
+    graphlist:rationale "An American fuels producer headquartered in San Antonio, Texas, mostly involved in manufacturing and marketing transportation fuels, owning and operating 14 refineries in the United States, Canada and the United Kingdom."@en ;
+    graphlist:citation </companies/refiners#citation-valero-1> .
+
+</companies/refiners#citation-valero-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Valero_Energy> ;
+    dcterms:title "Valero Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

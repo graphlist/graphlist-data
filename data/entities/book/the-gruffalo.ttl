@@ -1,0 +1,3 @@
+</book/the-gruffalo#id> a schema:Book ;
+    schema:name "The Gruffalo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q775917> .

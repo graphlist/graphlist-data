@@ -1,0 +1,104 @@
+</companies/plant-based-food#id> a graphlist:Category ;
+    skos:prefLabel "Plant-Based Food Companies"@en ;
+    schema:description "Companies and brands that make plant-based alternatives to meat, milk and eggs."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1089> ;
+    skos:related </companies/packaged-food#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/plant-based-food#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/plant-based-food#id> ;
+    graphlist:inclusionCriteria "Companies and brands that make plant-based or meat-free alternatives to meat, dairy or eggs, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/plant-based-food#entry-alpro> ,
+                 </companies/plant-based-food#entry-beyond-meat> ,
+                 </companies/plant-based-food#entry-eat-just> ,
+                 </companies/plant-based-food#entry-impossible-foods> ,
+                 </companies/plant-based-food#entry-oatly> ,
+                 </companies/plant-based-food#entry-quorn> ,
+                 </companies/plant-based-food#entry-the-vegetarian-butcher> ,
+                 </companies/plant-based-food#entry-tofurky> .
+
+</companies/plant-based-food#entry-alpro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alpro#id> ;
+    graphlist:rationale "A Belgian food company founded in 1980 that makes plant-based food products from soy, oats, almonds and other ingredients."@en ;
+    graphlist:citation </companies/plant-based-food#citation-alpro-1> .
+
+</companies/plant-based-food#citation-alpro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alpro> ;
+    dcterms:title "Alpro - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-beyond-meat> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beyond-meat#id> ;
+    graphlist:rationale "A producer of plant-based meat alternatives founded in 2009 by Ethan Brown, whose signature product is the Beyond Burger."@en ;
+    graphlist:citation </companies/plant-based-food#citation-beyond-meat-1> .
+
+</companies/plant-based-food#citation-beyond-meat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beyond_Meat> ;
+    dcterms:title "Beyond Meat - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-eat-just> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eat-just#id> ;
+    graphlist:rationale "A private company in San Francisco that develops and markets plant-based alternatives to conventionally produced eggs."@en ;
+    graphlist:citation </companies/plant-based-food#citation-eat-just-1> .
+
+</companies/plant-based-food#citation-eat-just-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eat_Just> ;
+    dcterms:title "Eat Just - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-impossible-foods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/impossible-foods#id> ;
+    graphlist:rationale "A company that develops plant-based substitutes for meat products, whose Impossible Whoppers were released across the United States with Burger King by summer 2019."@en ;
+    graphlist:citation </companies/plant-based-food#citation-impossible-foods-1> .
+
+</companies/plant-based-food#citation-impossible-foods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Impossible_Foods> ;
+    dcterms:title "Impossible Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-oatly> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oatly#id> ;
+    graphlist:rationale "A Swedish food company that produces alternatives to dairy products from oats, including oat milk, with markets in Europe, North America and China."@en ;
+    graphlist:citation </companies/plant-based-food#citation-oatly-1> .
+
+</companies/plant-based-food#citation-oatly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oatly> ;
+    dcterms:title "Oatly - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-quorn> a graphlist:SelectionEntry ;
+    graphlist:entity </company/quorn#id> ;
+    graphlist:rationale "A brand of meat substitute products made with mycoprotein, originating in the UK and available in 11 countries."@en ;
+    graphlist:citation </companies/plant-based-food#citation-quorn-1> .
+
+</companies/plant-based-food#citation-quorn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Quorn> ;
+    dcterms:title "Quorn - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-the-vegetarian-butcher> a graphlist:SelectionEntry ;
+    graphlist:entity </company/the-vegetarian-butcher#id> ;
+    graphlist:rationale "A Dutch food manufacturer that produces meat substitutes and plant-based meat alternatives."@en ;
+    graphlist:citation </companies/plant-based-food#citation-the-vegetarian-butcher-1> .
+
+</companies/plant-based-food#citation-the-vegetarian-butcher-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Vegetarian_Butcher> ;
+    dcterms:title "The Vegetarian Butcher - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/plant-based-food#entry-tofurky> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tofurky#id> ;
+    graphlist:rationale "An American brand of vegan meat alternatives from Turtle Island Foods in Hood River, Oregon, named after its vegan turkey replacement."@en ;
+    graphlist:citation </companies/plant-based-food#citation-tofurky-1> .
+
+</companies/plant-based-food#citation-tofurky-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tofurky> ;
+    dcterms:title "Tofurky - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

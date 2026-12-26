@@ -1,0 +1,3 @@
+</book/italian-folktales#id> a schema:Book ;
+    schema:name "Italian Folktales"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3744324> .

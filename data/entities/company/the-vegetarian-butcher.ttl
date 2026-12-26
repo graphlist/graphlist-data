@@ -1,0 +1,4 @@
+</company/the-vegetarian-butcher#id> a schema:Organization ;
+    schema:name "The Vegetarian Butcher"@en ;
+    schema:url <https://www.devegetarischeslager.nl/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q41711617> .

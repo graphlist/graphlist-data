@@ -1,0 +1,82 @@
+</companies/agricultural-machinery#id> a graphlist:Category ;
+    skos:prefLabel "Agricultural Machinery Makers"@en ;
+    schema:description "Manufacturers of tractors, harvesters and other farm machinery."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2830> ;
+    skos:related </companies/construction-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/agricultural-machinery#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/agricultural-machinery#id> ;
+    graphlist:inclusionCriteria "Manufacturers of tractors and agricultural machinery sold in many countries, described as agricultural machinery makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/agricultural-machinery#entry-agco> ,
+                 </companies/agricultural-machinery#entry-claas> ,
+                 </companies/agricultural-machinery#entry-cnh-industrial> ,
+                 </companies/agricultural-machinery#entry-john-deere> ,
+                 </companies/agricultural-machinery#entry-kubota> ,
+                 </companies/agricultural-machinery#entry-mahindra-tractors> .
+
+</companies/agricultural-machinery#entry-agco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agco#id> ;
+    graphlist:rationale "An American agricultural machinery manufacturer in Duluth, Georgia, founded in 1990."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-agco-1> .
+
+</companies/agricultural-machinery#citation-agco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AGCO> ;
+    dcterms:title "AGCO - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/agricultural-machinery#entry-claas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/claas#id> ;
+    graphlist:rationale "An agricultural machinery manufacturer in Harsewinkel, Germany, founded in 1913 by August Claas."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-claas-1> .
+
+</companies/agricultural-machinery#citation-claas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Claas> ;
+    dcterms:title "Claas - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/agricultural-machinery#entry-cnh-industrial> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cnh-industrial#id> ;
+    graphlist:rationale "An American-British multinational with global headquarters in Basildon, United Kingdom, listed on the New York Stock Exchange."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-cnh-industrial-1> .
+
+</companies/agricultural-machinery#citation-cnh-industrial-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CNH_Industrial> ;
+    dcterms:title "CNH Industrial - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/agricultural-machinery#entry-john-deere> a graphlist:SelectionEntry ;
+    graphlist:entity </company/john-deere#id> ;
+    graphlist:rationale "An American corporation in Moline, Illinois, that makes agricultural machinery, heavy equipment, forestry machinery and diesel engines."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-john-deere-1> .
+
+</companies/agricultural-machinery#citation-john-deere-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deere_%26_Company> ;
+    dcterms:title "Deere & Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/agricultural-machinery#entry-kubota> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kubota#id> ;
+    graphlist:rationale "A Japanese multinational in Osaka, established in 1890, whose subsidiaries include Kubota Tractor in Texas."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-kubota-1> .
+
+</companies/agricultural-machinery#citation-kubota-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kubota_Corporation> ;
+    dcterms:title "Kubota Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/agricultural-machinery#entry-mahindra-tractors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mahindra-tractors#id> ;
+    graphlist:rationale "An Indian agricultural machinery maker founded in 1947, part of the Farm Equipment Sector of the Mahindra Group."@en ;
+    graphlist:citation </companies/agricultural-machinery#citation-mahindra-tractors-1> .
+
+</companies/agricultural-machinery#citation-mahindra-tractors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mahindra_Tractors> ;
+    dcterms:title "Mahindra Tractors - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

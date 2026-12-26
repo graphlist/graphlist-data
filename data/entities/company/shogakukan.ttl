@@ -1,0 +1,4 @@
+</company/shogakukan#id> a schema:Organization ;
+    schema:name "Shogakukan"@en ;
+    schema:url <https://www.shogakukan.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q785697> .

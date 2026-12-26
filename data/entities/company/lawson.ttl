@@ -1,0 +1,4 @@
+</company/lawson#id> a schema:Organization ;
+    schema:name "Lawson"@en ;
+    schema:url <https://www.lawson.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1557223> .

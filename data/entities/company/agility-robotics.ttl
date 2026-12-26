@@ -1,0 +1,4 @@
+</company/agility-robotics#id> a schema:Organization ;
+    schema:name "Agility Robotics"@en ;
+    schema:url <https://agilityrobotics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107411744> .

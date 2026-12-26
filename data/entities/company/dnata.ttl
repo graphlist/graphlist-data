@@ -1,0 +1,4 @@
+</company/dnata#id> a schema:Organization ;
+    schema:name "dnata"@en ;
+    schema:url <http://dnata.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5285844> .

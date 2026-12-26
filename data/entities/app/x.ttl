@@ -1,0 +1,5 @@
+</app/x#id> a schema:SoftwareApplication ;
+    schema:name "X"@en ;
+    schema:url <https://x.com> ;
+    schema:provider </company/x-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q918> .

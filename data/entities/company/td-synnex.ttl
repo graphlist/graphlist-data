@@ -1,0 +1,4 @@
+</company/td-synnex#id> a schema:Organization ;
+    schema:name "TD SYNNEX"@en ;
+    schema:url <https://de.tdsynnex.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q109539474> .

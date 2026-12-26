@@ -1,0 +1,4 @@
+</company/csx#id> a schema:Organization ;
+    schema:name "CSX Transportation"@en ;
+    schema:url <https://www.csx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q856783> .

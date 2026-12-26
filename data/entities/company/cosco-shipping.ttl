@@ -1,0 +1,4 @@
+</company/cosco-shipping#id> a schema:Organization ;
+    schema:name "COSCO Shipping"@en ;
+    schema:url <https://en.coscoshipping.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26263180> .

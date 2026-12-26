@@ -1,0 +1,4 @@
+</company/weatherford#id> a schema:Organization ;
+    schema:name "Weatherford International"@en ;
+    schema:url <https://www.weatherford.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q621071> .

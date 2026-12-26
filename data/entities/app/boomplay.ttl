@@ -1,0 +1,4 @@
+</app/boomplay#id> a schema:SoftwareApplication ;
+    schema:name "Boomplay"@en ;
+    schema:url <https://www.boomplay.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60744060> .

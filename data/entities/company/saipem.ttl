@@ -1,0 +1,4 @@
+</company/saipem#id> a schema:Organization ;
+    schema:name "Saipem"@en ;
+    schema:url <http://www.saipem.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2213203> .

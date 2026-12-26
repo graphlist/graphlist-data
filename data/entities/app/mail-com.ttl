@@ -1,0 +1,4 @@
+</app/mail-com#id> a schema:Service ;
+    schema:name "mail.com"@en ;
+    schema:url <https://www.mail.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6735675> .

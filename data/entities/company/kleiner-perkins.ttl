@@ -1,0 +1,4 @@
+</company/kleiner-perkins#id> a schema:Organization ;
+    schema:name "Kleiner Perkins"@en ;
+    schema:url <https://www.kleinerperkins.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4346838> .

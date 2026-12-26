@@ -1,0 +1,102 @@
+</companies/fast-food#id> a graphlist:Category ;
+    skos:prefLabel "Fast-Food Chains"@en ;
+    schema:description "Restaurant chains that serve quick, standardized meals through thousands of locations in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/travel-and-hospitality#id> ;
+    graphlist:group "Restaurants & food service"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/fast-food#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/fast-food#id> ;
+    graphlist:inclusionCriteria "Fast-food and quick-service restaurant chains with thousands of locations in many countries, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/fast-food#entry-burger-king> ,
+                 </companies/fast-food#entry-chipotle> ,
+                 </companies/fast-food#entry-dominos> ,
+                 </companies/fast-food#entry-kfc> ,
+                 </companies/fast-food#entry-mcdonalds> ,
+                 </companies/fast-food#entry-pizza-hut> ,
+                 </companies/fast-food#entry-subway> ,
+                 </companies/fast-food#entry-taco-bell> .
+
+</companies/fast-food#entry-burger-king> a graphlist:SelectionEntry ;
+    graphlist:entity </company/burger-king#id> ;
+    graphlist:rationale "An American hamburger chain founded in 1953 as Insta-Burger King in Jacksonville, Florida, with 17,796 outlets in 100 countries as of December 2018."@en ;
+    graphlist:citation </companies/fast-food#citation-burger-king-1> .
+
+</companies/fast-food#citation-burger-king-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Burger_King> ;
+    dcterms:title "Burger King - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-chipotle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chipotle#id> ;
+    graphlist:rationale "An American fast casual chain founded in 1993 by Steve Ells that makes bowls, tacos and burritos to order, with 4,000 locations as of December 2025."@en ;
+    graphlist:citation </companies/fast-food#citation-chipotle-1> .
+
+</companies/fast-food#citation-chipotle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chipotle_Mexican_Grill> ;
+    dcterms:title "Chipotle Mexican Grill - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-dominos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dominos#id> ;
+    graphlist:rationale "An American pizza chain founded in 1960, with about 15,000 stores in more than 83 countries as of 2018."@en ;
+    graphlist:citation </companies/fast-food#citation-dominos-1> .
+
+</companies/fast-food#citation-dominos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Domino's> ;
+    dcterms:title "Domino's - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-kfc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kfc#id> ;
+    graphlist:rationale "An American chain specializing in fried chicken and a subsidiary of Yum! Brands, with over 31,980 locations in 150 countries as of September 2025."@en ;
+    graphlist:citation </companies/fast-food#citation-kfc-1> .
+
+</companies/fast-food#citation-kfc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KFC> ;
+    dcterms:title "KFC - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-mcdonalds> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mcdonalds#id> ;
+    graphlist:rationale "An American chain founded in 1940 by the McDonald brothers in San Bernardino, California, with 45,356 restaurants in more than 100 countries at the end of 2025."@en ;
+    graphlist:citation </companies/fast-food#citation-mcdonalds-1> .
+
+</companies/fast-food#citation-mcdonalds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/McDonald's> ;
+    dcterms:title "McDonald's - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-pizza-hut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pizza-hut#id> ;
+    graphlist:rationale "An American pizza chain founded in 1958 in Wichita, Kansas, by brothers Dan and Frank Carney, with 19,974 restaurants worldwide as of 2025."@en ;
+    graphlist:citation </companies/fast-food#citation-pizza-hut-1> .
+
+</companies/fast-food#citation-pizza-hut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pizza_Hut> ;
+    dcterms:title "Pizza Hut - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-subway> a graphlist:SelectionEntry ;
+    graphlist:entity </company/subway#id> ;
+    graphlist:rationale "An American franchise specializing in made-to-order submarine sandwiches, founded in 1965, with over 37,000 locations in more than 102 countries and territories as of September 2023."@en ;
+    graphlist:citation </companies/fast-food#citation-subway-1> .
+
+</companies/fast-food#citation-subway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Subway_(restaurant)> ;
+    dcterms:title "Subway (restaurant) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/fast-food#entry-taco-bell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taco-bell#id> ;
+    graphlist:rationale "An American chain of Mexican-inspired fast food founded in 1962 by Glen Bell in Downey, California, and a subsidiary of Yum! Brands."@en ;
+    graphlist:citation </companies/fast-food#citation-taco-bell-1> .
+
+</companies/fast-food#citation-taco-bell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taco_Bell> ;
+    dcterms:title "Taco Bell - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

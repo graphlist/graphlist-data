@@ -1,0 +1,4 @@
+</company/swarovski#id> a schema:Organization ;
+    schema:name "Swarovski"@en ;
+    schema:url <https://www.swarovski.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q611115> .

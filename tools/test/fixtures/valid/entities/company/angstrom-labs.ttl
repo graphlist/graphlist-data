@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/angstrom-labs#id> a schema:Organization ;
+    schema:name "Ångström Labs"@en ;
+    schema:url <https://angstrom-labs.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900102> .

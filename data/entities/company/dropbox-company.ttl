@@ -1,0 +1,4 @@
+</company/dropbox-company#id> a schema:Organization ;
+    schema:name "Dropbox, Inc."@en ;
+    schema:url <http://www.dropbox.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15589464> .

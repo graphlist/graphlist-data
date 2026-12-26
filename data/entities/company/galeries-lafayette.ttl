@@ -1,0 +1,4 @@
+</company/galeries-lafayette#id> a schema:Organization ;
+    schema:name "Galeries Lafayette"@en ;
+    schema:url <https://www.galerieslafayette.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3094686> .

@@ -1,0 +1,4 @@
+</company/beggars-group#id> a schema:Organization ;
+    schema:name "Beggars Group"@en ;
+    schema:url <http://www.beggars.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q814309> .

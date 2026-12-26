@@ -1,0 +1,4 @@
+</app/onlyoffice#id> a schema:SoftwareApplication ;
+    schema:name "OnlyOffice"@en ;
+    schema:url <https://www.onlyoffice.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1582500> .

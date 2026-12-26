@@ -1,0 +1,4 @@
+</company/chow-tai-fook#id> a schema:Organization ;
+    schema:name "Chow Tai Fook"@en ;
+    schema:url <http://www.chowtaifook.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5105515> .

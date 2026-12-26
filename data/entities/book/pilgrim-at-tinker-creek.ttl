@@ -1,0 +1,3 @@
+</book/pilgrim-at-tinker-creek#id> a schema:Book ;
+    schema:name "Pilgrim at Tinker Creek"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4752686> .

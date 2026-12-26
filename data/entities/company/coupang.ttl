@@ -1,0 +1,4 @@
+</company/coupang#id> a schema:Organization ;
+    schema:name "Coupang"@en ;
+    schema:url <https://www.coupang.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12620655> .

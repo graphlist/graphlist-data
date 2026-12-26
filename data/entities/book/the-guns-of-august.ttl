@@ -1,0 +1,3 @@
+</book/the-guns-of-august#id> a schema:Book ;
+    schema:name "The Guns of August"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2417024> .

@@ -1,0 +1,3 @@
+</film/platoon#id> a schema:Movie ;
+    schema:name "Platoon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q190643> .

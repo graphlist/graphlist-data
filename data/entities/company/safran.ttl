@@ -1,0 +1,4 @@
+</company/safran#id> a schema:Organization ;
+    schema:name "Safran"@en ;
+    schema:url <https://www.safran-group.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1886126> .

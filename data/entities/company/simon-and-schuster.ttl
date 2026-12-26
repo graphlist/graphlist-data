@@ -1,0 +1,4 @@
+</company/simon-and-schuster#id> a schema:Organization ;
+    schema:name "Simon & Schuster"@en ;
+    schema:url <https://www.simonandschuster.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1756332> .

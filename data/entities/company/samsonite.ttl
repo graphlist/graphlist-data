@@ -1,0 +1,4 @@
+</company/samsonite#id> a schema:Organization ;
+    schema:name "Samsonite"@en ;
+    schema:url <https://www.samsonite.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1203426> .

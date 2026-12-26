@@ -1,0 +1,93 @@
+</companies/home-builders#id> a graphlist:Category ;
+    skos:prefLabel "Home Builders"@en ;
+    schema:description "Companies that build and sell new houses in the United States, the United Kingdom and Japan."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Construction"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4100> ;
+    skos:related </companies/construction#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/home-builders#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/home-builders#id> ;
+    graphlist:inclusionCriteria "Residential home construction companies that build and sell houses at national scale, described as home builders in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/home-builders#entry-barratt-redrow> ,
+                 </companies/home-builders#entry-dr-horton> ,
+                 </companies/home-builders#entry-lennar> ,
+                 </companies/home-builders#entry-persimmon> ,
+                 </companies/home-builders#entry-pulte> ,
+                 </companies/home-builders#entry-sekisui-house> ,
+                 </companies/home-builders#entry-taylor-wimpey> .
+
+</companies/home-builders#entry-barratt-redrow> a graphlist:SelectionEntry ;
+    graphlist:entity </company/barratt-redrow#id> ;
+    graphlist:rationale "A British residential property developer founded in 1958 as Greensitt Bros., operating across England, Wales and Scotland."@en ;
+    graphlist:citation </companies/home-builders#citation-barratt-redrow-1> .
+
+</companies/home-builders#citation-barratt-redrow-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Barratt_Redrow> ;
+    dcterms:title "Barratt Redrow - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-dr-horton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dr-horton#id> ;
+    graphlist:rationale "An American home construction company in Arlington, Texas, operating in 125 markets across 36 states."@en ;
+    graphlist:citation </companies/home-builders#citation-dr-horton-1> .
+
+</companies/home-builders#citation-dr-horton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/D.R._Horton> ;
+    dcterms:title "D.R. Horton - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-lennar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lennar#id> ;
+    graphlist:rationale "An American home construction company in Miami-Dade County, Florida, operating in 30 states and 75 markets."@en ;
+    graphlist:citation </companies/home-builders#citation-lennar-1> .
+
+</companies/home-builders#citation-lennar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lennar> ;
+    dcterms:title "Lennar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-persimmon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/persimmon#id> ;
+    graphlist:rationale "A British housebuilding company in York, England, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/home-builders#citation-persimmon-1> .
+
+</companies/home-builders#citation-persimmon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Persimmon_plc> ;
+    dcterms:title "Persimmon plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-pulte> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pulte#id> ;
+    graphlist:rationale "An American residential home-construction company in Atlanta that has built over 775,000 homes and operates in 45 markets in 23 states."@en ;
+    graphlist:citation </companies/home-builders#citation-pulte-1> .
+
+</companies/home-builders#citation-pulte-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PulteGroup> ;
+    dcterms:title "PulteGroup - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-sekisui-house> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sekisui-house#id> ;
+    graphlist:rationale "A Japanese homebuilder and real estate developer in Osaka, established in 1960, that had delivered 2,749,520 homes cumulatively by January 2026."@en ;
+    graphlist:citation </companies/home-builders#citation-sekisui-house-1> .
+
+</companies/home-builders#citation-sekisui-house-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sekisui_House> ;
+    dcterms:title "Sekisui House - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-builders#entry-taylor-wimpey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taylor-wimpey#id> ;
+    graphlist:rationale "A British home construction company in High Wycombe, created on July 3, 2007, by the merger of Taylor Woodrow and George Wimpey."@en ;
+    graphlist:citation </companies/home-builders#citation-taylor-wimpey-1> .
+
+</companies/home-builders#citation-taylor-wimpey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taylor_Wimpey> ;
+    dcterms:title "Taylor Wimpey - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

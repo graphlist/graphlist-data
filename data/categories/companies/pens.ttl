@@ -1,0 +1,80 @@
+</companies/pens#id> a graphlist:Category ;
+    skos:prefLabel "Pen and Stationery Brands"@en ;
+    schema:description "Companies that make pens, pencils and other writing and office supplies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/pens#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pens#id> ;
+    graphlist:inclusionCriteria "Pen, pencil and stationery brands sold in many countries, described as writing instrument or stationery manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/pens#entry-bic> ,
+                 </companies/pens#entry-faber-castell> ,
+                 </companies/pens#entry-montblanc> ,
+                 </companies/pens#entry-parker> ,
+                 </companies/pens#entry-pentel> ,
+                 </companies/pens#entry-staedtler> .
+
+</companies/pens#entry-bic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bic#id> ;
+    graphlist:rationale "A French manufacturing corporation in Clichy, Hauts-de-Seine, founded in 1945 by Marcel Bich."@en ;
+    graphlist:citation </companies/pens#citation-bic-1> .
+
+</companies/pens#citation-bic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bic_(company)> ;
+    dcterms:title "Bic (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pens#entry-faber-castell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/faber-castell#id> ;
+    graphlist:rationale "A German privately held multinational maker of pens, pencils and office and art supplies, with approximately 6,500 staff in more than 120 countries."@en ;
+    graphlist:citation </companies/pens#citation-faber-castell-1> .
+
+</companies/pens#citation-faber-castell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Faber-Castell> ;
+    dcterms:title "Faber-Castell - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pens#entry-montblanc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/montblanc#id> ;
+    graphlist:rationale "A German luxury goods manufacturer founded in Berlin in 1906 and now based in Hamburg, most known for its luxury pens."@en ;
+    graphlist:citation </companies/pens#citation-montblanc-1> .
+
+</companies/pens#citation-montblanc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Montblanc_(company)> ;
+    dcterms:title "Montblanc (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pens#entry-parker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/parker#id> ;
+    graphlist:rationale "A writing instrument maker founded in 1888 by George Safford Parker in Janesville, Wisconsin."@en ;
+    graphlist:citation </companies/pens#citation-parker-1> .
+
+</companies/pens#citation-parker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parker_Pen_Company> ;
+    dcterms:title "Parker Pen Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pens#entry-pentel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pentel#id> ;
+    graphlist:rationale "A Japanese stationery maker, formally Astrum Corporation, credited with inventing the modern fiber-tipped pen in 1962."@en ;
+    graphlist:citation </companies/pens#citation-pentel-1> .
+
+</companies/pens#citation-pentel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pentel> ;
+    dcterms:title "Pentel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pens#entry-staedtler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/staedtler#id> ;
+    graphlist:rationale "A German multinational stationery manufacturer in Nuremberg, founded in 1835, that produces wood-cased pencils, mechanical pencils, erasers and modelling clays."@en ;
+    graphlist:citation </companies/pens#citation-staedtler-1> .
+
+</companies/pens#citation-staedtler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Staedtler> ;
+    dcterms:title "Staedtler - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

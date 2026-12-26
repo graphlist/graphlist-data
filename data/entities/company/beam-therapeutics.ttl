@@ -1,0 +1,4 @@
+</company/beam-therapeutics#id> a schema:Organization ;
+    schema:name "Beam Therapeutics"@en ;
+    schema:url <https://www.beamtx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107457363> .

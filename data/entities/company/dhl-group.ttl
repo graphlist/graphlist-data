@@ -1,0 +1,4 @@
+</company/dhl-group#id> a schema:Organization ;
+    schema:name "DHL Group"@en ;
+    schema:url <https://www.dpdhl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157645> .

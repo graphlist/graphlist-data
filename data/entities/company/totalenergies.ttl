@@ -1,0 +1,4 @@
+</company/totalenergies#id> a schema:Organization ;
+    schema:name "TotalEnergies"@en ;
+    schema:url <https://totalenergies.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q154037> .

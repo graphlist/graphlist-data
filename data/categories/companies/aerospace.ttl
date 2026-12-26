@@ -1,0 +1,92 @@
+</companies/aerospace#id> a graphlist:Category ;
+    skos:prefLabel "Aerospace Companies"@en ;
+    schema:description "Companies that design and build aircraft, aircraft engines and spacecraft systems for airlines, businesses and governments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3031> , <http://data.europa.eu/ux2/nace2.1/3032> , <http://data.europa.eu/cpv/cpv/34700000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/aerospace#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/aerospace#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is designing and making aircraft, aircraft engines or related aerospace systems, among the largest in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/aerospace#entry-airbus> ,
+                 </companies/aerospace#entry-boeing> ,
+                 </companies/aerospace#entry-embraer> ,
+                 </companies/aerospace#entry-ge-aerospace> ,
+                 </companies/aerospace#entry-leonardo> ,
+                 </companies/aerospace#entry-rolls-royce> ,
+                 </companies/aerospace#entry-safran> .
+
+</companies/aerospace#entry-airbus> a graphlist:SelectionEntry ;
+    graphlist:entity </company/airbus#id> ;
+    graphlist:rationale "A European aerospace corporation that in 2019 became the world's largest manufacturer of airliners, with separate divisions for defense and space and for helicopters."@en ;
+    graphlist:citation </companies/aerospace#citation-airbus-1> .
+
+</companies/aerospace#citation-airbus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airbus> ;
+    dcterms:title "Airbus - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-boeing> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boeing#id> ;
+    graphlist:rationale "An American company founded in 1916 that designs and makes airplanes, rotorcraft, rockets, satellites and missiles, and is among the largest aerospace manufacturers in the world."@en ;
+    graphlist:citation </companies/aerospace#citation-boeing-1> .
+
+</companies/aerospace#citation-boeing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boeing> ;
+    dcterms:title "Boeing - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-embraer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/embraer#id> ;
+    graphlist:rationale "A Brazilian company founded in 1969 and the third-largest producer of civil aircraft after Boeing and Airbus, best known for its E-Jet airliners and Phenom business jets."@en ;
+    graphlist:citation </companies/aerospace#citation-embraer-1> .
+
+</companies/aerospace#citation-embraer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Embraer> ;
+    dcterms:title "Embraer - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-ge-aerospace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ge-aerospace#id> ;
+    graphlist:rationale "An American aircraft engine supplier; CFM International, its 50/50 joint venture with Safran, is the world's leading supplier of aircraft engines."@en ;
+    graphlist:citation </companies/aerospace#citation-ge-aerospace-1> .
+
+</companies/aerospace#citation-ge-aerospace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GE_Aerospace> ;
+    dcterms:title "GE Aerospace - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-leonardo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/leonardo#id> ;
+    graphlist:rationale "An Italian company specializing in aerospace, defense and security, with divisions for helicopters, aircraft and aerostructures, and a parent of ATR and Thales Alenia Space."@en ;
+    graphlist:citation </companies/aerospace#citation-leonardo-1> .
+
+</companies/aerospace#citation-leonardo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leonardo_S.p.A.> ;
+    dcterms:title "Leonardo S.p.A. - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-rolls-royce> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rolls-royce#id> ;
+    graphlist:rationale "A British company that is one of the world's largest makers of aircraft engines, and the fourth-largest maker of commercial aircraft engines, with a 12% market share in 2020."@en ;
+    graphlist:citation </companies/aerospace#citation-rolls-royce-1> .
+
+</companies/aerospace#citation-rolls-royce-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rolls-Royce_Holdings> ;
+    dcterms:title "Rolls-Royce Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/aerospace#entry-safran> a graphlist:SelectionEntry ;
+    graphlist:entity </company/safran#id> ;
+    graphlist:rationale "A French company formed in 2005 by merging Snecma and Sagem that designs and makes aircraft engines and propulsion systems for launch vehicles, spacecraft and missiles."@en ;
+    graphlist:citation </companies/aerospace#citation-safran-1> .
+
+</companies/aerospace#citation-safran-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Safran> ;
+    dcterms:title "Safran - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

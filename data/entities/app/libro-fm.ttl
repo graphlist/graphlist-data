@@ -1,0 +1,4 @@
+</app/libro-fm#id> a schema:SoftwareApplication ;
+    schema:name "Libro.fm"@en ;
+    schema:url <http://libro.fm/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q125510546> .

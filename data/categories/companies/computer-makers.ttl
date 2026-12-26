@@ -1,0 +1,70 @@
+</companies/computer-makers#id> a graphlist:Category ;
+    skos:prefLabel "Computer Makers"@en ;
+    schema:description "Companies that design and sell laptops, desktop computers and servers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware & electronics"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2620> ;
+    graphlist:memberType schema:Organization .
+
+</companies/computer-makers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/computer-makers#id> ;
+    graphlist:inclusionCriteria "Computer makers with products sold in many countries, described as computer manufacturers or technology companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/computer-makers#entry-acer> ,
+                 </companies/computer-makers#entry-asus> ,
+                 </companies/computer-makers#entry-dell> ,
+                 </companies/computer-makers#entry-hp> ,
+                 </companies/computer-makers#entry-lenovo> .
+
+</companies/computer-makers#entry-acer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/acer#id> ;
+    graphlist:rationale "A Taiwanese company in New Taipei City, founded in 1976 as Multitech Electronics, that produces computer hardware and electronics."@en ;
+    graphlist:citation </companies/computer-makers#citation-acer-1> .
+
+</companies/computer-makers#citation-acer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Acer_Inc.> ;
+    dcterms:title "Acer Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/computer-makers#entry-asus> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asus#id> ;
+    graphlist:rationale "A Taiwanese multinational computer, phone hardware and electronics manufacturer headquartered in Taipei."@en ;
+    graphlist:citation </companies/computer-makers#citation-asus-1> .
+
+</companies/computer-makers#citation-asus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Asus> ;
+    dcterms:title "Asus - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/computer-makers#entry-dell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dell#id> ;
+    graphlist:rationale "An American multinational technology company in Round Rock, Texas, formed by the September 2016 merger of Dell Inc. and EMC."@en ;
+    graphlist:citation </companies/computer-makers#citation-dell-1> .
+
+</companies/computer-makers#citation-dell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dell_Technologies> ;
+    dcterms:title "Dell Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/computer-makers#entry-hp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hp#id> ;
+    graphlist:rationale "An American multinational information technology company in Palo Alto, founded in 2015 when Hewlett-Packard split in two, that develops PCs and printers."@en ;
+    graphlist:citation </companies/computer-makers#citation-hp-1> .
+
+</companies/computer-makers#citation-hp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HP_Inc.> ;
+    dcterms:title "HP Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/computer-makers#entry-lenovo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lenovo#id> ;
+    graphlist:rationale "A Hong Kong-based Chinese multinational that designs, makes and markets consumer electronics, personal computers, servers and software."@en ;
+    graphlist:citation </companies/computer-makers#citation-lenovo-1> .
+
+</companies/computer-makers#citation-lenovo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lenovo> ;
+    dcterms:title "Lenovo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

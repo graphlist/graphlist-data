@@ -1,0 +1,4 @@
+</company/rayonier#id> a schema:Organization ;
+    schema:name "Rayonier"@en ;
+    schema:url <http://rayonier.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7299366> .

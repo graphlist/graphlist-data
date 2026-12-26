@@ -1,0 +1,4 @@
+</company/sysco#id> a schema:Organization ;
+    schema:name "Sysco"@en ;
+    schema:url <https://www.sysco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2376711> .

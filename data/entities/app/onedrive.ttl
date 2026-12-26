@@ -1,0 +1,5 @@
+</app/onedrive#id> a schema:Service ;
+    schema:name "OneDrive"@en ;
+    schema:url <https://onedrive.live.com/> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q864889> .

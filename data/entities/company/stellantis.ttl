@@ -1,0 +1,4 @@
+</company/stellantis#id> a schema:Organization ;
+    schema:name "Stellantis"@en ;
+    schema:url <https://www.stellantis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q97439162> .

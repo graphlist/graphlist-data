@@ -1,0 +1,3 @@
+</book/a-game-of-thrones#id> a schema:Book ;
+    schema:name "A Game of Thrones"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1751870> .

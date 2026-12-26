@@ -1,0 +1,4 @@
+</company/thales#id> a schema:Organization ;
+    schema:name "Thales Group"@en ;
+    schema:url <https://www.thalesgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1161666> .

@@ -1,0 +1,4 @@
+</company/savills#id> a schema:Organization ;
+    schema:name "Savills"@en ;
+    schema:url <https://www.savills.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10458056> .

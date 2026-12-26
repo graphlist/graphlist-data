@@ -1,0 +1,4 @@
+</company/mondi#id> a schema:Organization ;
+    schema:name "Mondi"@en ;
+    schema:url <http://www.mondigroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q779252> .

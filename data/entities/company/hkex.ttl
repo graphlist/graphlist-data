@@ -1,0 +1,4 @@
+</company/hkex#id> a schema:Organization ;
+    schema:name "Hong Kong Exchanges and Clearing"@en ;
+    schema:url <https://www.hkex.com.hk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q751361> .

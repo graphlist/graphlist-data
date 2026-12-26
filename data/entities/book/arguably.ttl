@@ -1,0 +1,3 @@
+</book/arguably#id> a schema:Book ;
+    schema:name "Arguably"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4789724> .

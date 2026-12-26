@@ -1,0 +1,4 @@
+</company/deutsche-boerse#id> a schema:Organization ;
+    schema:name "Deutsche Börse"@en ;
+    schema:url <https://www.deutsche-boerse.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157852> .

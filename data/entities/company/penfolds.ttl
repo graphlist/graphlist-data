@@ -1,0 +1,4 @@
+</company/penfolds#id> a schema:Organization ;
+    schema:name "Penfolds"@en ;
+    schema:url <https://www.penfolds.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1339512> .

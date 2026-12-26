@@ -1,0 +1,70 @@
+</companies/diagnostics#id> a graphlist:Category ;
+    skos:prefLabel "Diagnostics Companies"@en ;
+    schema:description "Companies that make tests and laboratory systems used to diagnose disease."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Medical devices"@en ;
+    skos:related </companies/medical-devices#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/diagnostics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/diagnostics#id> ;
+    graphlist:inclusionCriteria "Companies that make diagnostic tests or provide diagnostic laboratory services, described as diagnostics companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/diagnostics#entry-abbott> ,
+                 </companies/diagnostics#entry-biomerieux> ,
+                 </companies/diagnostics#entry-hologic> ,
+                 </companies/diagnostics#entry-labcorp> ,
+                 </companies/diagnostics#entry-qiagen> .
+
+</companies/diagnostics#entry-abbott> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abbott#id> ;
+    graphlist:rationale "An American multinational medical devices and health care company founded in Chicago, operating in over 160 countries, with products including BinaxNOW, FreeStyle Libre and i-STAT."@en ;
+    graphlist:citation </companies/diagnostics#citation-abbott-1> .
+
+</companies/diagnostics#citation-abbott-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Abbott_Laboratories> ;
+    dcterms:title "Abbott Laboratories - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/diagnostics#entry-biomerieux> a graphlist:SelectionEntry ;
+    graphlist:entity </company/biomerieux#id> ;
+    graphlist:rationale "A French biotechnology company in Marcy-l'Étoile, present in 44 countries, that provides diagnostic solutions to determine the source of disease and contamination."@en ;
+    graphlist:citation </companies/diagnostics#citation-biomerieux-1> .
+
+</companies/diagnostics#citation-biomerieux-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BioM%C3%A9rieux> ;
+    dcterms:title "BioMérieux - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/diagnostics#entry-hologic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hologic#id> ;
+    graphlist:rationale "An American medical technology company focused on women's health that sells devices for diagnostics, surgery and medical imaging."@en ;
+    graphlist:citation </companies/diagnostics#citation-hologic-1> .
+
+</companies/diagnostics#citation-hologic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hologic> ;
+    dcterms:title "Hologic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/diagnostics#entry-labcorp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/labcorp#id> ;
+    graphlist:rationale "A company in Burlington, North Carolina, that provides laboratory services used for diagnosis and healthcare decisions."@en ;
+    graphlist:citation </companies/diagnostics#citation-labcorp-1> .
+
+</companies/diagnostics#citation-labcorp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Labcorp> ;
+    dcterms:title "Labcorp - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/diagnostics#entry-qiagen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/qiagen#id> ;
+    graphlist:rationale "A German-founded multinational provider of sample and assay technologies for molecular diagnostics, with more than 35 offices in over 25 countries."@en ;
+    graphlist:citation </companies/diagnostics#citation-qiagen-1> .
+
+</companies/diagnostics#citation-qiagen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qiagen> ;
+    dcterms:title "Qiagen - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

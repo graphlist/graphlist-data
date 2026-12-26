@@ -1,0 +1,4 @@
+</company/stadler-rail#id> a schema:Organization ;
+    schema:name "Stadler Rail"@en ;
+    schema:url <http://www.stadlerrail.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q666703> .

@@ -1,0 +1,4 @@
+</company/schneider-national#id> a schema:Organization ;
+    schema:name "Schneider National"@en ;
+    schema:url <https://schneider.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7431894> .

@@ -1,0 +1,4 @@
+</company/gitlab#id> a schema:Organization ;
+    schema:name "GitLab"@en ;
+    schema:url <https://about.gitlab.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16639197> .

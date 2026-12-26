@@ -1,0 +1,4 @@
+</company/limacorporate#id> a schema:Organization ;
+    schema:name "LimaCorporate"@en ;
+    schema:url <http://www.limacorporate.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4094497> .

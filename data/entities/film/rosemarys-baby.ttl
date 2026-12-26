@@ -1,0 +1,3 @@
+</film/rosemarys-baby#id> a schema:Movie ;
+    schema:name "Rosemary's Baby"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q607179> .

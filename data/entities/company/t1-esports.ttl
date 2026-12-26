@@ -1,0 +1,4 @@
+</company/t1-esports#id> a schema:Organization ;
+    schema:name "T1"@en ;
+    schema:url <https://t1.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483981> .

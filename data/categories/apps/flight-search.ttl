@@ -1,0 +1,81 @@
+</apps/flight-search#id> a graphlist:Category ;
+    skos:prefLabel "Flight Search Sites"@en ;
+    schema:description "Metasearch sites and apps that compare flight prices across airlines and travel agents."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Travel and transport"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q114106> ;
+    skos:related </apps/online-travel-agencies#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/flight-search#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/flight-search#id> ;
+    graphlist:inclusionCriteria "Online services whose main purpose is searching and comparing flight prices, described as flight search, fare aggregators or travel metasearch engines in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/flight-search#entry-cheapflights> ,
+                 </apps/flight-search#entry-google-flights> ,
+                 </apps/flight-search#entry-kayak> ,
+                 </apps/flight-search#entry-kiwi-com> ,
+                 </apps/flight-search#entry-momondo> ,
+                 </apps/flight-search#entry-skyscanner> .
+
+</apps/flight-search#entry-cheapflights> a graphlist:SelectionEntry ;
+    graphlist:entity </app/cheapflights#id> ;
+    graphlist:rationale "A travel fare metasearch engine, part of the Kayak subsidiary of Booking Holdings, that compares flight prices from airlines and travel agents."@en ;
+    graphlist:citation </apps/flight-search#citation-cheapflights-1> .
+
+</apps/flight-search#citation-cheapflights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cheapflights> ;
+    dcterms:title "Cheapflights - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/flight-search#entry-google-flights> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-flights#id> ;
+    graphlist:rationale "An online flight booking search service launched by Google in 2011 that facilitates the purchase of airline tickets through third-party suppliers."@en ;
+    graphlist:citation </apps/flight-search#citation-google-flights-1> .
+
+</apps/flight-search#citation-google-flights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Flights> ;
+    dcterms:title "Google Flights - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/flight-search#entry-kayak> a graphlist:SelectionEntry ;
+    graphlist:entity </app/kayak#id> ;
+    graphlist:rationale "A metasearch engine for airline flights, hotels, rental cars and vacation packages, owned and operated by Booking Holdings and available in about 20 languages."@en ;
+    graphlist:citation </apps/flight-search#citation-kayak-1> .
+
+</apps/flight-search#citation-kayak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kayak_(company)> ;
+    dcterms:title "Kayak (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/flight-search#entry-kiwi-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/kiwi-com#id> ;
+    graphlist:rationale "An international online travel agency headquartered in the Czech Republic whose ticket search combines airlines in a single itinerary through virtual interlining."@en ;
+    graphlist:citation </apps/flight-search#citation-kiwi-com-1> .
+
+</apps/flight-search#citation-kiwi-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kiwi.com> ;
+    dcterms:title "Kiwi.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/flight-search#entry-momondo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/momondo#id> ;
+    graphlist:rationale "A travel fare aggregator and metasearch engine founded in Denmark and managed today by KAYAK, part of Booking Holdings."@en ;
+    graphlist:citation </apps/flight-search#citation-momondo-1> .
+
+</apps/flight-search#citation-momondo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Momondo> ;
+    dcterms:title "Momondo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/flight-search#entry-skyscanner> a graphlist:SelectionEntry ;
+    graphlist:entity </app/skyscanner#id> ;
+    graphlist:rationale "A travel search aggregator and metasearch engine based in Edinburgh and a subsidiary of Trip.com Group, which does not sell tickets itself."@en ;
+    graphlist:citation </apps/flight-search#citation-skyscanner-1> .
+
+</apps/flight-search#citation-skyscanner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skyscanner> ;
+    dcterms:title "Skyscanner - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

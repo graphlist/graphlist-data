@@ -1,0 +1,4 @@
+</company/epitaph#id> a schema:Organization ;
+    schema:name "Epitaph Records"@en ;
+    schema:url <http://www.epitaph.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q726153> .

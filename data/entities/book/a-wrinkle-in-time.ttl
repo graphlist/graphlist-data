@@ -1,0 +1,3 @@
+</book/a-wrinkle-in-time#id> a schema:Book ;
+    schema:name "A Wrinkle in Time"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2268391> .

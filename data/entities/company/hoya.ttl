@@ -1,0 +1,4 @@
+</company/hoya#id> a schema:Organization ;
+    schema:name "Hoya Corporation"@en ;
+    schema:url <https://www.hoya.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q368777> .

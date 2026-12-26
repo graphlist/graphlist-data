@@ -1,0 +1,5 @@
+</app/rakuten-viki#id> a schema:SoftwareApplication ;
+    schema:name "Rakuten Viki"@en ;
+    schema:url <https://www.viki.com/> ;
+    schema:provider </company/rakuten#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7929430> .

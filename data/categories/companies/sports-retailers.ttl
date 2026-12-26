@@ -1,0 +1,81 @@
+</companies/sports-retailers#id> a graphlist:Category ;
+    skos:prefLabel "Sporting Goods Retailers"@en ;
+    schema:description "Retail chains that sell sports equipment, sportswear and footwear."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:related </companies/sportswear#id> , </companies/retailers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/sports-retailers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/sports-retailers#id> ;
+    graphlist:inclusionCriteria "Sporting goods and sports fashion retail chains, described as sporting goods retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/sports-retailers#entry-academy-sports> ,
+                 </companies/sports-retailers#entry-decathlon> ,
+                 </companies/sports-retailers#entry-dicks-sporting-goods> ,
+                 </companies/sports-retailers#entry-foot-locker> ,
+                 </companies/sports-retailers#entry-intersport> ,
+                 </companies/sports-retailers#entry-jd-sports> .
+
+</companies/sports-retailers#entry-academy-sports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/academy-sports#id> ;
+    graphlist:rationale "An American sporting goods store chain with corporate offices in Harris County, Texas."@en ;
+    graphlist:citation </companies/sports-retailers#citation-academy-sports-1> .
+
+</companies/sports-retailers#citation-academy-sports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Academy_Sports_+_Outdoors> ;
+    dcterms:title "Academy Sports + Outdoors - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-retailers#entry-decathlon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/decathlon#id> ;
+    graphlist:rationale "A French sporting goods retailer founded in 1976, with 1,902 stores in 82 countries and regions, that designs and markets its own brands."@en ;
+    graphlist:citation </companies/sports-retailers#citation-decathlon-1> .
+
+</companies/sports-retailers#citation-decathlon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Decathlon_Group> ;
+    dcterms:title "Decathlon Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-retailers#entry-dicks-sporting-goods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dicks-sporting-goods#id> ;
+    graphlist:rationale "An American chain of sporting goods stores headquartered near Pittsburgh, Pennsylvania, which acquired Foot Locker in September 2025."@en ;
+    graphlist:citation </companies/sports-retailers#citation-dicks-sporting-goods-1> .
+
+</companies/sports-retailers#citation-dicks-sporting-goods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dick's_Sporting_Goods> ;
+    dcterms:title "Dick's Sporting Goods - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-retailers#entry-foot-locker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/foot-locker#id> ;
+    graphlist:rationale "An American multinational retailer of footwear, sportswear and accessories, owned by Dick's Sporting Goods, with 2,523 stores as of 2023."@en ;
+    graphlist:citation </companies/sports-retailers#citation-foot-locker-1> .
+
+</companies/sports-retailers#citation-foot-locker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Foot_Locker> ;
+    dcterms:title "Foot Locker - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-retailers#entry-intersport> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intersport#id> ;
+    graphlist:rationale "A Swiss sporting goods brand retailer in Bern with 5,260 specialist stores in 40 countries."@en ;
+    graphlist:citation </companies/sports-retailers#citation-intersport-1> .
+
+</companies/sports-retailers#citation-intersport-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intersport> ;
+    dcterms:title "Intersport - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-retailers#entry-jd-sports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jd-sports#id> ;
+    graphlist:rationale "A British multinational sports-fashion retail company based in Bury, Greater Manchester."@en ;
+    graphlist:citation </companies/sports-retailers#citation-jd-sports-1> .
+
+</companies/sports-retailers#citation-jd-sports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JD_Sports> ;
+    dcterms:title "JD Sports - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

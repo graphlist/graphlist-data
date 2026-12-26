@@ -1,0 +1,4 @@
+</company/radius-recycling#id> a schema:Organization ;
+    schema:name "Radius Recycling, Inc."@en ;
+    schema:url <https://www.radiusrecycling.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7431916> .

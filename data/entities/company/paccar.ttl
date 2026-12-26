@@ -1,0 +1,4 @@
+</company/paccar#id> a schema:Organization ;
+    schema:name "Paccar"@en ;
+    schema:url <https://www.paccar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1477661> .

@@ -1,0 +1,4 @@
+</company/lufthansa-cargo#id> a schema:Organization ;
+    schema:name "Lufthansa Cargo"@en ;
+    schema:url <https://lufthansa-cargo.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q265138> .

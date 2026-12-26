@@ -1,0 +1,4 @@
+</company/pratt-and-whitney#id> a schema:Organization ;
+    schema:name "Pratt & Whitney"@en ;
+    schema:url <https://www.prattwhitney.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q173150> .

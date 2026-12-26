@@ -1,0 +1,4 @@
+</company/ministop#id> a schema:Organization ;
+    schema:name "Ministop"@en ;
+    schema:url <https://www.ministop.co.jp/in/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1038929> .

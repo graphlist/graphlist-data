@@ -1,0 +1,5 @@
+</app/foodpanda#id> a schema:Service ;
+    schema:name "Foodpanda"@en ;
+    schema:url <http://www.foodpanda.com/> ;
+    schema:provider </company/delivery-hero#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16981132> .

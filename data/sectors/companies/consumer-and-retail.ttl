@@ -1,0 +1,5 @@
+</companies/consumer-and-retail#id> a graphlist:Sector ;
+    skos:prefLabel "Consumer & retail"@en ;
+    schema:description "Retailers, online shops and consumer brands, from fashion and beauty to food and drink."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/G> .

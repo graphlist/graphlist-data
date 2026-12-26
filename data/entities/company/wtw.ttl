@@ -1,0 +1,4 @@
+</company/wtw#id> a schema:Organization ;
+    schema:name "Willis Towers Watson"@en ;
+    schema:url <https://www.wtwco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21189883> .

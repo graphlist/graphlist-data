@@ -1,0 +1,3 @@
+</book/monster#id> a schema:Book ;
+    schema:name "Monster"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q858384> .

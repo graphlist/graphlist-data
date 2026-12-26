@@ -1,0 +1,4 @@
+</company/cirque-eloize#id> a schema:Organization ;
+    schema:name "Cirque Éloize"@en ;
+    schema:url <http://www.cirque-eloize.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2974291> .

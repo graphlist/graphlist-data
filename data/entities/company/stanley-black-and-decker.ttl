@@ -1,0 +1,4 @@
+</company/stanley-black-and-decker#id> a schema:Organization ;
+    schema:name "Stanley Black & Decker"@en ;
+    schema:url <https://www.stanleyblackanddecker.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q706094> .

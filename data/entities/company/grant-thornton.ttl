@@ -1,0 +1,4 @@
+</company/grant-thornton#id> a schema:Organization ;
+    schema:name "Grant Thornton"@en ;
+    schema:url <https://www.grantthornton.global/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3115410> .

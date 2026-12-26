@@ -1,0 +1,4 @@
+</company/paramount-pictures#id> a schema:Organization ;
+    schema:name "Paramount Pictures"@en ;
+    schema:url <https://www.paramountpictures.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q159846> .

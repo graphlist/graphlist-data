@@ -1,0 +1,4 @@
+</company/aardman#id> a schema:Organization ;
+    schema:name "Aardman Animations"@en ;
+    schema:url <https://www.aardman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q301092> .

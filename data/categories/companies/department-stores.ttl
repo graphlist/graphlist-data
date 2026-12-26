@@ -1,0 +1,81 @@
+</companies/department-stores#id> a graphlist:Category ;
+    skos:prefLabel "Department Stores"@en ;
+    schema:description "Department store chains and flagship stores that sell fashion, home goods and beauty under one roof."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:related </companies/retailers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/department-stores#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/department-stores#id> ;
+    graphlist:inclusionCriteria "Department store companies with well-known stores, described as department stores in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/department-stores#entry-el-corte-ingles> ,
+                 </companies/department-stores#entry-galeries-lafayette> ,
+                 </companies/department-stores#entry-harrods> ,
+                 </companies/department-stores#entry-macys> ,
+                 </companies/department-stores#entry-nordstrom> ,
+                 </companies/department-stores#entry-selfridges> .
+
+</companies/department-stores#entry-el-corte-ingles> a graphlist:SelectionEntry ;
+    graphlist:entity </company/el-corte-ingles#id> ;
+    graphlist:rationale "A Spanish department store chain founded in 1940 by Ramón Areces and César Rodríguez."@en ;
+    graphlist:citation </companies/department-stores#citation-el-corte-ingles-1> .
+
+</companies/department-stores#citation-el-corte-ingles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/El_Corte_Ingl%C3%A9s> ;
+    dcterms:title "El Corte Inglés - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/department-stores#entry-galeries-lafayette> a graphlist:SelectionEntry ;
+    graphlist:entity </company/galeries-lafayette#id> ;
+    graphlist:rationale "An upmarket French department store chain with its flagship store on Boulevard Haussmann and 50 stores in France as of 2026."@en ;
+    graphlist:citation </companies/department-stores#citation-galeries-lafayette-1> .
+
+</companies/department-stores#citation-galeries-lafayette-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Galeries_Lafayette> ;
+    dcterms:title "Galeries Lafayette - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/department-stores#entry-harrods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/harrods#id> ;
+    graphlist:rationale "A luxury department store on Brompton Road in Knightsbridge, London."@en ;
+    graphlist:citation </companies/department-stores#citation-harrods-1> .
+
+</companies/department-stores#citation-harrods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harrods> ;
+    dcterms:title "Harrods - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/department-stores#entry-macys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/macys#id> ;
+    graphlist:rationale "An American department store chain founded in 1858 by Rowland Hussey Macy."@en ;
+    graphlist:citation </companies/department-stores#citation-macys-1> .
+
+</companies/department-stores#citation-macys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Macy's> ;
+    dcterms:title "Macy's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/department-stores#entry-nordstrom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nordstrom#id> ;
+    graphlist:rationale "An American upmarket department store chain in Seattle, founded in 1901 by John W. Nordstrom and Carl F. Wallin."@en ;
+    graphlist:citation </companies/department-stores#citation-nordstrom-1> .
+
+</companies/department-stores#citation-nordstrom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nordstrom> ;
+    dcterms:title "Nordstrom - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/department-stores#entry-selfridges> a graphlist:SelectionEntry ;
+    graphlist:entity </company/selfridges#id> ;
+    graphlist:rationale "A British department store chain whose Oxford Street flagship was founded by an American retail magnate."@en ;
+    graphlist:citation </companies/department-stores#citation-selfridges-1> .
+
+</companies/department-stores#citation-selfridges-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Selfridges> ;
+    dcterms:title "Selfridges - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

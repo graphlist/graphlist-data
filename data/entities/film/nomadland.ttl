@@ -1,0 +1,3 @@
+</film/nomadland#id> a schema:Movie ;
+    schema:name "Nomadland"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61740820> .

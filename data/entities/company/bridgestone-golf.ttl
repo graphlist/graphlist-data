@@ -1,0 +1,4 @@
+</company/bridgestone-golf#id> a schema:Organization ;
+    schema:name "Bridgestone Golf"@en ;
+    schema:url <https://www.bridgestonegolf.com/en-us/index> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4966688> .

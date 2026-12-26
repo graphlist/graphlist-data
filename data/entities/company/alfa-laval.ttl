@@ -1,0 +1,4 @@
+</company/alfa-laval#id> a schema:Organization ;
+    schema:name "Alfa Laval"@en ;
+    schema:url <https://www.alfalaval.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q686030> .

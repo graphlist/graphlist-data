@@ -1,0 +1,4 @@
+</company/brown-and-brown#id> a schema:Organization ;
+    schema:name "Brown & Brown"@en ;
+    schema:url <https://www.bbinsurance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4976010> .

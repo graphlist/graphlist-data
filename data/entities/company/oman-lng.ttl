@@ -1,0 +1,4 @@
+</company/oman-lng#id> a schema:Organization ;
+    schema:name "Oman LNG"@en ;
+    schema:url <http://www.omanlng.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3503110> .

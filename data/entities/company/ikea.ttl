@@ -1,0 +1,4 @@
+</company/ikea#id> a schema:Organization ;
+    schema:name "IKEA"@en ;
+    schema:url <https://www.ikea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54078> .

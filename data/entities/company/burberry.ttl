@@ -1,0 +1,4 @@
+</company/burberry#id> a schema:Organization ;
+    schema:name "Burberry"@en ;
+    schema:url <https://www.burberry.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q390107> .

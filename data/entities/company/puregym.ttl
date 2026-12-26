@@ -1,0 +1,4 @@
+</company/puregym#id> a schema:Organization ;
+    schema:name "PureGym"@en ;
+    schema:url <https://www.puregym.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18345898> .

@@ -1,0 +1,4 @@
+</company/latham-and-watkins#id> a schema:Organization ;
+    schema:name "Latham & Watkins"@en ;
+    schema:url <https://www.lw.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1806949> .

@@ -1,0 +1,4 @@
+</company/new-balance#id> a schema:Organization ;
+    schema:name "New Balance"@en ;
+    schema:url <https://www.newbalance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q742988> .

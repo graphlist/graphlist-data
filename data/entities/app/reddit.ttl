@@ -1,0 +1,4 @@
+</app/reddit#id> a schema:SoftwareApplication ;
+    schema:name "Reddit"@en ;
+    schema:url <https://www.reddit.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1136> .

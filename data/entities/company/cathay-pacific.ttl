@@ -1,0 +1,4 @@
+</company/cathay-pacific#id> a schema:Organization ;
+    schema:name "Cathay Pacific"@en ;
+    schema:url <https://www.cathaypacific.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q32141> .

@@ -1,0 +1,4 @@
+</company/manchester-united#id> a schema:Organization ;
+    schema:name "Manchester United"@en ;
+    schema:url <https://www.manutd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18656> .

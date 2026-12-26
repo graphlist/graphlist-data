@@ -1,0 +1,4 @@
+</company/speedy-hire#id> a schema:Organization ;
+    schema:name "Speedy Hire"@en ;
+    schema:url <http://www.speedyservices.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7575722> .

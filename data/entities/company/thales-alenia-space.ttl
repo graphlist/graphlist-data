@@ -1,0 +1,4 @@
+</company/thales-alenia-space#id> a schema:Organization ;
+    schema:name "Thales Alenia Space"@en ;
+    schema:url <https://www.thalesaleniaspace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q128356> .

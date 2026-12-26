@@ -1,0 +1,4 @@
+</company/byd#id> a schema:Organization ;
+    schema:name "BYD Auto"@en ;
+    schema:url <https://www.byd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27423> .

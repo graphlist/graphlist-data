@@ -1,0 +1,4 @@
+</company/nymphenburg#id> a schema:Organization ;
+    schema:name "Nymphenburg Porcelain Manufactory"@en ;
+    schema:url <https://www.nymphenburg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q268878> .

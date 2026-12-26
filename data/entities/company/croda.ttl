@@ -1,0 +1,4 @@
+</company/croda#id> a schema:Organization ;
+    schema:name "Croda International"@en ;
+    schema:url <http://www.croda.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3003175> .

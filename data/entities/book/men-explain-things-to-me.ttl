@@ -1,0 +1,3 @@
+</book/men-explain-things-to-me#id> a schema:Book ;
+    schema:name "Men Explain Things to Me"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18390539> .

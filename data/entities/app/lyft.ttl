@@ -1,0 +1,4 @@
+</app/lyft#id> a schema:Service ;
+    schema:name "Lyft"@en ;
+    schema:url <https://www.lyft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17077936> .

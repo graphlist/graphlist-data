@@ -1,0 +1,4 @@
+</company/fenty-beauty#id> a schema:Organization ;
+    schema:name "Fenty Beauty"@en ;
+    schema:url <https://www.fentybeauty.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q51135597> .

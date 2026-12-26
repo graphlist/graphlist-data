@@ -1,0 +1,4 @@
+</company/qualcomm#id> a schema:Organization ;
+    schema:name "Qualcomm"@en ;
+    schema:url <https://www.qualcomm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q544847> .

@@ -1,0 +1,4 @@
+</company/aurizon#id> a schema:Organization ;
+    schema:name "Aurizon"@en ;
+    schema:url <http://www.aurizon.com.au/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2783191> .

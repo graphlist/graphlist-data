@@ -1,0 +1,3 @@
+</film/paths-of-glory#id> a schema:Movie ;
+    schema:name "Paths of Glory"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q747936> .

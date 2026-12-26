@@ -1,0 +1,3 @@
+</book/the-pragmatic-programmer#id> a schema:Book ;
+    schema:name "The Pragmatic Programmer"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7758002> .

@@ -1,0 +1,3 @@
+</book/on-food-and-cooking#id> a schema:Book ;
+    schema:name "On Food and Cooking"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7090985> .

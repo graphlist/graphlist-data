@@ -1,0 +1,4 @@
+</company/hays#id> a schema:Organization ;
+    schema:name "Hays plc"@en ;
+    schema:url <https://www.hays.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q324029> .

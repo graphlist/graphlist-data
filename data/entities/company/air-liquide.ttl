@@ -1,0 +1,4 @@
+</company/air-liquide#id> a schema:Organization ;
+    schema:name "Air Liquide"@en ;
+    schema:url <https://www.airliquide.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q407448> .

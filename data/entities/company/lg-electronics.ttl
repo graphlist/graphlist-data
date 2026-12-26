@@ -1,0 +1,4 @@
+</company/lg-electronics#id> a schema:Organization ;
+    schema:name "LG Electronics"@en ;
+    schema:url <https://www.lg.com/global/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q162345> .

@@ -1,0 +1,4 @@
+</company/frontline#id> a schema:Organization ;
+    schema:name "Frontline"@en ;
+    schema:url <https://www.frontlineplc.cy> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q529157> .

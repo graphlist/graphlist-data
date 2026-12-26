@@ -1,0 +1,164 @@
+# Daily check of every list (.kiro/specs/graphlist/DAILY-CHECK-PLAN.md in the workspace).
+#
+# Every day: check all source links, Wikidata items and each reason against its Wikipedia lead
+# (compared with yesterday's run). Then:
+#   - save the result on the branch "checks" (daily.json, leads.json), never on main;
+#   - fixable problems (moved links, merged Wikidata items) → one pull request from "daily-fixes",
+#     merged only by the curator;
+#   - other problems → the issue labeled "daily-check", updated in place, closed when all pass;
+#   - redeploy the site through the Vercel deploy hook, so pages show today's "Sources verified" date.
+# Needs: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
+name: Daily check
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # every day 05:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: daily-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install tools
+        working-directory: tools
+        run: npm ci --no-audit --no-fund
+
+      - name: Read yesterday's result
+        run: |
+          mkdir -p previous
+          if git fetch --quiet --depth 1 origin checks; then
+            git show FETCH_HEAD:daily.json > previous/daily.json || rm -f previous/daily.json
+            git show FETCH_HEAD:leads.json > previous/leads.json || rm -f previous/leads.json
+          else
+            echo "No checks branch yet: this run takes the first baseline."
+          fi
+
+      - name: Check every list
+        working-directory: tools
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: npm run --silent graphlist -- daily-check --previous ../previous --out ../out --fix --summary ../out/summary.md --run-url "$RUN_URL"
+
+      # Edits to an open issue or pull request send no email, comments do. So today's problems
+      # are compared with yesterday's, and only new ones are posted as a comment below.
+      - name: Find today's new problems
+        run: |
+          set -euo pipefail
+          [ -f previous/daily.json ] && prev=previous/daily.json || { echo '{"lists":[]}' > empty.json; prev=empty.json; }
+          jq --slurpfile prev "$prev" '
+            def probs: [.lists[] | .path as $p | .problems[] | {key: "\($p)|\(.kind)|\(.entry // "")|\(.source // "")|\(.entity // "")", path: $p, kind, message, fixable}];
+            ($prev[0] | probs | map(.key)) as $old
+            | probs | map(select(.key as $k | $old | index($k) | not))' out/daily.json > out/new.json
+          jq -r '.[] | "- **\(.path)**, \(.kind)\(if .fixable then " (fix in the pull request)" else "" end): \(.message)"' out/new.json > out/new.md
+          echo "$(jq length out/new.json) new problem(s), $(jq '[.[] | select(.fixable)] | length' out/new.json) of them fixable."
+
+      - name: Save the result on the checks branch
+        run: |
+          set -euo pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --quiet --detach ../checks-tree
+          cd ../checks-tree
+          git switch --quiet --orphan "checks-${GITHUB_RUN_ID}"
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp "$GITHUB_WORKSPACE/out/daily.json" "$GITHUB_WORKSPACE/out/leads.json" .
+          printf '# Daily check results\n\nWritten by the "Daily check" workflow on main. `daily.json`: per list, its status and the date it last passed (shown on the site as "Sources verified"). `leads.json`: the Wikipedia lead baseline the next run compares with. Replaced every day; do not edit.\n' > README.md
+          git add daily.json leads.json README.md
+          git commit -q -m "Daily check $(date -u +%F)"
+          git push -q -f origin HEAD:checks
+
+      - name: Open or update the fixes pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/; then
+            echo "No mechanical fixes today."
+            exit 0
+          fi
+          (cd tools && npm run --silent graphlist -- validate)
+          git switch -C daily-fixes
+          git add data/
+          git commit -q -m "Daily check fixes: moved links and merged Wikidata items ($(date -u +%F))"
+          git push -q -f origin daily-fixes
+          {
+            echo "The daily check found problems it can fix mechanically: a source moved permanently (its new address is used, and a Wikipedia citation title follows the article's new name), or a Wikidata item was merged into another (its new ID is used)."
+            echo
+            echo "Each changed list gets today's date as its last-reviewed date and as the source's accessed date. The validator passed in the workflow run. Review the diff, then merge."
+            echo
+            echo "Problems that need a decision are in the issue labeled \`daily-check\`."
+          } > pr-body.md
+          pr=$(gh pr list --head daily-fixes --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file pr-body.md
+            if [ "$(jq '[.[] | select(.fixable)] | length' out/new.json)" -gt 0 ]; then
+              { echo "New fixes added today:"; echo; jq -r '.[] | select(.fixable) | "- **\(.path)**: \(.message)"' out/new.json; } > pr-comment.md
+              gh pr comment "$pr" --body-file pr-comment.md
+            fi
+          elif ! gh pr create --head daily-fixes --base main --title "Daily check: mechanical fixes" --body-file pr-body.md; then
+            echo "::error::Could not open the pull request. Turn on Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests', or open it by hand from the daily-fixes branch."
+            exit 1
+          fi
+
+      - name: Update the tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          failed=$(jq '.summary.failed' out/daily.json)
+          gh label create daily-check --color FBCA04 --description "Lists that failed the daily check" 2>/dev/null || true
+          issue=$(gh issue list --label daily-check --state open --json number --jq '.[0].number // empty')
+          if [ "$failed" -gt 0 ]; then
+            if [ -n "$issue" ]; then
+              gh issue edit "$issue" --body-file out/summary.md
+              # A comment sends an email; the edit above does not.
+              if [ -s out/new.md ]; then
+                { echo "New problems found on $(date -u +%F):"; echo; cat out/new.md; echo; echo "The issue description lists everything still open."; } > issue-comment.md
+                gh issue comment "$issue" --body-file issue-comment.md
+              fi
+            else
+              gh issue create --title "Daily check: lists need attention" --label daily-check --body-file out/summary.md
+            fi
+          elif [ -n "$issue" ]; then
+            gh issue comment "$issue" --body "All lists passed the daily check on $(date -u +%F). Closing."
+            gh issue close "$issue"
+          fi
+          echo "$failed list(s) need attention."
+
+      - name: Redeploy the site
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "${HOOK}" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK is not set; the site was not redeployed."
+            exit 0
+          fi
+          curl --fail --silent --show-error --max-time 30 -X POST "${HOOK}" > /dev/null
+          echo "Site redeploy requested."
+
+      - name: Upload the result
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: daily-check
+          path: out/
+          retention-days: 30

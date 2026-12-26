@@ -1,0 +1,4 @@
+</company/salesforce#id> a schema:Organization ;
+    schema:name "Salesforce"@en ;
+    schema:url <https://www.salesforce.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q941127> .

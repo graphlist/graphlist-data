@@ -1,0 +1,4 @@
+</app/element#id> a schema:SoftwareApplication ;
+    schema:name "Element"@en ;
+    schema:url <https://element.io> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q47004029> .

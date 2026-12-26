@@ -1,0 +1,4 @@
+</company/nbcuniversal#id> a schema:Organization ;
+    schema:name "NBCUniversal"@en ;
+    schema:url <https://nbcuniversal.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q724759> .

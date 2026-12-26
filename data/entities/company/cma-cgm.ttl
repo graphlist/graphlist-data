@@ -1,0 +1,4 @@
+</company/cma-cgm#id> a schema:Organization ;
+    schema:name "CMA CGM"@en ;
+    schema:url <https://www.cma-cgm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1023867> .

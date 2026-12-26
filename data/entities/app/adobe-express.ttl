@@ -1,0 +1,5 @@
+</app/adobe-express#id> a schema:SoftwareApplication ;
+    schema:name "Adobe Express"@en ;
+    schema:url <https://www.adobe.com/express/> ;
+    schema:provider </company/adobe#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28446850> .

@@ -1,0 +1,4 @@
+</company/google-deepmind#id> a schema:Organization ;
+    schema:name "Google DeepMind"@en ;
+    schema:url <https://deepmind.google/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15733006> .

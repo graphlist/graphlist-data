@@ -1,0 +1,3 @@
+</film/citizen-kane#id> a schema:Movie ;
+    schema:name "Citizen Kane"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24815> .

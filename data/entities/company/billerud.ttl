@@ -1,0 +1,4 @@
+</company/billerud#id> a schema:Organization ;
+    schema:name "Billerud"@en ;
+    schema:url <http://www.billerudkorsnas.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10429625> .

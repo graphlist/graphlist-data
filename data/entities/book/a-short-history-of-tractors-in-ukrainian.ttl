@@ -1,0 +1,3 @@
+</book/a-short-history-of-tractors-in-ukrainian#id> a schema:Book ;
+    schema:name "A Short History of Tractors in Ukrainian"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3549380> .

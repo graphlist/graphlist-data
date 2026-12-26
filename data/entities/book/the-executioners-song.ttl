@@ -1,0 +1,3 @@
+</book/the-executioners-song#id> a schema:Book ;
+    schema:name "The Executioner's Song"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3068515> .

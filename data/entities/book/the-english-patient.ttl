@@ -1,0 +1,3 @@
+</book/the-english-patient#id> a schema:Book ;
+    schema:name "The English Patient"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1292533> .

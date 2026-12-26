@@ -1,0 +1,4 @@
+</company/ashley-furniture#id> a schema:Organization ;
+    schema:name "Ashley Furniture"@en ;
+    schema:url <https://www.ashleyfurniture.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4805438> .

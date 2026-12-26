@@ -1,0 +1,103 @@
+</companies/motorcycles#id> a graphlist:Category ;
+    skos:prefLabel "Motorcycle Makers"@en ;
+    schema:description "Manufacturers of motorcycles and scooters sold around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3091> ;
+    graphlist:memberType schema:Organization .
+
+</companies/motorcycles#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/motorcycles#id> ;
+    graphlist:inclusionCriteria "Motorcycle manufacturers with products sold in many countries, described as motorcycle manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/motorcycles#entry-ducati> ,
+                 </companies/motorcycles#entry-harley-davidson> ,
+                 </companies/motorcycles#entry-honda> ,
+                 </companies/motorcycles#entry-kawasaki-heavy-industries> ,
+                 </companies/motorcycles#entry-ktm> ,
+                 </companies/motorcycles#entry-piaggio> ,
+                 </companies/motorcycles#entry-royal-enfield> ,
+                 </companies/motorcycles#entry-yamaha-motor> .
+
+</companies/motorcycles#entry-ducati> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ducati#id> ;
+    graphlist:rationale "An Italian motorcycle manufacturer headquartered in Bologna."@en ;
+    graphlist:citation </companies/motorcycles#citation-ducati-1> .
+
+</companies/motorcycles#citation-ducati-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ducati> ;
+    dcterms:title "Ducati - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-harley-davidson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/harley-davidson#id> ;
+    graphlist:rationale "An American motorcycle maker in Milwaukee, founded in 1903, noted for customization that gave rise to the chopper style."@en ;
+    graphlist:citation </companies/motorcycles#citation-harley-davidson-1> .
+
+</companies/motorcycles#citation-harley-davidson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harley-Davidson> ;
+    dcterms:title "Harley-Davidson - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-honda> a graphlist:SelectionEntry ;
+    graphlist:entity </company/honda#id> ;
+    graphlist:rationale "A Japanese multinational founded in October 1946, the world's largest motorcycle manufacturer since 1959, reaching 500 million motorcycles produced as of May 2025."@en ;
+    graphlist:citation </companies/motorcycles#citation-honda-1> .
+
+</companies/motorcycles#citation-honda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Honda> ;
+    dcterms:title "Honda - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-kawasaki-heavy-industries> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kawasaki-heavy-industries#id> ;
+    graphlist:rationale "A Japanese multinational that makes motorcycles, engines, heavy equipment, aerospace and defense equipment, rolling stock and ships."@en ;
+    graphlist:citation </companies/motorcycles#citation-kawasaki-heavy-industries-1> .
+
+</companies/motorcycles#citation-kawasaki-heavy-industries-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries> ;
+    dcterms:title "Kawasaki Heavy Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-ktm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ktm#id> ;
+    graphlist:rationale "An Austrian motorcycle, bicycle and motorsports brand founded in 1934, known for off-road motorcycles and as a MotoGP constructor."@en ;
+    graphlist:citation </companies/motorcycles#citation-ktm-1> .
+
+</companies/motorcycles#citation-ktm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KTM> ;
+    dcterms:title "KTM - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-piaggio> a graphlist:SelectionEntry ;
+    graphlist:entity </company/piaggio#id> ;
+    graphlist:rationale "An Italian maker of two-wheeled vehicles under five brands: Piaggio, Vespa, Aprilia, Moto Guzzi and Derbi."@en ;
+    graphlist:citation </companies/motorcycles#citation-piaggio-1> .
+
+</companies/motorcycles#citation-piaggio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Piaggio> ;
+    dcterms:title "Piaggio - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-royal-enfield> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-enfield#id> ;
+    graphlist:rationale "An Indian motorcycle maker in Chennai, described as the oldest motorcycle brand in continuous production, with its first motorcycle built in 1901."@en ;
+    graphlist:citation </companies/motorcycles#citation-royal-enfield-1> .
+
+</companies/motorcycles#citation-royal-enfield-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Enfield> ;
+    dcterms:title "Royal Enfield - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/motorcycles#entry-yamaha-motor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yamaha-motor#id> ;
+    graphlist:rationale "A Japanese mobility manufacturer in Iwata, founded in 1955 after spinning off from Yamaha Corporation, whose first product was the YA-1 125 cc motorcycle."@en ;
+    graphlist:citation </companies/motorcycles#citation-yamaha-motor-1> .
+
+</companies/motorcycles#citation-yamaha-motor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yamaha_Motor_Company> ;
+    dcterms:title "Yamaha Motor Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

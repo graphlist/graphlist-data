@@ -1,0 +1,4 @@
+</company/western-digital#id> a schema:Organization ;
+    schema:name "Western Digital"@en ;
+    schema:url <https://www.westerndigital.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q738770> .

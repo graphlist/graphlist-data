@@ -1,0 +1,4 @@
+</company/ny-common-retirement-fund#id> a schema:Organization ;
+    schema:name "New York State Common Retirement Fund"@en ;
+    schema:url <https://www.osc.ny.gov/common-retirement-fund> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60751458> .

@@ -1,0 +1,3 @@
+</book/things-fall-apart#id> a schema:Book ;
+    schema:name "Things Fall Apart"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q622400> .

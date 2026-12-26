@@ -1,0 +1,4 @@
+</company/zero-motorcycles#id> a schema:Organization ;
+    schema:name "Zero Motorcycles"@en ;
+    schema:url <https://zeromotorcycles.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191945> .

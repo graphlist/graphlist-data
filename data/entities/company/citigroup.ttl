@@ -1,0 +1,4 @@
+</company/citigroup#id> a schema:Organization ;
+    schema:name "Citigroup"@en ;
+    schema:url <http://www.citigroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q219508> .

@@ -1,0 +1,4 @@
+</company/intellia-therapeutics#id> a schema:Organization ;
+    schema:name "Intellia Therapeutics"@en ;
+    schema:url <http://intelliatx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54621387> .

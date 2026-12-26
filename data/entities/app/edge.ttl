@@ -1,0 +1,5 @@
+</app/edge#id> a schema:SoftwareApplication ;
+    schema:name "Microsoft Edge"@en ;
+    schema:url <https://www.microsoft.com/edge> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q133247080> .

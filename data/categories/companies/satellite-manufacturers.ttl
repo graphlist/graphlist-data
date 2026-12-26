@@ -1,0 +1,70 @@
+</companies/satellite-manufacturers#id> a graphlist:Category ;
+    skos:prefLabel "Satellite Makers"@en ;
+    schema:description "Companies that design and build satellites and space systems."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:related </companies/aerospace#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/satellite-manufacturers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/satellite-manufacturers#id> ;
+    graphlist:inclusionCriteria "Companies that design and build satellites or complete space systems, described as satellite makers or space system manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/satellite-manufacturers#entry-airbus-defence-and-space> ,
+                 </companies/satellite-manufacturers#entry-ohb> ,
+                 </companies/satellite-manufacturers#entry-planet-labs> ,
+                 </companies/satellite-manufacturers#entry-spacex> ,
+                 </companies/satellite-manufacturers#entry-thales-alenia-space> .
+
+</companies/satellite-manufacturers#entry-airbus-defence-and-space> a graphlist:SelectionEntry ;
+    graphlist:entity </company/airbus-defence-and-space#id> ;
+    graphlist:rationale "The military and space systems division of Airbus, formed in 2014 in the restructuring of EADS."@en ;
+    graphlist:citation </companies/satellite-manufacturers#citation-airbus-defence-and-space-1> .
+
+</companies/satellite-manufacturers#citation-airbus-defence-and-space-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airbus_Defence_and_Space> ;
+    dcterms:title "Airbus Defence and Space - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/satellite-manufacturers#entry-ohb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ohb#id> ;
+    graphlist:rationale "A European space and technology group in Bremen that develops and builds complete space systems."@en ;
+    graphlist:citation </companies/satellite-manufacturers#citation-ohb-1> .
+
+</companies/satellite-manufacturers#citation-ohb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OHB_SE> ;
+    dcterms:title "OHB SE - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/satellite-manufacturers#entry-planet-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/planet-labs#id> ;
+    graphlist:rationale "An American Earth imaging company in San Francisco that designs and makes miniature Dove satellites, with over 200 active satellites after a January 2021 launch."@en ;
+    graphlist:citation </companies/satellite-manufacturers#citation-planet-labs-1> .
+
+</companies/satellite-manufacturers#citation-planet-labs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planet_Labs> ;
+    dcterms:title "Planet Labs - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/satellite-manufacturers#entry-spacex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/spacex#id> ;
+    graphlist:rationale "An American aerospace manufacturer founded in 2002 by Elon Musk, credited with advances in reusable launch vehicles and satellite constellation technology, including Starlink."@en ;
+    graphlist:citation </companies/satellite-manufacturers#citation-spacex-1> .
+
+</companies/satellite-manufacturers#citation-spacex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SpaceX> ;
+    dcterms:title "SpaceX - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/satellite-manufacturers#entry-thales-alenia-space> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thales-alenia-space#id> ;
+    graphlist:rationale "An aerospace joint venture of Thales (67%) and Leonardo (33%) that designs and builds satellites, orbital infrastructure and ground segments."@en ;
+    graphlist:citation </companies/satellite-manufacturers#citation-thales-alenia-space-1> .
+
+</companies/satellite-manufacturers#citation-thales-alenia-space-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thales_Alenia_Space> ;
+    dcterms:title "Thales Alenia Space - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/eastman#id> a schema:Organization ;
+    schema:name "Eastman Chemical Company"@en ;
+    schema:url <http://www.eastman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q899022> .

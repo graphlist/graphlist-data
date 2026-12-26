@@ -1,0 +1,3 @@
+</film/north-by-northwest#id> a schema:Movie ;
+    schema:name "North by Northwest"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q223139> .

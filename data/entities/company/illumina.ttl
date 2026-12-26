@@ -1,0 +1,4 @@
+</company/illumina#id> a schema:Organization ;
+    schema:name "Illumina"@en ;
+    schema:url <https://www.illumina.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2068984> .

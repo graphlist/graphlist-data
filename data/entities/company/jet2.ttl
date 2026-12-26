@@ -1,0 +1,4 @@
+</company/jet2#id> a schema:Organization ;
+    schema:name "Jet2.com"@en ;
+    schema:url <https://www.jet2.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1140807> .

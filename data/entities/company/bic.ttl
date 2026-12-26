@@ -1,0 +1,4 @@
+</company/bic#id> a schema:Organization ;
+    schema:name "Bic"@en ;
+    schema:url <https://corporate.bic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q795981> .

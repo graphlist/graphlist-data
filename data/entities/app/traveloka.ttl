@@ -1,0 +1,4 @@
+</app/traveloka#id> a schema:Service ;
+    schema:name "Traveloka"@en ;
+    schema:url <https://www.traveloka.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25455665> .

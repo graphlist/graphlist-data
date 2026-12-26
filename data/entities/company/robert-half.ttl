@@ -1,0 +1,4 @@
+</company/robert-half#id> a schema:Organization ;
+    schema:name "Robert Half"@en ;
+    schema:url <https://www.roberthalf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2157448> .

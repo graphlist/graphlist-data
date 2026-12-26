@@ -1,0 +1,71 @@
+</companies/foundries#id> a graphlist:Category ;
+    skos:prefLabel "Chip Foundries"@en ;
+    schema:description "Companies that manufacture semiconductor chips designed by other companies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Semiconductors"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2611> ;
+    skos:related </companies/semiconductors#id> , </companies/semiconductor-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/foundries#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/foundries#id> ;
+    graphlist:inclusionCriteria "Semiconductor foundries that manufacture chips for other companies, described as foundries or contract chip makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/foundries#entry-globalfoundries> ,
+                 </companies/foundries#entry-smic> ,
+                 </companies/foundries#entry-tower-semiconductor> ,
+                 </companies/foundries#entry-tsmc> ,
+                 </companies/foundries#entry-umc> .
+
+</companies/foundries#entry-globalfoundries> a graphlist:SelectionEntry ;
+    graphlist:entity </company/globalfoundries#id> ;
+    graphlist:rationale "A multinational semiconductor contract manufacturing company domiciled in the Cayman Islands, with operations in Singapore, the European Union and the United States."@en ;
+    graphlist:citation </companies/foundries#citation-globalfoundries-1> .
+
+</companies/foundries#citation-globalfoundries-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GlobalFoundries> ;
+    dcterms:title "GlobalFoundries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/foundries#entry-smic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/smic#id> ;
+    graphlist:rationale "A partially state-owned, publicly listed Chinese pure-play semiconductor foundry headquartered in Shanghai."@en ;
+    graphlist:citation </companies/foundries#citation-smic-1> .
+
+</companies/foundries#citation-smic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation> ;
+    dcterms:title "Semiconductor Manufacturing International Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/foundries#entry-tower-semiconductor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tower-semiconductor#id> ;
+    graphlist:rationale "An Israeli company that manufactures integrated circuits using specialty process technologies such as SiGe and BiCMOS."@en ;
+    graphlist:citation </companies/foundries#citation-tower-semiconductor-1> .
+
+</companies/foundries#citation-tower-semiconductor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tower_Semiconductor> ;
+    dcterms:title "Tower Semiconductor - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/foundries#entry-tsmc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tsmc#id> ;
+    graphlist:rationale "A Taiwanese semiconductor manufacturer established in 1987 whose customers include most fabless chip companies, among them AMD, Apple, Qualcomm and Nvidia."@en ;
+    graphlist:citation </companies/foundries#citation-tsmc-1> .
+
+</companies/foundries#citation-tsmc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TSMC> ;
+    dcterms:title "TSMC - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/foundries#entry-umc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/umc#id> ;
+    graphlist:rationale "A Taiwanese semiconductor company based in Hsinchu."@en ;
+    graphlist:citation </companies/foundries#citation-umc-1> .
+
+</companies/foundries#citation-umc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Microelectronics_Corporation> ;
+    dcterms:title "United Microelectronics Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

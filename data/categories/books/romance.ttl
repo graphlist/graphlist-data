@@ -1,0 +1,124 @@
+</books/romance#id> a graphlist:Category ;
+    skos:prefLabel "Romance Novels"@en ;
+    schema:description "Romance novels that won the RITA Award of the Romance Writers of America or became best-sellers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026516> ;
+    graphlist:memberType schema:Book .
+
+</books/romance#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/romance#id> ;
+    graphlist:inclusionCriteria "Novels that their Wikipedia article describes as romance novels and that won the RITA Award of the Romance Writers of America, or that independent sources call among the most famous or best-selling romance novels."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/romance#entry-a-night-to-surrender> ,
+                 </books/romance#entry-bet-me> ,
+                 </books/romance#entry-it-had-to-be-you> ,
+                 </books/romance#entry-jane-eyre> ,
+                 </books/romance#entry-lord-of-scoundrels> ,
+                 </books/romance#entry-no-good-duke-goes-unpunished> ,
+                 </books/romance#entry-not-quite-a-husband> ,
+                 </books/romance#entry-on-the-way-to-the-wedding> ,
+                 </books/romance#entry-outlander> ,
+                 </books/romance#entry-the-bridges-of-madison-county> .
+
+</books/romance#entry-a-night-to-surrender> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-night-to-surrender#id> ;
+    graphlist:rationale "Tessa Dare's 2011 Regency romance, which won a RITA Award for Best Regency Historical Romance and the 2011 Romantic Times award for Historical Love and Laughter."@en ;
+    graphlist:citation </books/romance#citation-a-night-to-surrender-1> .
+
+</books/romance#citation-a-night-to-surrender-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Night_to_Surrender> ;
+    dcterms:title "A Night to Surrender - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-bet-me> a graphlist:SelectionEntry ;
+    graphlist:entity </book/bet-me#id> ;
+    graphlist:rationale "Jennifer Crusie's contemporary romance, which won a Romance Writers of America RITA Award for Best Contemporary Single Title in 2005."@en ;
+    graphlist:citation </books/romance#citation-bet-me-1> .
+
+</books/romance#citation-bet-me-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bet_Me> ;
+    dcterms:title "Bet Me - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-it-had-to-be-you> a graphlist:SelectionEntry ;
+    graphlist:entity </book/it-had-to-be-you#id> ;
+    graphlist:rationale "Susan Elizabeth Phillips's contemporary romance, the first of her Chicago Stars series, awarded the RITA Award for best romance novel of 1994."@en ;
+    graphlist:citation </books/romance#citation-it-had-to-be-you-1> .
+
+</books/romance#citation-it-had-to-be-you-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/It_Had_to_Be_You_(novel)> ;
+    dcterms:title "It Had to Be You (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-jane-eyre> a graphlist:SelectionEntry ;
+    graphlist:entity </book/jane-eyre#id> ;
+    graphlist:rationale "Charlotte Brontë's 1847 novel, which with Pride and Prejudice is one of the most famous romance novels, ranked tenth in the BBC's 2003 Big Read poll."@en ;
+    graphlist:citation </books/romance#citation-jane-eyre-1> .
+
+</books/romance#citation-jane-eyre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jane_Eyre> ;
+    dcterms:title "Jane Eyre - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-lord-of-scoundrels> a graphlist:SelectionEntry ;
+    graphlist:entity </book/lord-of-scoundrels#id> ;
+    graphlist:rationale "Loretta Chase's 1995 Regency romance, a retelling of Beauty and the Beast, which earned the 1996 RITA Award for Best Short Historical."@en ;
+    graphlist:citation </books/romance#citation-lord-of-scoundrels-1> .
+
+</books/romance#citation-lord-of-scoundrels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lord_of_Scoundrels> ;
+    dcterms:title "Lord of Scoundrels - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-no-good-duke-goes-unpunished> a graphlist:SelectionEntry ;
+    graphlist:entity </book/no-good-duke-goes-unpunished#id> ;
+    graphlist:rationale "Sarah MacLean's 2013 historical romance, which won a RITA Award for Best Historical Romance and a Romantic Times award for Historical Romance of the Year."@en ;
+    graphlist:citation </books/romance#citation-no-good-duke-goes-unpunished-1> .
+
+</books/romance#citation-no-good-duke-goes-unpunished-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/No_Good_Duke_Goes_Unpunished> ;
+    dcterms:title "No Good Duke Goes Unpunished - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-not-quite-a-husband> a graphlist:SelectionEntry ;
+    graphlist:entity </book/not-quite-a-husband#id> ;
+    graphlist:rationale "Sherry Thomas's historical romance, which won the Romance Writers of America RITA Award for Best Historical Romance in 2010."@en ;
+    graphlist:citation </books/romance#citation-not-quite-a-husband-1> .
+
+</books/romance#citation-not-quite-a-husband-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Not_Quite_a_Husband> ;
+    dcterms:title "Not Quite a Husband - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-on-the-way-to-the-wedding> a graphlist:SelectionEntry ;
+    graphlist:entity </book/on-the-way-to-the-wedding#id> ;
+    graphlist:rationale "Julia Quinn's 2006 final novel of the Bridgerton series, which won the 2007 RITA Award for Best Long Historical Romance and reached number 5 on the New York Times list."@en ;
+    graphlist:citation </books/romance#citation-on-the-way-to-the-wedding-1> .
+
+</books/romance#citation-on-the-way-to-the-wedding-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/On_the_Way_to_the_Wedding> ;
+    dcterms:title "On the Way to the Wedding - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-outlander> a graphlist:SelectionEntry ;
+    graphlist:entity </book/outlander#id> ;
+    graphlist:rationale "Diana Gabaldon's 1991 novel of a nurse who travels through time to 18th-century Scotland, which won a RITA Award in 1992; the series has sold over 25 million copies."@en ;
+    graphlist:citation </books/romance#citation-outlander-1> .
+
+</books/romance#citation-outlander-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Outlander_(novel)> ;
+    dcterms:title "Outlander (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/romance#entry-the-bridges-of-madison-county> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-bridges-of-madison-county#id> ;
+    graphlist:rationale "Robert James Waller's 1992 romance novel set in Iowa, one of the best-selling books of the 20th century with 50 million copies sold."@en ;
+    graphlist:citation </books/romance#citation-the-bridges-of-madison-county-1> .
+
+</books/romance#citation-the-bridges-of-madison-county-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County> ;
+    dcterms:title "The Bridges of Madison County - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

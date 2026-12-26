@@ -1,0 +1,4 @@
+</company/bloomberg#id> a schema:Organization ;
+    schema:name "Bloomberg"@en ;
+    schema:url <https://www.bloomberg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13977> .

@@ -1,0 +1,4 @@
+</company/stripe#id> a schema:Organization ;
+    schema:name "Stripe"@en ;
+    schema:url <https://stripe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7624104> .

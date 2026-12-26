@@ -1,0 +1,3 @@
+</book/the-very-hungry-caterpillar#id> a schema:Book ;
+    schema:name "The Very Hungry Caterpillar"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q491657> .

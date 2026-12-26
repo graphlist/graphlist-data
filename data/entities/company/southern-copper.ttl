@@ -1,0 +1,4 @@
+</company/southern-copper#id> a schema:Organization ;
+    schema:name "Southern Copper"@en ;
+    schema:url <http://www.southerncoppercorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7569806> .

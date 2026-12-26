@@ -1,0 +1,4 @@
+</company/kic#id> a schema:Organization ;
+    schema:name "Korea Investment Corporation"@en ;
+    schema:url <http://www.kic.go.kr> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q486332> .

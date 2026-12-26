@@ -1,0 +1,4 @@
+</company/russell-reynolds#id> a schema:Organization ;
+    schema:name "Russell Reynolds Associates"@en ;
+    schema:url <http://www.russellreynolds.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q39047403> .

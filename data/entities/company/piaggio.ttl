@@ -1,0 +1,4 @@
+</company/piaggio#id> a schema:Organization ;
+    schema:name "Piaggio"@en ;
+    schema:url <https://www.piaggiogroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q841263> .

@@ -1,0 +1,4 @@
+</company/sats#id> a schema:Organization ;
+    schema:name "SATS"@en ;
+    schema:url <http://www.sats.com.sg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7388847> .

@@ -1,0 +1,4 @@
+</company/sp-global#id> a schema:Organization ;
+    schema:name "S&P Global"@en ;
+    schema:url <https://www.spglobal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q868587> .

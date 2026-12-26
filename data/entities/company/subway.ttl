@@ -1,0 +1,4 @@
+</company/subway#id> a schema:Organization ;
+    schema:name "Subway"@en ;
+    schema:url <https://www.subway.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q244457> .

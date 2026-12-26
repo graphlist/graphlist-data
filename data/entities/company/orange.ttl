@@ -1,0 +1,4 @@
+</company/orange#id> a schema:Organization ;
+    schema:name "Orange"@en ;
+    schema:url <https://www.orange.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1431486> .

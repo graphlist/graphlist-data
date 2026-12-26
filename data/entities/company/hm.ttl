@@ -1,0 +1,4 @@
+</company/hm#id> a schema:Organization ;
+    schema:name "H&M"@en ;
+    schema:url <https://www2.hm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188326> .

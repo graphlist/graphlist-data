@@ -1,0 +1,4 @@
+</company/jenoptik#id> a schema:Organization ;
+    schema:name "Jenoptik"@en ;
+    schema:url <http://www.jenoptik.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q450403> .

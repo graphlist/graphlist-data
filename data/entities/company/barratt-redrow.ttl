@@ -1,0 +1,4 @@
+</company/barratt-redrow#id> a schema:Organization ;
+    schema:name "Barratt Redrow"@en ;
+    schema:url <https://www.barrattredrow.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q591090> .

@@ -1,0 +1,145 @@
+</books/true-crime#id> a graphlist:Category ;
+    skos:prefLabel "True Crime Books"@en ;
+    schema:description "Nonfiction accounts of real crimes that won the Edgar Award for Best Fact Crime or are the genre's best-selling titles."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026203> ;
+    skos:related </books/mystery#id> ;
+    graphlist:memberType schema:Book .
+
+</books/true-crime#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/true-crime#id> ;
+    graphlist:inclusionCriteria "Nonfiction books about real crimes that won the Edgar Allan Poe Award for Best Fact Crime or the Pulitzer Prize, or that independent sources call the genre's prototypical or best-selling books."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/true-crime#entry-columbine> ,
+                 </books/true-crime#entry-destiny-of-the-republic> ,
+                 </books/true-crime#entry-fire-lover> ,
+                 </books/true-crime#entry-helter-skelter> ,
+                 </books/true-crime#entry-homicide-a-year-on-the-killing-streets> ,
+                 </books/true-crime#entry-in-cold-blood> ,
+                 </books/true-crime#entry-midnight-in-peking> ,
+                 </books/true-crime#entry-the-devil-in-the-white-city> ,
+                 </books/true-crime#entry-the-executioners-song> ,
+                 </books/true-crime#entry-the-hour-of-peril> .
+
+</books/true-crime#entry-columbine> a graphlist:SelectionEntry ;
+    graphlist:entity </book/columbine#id> ;
+    graphlist:rationale "Dave Cullen's 2009 examination of the Columbine High School massacre and its survivors, which won the 2010 Edgar Award for Best Fact Crime."@en ;
+    graphlist:citation </books/true-crime#citation-columbine-1> , </books/true-crime#citation-columbine-2> .
+
+</books/true-crime#citation-columbine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbine_(book)> ;
+    dcterms:title "Columbine (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#citation-columbine-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edgar_Allan_Poe_Award_for_Best_Fact_Crime> ;
+    dcterms:title "Edgar Allan Poe Award for Best Fact Crime - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-destiny-of-the-republic> a graphlist:SelectionEntry ;
+    graphlist:entity </book/destiny-of-the-republic#id> ;
+    graphlist:rationale "Candice Millard's 2011 account of the life and assassination of President James A. Garfield, which won the Edgar Award for Best Fact Crime in 2012."@en ;
+    graphlist:citation </books/true-crime#citation-destiny-of-the-republic-1> .
+
+</books/true-crime#citation-destiny-of-the-republic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Destiny_of_the_Republic> ;
+    dcterms:title "Destiny of the Republic - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-fire-lover> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fire-lover#id> ;
+    graphlist:rationale "Joseph Wambaugh's 2002 account of the arson investigator and arsonist John Leonard Orr, which won an Edgar Award for Best Fact Crime in 2003."@en ;
+    graphlist:citation </books/true-crime#citation-fire-lover-1> .
+
+</books/true-crime#citation-fire-lover-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fire_Lover> ;
+    dcterms:title "Fire Lover - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-helter-skelter> a graphlist:SelectionEntry ;
+    graphlist:entity </book/helter-skelter#id> ;
+    graphlist:rationale "Vincent Bugliosi and Curt Gentry's 1974 account of the Manson murders by the trial prosecutor, the best-selling true crime book in history."@en ;
+    graphlist:citation </books/true-crime#citation-helter-skelter-1> .
+
+</books/true-crime#citation-helter-skelter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Helter_Skelter_(book)> ;
+    dcterms:title "Helter Skelter (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-homicide-a-year-on-the-killing-streets> a graphlist:SelectionEntry ;
+    graphlist:entity </book/homicide-a-year-on-the-killing-streets#id> ;
+    graphlist:rationale "David Simon's 1991 account of a year with Baltimore homicide detectives, which received the 1992 Edgar Award in the Best Fact Crime category."@en ;
+    graphlist:citation </books/true-crime#citation-homicide-a-year-on-the-killing-streets-1> .
+
+</books/true-crime#citation-homicide-a-year-on-the-killing-streets-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Homicide:_A_Year_on_the_Killing_Streets> ;
+    dcterms:title "Homicide: A Year on the Killing Streets - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-in-cold-blood> a graphlist:SelectionEntry ;
+    graphlist:entity </book/in-cold-blood#id> ;
+    graphlist:rationale "Truman Capote's 1966 account of the 1959 Clutter family murders, considered by many the prototypical true crime novel and the second-best-selling book in the genre."@en ;
+    graphlist:citation </books/true-crime#citation-in-cold-blood-1> .
+
+</books/true-crime#citation-in-cold-blood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/In_Cold_Blood> ;
+    dcterms:title "In Cold Blood - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-midnight-in-peking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/midnight-in-peking#id> ;
+    graphlist:rationale "Paul French's 2011 account of the 1937 murder of Pamela Werner in Peking, which reached the New York Times Best Seller list and won the 2013 Edgar Award for Best Fact Crime."@en ;
+    graphlist:citation </books/true-crime#citation-midnight-in-peking-1> , </books/true-crime#citation-midnight-in-peking-2> .
+
+</books/true-crime#citation-midnight-in-peking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Midnight_in_Peking> ;
+    dcterms:title "Midnight in Peking - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#citation-midnight-in-peking-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edgar_Allan_Poe_Award_for_Best_Fact_Crime> ;
+    dcterms:title "Edgar Allan Poe Award for Best Fact Crime - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-the-devil-in-the-white-city> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-devil-in-the-white-city#id> ;
+    graphlist:rationale "Erik Larson's 2003 history of the 1893 World's Fair in Chicago and the criminal H. H. Holmes, which won the 2004 Edgar Award for Best Fact Crime."@en ;
+    graphlist:citation </books/true-crime#citation-the-devil-in-the-white-city-1> , </books/true-crime#citation-the-devil-in-the-white-city-2> .
+
+</books/true-crime#citation-the-devil-in-the-white-city-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Devil_in_the_White_City> ;
+    dcterms:title "The Devil in the White City - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#citation-the-devil-in-the-white-city-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edgar_Allan_Poe_Award_for_Best_Fact_Crime> ;
+    dcterms:title "Edgar Allan Poe Award for Best Fact Crime - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-the-executioners-song> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-executioners-song#id> ;
+    graphlist:rationale "Norman Mailer's 1979 account of the execution of Gary Gilmore by the state of Utah, a Pulitzer Prize-winning true crime novel."@en ;
+    graphlist:citation </books/true-crime#citation-the-executioners-song-1> .
+
+</books/true-crime#citation-the-executioners-song-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Executioner's_Song> ;
+    dcterms:title "The Executioner's Song - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#entry-the-hour-of-peril> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hour-of-peril#id> ;
+    graphlist:rationale "Daniel Stashower's 2013 book on the plot to murder Lincoln before the Civil War, winner of four literary awards including the 2014 Edgar Award for Best Fact Crime."@en ;
+    graphlist:citation </books/true-crime#citation-the-hour-of-peril-1> , </books/true-crime#citation-the-hour-of-peril-2> .
+
+</books/true-crime#citation-the-hour-of-peril-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hour_of_Peril> ;
+    dcterms:title "The Hour of Peril - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/true-crime#citation-the-hour-of-peril-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edgar_Allan_Poe_Award_for_Best_Fact_Crime> ;
+    dcterms:title "Edgar Allan Poe Award for Best Fact Crime - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

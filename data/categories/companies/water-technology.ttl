@@ -1,0 +1,81 @@
+</companies/water-technology#id> a graphlist:Category ;
+    skos:prefLabel "Water Technology Companies"@en ;
+    schema:description "Companies that make pumps, treatment systems and desalination plants for clean water and wastewater."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Water"@en ;
+    skos:related </companies/water-utilities#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/water-technology#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/water-technology#id> ;
+    graphlist:inclusionCriteria "Companies that supply water treatment, pumping, desalination or water infrastructure technology, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/water-technology#entry-ecolab> ,
+                 </companies/water-technology#entry-kurita> ,
+                 </companies/water-technology#entry-mueller-water-products> ,
+                 </companies/water-technology#entry-pentair> ,
+                 </companies/water-technology#entry-veolia> ,
+                 </companies/water-technology#entry-xylem> .
+
+</companies/water-technology#entry-ecolab> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ecolab#id> ;
+    graphlist:rationale "A company in Saint Paul, Minnesota, formerly Economics Laboratory, that provides products for water treatment, sanitation and hygiene."@en ;
+    graphlist:citation </companies/water-technology#citation-ecolab-1> .
+
+</companies/water-technology#citation-ecolab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ecolab> ;
+    dcterms:title "Ecolab - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-technology#entry-kurita> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kurita#id> ;
+    graphlist:rationale "A Japanese manufacturer that provides water treatment chemicals and facilities as well as process treatment chemicals."@en ;
+    graphlist:citation </companies/water-technology#citation-kurita-1> .
+
+</companies/water-technology#citation-kurita-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kurita_Water_Industries> ;
+    dcterms:title "Kurita Water Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-technology#entry-mueller-water-products> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mueller-water-products#id> ;
+    graphlist:rationale "A publicly traded company in Atlanta, Georgia, that makes and distributes fire hydrants, gate valves and other water infrastructure products."@en ;
+    graphlist:citation </companies/water-technology#citation-mueller-water-products-1> .
+
+</companies/water-technology#citation-mueller-water-products-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mueller_Water_Products> ;
+    dcterms:title "Mueller Water Products - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-technology#entry-pentair> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pentair#id> ;
+    graphlist:rationale "An American water treatment company incorporated in Ireland, which separated its water and electrical businesses in April 2018."@en ;
+    graphlist:citation </companies/water-technology#citation-pentair-1> .
+
+</companies/water-technology#citation-pentair-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pentair> ;
+    dcterms:title "Pentair - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-technology#entry-veolia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veolia#id> ;
+    graphlist:rationale "A French company with activities in water management, waste management and energy services, with 215,000 employees in 56 countries in 2025."@en ;
+    graphlist:citation </companies/water-technology#citation-veolia-1> .
+
+</companies/water-technology#citation-veolia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veolia> ;
+    dcterms:title "Veolia - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-technology#entry-xylem> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xylem#id> ;
+    graphlist:rationale "An American water technology provider for public utility, industrial, commercial, agricultural and residential settings, on the Fortune 500 since 2024."@en ;
+    graphlist:citation </companies/water-technology#citation-xylem-1> .
+
+</companies/water-technology#citation-xylem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Xylem_Inc.> ;
+    dcterms:title "Xylem Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

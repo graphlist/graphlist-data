@@ -1,0 +1,4 @@
+</company/pjt-partners#id> a schema:Organization ;
+    schema:name "PJT Partners"@en ;
+    schema:url <https://pjtpartners.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23680081> .

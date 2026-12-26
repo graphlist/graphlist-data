@@ -1,0 +1,4 @@
+</company/kirkland-and-ellis#id> a schema:Organization ;
+    schema:name "Kirkland & Ellis"@en ;
+    schema:url <https://www.kirkland.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1743511> .

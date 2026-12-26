@@ -1,0 +1,4 @@
+</company/catl#id> a schema:Organization ;
+    schema:name "CATL"@en ;
+    schema:url <https://www.catl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18653563> .

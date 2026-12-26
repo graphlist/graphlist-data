@@ -1,0 +1,4 @@
+</company/red-bull#id> a schema:Organization ;
+    schema:name "Red Bull"@en ;
+    schema:url <https://www.redbull.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q698639> .

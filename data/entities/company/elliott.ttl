@@ -1,0 +1,4 @@
+</company/elliott#id> a schema:Organization ;
+    schema:name "Elliott Investment Management"@en ;
+    schema:url <https://www.elliottmgmt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5365696> .

@@ -1,0 +1,4 @@
+</company/avialliance#id> a schema:Organization ;
+    schema:name "AviAlliance"@en ;
+    schema:url <http://www.avialliance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1622401> .

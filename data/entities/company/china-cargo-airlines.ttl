@@ -1,0 +1,4 @@
+</company/china-cargo-airlines#id> a schema:Organization ;
+    schema:name "China Cargo Airlines"@en ;
+    schema:url <https://www.ckair.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1073234> .

@@ -1,0 +1,4 @@
+</company/valero#id> a schema:Organization ;
+    schema:name "Valero Energy"@en ;
+    schema:url <https://www.valero.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1283291> .

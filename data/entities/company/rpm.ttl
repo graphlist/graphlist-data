@@ -1,0 +1,4 @@
+</company/rpm#id> a schema:Organization ;
+    schema:name "RPM International"@en ;
+    schema:url <https://www.rpminc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48755> .

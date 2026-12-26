@@ -1,0 +1,4 @@
+</company/accor#id> a schema:Organization ;
+    schema:name "Accor"@en ;
+    schema:url <https://group.accor.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q212599> .

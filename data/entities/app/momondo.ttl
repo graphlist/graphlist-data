@@ -1,0 +1,5 @@
+</app/momondo#id> a schema:Service ;
+    schema:name "Momondo"@en ;
+    schema:url <http://www.momondo.com> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6897432> .

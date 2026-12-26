@@ -1,0 +1,3 @@
+</book/artificial-intelligence-a-modern-approach#id> a schema:Book ;
+    schema:name "Artificial Intelligence: A Modern Approach"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20049394> .

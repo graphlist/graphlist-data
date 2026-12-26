@@ -1,0 +1,4 @@
+</company/palo-alto-networks#id> a schema:Organization ;
+    schema:name "Palo Alto Networks"@en ;
+    schema:url <https://www.paloaltonetworks.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7128508> .

@@ -1,0 +1,4 @@
+</company/curtis-brown#id> a schema:Organization ;
+    schema:name "Curtis Brown"@en ;
+    schema:url <https://www.curtisbrown.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5195696> .

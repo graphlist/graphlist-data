@@ -1,0 +1,3 @@
+</book/one-hundred-years-of-solitude#id> a schema:Book ;
+    schema:name "One Hundred Years of Solitude"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q178869> .

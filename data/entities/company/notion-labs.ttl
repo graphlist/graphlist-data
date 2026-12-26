@@ -1,0 +1,4 @@
+</company/notion-labs#id> a schema:Organization ;
+    schema:name "Notion Labs"@en ;
+    schema:url <https://www.notion.so/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q89269703> .

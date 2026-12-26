@@ -1,0 +1,4 @@
+</company/huda-beauty#id> a schema:Organization ;
+    schema:name "Huda Beauty"@en ;
+    schema:url <https://hudabeauty.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60743811> .

@@ -1,0 +1,4 @@
+</company/alstom#id> a schema:Organization ;
+    schema:name "Alstom"@en ;
+    schema:url <https://www.alstom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q309084> .

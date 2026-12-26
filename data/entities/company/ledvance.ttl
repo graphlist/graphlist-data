@@ -1,0 +1,4 @@
+</company/ledvance#id> a schema:Organization ;
+    schema:name "LEDVANCE"@en ;
+    schema:url <https://www.ledvance.de> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26794390> .

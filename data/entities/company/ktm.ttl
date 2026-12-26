@@ -1,0 +1,4 @@
+</company/ktm#id> a schema:Organization ;
+    schema:name "KTM"@en ;
+    schema:url <https://www.ktm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215657> .

@@ -1,0 +1,4 @@
+</app/storytel#id> a schema:SoftwareApplication ;
+    schema:name "Storytel"@en ;
+    schema:url <https://www.storytel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10681448> .

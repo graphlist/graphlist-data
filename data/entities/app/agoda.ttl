@@ -1,0 +1,5 @@
+</app/agoda#id> a schema:Service ;
+    schema:name "Agoda"@en ;
+    schema:url <https://www.agoda.com/> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q395182> .

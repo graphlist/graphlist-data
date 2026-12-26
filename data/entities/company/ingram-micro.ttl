@@ -1,0 +1,4 @@
+</company/ingram-micro#id> a schema:Organization ;
+    schema:name "Ingram Micro"@en ;
+    schema:url <http://www.ingrammicro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q324616> .

@@ -1,0 +1,4 @@
+</company/daler-rowney#id> a schema:Organization ;
+    schema:name "Daler-Rowney"@en ;
+    schema:url <https://www.daler-rowney.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5210780> .

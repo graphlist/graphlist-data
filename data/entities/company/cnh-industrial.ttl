@@ -1,0 +1,4 @@
+</company/cnh-industrial#id> a schema:Organization ;
+    schema:name "CNH Industrial"@en ;
+    schema:url <https://www.cnh.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15238661> .

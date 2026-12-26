@@ -1,0 +1,4 @@
+</company/snam#id> a schema:Organization ;
+    schema:name "Snam"@en ;
+    schema:url <http://www.snam.it> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q583247> .

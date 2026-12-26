@@ -1,0 +1,4 @@
+</company/jaeger-lecoultre#id> a schema:Organization ;
+    schema:name "Jaeger-LeCoultre"@en ;
+    schema:url <https://www.jaeger-lecoultre.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q378698> .

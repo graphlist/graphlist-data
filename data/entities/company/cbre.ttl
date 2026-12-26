@@ -1,0 +1,4 @@
+</company/cbre#id> a schema:Organization ;
+    schema:name "CBRE"@en ;
+    schema:url <https://www.cbre.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1023013> .

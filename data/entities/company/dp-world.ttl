@@ -1,0 +1,4 @@
+</company/dp-world#id> a schema:Organization ;
+    schema:name "DP World"@en ;
+    schema:url <https://www.dpworld.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1154956> .

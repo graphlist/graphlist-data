@@ -1,0 +1,4 @@
+</company/ibm#id> a schema:Organization ;
+    schema:name "IBM"@en ;
+    schema:url <https://www.ibm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37156> .

@@ -1,0 +1,4 @@
+</app/deezer#id> a schema:SoftwareApplication ;
+    schema:name "Deezer"@en ;
+    schema:url <https://www.deezer.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q602243> .

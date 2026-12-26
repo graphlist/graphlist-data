@@ -1,0 +1,5 @@
+</app/gmail#id> a schema:Service ;
+    schema:name "Gmail"@en ;
+    schema:url <https://www.gmail.com/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9334> .

@@ -1,0 +1,4 @@
+</company/taittinger#id> a schema:Organization ;
+    schema:name "Taittinger"@en ;
+    schema:url <https://www.taittinger.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q204901> .

@@ -1,0 +1,4 @@
+</company/teijin#id> a schema:Organization ;
+    schema:name "Teijin"@en ;
+    schema:url <https://www.teijin.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1111609> .

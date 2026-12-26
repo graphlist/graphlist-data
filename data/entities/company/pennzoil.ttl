@@ -1,0 +1,4 @@
+</company/pennzoil#id> a schema:Organization ;
+    schema:name "Pennzoil"@en ;
+    schema:url <https://www.pennzoil.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2562491> .

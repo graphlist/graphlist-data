@@ -1,0 +1,5 @@
+</app/microsoft-teams#id> a schema:SoftwareApplication ;
+    schema:name "Microsoft Teams"@en ;
+    schema:url <https://teams.microsoft.com> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28406404> .

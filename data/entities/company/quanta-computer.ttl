@@ -1,0 +1,4 @@
+</company/quanta-computer#id> a schema:Organization ;
+    schema:name "Quanta Computer"@en ;
+    schema:url <http://www.quantatw.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q696743> .

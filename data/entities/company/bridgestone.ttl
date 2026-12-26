@@ -1,0 +1,4 @@
+</company/bridgestone#id> a schema:Organization ;
+    schema:name "Bridgestone"@en ;
+    schema:url <https://www.bridgestone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q179433> .

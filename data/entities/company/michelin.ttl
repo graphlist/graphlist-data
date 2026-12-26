@@ -1,0 +1,4 @@
+</company/michelin#id> a schema:Organization ;
+    schema:name "Michelin"@en ;
+    schema:url <https://www.michelin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q151107> .

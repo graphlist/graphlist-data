@@ -1,0 +1,4 @@
+</company/airasia#id> a schema:Organization ;
+    schema:name "AirAsia"@en ;
+    schema:url <https://www.airasia.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q406643> .

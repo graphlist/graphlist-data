@@ -1,0 +1,4 @@
+</company/straumann#id> a schema:Organization ;
+    schema:name "Straumann"@en ;
+    schema:url <http://www.straumann.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q664481> .

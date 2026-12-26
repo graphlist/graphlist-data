@@ -1,0 +1,92 @@
+</companies/technology-distributors#id> a graphlist:Category ;
+    skos:prefLabel "Technology Distributors"@en ;
+    schema:description "Distributors that supply electronic components and IT products to manufacturers and resellers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/electronic-components#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/technology-distributors#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/technology-distributors#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is distributing electronic components or IT products, described as distributors in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/technology-distributors#entry-arrow-electronics> ,
+                 </companies/technology-distributors#entry-avnet> ,
+                 </companies/technology-distributors#entry-digikey> ,
+                 </companies/technology-distributors#entry-future-electronics> ,
+                 </companies/technology-distributors#entry-ingram-micro> ,
+                 </companies/technology-distributors#entry-mouser> ,
+                 </companies/technology-distributors#entry-td-synnex> .
+
+</companies/technology-distributors#entry-arrow-electronics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arrow-electronics#id> ;
+    graphlist:rationale "An American company headquartered in Centennial, Colorado, a provider of electronic components and enterprise computing products that specializes in distribution and value-added services."@en ;
+    graphlist:citation </companies/technology-distributors#citation-arrow-electronics-1> .
+
+</companies/technology-distributors#citation-arrow-electronics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arrow_Electronics> ;
+    dcterms:title "Arrow Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-avnet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/avnet#id> ;
+    graphlist:rationale "A distributor of electronic components headquartered in Tempe, Arizona, named after Charles Avnet, who founded the company in 1921."@en ;
+    graphlist:citation </companies/technology-distributors#citation-avnet-1> .
+
+</companies/technology-distributors#citation-avnet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Avnet> ;
+    dcterms:title "Avnet - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-digikey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/digikey#id> ;
+    graphlist:rationale "An American electronic components distributor founded in 1972 by Ronald Stordahl."@en ;
+    graphlist:citation </companies/technology-distributors#citation-digikey-1> .
+
+</companies/technology-distributors#citation-digikey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DigiKey> ;
+    dcterms:title "DigiKey - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-future-electronics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/future-electronics#id> ;
+    graphlist:rationale "A distributor of electronic and electro-mechanical components headquartered in Pointe-Claire, Quebec, acquired in 2024."@en ;
+    graphlist:citation </companies/technology-distributors#citation-future-electronics-1> .
+
+</companies/technology-distributors#citation-future-electronics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Future_Electronics> ;
+    dcterms:title "Future Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-ingram-micro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ingram-micro#id> ;
+    graphlist:rationale "An American distributor of information technology products and services based in Irvine, California, founded as Micro D in 1979."@en ;
+    graphlist:citation </companies/technology-distributors#citation-ingram-micro-1> .
+
+</companies/technology-distributors#citation-ingram-micro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ingram_Micro> ;
+    dcterms:title "Ingram Micro - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-mouser> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mouser#id> ;
+    graphlist:rationale "An authorized global distributor of semiconductors, electronic components and industrial automation products."@en ;
+    graphlist:citation </companies/technology-distributors#citation-mouser-1> .
+
+</companies/technology-distributors#citation-mouser-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mouser_Electronics> ;
+    dcterms:title "Mouser Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/technology-distributors#entry-td-synnex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/td-synnex#id> ;
+    graphlist:rationale "An American IT distributor for 1,500 technology vendors, headquartered in Fremont, California, with 24,000 employees and 150,000 customers in over 100 countries."@en ;
+    graphlist:citation </companies/technology-distributors#citation-td-synnex-1> .
+
+</companies/technology-distributors#citation-td-synnex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TD_Synnex> ;
+    dcterms:title "TD Synnex - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

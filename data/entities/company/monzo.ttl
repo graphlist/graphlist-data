@@ -1,0 +1,4 @@
+</company/monzo#id> a schema:Organization ;
+    schema:name "Monzo"@en ;
+    schema:url <https://monzo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25206290> .

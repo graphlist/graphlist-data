@@ -1,0 +1,3 @@
+</book/the-spy-who-came-in-from-the-cold#id> a schema:Book ;
+    schema:name "The Spy Who Came in from the Cold"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q468071> .

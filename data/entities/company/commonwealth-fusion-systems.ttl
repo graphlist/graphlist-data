@@ -1,0 +1,4 @@
+</company/commonwealth-fusion-systems#id> a schema:Organization ;
+    schema:name "Commonwealth Fusion Systems"@en ;
+    schema:url <https://cfs.energy/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55316454> .

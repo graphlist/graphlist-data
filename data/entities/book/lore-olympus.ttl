@@ -1,0 +1,3 @@
+</book/lore-olympus#id> a schema:Book ;
+    schema:name "Lore Olympus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96219608> .

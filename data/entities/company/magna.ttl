@@ -1,0 +1,4 @@
+</company/magna#id> a schema:Organization ;
+    schema:name "Magna International"@en ;
+    schema:url <https://www.magna.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q697311> .

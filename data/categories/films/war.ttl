@@ -1,0 +1,147 @@
+</films/war#id> a graphlist:Category ;
+    skos:prefLabel "War Films"@en ;
+    schema:description "War and anti-war films that won major awards or were chosen for national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q369747> ;
+    skos:related </books/war-fiction#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/war#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/war#id> ;
+    graphlist:inclusionCriteria "Feature-length war and anti-war films recognized years after release, with major awards (such as the Academy Award for Best Picture or the Palme d’Or) or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/war#entry-1917> ,
+                 </films/war#entry-all-quiet-on-the-western-front> ,
+                 </films/war#entry-apocalypse-now> ,
+                 </films/war#entry-dunkirk> ,
+                 </films/war#entry-full-metal-jacket> ,
+                 </films/war#entry-paths-of-glory> ,
+                 </films/war#entry-patton> ,
+                 </films/war#entry-platoon> ,
+                 </films/war#entry-saving-private-ryan> ,
+                 </films/war#entry-the-bridge-on-the-river-kwai> ,
+                 </films/war#entry-the-deer-hunter> ,
+                 </films/war#entry-the-hurt-locker> .
+
+</films/war#entry-1917> a graphlist:SelectionEntry ;
+    graphlist:entity </film/1917#id> ;
+    graphlist:rationale "A 2019 British war film directed by Sam Mendes that won three Academy Awards, for Best Cinematography, Best Sound Mixing and Best Visual Effects."@en ;
+    graphlist:citation </films/war#citation-1917-1> .
+
+</films/war#citation-1917-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/1917_(2019_film)> ;
+    dcterms:title "1917 (2019 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-all-quiet-on-the-western-front> a graphlist:SelectionEntry ;
+    graphlist:entity </film/all-quiet-on-the-western-front#id> ;
+    graphlist:rationale "A 1930 anti-war film, the first to win the Academy Awards for both Outstanding Production and Best Director, selected for the National Film Registry in 1990."@en ;
+    graphlist:citation </films/war#citation-all-quiet-on-the-western-front-1> .
+
+</films/war#citation-all-quiet-on-the-western-front-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1930_film)> ;
+    dcterms:title "All Quiet on the Western Front (1930 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-apocalypse-now> a graphlist:SelectionEntry ;
+    graphlist:entity </film/apocalypse-now#id> ;
+    graphlist:rationale "A 1979 epic war film produced and directed by Francis Ford Coppola that won the Palme d'Or at Cannes and the Academy Awards for Best Cinematography and Best Sound."@en ;
+    graphlist:citation </films/war#citation-apocalypse-now-1> .
+
+</films/war#citation-apocalypse-now-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apocalypse_Now> ;
+    dcterms:title "Apocalypse Now - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-dunkirk> a graphlist:SelectionEntry ;
+    graphlist:entity </film/dunkirk#id> ;
+    graphlist:rationale "A 2017 war film written and directed by Christopher Nolan about the evacuation from the beaches, nominated for eight Academy Awards including Best Picture."@en ;
+    graphlist:citation </films/war#citation-dunkirk-1> .
+
+</films/war#citation-dunkirk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dunkirk_(2017_film)> ;
+    dcterms:title "Dunkirk (2017 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-full-metal-jacket> a graphlist:SelectionEntry ;
+    graphlist:entity </film/full-metal-jacket#id> ;
+    graphlist:rationale "A 1987 war film directed and produced by Stanley Kubrick, nominated for the Academy Award for Best Adapted Screenplay."@en ;
+    graphlist:citation </films/war#citation-full-metal-jacket-1> .
+
+</films/war#citation-full-metal-jacket-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Full_Metal_Jacket> ;
+    dcterms:title "Full Metal Jacket - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-paths-of-glory> a graphlist:SelectionEntry ;
+    graphlist:entity </film/paths-of-glory#id> ;
+    graphlist:rationale "A 1957 anti-war film directed by Stanley Kubrick, selected for the National Film Registry in 1992."@en ;
+    graphlist:citation </films/war#citation-paths-of-glory-1> .
+
+</films/war#citation-paths-of-glory-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Paths_of_Glory> ;
+    dcterms:title "Paths of Glory - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-patton> a graphlist:SelectionEntry ;
+    graphlist:entity </film/patton#id> ;
+    graphlist:rationale "A 1970 biographical war film that won seven Academy Awards, including Best Picture, and was selected for the National Film Registry in 2003."@en ;
+    graphlist:citation </films/war#citation-patton-1> .
+
+</films/war#citation-patton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Patton_(film)> ;
+    dcterms:title "Patton (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-platoon> a graphlist:SelectionEntry ;
+    graphlist:entity </film/platoon#id> ;
+    graphlist:rationale "A 1986 anti-war film written and directed by Oliver Stone that won four Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/war#citation-platoon-1> .
+
+</films/war#citation-platoon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Platoon_(film)> ;
+    dcterms:title "Platoon (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-saving-private-ryan> a graphlist:SelectionEntry ;
+    graphlist:entity </film/saving-private-ryan#id> ;
+    graphlist:rationale "A 1998 war film directed by Steven Spielberg that won Golden Globe, Academy, BAFTA and Saturn awards, and was selected for the National Film Registry in 2014."@en ;
+    graphlist:citation </films/war#citation-saving-private-ryan-1> .
+
+</films/war#citation-saving-private-ryan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saving_Private_Ryan> ;
+    dcterms:title "Saving Private Ryan - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-the-bridge-on-the-river-kwai> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-bridge-on-the-river-kwai#id> ;
+    graphlist:rationale "A 1957 war film directed by David Lean that won seven Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/war#citation-the-bridge-on-the-river-kwai-1> .
+
+</films/war#citation-the-bridge-on-the-river-kwai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai> ;
+    dcterms:title "The Bridge on the River Kwai - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-the-deer-hunter> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-deer-hunter#id> ;
+    graphlist:rationale "A 1978 war drama co-written and directed by Michael Cimino that won five Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/war#citation-the-deer-hunter-1> .
+
+</films/war#citation-the-deer-hunter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Deer_Hunter> ;
+    dcterms:title "The Deer Hunter - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/war#entry-the-hurt-locker> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-hurt-locker#id> ;
+    graphlist:rationale "A 2008 war film directed by Kathryn Bigelow, the first film directed by a woman to win Best Picture, selected for the National Film Registry in 2020."@en ;
+    graphlist:citation </films/war#citation-the-hurt-locker-1> .
+
+</films/war#citation-the-hurt-locker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hurt_Locker> ;
+    dcterms:title "The Hurt Locker - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

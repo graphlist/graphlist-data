@@ -1,0 +1,3 @@
+</film/annie-hall#id> a schema:Movie ;
+    schema:name "Annie Hall"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q233464> .

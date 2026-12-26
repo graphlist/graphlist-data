@@ -1,0 +1,82 @@
+</companies/champagne#id> a graphlist:Category ;
+    skos:prefLabel "Champagne Houses"@en ;
+    schema:description "Producers of Champagne, the sparkling wine from France's Champagne region."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1102> ;
+    skos:related </companies/wineries#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/champagne#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/champagne#id> ;
+    graphlist:inclusionCriteria "Champagne houses and producers in France's Champagne region, described as champagne houses or producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/champagne#entry-krug> ,
+                 </companies/champagne#entry-laurent-perrier> ,
+                 </companies/champagne#entry-louis-roederer> ,
+                 </companies/champagne#entry-moet-and-chandon> ,
+                 </companies/champagne#entry-taittinger> ,
+                 </companies/champagne#entry-veuve-clicquot> .
+
+</companies/champagne#entry-krug> a graphlist:SelectionEntry ;
+    graphlist:entity </company/krug#id> ;
+    graphlist:rationale "A Champagne house founded by Joseph Krug in 1843 and based principally in Reims."@en ;
+    graphlist:citation </companies/champagne#citation-krug-1> .
+
+</companies/champagne#citation-krug-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Krug_(Champagne)> ;
+    dcterms:title "Krug (Champagne) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/champagne#entry-laurent-perrier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/laurent-perrier#id> ;
+    graphlist:rationale "A Champagne house founded in 1812 and the main company of the Laurent-Perrier Group."@en ;
+    graphlist:citation </companies/champagne#citation-laurent-perrier-1> .
+
+</companies/champagne#citation-laurent-perrier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurent-Perrier> ;
+    dcterms:title "Laurent-Perrier - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/champagne#entry-louis-roederer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/louis-roederer#id> ;
+    graphlist:rationale "A champagne producer in Reims, founded in 1776 and inherited and renamed by Louis Roederer in 1833."@en ;
+    graphlist:citation </companies/champagne#citation-louis-roederer-1> .
+
+</companies/champagne#citation-louis-roederer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Louis_Roederer> ;
+    dcterms:title "Louis Roederer - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/champagne#entry-moet-and-chandon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moet-and-chandon#id> ;
+    graphlist:rationale "A French champagne house and part of LVMH Moët Hennessy Louis Vuitton."@en ;
+    graphlist:citation </companies/champagne#citation-moet-and-chandon-1> .
+
+</companies/champagne#citation-moet-and-chandon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mo%C3%ABt_%26_Chandon> ;
+    dcterms:title "Moët & Chandon - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/champagne#entry-taittinger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taittinger#id> ;
+    graphlist:rationale "A French wine family famous as producers of Champagne, with the estate headed by Vitalie Taittinger."@en ;
+    graphlist:citation </companies/champagne#citation-taittinger-1> .
+
+</companies/champagne#citation-taittinger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taittinger> ;
+    dcterms:title "Taittinger - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/champagne#entry-veuve-clicquot> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veuve-clicquot#id> ;
+    graphlist:rationale "A Champagne house founded in 1772 and based in Reims, purchased in 1986 by Louis Vuitton."@en ;
+    graphlist:citation </companies/champagne#citation-veuve-clicquot-1> .
+
+</companies/champagne#citation-veuve-clicquot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veuve_Clicquot> ;
+    dcterms:title "Veuve Clicquot - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

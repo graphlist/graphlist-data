@@ -1,0 +1,3 @@
+</film/e-t-the-extra-terrestrial#id> a schema:Movie ;
+    schema:name "E.T. the Extra-Terrestrial"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11621> .

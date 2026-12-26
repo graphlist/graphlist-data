@@ -1,0 +1,2935 @@
+{
+  "$comment": "Direct rdfs:subClassOf parents of every Schema.org class. Validation only; never published.",
+  "schemaOrgVersion": "30.1",
+  "source": "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/30.1/schemaorg-current-https.jsonld",
+  "classes": {
+    "bibo:Issue": [],
+    "bibo:Periodical": [],
+    "cmns-cls:Classifier": [],
+    "cmns-col:Collection": [],
+    "cmns-dt:Date": [],
+    "cmns-dt:DateTime": [],
+    "cmns-dt:Duration": [],
+    "cmns-ge:GeopoliticalEntity": [],
+    "cmns-ge:Subdivision": [],
+    "cmns-loc:Address": [],
+    "cmns-loc:GeographicCoordinate": [],
+    "cmns-loc:Location": [],
+    "dcat:Catalog": [],
+    "dcat:Dataset": [],
+    "dcat:Distribution": [],
+    "dctype:Dataset": [],
+    "dctype:Event": [],
+    "dctype:Image": [],
+    "dctype:Text": [],
+    "fibo-be-corp-corp:Corporation": [],
+    "fibo-be-le-cb:CooperativeSociety": [],
+    "fibo-be-nfp-nfp:NonGovernmentalOrganization": [],
+    "fibo-fbc-pas-fpas:BankAccount": [],
+    "fibo-fbc-pas-fpas:PaymentMechanism": [],
+    "fibo-fnd-agr-ctr:MutualContractualAgreement": [],
+    "fibo-fnd-arr-doc:Certificate": [],
+    "fibo-fnd-arr-doc:Document": [],
+    "fibo-fnd-arr-doc:LegalDocument": [],
+    "fibo-fnd-dt-oc:Occurrence": [],
+    "fibo-fnd-org-org:ContactPoint": [],
+    "fibo-fnd-org-org:Organization": [],
+    "fibo-fnd-pas-pas:Offer": [],
+    "fibo-fnd-pas-pas:Price": [],
+    "fibo-fnd-pas-pas:Product": [],
+    "fibo-fnd-plc-adr:PostalAddress": [],
+    "fibo-fnd-plc-loc:Municipality": [],
+    "fibo-pay-ps-ps:PaymentService": [],
+    "foaf:Person": [],
+    "gs1:CertificationDetails": [],
+    "gs1:ContactPoint": [],
+    "gs1:Country": [],
+    "gs1:Organization": [],
+    "gs1:PostalAddress": [],
+    "https://schema.org/3DModel": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/AMRadioChannel": [
+      "https://schema.org/RadioChannel"
+    ],
+    "https://schema.org/APIReference": [
+      "https://schema.org/TechArticle"
+    ],
+    "https://schema.org/AboutPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/AcceptAction": [
+      "https://schema.org/AllocateAction"
+    ],
+    "https://schema.org/Accommodation": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/AccountingService": [
+      "https://schema.org/FinancialService"
+    ],
+    "https://schema.org/AchieveAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/Action": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/ActionAccessSpecification": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ActionStatusType": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/ActivateAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/AddAction": [
+      "https://schema.org/UpdateAction"
+    ],
+    "https://schema.org/AdministrativeArea": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/AdultEntertainment": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/AdultOrientedEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/AdvertiserContentArticle": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/AggregateOffer": [
+      "https://schema.org/Offer"
+    ],
+    "https://schema.org/AggregateRating": [
+      "https://schema.org/Rating"
+    ],
+    "https://schema.org/AgreeAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/Airline": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Airport": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/AlignmentObject": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/AllocateAction": [
+      "https://schema.org/OrganizeAction"
+    ],
+    "https://schema.org/AmpStory": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/AmusementPark": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/AnalysisNewsArticle": [
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/AnatomicalStructure": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/AnatomicalSystem": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/AnimalShelter": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/Answer": [
+      "https://schema.org/Comment"
+    ],
+    "https://schema.org/Apartment": [
+      "https://schema.org/Accommodation"
+    ],
+    "https://schema.org/ApartmentComplex": [
+      "https://schema.org/Residence"
+    ],
+    "https://schema.org/AppendAction": [
+      "https://schema.org/InsertAction"
+    ],
+    "https://schema.org/ApplyAction": [
+      "https://schema.org/OrganizeAction"
+    ],
+    "https://schema.org/ApprovedIndication": [
+      "https://schema.org/MedicalIndication"
+    ],
+    "https://schema.org/Aquarium": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/ArchiveComponent": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/ArchiveOrganization": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/ArriveAction": [
+      "https://schema.org/MoveAction"
+    ],
+    "https://schema.org/ArtGallery": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/Artery": [
+      "https://schema.org/Vessel"
+    ],
+    "https://schema.org/Article": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/AskAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/AskPublicNewsArticle": [
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/AssessAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/AssignAction": [
+      "https://schema.org/AllocateAction"
+    ],
+    "https://schema.org/Atlas": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Attorney": [
+      "https://schema.org/LegalService"
+    ],
+    "https://schema.org/Audience": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/AudioObject": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/AudioObjectSnapshot": [
+      "https://schema.org/AudioObject"
+    ],
+    "https://schema.org/Audiobook": [
+      "https://schema.org/AudioObject",
+      "https://schema.org/Book"
+    ],
+    "https://schema.org/AuthenticateAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/AuthorizeAction": [
+      "https://schema.org/AllocateAction"
+    ],
+    "https://schema.org/AutoBodyShop": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/AutoDealer": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/AutoPartsStore": [
+      "https://schema.org/AutomotiveBusiness",
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/AutoRental": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/AutoRepair": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/AutoWash": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/AutomatedTeller": [
+      "https://schema.org/FinancialService"
+    ],
+    "https://schema.org/AutomotiveBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/BackgroundNewsArticle": [
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/Bakery": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/BankAccount": [
+      "https://schema.org/FinancialProduct"
+    ],
+    "https://schema.org/BankOrCreditUnion": [
+      "https://schema.org/FinancialService"
+    ],
+    "https://schema.org/BarOrPub": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/Barcode": [
+      "https://schema.org/ImageObject"
+    ],
+    "https://schema.org/Beach": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/BeautySalon": [
+      "https://schema.org/HealthAndBeautyBusiness"
+    ],
+    "https://schema.org/BedAndBreakfast": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/BedDetails": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/BedType": [
+      "https://schema.org/QualitativeValue"
+    ],
+    "https://schema.org/BefriendAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/BikeStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/BioChemEntity": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/Blog": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/BlogPosting": [
+      "https://schema.org/SocialMediaPosting"
+    ],
+    "https://schema.org/BloodTest": [
+      "https://schema.org/MedicalTest"
+    ],
+    "https://schema.org/BoardingPolicyType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/BoatReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/BoatTerminal": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/BoatTrip": [
+      "https://schema.org/Trip"
+    ],
+    "https://schema.org/BodyMeasurementTypeEnumeration": [
+      "https://schema.org/MeasurementTypeEnumeration"
+    ],
+    "https://schema.org/BodyOfWater": [
+      "https://schema.org/Landform"
+    ],
+    "https://schema.org/Bone": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/Book": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/BookFormatType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/BookSeries": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/BookStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/BookmarkAction": [
+      "https://schema.org/OrganizeAction"
+    ],
+    "https://schema.org/Boolean": [],
+    "https://schema.org/BorrowAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/BowlingAlley": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/BrainStructure": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/Brand": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/BreadcrumbList": [
+      "https://schema.org/ItemList"
+    ],
+    "https://schema.org/Brewery": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/Bridge": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/BroadcastChannel": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/BroadcastEvent": [
+      "https://schema.org/PublicationEvent"
+    ],
+    "https://schema.org/BroadcastFrequencySpecification": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/BroadcastService": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/BrokerageAccount": [
+      "https://schema.org/InvestmentOrDeposit"
+    ],
+    "https://schema.org/BuddhistTemple": [
+      "https://schema.org/PlaceOfWorship"
+    ],
+    "https://schema.org/BusOrCoach": [
+      "https://schema.org/Vehicle"
+    ],
+    "https://schema.org/BusReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/BusStation": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/BusStop": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/BusTrip": [
+      "https://schema.org/Trip"
+    ],
+    "https://schema.org/BusinessAudience": [
+      "https://schema.org/Audience"
+    ],
+    "https://schema.org/BusinessEntityType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/BusinessEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/BusinessFunction": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/BuyAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/CDCPMDRecord": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/CableOrSatelliteService": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/CafeOrCoffeeShop": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/Campground": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/CampingPitch": [
+      "https://schema.org/Accommodation"
+    ],
+    "https://schema.org/Canal": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/CancelAction": [
+      "https://schema.org/PlanAction"
+    ],
+    "https://schema.org/Car": [
+      "https://schema.org/Vehicle"
+    ],
+    "https://schema.org/CarUsageType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Casino": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/CategoryCode": [
+      "https://schema.org/DefinedTerm"
+    ],
+    "https://schema.org/CategoryCodeSet": [
+      "https://schema.org/DefinedTermSet"
+    ],
+    "https://schema.org/CatholicChurch": [
+      "https://schema.org/Church"
+    ],
+    "https://schema.org/Cemetery": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/Certification": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CertificationStatusEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Chapter": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CheckAction": [
+      "https://schema.org/FindAction"
+    ],
+    "https://schema.org/CheckInAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/CheckOutAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/CheckoutPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/ChemicalSubstance": [
+      "https://schema.org/BioChemEntity"
+    ],
+    "https://schema.org/ChildCare": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/ChildrensEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/ChooseAction": [
+      "https://schema.org/AssessAction"
+    ],
+    "https://schema.org/Church": [
+      "https://schema.org/PlaceOfWorship"
+    ],
+    "https://schema.org/City": [
+      "https://schema.org/AdministrativeArea"
+    ],
+    "https://schema.org/CityHall": [
+      "https://schema.org/GovernmentBuilding"
+    ],
+    "https://schema.org/CivicStructure": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/Claim": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/ClaimReview": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/Class": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Clip": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/ClothingStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Code": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Collection": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CollectionPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/CollegeOrUniversity": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/ComedyClub": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/ComedyEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/ComicCoverArt": [
+      "https://schema.org/ComicStory",
+      "https://schema.org/CoverArt"
+    ],
+    "https://schema.org/ComicIssue": [
+      "https://schema.org/PublicationIssue"
+    ],
+    "https://schema.org/ComicSeries": [
+      "https://schema.org/Periodical"
+    ],
+    "https://schema.org/ComicStory": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Comment": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CommentAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/CommunicateAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/CompleteDataFeed": [
+      "https://schema.org/DataFeed"
+    ],
+    "https://schema.org/CompoundPriceSpecification": [
+      "https://schema.org/PriceSpecification"
+    ],
+    "https://schema.org/ComputerLanguage": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ComputerStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/ConferenceEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/ConfirmAction": [
+      "https://schema.org/InformAction"
+    ],
+    "https://schema.org/Consortium": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/ConstraintNode": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ConsumeAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/ContactPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/ContactPoint": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ContactPointOption": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Continent": [
+      "https://schema.org/Landform"
+    ],
+    "https://schema.org/ControlAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/ConvenienceStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Conversation": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CookAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/Cooperative": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Corporation": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/CorrectionComment": [
+      "https://schema.org/Comment"
+    ],
+    "https://schema.org/Country": [
+      "https://schema.org/AdministrativeArea"
+    ],
+    "https://schema.org/Course": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/LearningResource"
+    ],
+    "https://schema.org/CourseInstance": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/Courthouse": [
+      "https://schema.org/GovernmentBuilding"
+    ],
+    "https://schema.org/CoverArt": [
+      "https://schema.org/VisualArtwork"
+    ],
+    "https://schema.org/CovidTestingFacility": [
+      "https://schema.org/MedicalClinic"
+    ],
+    "https://schema.org/CreateAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/CreativeWork": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/CreativeWorkSeason": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CreativeWorkSeries": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/Series"
+    ],
+    "https://schema.org/Credential": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/CreditCard": [
+      "https://schema.org/LoanOrCredit",
+      "https://schema.org/PaymentCard"
+    ],
+    "https://schema.org/Crematorium": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/CriticReview": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/CssSelectorType": [
+      "https://schema.org/Text"
+    ],
+    "https://schema.org/CurrencyConversionService": [
+      "https://schema.org/FinancialProduct"
+    ],
+    "https://schema.org/DDxElement": [
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/DENonprofitType": [
+      "https://schema.org/NonprofitType"
+    ],
+    "https://schema.org/DanceEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/DanceGroup": [
+      "https://schema.org/PerformingGroup"
+    ],
+    "https://schema.org/DataCatalog": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/DataDownload": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/DataFeed": [
+      "https://schema.org/Dataset"
+    ],
+    "https://schema.org/DataFeedItem": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/DataType": [],
+    "https://schema.org/Dataset": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Date": [],
+    "https://schema.org/DateTime": [],
+    "https://schema.org/DatedMoneySpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/DayOfWeek": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/DaySpa": [
+      "https://schema.org/HealthAndBeautyBusiness"
+    ],
+    "https://schema.org/DeactivateAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/DeclarationOfConformity": [
+      "https://schema.org/Certification"
+    ],
+    "https://schema.org/DefenceEstablishment": [
+      "https://schema.org/GovernmentBuilding"
+    ],
+    "https://schema.org/DefinedRegion": [
+      "https://schema.org/Place",
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/DefinedTerm": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/DefinedTermSet": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/DeleteAction": [
+      "https://schema.org/UpdateAction"
+    ],
+    "https://schema.org/DeliveryChargeSpecification": [
+      "https://schema.org/PriceSpecification"
+    ],
+    "https://schema.org/DeliveryEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/DeliveryMethod": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/DeliveryTimeSettings": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/Demand": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Dentist": [
+      "https://schema.org/LocalBusiness",
+      "https://schema.org/MedicalBusiness",
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/DepartAction": [
+      "https://schema.org/MoveAction"
+    ],
+    "https://schema.org/DepartmentStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/DepositAccount": [
+      "https://schema.org/BankAccount",
+      "https://schema.org/InvestmentOrDeposit"
+    ],
+    "https://schema.org/DiagnosticLab": [
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/DiagnosticProcedure": [
+      "https://schema.org/MedicalProcedure"
+    ],
+    "https://schema.org/Diet": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/LifestyleModification"
+    ],
+    "https://schema.org/DietarySupplement": [
+      "https://schema.org/Product",
+      "https://schema.org/Substance"
+    ],
+    "https://schema.org/DigitalDocument": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/DigitalDocumentPermission": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/DigitalDocumentPermissionType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/DigitalPlatformEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/DigitalProductPassport": [
+      "https://schema.org/Certification"
+    ],
+    "https://schema.org/DisagreeAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/DiscoverAction": [
+      "https://schema.org/FindAction"
+    ],
+    "https://schema.org/DiscussionForumPosting": [
+      "https://schema.org/SocialMediaPosting"
+    ],
+    "https://schema.org/DislikeAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/Distance": [
+      "https://schema.org/Quantity"
+    ],
+    "https://schema.org/Distillery": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/DonateAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/DoseSchedule": [
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/DownloadAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/DrawAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/Drawing": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/DrinkAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/DriveWheelConfigurationValue": [
+      "https://schema.org/QualitativeValue"
+    ],
+    "https://schema.org/Drug": [
+      "https://schema.org/Product",
+      "https://schema.org/Substance"
+    ],
+    "https://schema.org/DrugClass": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/DrugCost": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/DrugCostCategory": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/DrugLegalStatus": [
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/DrugPregnancyCategory": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/DrugPrescriptionStatus": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/DrugStrength": [
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/DryCleaningOrLaundry": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/Duration": [
+      "https://schema.org/Quantity"
+    ],
+    "https://schema.org/EUEnergyEfficiencyEnumeration": [
+      "https://schema.org/EnergyEfficiencyEnumeration"
+    ],
+    "https://schema.org/EatAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/EducationEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/EducationalAudience": [
+      "https://schema.org/Audience"
+    ],
+    "https://schema.org/EducationalOccupationalCredential": [
+      "https://schema.org/Credential"
+    ],
+    "https://schema.org/EducationalOccupationalProgram": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/EducationalOrganization": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Electrician": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/ElectronicsStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/ElementarySchool": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/EmailMessage": [
+      "https://schema.org/Message"
+    ],
+    "https://schema.org/Embassy": [
+      "https://schema.org/GovernmentBuilding"
+    ],
+    "https://schema.org/EmergencyService": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/EmployeeRole": [
+      "https://schema.org/OrganizationRole"
+    ],
+    "https://schema.org/EmployerAggregateRating": [
+      "https://schema.org/AggregateRating"
+    ],
+    "https://schema.org/EmployerReview": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/EmploymentAgency": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/EndorseAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/EndorsementRating": [
+      "https://schema.org/Rating"
+    ],
+    "https://schema.org/Energy": [
+      "https://schema.org/Quantity"
+    ],
+    "https://schema.org/EnergyConsumptionDetails": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/EnergyEfficiencyEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/EnergyStarEnergyEfficiencyEnumeration": [
+      "https://schema.org/EnergyEfficiencyEnumeration"
+    ],
+    "https://schema.org/EngineSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/EntertainmentBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/EntryPoint": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Enumeration": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/EnvironmentalProductDeclaration": [
+      "https://schema.org/Certification"
+    ],
+    "https://schema.org/Episode": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Error": [
+      "https://schema.org/InstantaneousEvent"
+    ],
+    "https://schema.org/Event": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/EventAttendanceModeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/EventReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/EventSeries": [
+      "https://schema.org/Event",
+      "https://schema.org/Series"
+    ],
+    "https://schema.org/EventStatusType": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/EventVenue": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/ExchangeRateSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ExerciseAction": [
+      "https://schema.org/PlayAction"
+    ],
+    "https://schema.org/ExerciseGym": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/ExercisePlan": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/PhysicalActivity"
+    ],
+    "https://schema.org/ExhibitionEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/FAQPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/FMRadioChannel": [
+      "https://schema.org/RadioChannel"
+    ],
+    "https://schema.org/FastFoodRestaurant": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/Festival": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/FilmAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/FinancialIncentive": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/FinancialProduct": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/FinancialService": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/FindAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/FireStation": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/EmergencyService"
+    ],
+    "https://schema.org/Flight": [
+      "https://schema.org/Trip"
+    ],
+    "https://schema.org/FlightReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/Float": [
+      "https://schema.org/Number"
+    ],
+    "https://schema.org/FloorPlan": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Florist": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/FollowAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/FoodEstablishment": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/FoodEstablishmentReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/FoodEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/FoodService": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/FulfillmentTypeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/FundingAgency": [
+      "https://schema.org/Project"
+    ],
+    "https://schema.org/FundingScheme": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/FurnitureStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Game": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/GameAvailabilityEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/GamePlayMode": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/GameServer": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/GameServerStatus": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/GardenStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/GasStation": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/GatedResidenceCommunity": [
+      "https://schema.org/Residence"
+    ],
+    "https://schema.org/GenderType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Gene": [
+      "https://schema.org/BioChemEntity"
+    ],
+    "https://schema.org/GeneralContractor": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/GeoCircle": [
+      "https://schema.org/GeoShape"
+    ],
+    "https://schema.org/GeoCoordinates": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/GeoShape": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/GeospatialGeometry": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/GiveAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/GolfCourse": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/GovernmentBenefitsType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/GovernmentBuilding": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/GovernmentOffice": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/GovernmentOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/GovernmentPermit": [
+      "https://schema.org/Permit"
+    ],
+    "https://schema.org/GovernmentService": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/Grant": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/GroceryStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Guide": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/HVACBusiness": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/Hackathon": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/HairSalon": [
+      "https://schema.org/HealthAndBeautyBusiness"
+    ],
+    "https://schema.org/HardwareStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/HealthAndBeautyBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/HealthAspectEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/HealthClub": [
+      "https://schema.org/HealthAndBeautyBusiness",
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/HealthInsurancePlan": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/HealthPlanCostSharingSpecification": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/HealthPlanFormulary": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/HealthPlanNetwork": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/HealthTopicContent": [
+      "https://schema.org/WebContent"
+    ],
+    "https://schema.org/HighSchool": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/HinduTemple": [
+      "https://schema.org/PlaceOfWorship"
+    ],
+    "https://schema.org/HobbyShop": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/HomeAndConstructionBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/HomeGoodsStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Hospital": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/EmergencyService",
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/Hostel": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/Hotel": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/HotelRoom": [
+      "https://schema.org/Room"
+    ],
+    "https://schema.org/House": [
+      "https://schema.org/Accommodation"
+    ],
+    "https://schema.org/HousePainter": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/HowTo": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/HowToDirection": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/ListItem"
+    ],
+    "https://schema.org/HowToItem": [
+      "https://schema.org/ListItem"
+    ],
+    "https://schema.org/HowToSection": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/ItemList",
+      "https://schema.org/ListItem"
+    ],
+    "https://schema.org/HowToStep": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/ItemList",
+      "https://schema.org/ListItem"
+    ],
+    "https://schema.org/HowToSupply": [
+      "https://schema.org/HowToItem"
+    ],
+    "https://schema.org/HowToTip": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/ListItem"
+    ],
+    "https://schema.org/HowToTool": [
+      "https://schema.org/HowToItem"
+    ],
+    "https://schema.org/HyperToc": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/HyperTocEntry": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/IPTCDigitalSourceEnumeration": [
+      "https://schema.org/MediaEnumeration"
+    ],
+    "https://schema.org/ITNonprofitType": [
+      "https://schema.org/NonprofitType"
+    ],
+    "https://schema.org/IceCreamShop": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/IgnoreAction": [
+      "https://schema.org/AssessAction"
+    ],
+    "https://schema.org/ImageGallery": [
+      "https://schema.org/MediaGallery"
+    ],
+    "https://schema.org/ImageObject": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/ImageObjectSnapshot": [
+      "https://schema.org/ImageObject"
+    ],
+    "https://schema.org/ImagingTest": [
+      "https://schema.org/MedicalTest"
+    ],
+    "https://schema.org/IncentiveQualifiedExpenseType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/IncentiveStatus": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/IncentiveType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/IndividualPhysician": [
+      "https://schema.org/Physician"
+    ],
+    "https://schema.org/IndividualProduct": [
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/InfectiousAgentClass": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/InfectiousDisease": [
+      "https://schema.org/MedicalCondition"
+    ],
+    "https://schema.org/InformAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/InsertAction": [
+      "https://schema.org/AddAction"
+    ],
+    "https://schema.org/InstallAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/InstantaneousEvent": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/InsuranceAgency": [
+      "https://schema.org/FinancialService"
+    ],
+    "https://schema.org/Intangible": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/Integer": [
+      "https://schema.org/Number"
+    ],
+    "https://schema.org/InteractAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/InteractionCounter": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/InternetCafe": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/InvestmentFund": [
+      "https://schema.org/InvestmentOrDeposit"
+    ],
+    "https://schema.org/InvestmentOrDeposit": [
+      "https://schema.org/FinancialProduct"
+    ],
+    "https://schema.org/InviteAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/Invoice": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ItemAvailability": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ItemList": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ItemListOrderType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ItemPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/JewelryStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/JobPosting": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/JoinAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/Joint": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/LakeBodyOfWater": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/Landform": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/LandmarksOrHistoricalBuildings": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/Language": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/LearningResource": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/LeaveAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/LegalForceStatus": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/LegalService": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/LegalValueLevel": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Legislation": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/LegislationObject": [
+      "https://schema.org/Legislation",
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/LegislativeBuilding": [
+      "https://schema.org/GovernmentBuilding"
+    ],
+    "https://schema.org/LendAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/Library": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/LibrarySystem": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/LifestyleModification": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/Ligament": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/LikeAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/LinkRole": [
+      "https://schema.org/Role"
+    ],
+    "https://schema.org/LiquorStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/ListItem": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ListenAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/LiteraryEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/LiveBlogPosting": [
+      "https://schema.org/BlogPosting"
+    ],
+    "https://schema.org/LoanOrCredit": [
+      "https://schema.org/FinancialProduct"
+    ],
+    "https://schema.org/LocalBusiness": [
+      "https://schema.org/Organization",
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/LocationFeatureSpecification": [
+      "https://schema.org/PropertyValue"
+    ],
+    "https://schema.org/Locksmith": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/LodgingBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/LodgingReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/LoginAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/LoseAction": [
+      "https://schema.org/AchieveAction"
+    ],
+    "https://schema.org/LymphaticVessel": [
+      "https://schema.org/Vessel"
+    ],
+    "https://schema.org/Manuscript": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Map": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MapCategoryType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MarryAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/Mass": [
+      "https://schema.org/Quantity"
+    ],
+    "https://schema.org/MathSolver": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MaximumDoseSchedule": [
+      "https://schema.org/DoseSchedule"
+    ],
+    "https://schema.org/MeasurementMethodEnum": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MeasurementTypeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MediaEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MediaGallery": [
+      "https://schema.org/CollectionPage"
+    ],
+    "https://schema.org/MediaManipulationRatingEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MediaObject": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MediaReview": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/MediaReviewItem": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MediaSubscription": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/MedicalAudience": [
+      "https://schema.org/Audience",
+      "https://schema.org/PeopleAudience"
+    ],
+    "https://schema.org/MedicalAudienceType": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalBusiness": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/MedicalCause": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalClinic": [
+      "https://schema.org/MedicalBusiness",
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/MedicalCode": [
+      "https://schema.org/CategoryCode",
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/MedicalCondition": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalConditionStage": [
+      "https://schema.org/MedicalIntangible"
+    ],
+    "https://schema.org/MedicalContraindication": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalDevice": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalDevicePurpose": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalEntity": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/MedicalEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MedicalEvidenceLevel": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalGuideline": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalGuidelineContraindication": [
+      "https://schema.org/MedicalGuideline"
+    ],
+    "https://schema.org/MedicalGuidelineRecommendation": [
+      "https://schema.org/MedicalGuideline"
+    ],
+    "https://schema.org/MedicalImagingTechnique": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalIndication": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalIntangible": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalObservationalStudy": [
+      "https://schema.org/MedicalStudy"
+    ],
+    "https://schema.org/MedicalObservationalStudyDesign": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/MedicalProcedure": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalProcedureType": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalRiskCalculator": [
+      "https://schema.org/MedicalRiskEstimator"
+    ],
+    "https://schema.org/MedicalRiskEstimator": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalRiskFactor": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalRiskScore": [
+      "https://schema.org/MedicalRiskEstimator"
+    ],
+    "https://schema.org/MedicalScholarlyArticle": [
+      "https://schema.org/ScholarlyArticle"
+    ],
+    "https://schema.org/MedicalSign": [
+      "https://schema.org/MedicalSignOrSymptom"
+    ],
+    "https://schema.org/MedicalSignOrSymptom": [
+      "https://schema.org/MedicalCondition"
+    ],
+    "https://schema.org/MedicalSpecialty": [
+      "https://schema.org/MedicalEnumeration",
+      "https://schema.org/Specialty"
+    ],
+    "https://schema.org/MedicalStudy": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalStudyStatus": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalSymptom": [
+      "https://schema.org/MedicalSignOrSymptom"
+    ],
+    "https://schema.org/MedicalTest": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/MedicalTestPanel": [
+      "https://schema.org/MedicalTest"
+    ],
+    "https://schema.org/MedicalTherapy": [
+      "https://schema.org/TherapeuticProcedure"
+    ],
+    "https://schema.org/MedicalTrial": [
+      "https://schema.org/MedicalStudy"
+    ],
+    "https://schema.org/MedicalTrialDesign": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MedicalWebPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/MedicineSystem": [
+      "https://schema.org/MedicalEnumeration"
+    ],
+    "https://schema.org/MeetingRoom": [
+      "https://schema.org/Room"
+    ],
+    "https://schema.org/MemberProgram": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/MemberProgramTier": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/MensClothingStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Menu": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MenuItem": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/MenuSection": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MerchantReturnEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MerchantReturnPolicy": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/MerchantReturnPolicySeasonalOverride": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Message": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MiddleSchool": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/MobileApplication": [
+      "https://schema.org/SoftwareApplication"
+    ],
+    "https://schema.org/MobilePhoneStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/MolecularEntity": [
+      "https://schema.org/BioChemEntity"
+    ],
+    "https://schema.org/MonetaryAmount": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/MonetaryAmountDistribution": [
+      "https://schema.org/QuantitativeValueDistribution"
+    ],
+    "https://schema.org/MonetaryGrant": [
+      "https://schema.org/Grant"
+    ],
+    "https://schema.org/MoneyTransfer": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/MortgageLoan": [
+      "https://schema.org/LoanOrCredit"
+    ],
+    "https://schema.org/Mosque": [
+      "https://schema.org/PlaceOfWorship"
+    ],
+    "https://schema.org/Motel": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/Motorcycle": [
+      "https://schema.org/Vehicle"
+    ],
+    "https://schema.org/MotorcycleDealer": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/MotorcycleRepair": [
+      "https://schema.org/AutomotiveBusiness"
+    ],
+    "https://schema.org/MotorizedBicycle": [
+      "https://schema.org/Vehicle"
+    ],
+    "https://schema.org/Mountain": [
+      "https://schema.org/Landform"
+    ],
+    "https://schema.org/MoveAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/Movie": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MovieClip": [
+      "https://schema.org/Clip"
+    ],
+    "https://schema.org/MovieRentalStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/MovieSeries": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/MovieTheater": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/MovingCompany": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/Muscle": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/Museum": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/MusicAlbum": [
+      "https://schema.org/MusicPlaylist"
+    ],
+    "https://schema.org/MusicAlbumProductionType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MusicAlbumReleaseType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MusicComposition": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MusicEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/MusicGroup": [
+      "https://schema.org/PerformingGroup"
+    ],
+    "https://schema.org/MusicPlaylist": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MusicRecording": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/MusicRelease": [
+      "https://schema.org/MusicPlaylist"
+    ],
+    "https://schema.org/MusicReleaseFormatType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/MusicStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/MusicVenue": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/MusicVideoObject": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/NGO": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/NLNonprofitType": [
+      "https://schema.org/NonprofitType"
+    ],
+    "https://schema.org/NailSalon": [
+      "https://schema.org/HealthAndBeautyBusiness"
+    ],
+    "https://schema.org/Nerve": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/NewsArticle": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/NewsMediaOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Newspaper": [
+      "https://schema.org/Periodical"
+    ],
+    "https://schema.org/NightClub": [
+      "https://schema.org/EntertainmentBusiness"
+    ],
+    "https://schema.org/NonprofitType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Notary": [
+      "https://schema.org/LegalService"
+    ],
+    "https://schema.org/NoteDigitalDocument": [
+      "https://schema.org/DigitalDocument"
+    ],
+    "https://schema.org/Number": [],
+    "https://schema.org/NutritionInformation": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/Observation": [
+      "https://schema.org/Intangible",
+      "https://schema.org/QuantitativeValue"
+    ],
+    "https://schema.org/Occupation": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/OccupationalExperienceRequirements": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/OccupationalTherapy": [
+      "https://schema.org/MedicalTherapy"
+    ],
+    "https://schema.org/OceanBodyOfWater": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/Offer": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/OfferCatalog": [
+      "https://schema.org/ItemList"
+    ],
+    "https://schema.org/OfferForLease": [
+      "https://schema.org/Offer"
+    ],
+    "https://schema.org/OfferForPurchase": [
+      "https://schema.org/Offer"
+    ],
+    "https://schema.org/OfferItemCondition": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/OfferShippingDetails": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/OfficeEquipmentStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/OnDemandEvent": [
+      "https://schema.org/PublicationEvent"
+    ],
+    "https://schema.org/OnlineBusiness": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/OnlineMarketplace": [
+      "https://schema.org/OnlineStore"
+    ],
+    "https://schema.org/OnlineStore": [
+      "https://schema.org/OnlineBusiness"
+    ],
+    "https://schema.org/OpeningHoursSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/OperatingSystem": [
+      "https://schema.org/SoftwareApplication"
+    ],
+    "https://schema.org/OpinionNewsArticle": [
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/Optician": [
+      "https://schema.org/MedicalBusiness"
+    ],
+    "https://schema.org/Order": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/OrderAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/OrderItem": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/OrderStatus": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/Organization": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/OrganizationRole": [
+      "https://schema.org/Role"
+    ],
+    "https://schema.org/OrganizeAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/OutletStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/OwnershipInfo": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/PaintAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/Painting": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PalliativeProcedure": [
+      "https://schema.org/MedicalProcedure",
+      "https://schema.org/MedicalTherapy"
+    ],
+    "https://schema.org/ParcelDelivery": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ParentAudience": [
+      "https://schema.org/PeopleAudience"
+    ],
+    "https://schema.org/Park": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/ParkingFacility": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/PathologyTest": [
+      "https://schema.org/MedicalTest"
+    ],
+    "https://schema.org/Patient": [
+      "https://schema.org/MedicalAudience",
+      "https://schema.org/Person"
+    ],
+    "https://schema.org/PawnShop": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/PayAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/PaymentCard": [
+      "https://schema.org/FinancialProduct",
+      "https://schema.org/PaymentMethod"
+    ],
+    "https://schema.org/PaymentChargeSpecification": [
+      "https://schema.org/PriceSpecification"
+    ],
+    "https://schema.org/PaymentMethod": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/PaymentMethodType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/PaymentService": [
+      "https://schema.org/FinancialProduct",
+      "https://schema.org/PaymentMethod"
+    ],
+    "https://schema.org/PaymentStatusType": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/PeopleAudience": [
+      "https://schema.org/Audience"
+    ],
+    "https://schema.org/PerformAction": [
+      "https://schema.org/PlayAction"
+    ],
+    "https://schema.org/PerformanceRole": [
+      "https://schema.org/Role"
+    ],
+    "https://schema.org/PerformingArtsEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/PerformingArtsTheater": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/PerformingGroup": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Periodical": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/Permit": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Person": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/PetStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/Pharmacy": [
+      "https://schema.org/MedicalBusiness",
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/Photograph": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PhotographAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/PhysicalActivity": [
+      "https://schema.org/LifestyleModification"
+    ],
+    "https://schema.org/PhysicalActivityCategory": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/PhysicalExam": [
+      "https://schema.org/MedicalEnumeration",
+      "https://schema.org/MedicalProcedure"
+    ],
+    "https://schema.org/PhysicalTherapy": [
+      "https://schema.org/MedicalTherapy"
+    ],
+    "https://schema.org/Physician": [
+      "https://schema.org/MedicalBusiness",
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/PhysiciansOffice": [
+      "https://schema.org/Physician"
+    ],
+    "https://schema.org/Place": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/PlaceOfWorship": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/PlanAction": [
+      "https://schema.org/OrganizeAction"
+    ],
+    "https://schema.org/Play": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PlayAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/PlayGameAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/Playground": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/Plumber": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/PodcastEpisode": [
+      "https://schema.org/Episode"
+    ],
+    "https://schema.org/PodcastSeason": [
+      "https://schema.org/CreativeWorkSeason"
+    ],
+    "https://schema.org/PodcastSeries": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/PoliceStation": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/EmergencyService"
+    ],
+    "https://schema.org/PoliticalParty": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/Pond": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/PostOffice": [
+      "https://schema.org/GovernmentOffice"
+    ],
+    "https://schema.org/PostalAddress": [
+      "https://schema.org/ContactPoint"
+    ],
+    "https://schema.org/PostalCodeRangeSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/Poster": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PreOrderAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/PrependAction": [
+      "https://schema.org/InsertAction"
+    ],
+    "https://schema.org/Preschool": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/PresentationDigitalDocument": [
+      "https://schema.org/DigitalDocument"
+    ],
+    "https://schema.org/PreventionIndication": [
+      "https://schema.org/MedicalIndication"
+    ],
+    "https://schema.org/PriceComponentTypeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/PriceSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/PriceTypeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Product": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/ProductCollection": [
+      "https://schema.org/Collection",
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/ProductGroup": [
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/ProductModel": [
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/ProductReturnEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ProductReturnPolicy": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ProfessionalService": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/ProfilePage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/ProgramMembership": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Project": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/PronounceableText": [
+      "https://schema.org/Text"
+    ],
+    "https://schema.org/Property": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/PropertyValue": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/PropertyValueSpecification": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Protein": [
+      "https://schema.org/BioChemEntity"
+    ],
+    "https://schema.org/PsychologicalTreatment": [
+      "https://schema.org/TherapeuticProcedure"
+    ],
+    "https://schema.org/PublicSwimmingPool": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/PublicToilet": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/PublicationEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/PublicationIssue": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PublicationVolume": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/PurchaseType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/QAPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/QualitativeValue": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/QuantitativeValue": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/QuantitativeValueDistribution": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/Quantity": [],
+    "https://schema.org/Question": [
+      "https://schema.org/Comment"
+    ],
+    "https://schema.org/Quiz": [
+      "https://schema.org/LearningResource"
+    ],
+    "https://schema.org/Quotation": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/QuoteAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/RVPark": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/RadiationTherapy": [
+      "https://schema.org/MedicalTherapy"
+    ],
+    "https://schema.org/RadioBroadcastService": [
+      "https://schema.org/BroadcastService"
+    ],
+    "https://schema.org/RadioChannel": [
+      "https://schema.org/BroadcastChannel"
+    ],
+    "https://schema.org/RadioClip": [
+      "https://schema.org/Clip"
+    ],
+    "https://schema.org/RadioEpisode": [
+      "https://schema.org/Episode"
+    ],
+    "https://schema.org/RadioSeason": [
+      "https://schema.org/CreativeWorkSeason"
+    ],
+    "https://schema.org/RadioSeries": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/RadioStation": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/Rating": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ReactAction": [
+      "https://schema.org/AssessAction"
+    ],
+    "https://schema.org/ReadAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/RealEstateAgent": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/RealEstateListing": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/ReceiveAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/Recipe": [
+      "https://schema.org/HowTo"
+    ],
+    "https://schema.org/Recommendation": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/RecommendedDoseSchedule": [
+      "https://schema.org/DoseSchedule"
+    ],
+    "https://schema.org/RecyclingCenter": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/RefundTypeEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/RegisterAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/RejectAction": [
+      "https://schema.org/AllocateAction"
+    ],
+    "https://schema.org/RentAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/RentalCarReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/RepaymentSpecification": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ReplaceAction": [
+      "https://schema.org/UpdateAction"
+    ],
+    "https://schema.org/ReplyAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/Report": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/ReportageNewsArticle": [
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/ReportedDoseSchedule": [
+      "https://schema.org/DoseSchedule"
+    ],
+    "https://schema.org/ResearchOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/ResearchProject": [
+      "https://schema.org/Project"
+    ],
+    "https://schema.org/Researcher": [
+      "https://schema.org/Audience"
+    ],
+    "https://schema.org/Reservation": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ReservationPackage": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/ReservationStatusType": [
+      "https://schema.org/StatusEnumeration"
+    ],
+    "https://schema.org/ReserveAction": [
+      "https://schema.org/PlanAction"
+    ],
+    "https://schema.org/Reservoir": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/ResetPasswordAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/Residence": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/Resort": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/Restaurant": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/RestrictedDiet": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ResumeAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/ReturnAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/ReturnFeesEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ReturnLabelSourceEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/ReturnMethodEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Review": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/ReviewAction": [
+      "https://schema.org/AssessAction"
+    ],
+    "https://schema.org/ReviewNewsArticle": [
+      "https://schema.org/CriticReview",
+      "https://schema.org/NewsArticle"
+    ],
+    "https://schema.org/RiverBodyOfWater": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/Role": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/RoofingContractor": [
+      "https://schema.org/HomeAndConstructionBusiness"
+    ],
+    "https://schema.org/Room": [
+      "https://schema.org/Accommodation"
+    ],
+    "https://schema.org/RsvpAction": [
+      "https://schema.org/InformAction"
+    ],
+    "https://schema.org/RsvpResponseType": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/RuntimePlatform": [
+      "https://schema.org/SoftwareApplication"
+    ],
+    "https://schema.org/SaleEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/SatiricalArticle": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/Schedule": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ScheduleAction": [
+      "https://schema.org/PlanAction"
+    ],
+    "https://schema.org/ScholarlyArticle": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/School": [
+      "https://schema.org/EducationalOrganization"
+    ],
+    "https://schema.org/SchoolDistrict": [
+      "https://schema.org/AdministrativeArea"
+    ],
+    "https://schema.org/ScreeningEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/Sculpture": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/SeaBodyOfWater": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/SearchAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/SearchRescueOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/SearchResultsPage": [
+      "https://schema.org/WebPage"
+    ],
+    "https://schema.org/Season": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Seat": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/SeekToAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/SelfStorage": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/SellAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/SendAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/SequentialArt": [
+      "https://schema.org/Book",
+      "https://schema.org/VisualArtwork"
+    ],
+    "https://schema.org/Series": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/Service": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ServiceChannel": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/ServicePeriod": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ShareAction": [
+      "https://schema.org/CommunicateAction"
+    ],
+    "https://schema.org/SheetMusic": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/ShippingConditions": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ShippingDeliveryTime": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ShippingRateSettings": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ShippingService": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/ShoeStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/ShoppingCenter": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/ShortStory": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/SingleFamilyResidence": [
+      "https://schema.org/House"
+    ],
+    "https://schema.org/SiteNavigationElement": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/SizeGroupEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/SizeSpecification": [
+      "https://schema.org/QualitativeValue"
+    ],
+    "https://schema.org/SizeSystemEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/SkiResort": [
+      "https://schema.org/Resort",
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/SocialEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/SocialMediaPosting": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/SoftwareApplication": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/SoftwareSourceCode": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/SolveMathAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/SomeProducts": [
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/SpeakableSpecification": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/SpecialAnnouncement": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Specialty": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/SportingGoodsStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/SportsActivityLocation": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/SportsClub": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/SportsEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/SportsOrganization": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/SportsTeam": [
+      "https://schema.org/SportsOrganization"
+    ],
+    "https://schema.org/SpreadsheetDigitalDocument": [
+      "https://schema.org/DigitalDocument"
+    ],
+    "https://schema.org/StadiumOrArena": [
+      "https://schema.org/CivicStructure",
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/State": [
+      "https://schema.org/AdministrativeArea"
+    ],
+    "https://schema.org/Statement": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/StatisticalPopulation": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/StatisticalVariable": [
+      "https://schema.org/ConstraintNode"
+    ],
+    "https://schema.org/StatusEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/SteeringPositionValue": [
+      "https://schema.org/QualitativeValue"
+    ],
+    "https://schema.org/Store": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/StructuredValue": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/SubscribeAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/Substance": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/SubwayStation": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/Suite": [
+      "https://schema.org/Accommodation"
+    ],
+    "https://schema.org/SuperficialAnatomy": [
+      "https://schema.org/MedicalEntity"
+    ],
+    "https://schema.org/SurgicalProcedure": [
+      "https://schema.org/MedicalProcedure"
+    ],
+    "https://schema.org/SuspendAction": [
+      "https://schema.org/ControlAction"
+    ],
+    "https://schema.org/Syllabus": [
+      "https://schema.org/LearningResource"
+    ],
+    "https://schema.org/Synagogue": [
+      "https://schema.org/PlaceOfWorship"
+    ],
+    "https://schema.org/TVClip": [
+      "https://schema.org/Clip"
+    ],
+    "https://schema.org/TVEpisode": [
+      "https://schema.org/Episode"
+    ],
+    "https://schema.org/TVSeason": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/CreativeWorkSeason"
+    ],
+    "https://schema.org/TVSeries": [
+      "https://schema.org/CreativeWork",
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/Table": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/TakeAction": [
+      "https://schema.org/TransferAction"
+    ],
+    "https://schema.org/TattooParlor": [
+      "https://schema.org/HealthAndBeautyBusiness"
+    ],
+    "https://schema.org/Taxi": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/TaxiReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/TaxiService": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/TaxiStand": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/Taxon": [
+      "https://schema.org/Thing"
+    ],
+    "https://schema.org/TechArticle": [
+      "https://schema.org/Article"
+    ],
+    "https://schema.org/TelevisionChannel": [
+      "https://schema.org/BroadcastChannel"
+    ],
+    "https://schema.org/TelevisionStation": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/TennisComplex": [
+      "https://schema.org/SportsActivityLocation"
+    ],
+    "https://schema.org/Text": [],
+    "https://schema.org/TextDigitalDocument": [
+      "https://schema.org/DigitalDocument"
+    ],
+    "https://schema.org/TextObject": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/TheaterEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/TheaterGroup": [
+      "https://schema.org/PerformingGroup"
+    ],
+    "https://schema.org/TherapeuticProcedure": [
+      "https://schema.org/MedicalProcedure"
+    ],
+    "https://schema.org/Thesis": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/Thing": [],
+    "https://schema.org/Ticket": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/TieAction": [
+      "https://schema.org/AchieveAction"
+    ],
+    "https://schema.org/TierBenefitEnumeration": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/Time": [],
+    "https://schema.org/TipAction": [
+      "https://schema.org/TradeAction"
+    ],
+    "https://schema.org/TireShop": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/TouristAttraction": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/TouristDestination": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/TouristInformationCenter": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/TouristTrip": [
+      "https://schema.org/Trip"
+    ],
+    "https://schema.org/ToyStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/TrackAction": [
+      "https://schema.org/FindAction"
+    ],
+    "https://schema.org/TradeAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/TrainReservation": [
+      "https://schema.org/Reservation"
+    ],
+    "https://schema.org/TrainStation": [
+      "https://schema.org/CivicStructure"
+    ],
+    "https://schema.org/TrainTrip": [
+      "https://schema.org/Trip"
+    ],
+    "https://schema.org/TransferAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/TravelAction": [
+      "https://schema.org/MoveAction"
+    ],
+    "https://schema.org/TravelAgency": [
+      "https://schema.org/LocalBusiness"
+    ],
+    "https://schema.org/TreatmentIndication": [
+      "https://schema.org/MedicalIndication"
+    ],
+    "https://schema.org/Trip": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/TypeAndQuantityNode": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/UKNonprofitType": [
+      "https://schema.org/NonprofitType"
+    ],
+    "https://schema.org/URL": [
+      "https://schema.org/Text"
+    ],
+    "https://schema.org/USNonprofitType": [
+      "https://schema.org/NonprofitType"
+    ],
+    "https://schema.org/UnRegisterAction": [
+      "https://schema.org/InteractAction"
+    ],
+    "https://schema.org/UnitPriceSpecification": [
+      "https://schema.org/PriceSpecification"
+    ],
+    "https://schema.org/UpdateAction": [
+      "https://schema.org/Action"
+    ],
+    "https://schema.org/UseAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/UserBlocks": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserCheckins": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserComments": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserDownloads": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserInteraction": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/UserLikes": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserPageVisits": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserPlays": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserPlusOnes": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/UserReview": [
+      "https://schema.org/Review"
+    ],
+    "https://schema.org/UserTweets": [
+      "https://schema.org/UserInteraction"
+    ],
+    "https://schema.org/VacationRental": [
+      "https://schema.org/LodgingBusiness"
+    ],
+    "https://schema.org/Vehicle": [
+      "https://schema.org/Product"
+    ],
+    "https://schema.org/Vein": [
+      "https://schema.org/Vessel"
+    ],
+    "https://schema.org/Vessel": [
+      "https://schema.org/AnatomicalStructure"
+    ],
+    "https://schema.org/VeterinaryCare": [
+      "https://schema.org/MedicalOrganization"
+    ],
+    "https://schema.org/VideoGallery": [
+      "https://schema.org/MediaGallery"
+    ],
+    "https://schema.org/VideoGame": [
+      "https://schema.org/Game",
+      "https://schema.org/SoftwareApplication"
+    ],
+    "https://schema.org/VideoGameClip": [
+      "https://schema.org/Clip"
+    ],
+    "https://schema.org/VideoGameSeries": [
+      "https://schema.org/CreativeWorkSeries"
+    ],
+    "https://schema.org/VideoObject": [
+      "https://schema.org/MediaObject"
+    ],
+    "https://schema.org/VideoObjectSnapshot": [
+      "https://schema.org/VideoObject"
+    ],
+    "https://schema.org/ViewAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/VirtualLocation": [
+      "https://schema.org/Intangible"
+    ],
+    "https://schema.org/VisualArtsEvent": [
+      "https://schema.org/Event"
+    ],
+    "https://schema.org/VisualArtwork": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/VitalSign": [
+      "https://schema.org/MedicalSign"
+    ],
+    "https://schema.org/Volcano": [
+      "https://schema.org/Landform"
+    ],
+    "https://schema.org/VoteAction": [
+      "https://schema.org/ChooseAction"
+    ],
+    "https://schema.org/WPAdBlock": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/WPFooter": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/WPHeader": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/WPSideBar": [
+      "https://schema.org/WebPageElement"
+    ],
+    "https://schema.org/WantAction": [
+      "https://schema.org/ReactAction"
+    ],
+    "https://schema.org/WarrantyPromise": [
+      "https://schema.org/StructuredValue"
+    ],
+    "https://schema.org/WarrantyScope": [
+      "https://schema.org/Enumeration"
+    ],
+    "https://schema.org/WatchAction": [
+      "https://schema.org/ConsumeAction"
+    ],
+    "https://schema.org/Waterfall": [
+      "https://schema.org/BodyOfWater"
+    ],
+    "https://schema.org/WearAction": [
+      "https://schema.org/UseAction"
+    ],
+    "https://schema.org/WearableMeasurementTypeEnumeration": [
+      "https://schema.org/MeasurementTypeEnumeration"
+    ],
+    "https://schema.org/WearableSizeGroupEnumeration": [
+      "https://schema.org/SizeGroupEnumeration"
+    ],
+    "https://schema.org/WearableSizeSystemEnumeration": [
+      "https://schema.org/SizeSystemEnumeration"
+    ],
+    "https://schema.org/WebAPI": [
+      "https://schema.org/Service"
+    ],
+    "https://schema.org/WebApplication": [
+      "https://schema.org/SoftwareApplication"
+    ],
+    "https://schema.org/WebContent": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/WebPage": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/WebPageElement": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/WebSite": [
+      "https://schema.org/CreativeWork"
+    ],
+    "https://schema.org/WholesaleStore": [
+      "https://schema.org/Store"
+    ],
+    "https://schema.org/WinAction": [
+      "https://schema.org/AchieveAction"
+    ],
+    "https://schema.org/Winery": [
+      "https://schema.org/FoodEstablishment"
+    ],
+    "https://schema.org/WorkBasedProgram": [
+      "https://schema.org/EducationalOccupationalProgram"
+    ],
+    "https://schema.org/WorkersUnion": [
+      "https://schema.org/Organization"
+    ],
+    "https://schema.org/WriteAction": [
+      "https://schema.org/CreateAction"
+    ],
+    "https://schema.org/XPathType": [
+      "https://schema.org/Text"
+    ],
+    "https://schema.org/Zoo": [
+      "https://schema.org/CivicStructure"
+    ],
+    "hydra:Error": [],
+    "lcc-cr:Continent": [],
+    "lcc-cr:Country": [],
+    "lrmoo:F31_Performance": [],
+    "prov:InstantaneousEvent": [],
+    "prov:atTime": [],
+    "sarif:Result": [],
+    "snomed:105590001": [],
+    "snomed:116154003": [],
+    "snomed:277132007": [],
+    "snomed:387713003": [],
+    "snomed:410942007": [],
+    "snomed:50731006": [],
+    "snomed:51114001": [],
+    "snomed:63653004": [],
+    "unece:AmountType": [],
+    "unece:BrandName": [],
+    "unece:Country": [],
+    "unece:ElectronicDocument": [],
+    "unece:FinancialCard": [],
+    "unece:GeographicalCoordinate": [],
+    "unece:Invoice": [],
+    "unece:LineTradeAgreement": [],
+    "unece:Offer": [],
+    "unece:Order": [],
+    "unece:PaymentMeans": [],
+    "unece:RequestForQuotation": [],
+    "unece:SpecifiedCertificate": [],
+    "unece:SpecifiedTradeProduct": [],
+    "unece:TradeAddress": [],
+    "unece:TradeProduct": [],
+    "unece:TransportMethod": [],
+    "vcard:VCard": [],
+    "void:Dataset": []
+  }
+}

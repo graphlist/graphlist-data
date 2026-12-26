@@ -1,0 +1,4 @@
+</company/safilo#id> a schema:Organization ;
+    schema:name "Safilo"@en ;
+    schema:url <https://www.safilogroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q950766> .

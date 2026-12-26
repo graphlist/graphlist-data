@@ -1,0 +1,4 @@
+</company/warp#id> a schema:Organization ;
+    schema:name "Warp Records"@en ;
+    schema:url <http://warp.net/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q543707> .

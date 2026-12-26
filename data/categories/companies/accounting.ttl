@@ -1,0 +1,92 @@
+</companies/accounting#id> a graphlist:Category ;
+    skos:prefLabel "Accounting Firms"@en ;
+    schema:description "The largest accounting and professional services networks, offering audit, tax and advisory services worldwide."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Accounting & tax"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6920> , <http://data.europa.eu/cpv/cpv/79210000> , <http://data.europa.eu/cpv/cpv/79211000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/accounting#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/accounting#id> ;
+    graphlist:inclusionCriteria "The largest international accounting and professional services networks by revenue, offering audit, tax and advisory services in many countries, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/accounting#entry-bdo> ,
+                 </companies/accounting#entry-deloitte> ,
+                 </companies/accounting#entry-ey> ,
+                 </companies/accounting#entry-grant-thornton> ,
+                 </companies/accounting#entry-kpmg> ,
+                 </companies/accounting#entry-pwc> ,
+                 </companies/accounting#entry-rsm> .
+
+</companies/accounting#entry-bdo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bdo#id> ;
+    graphlist:rationale "An international network of accounting, tax and consulting firms headquartered in Zaventem, Belgium, and the fifth-largest accounting network in the world."@en ;
+    graphlist:citation </companies/accounting#citation-bdo-1> .
+
+</companies/accounting#citation-bdo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BDO_Global> ;
+    dcterms:title "BDO Global - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-deloitte> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deloitte#id> ;
+    graphlist:rationale "The largest professional services network in the world by revenue and number of employees, founded in London in 1845, and one of the Big Four accounting firms."@en ;
+    graphlist:citation </companies/accounting#citation-deloitte-1> .
+
+</companies/accounting#citation-deloitte-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deloitte> ;
+    dcterms:title "Deloitte - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-ey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ey#id> ;
+    graphlist:rationale "One of the Big Four accounting firms, a network of member firms with about 406,000 people in over 150 countries and territories as of 2026."@en ;
+    graphlist:citation </companies/accounting#citation-ey-1> .
+
+</companies/accounting#citation-ey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ernst_%26_Young> ;
+    dcterms:title "Ernst & Young - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-grant-thornton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/grant-thornton#id> ;
+    graphlist:rationale "A professional services network based in London, the seventh-largest in the world by revenue, with independent member firms in 147 markets."@en ;
+    graphlist:citation </companies/accounting#citation-grant-thornton-1> .
+
+</companies/accounting#citation-grant-thornton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grant_Thornton> ;
+    dcterms:title "Grant Thornton - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-kpmg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kpmg#id> ;
+    graphlist:rationale "A professional services network headquartered in London and one of the Big Four, made up of 46 member firms that serve 145 countries as of December 2024."@en ;
+    graphlist:citation </companies/accounting#citation-kpmg-1> .
+
+</companies/accounting#citation-kpmg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KPMG> ;
+    dcterms:title "KPMG - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-pwc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pwc#id> ;
+    graphlist:rationale "A British professional services network, the second-largest in the world and one of the Big Four, operating in 136 countries."@en ;
+    graphlist:citation </companies/accounting#citation-pwc-1> .
+
+</companies/accounting#citation-pwc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PwC> ;
+    dcterms:title "PwC - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/accounting#entry-rsm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rsm#id> ;
+    graphlist:rationale "A network of independent accounting and advisory firms based in London, and the sixth-largest accountancy professional services network in the world by revenue."@en ;
+    graphlist:citation </companies/accounting#citation-rsm-1> .
+
+</companies/accounting#citation-rsm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/RSM_International> ;
+    dcterms:title "RSM International - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

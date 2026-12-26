@@ -1,0 +1,4 @@
+</company/bunnings#id> a schema:Organization ;
+    schema:name "Bunnings"@en ;
+    schema:url <https://www.bunnings.com.au/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4997829> .

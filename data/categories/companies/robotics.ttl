@@ -1,0 +1,91 @@
+</companies/robotics#id> a graphlist:Category ;
+    skos:prefLabel "Robotics Companies"@en ;
+    schema:description "Companies that build industrial, collaborative, mobile and surgical robots used in factories, warehouses and hospitals."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/robotics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/robotics#id> ;
+    graphlist:inclusionCriteria "Companies that build robots or robotic systems as their main business or as one of their main business areas, with products in use in many countries and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/robotics#entry-abb> ,
+                 </companies/robotics#entry-boston-dynamics> ,
+                 </companies/robotics#entry-fanuc> ,
+                 </companies/robotics#entry-intuitive-surgical> ,
+                 </companies/robotics#entry-kuka> ,
+                 </companies/robotics#entry-universal-robots> ,
+                 </companies/robotics#entry-yaskawa> .
+
+</companies/robotics#entry-abb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abb#id> ;
+    graphlist:rationale "Robotics & Discrete Automation is one of its four business areas, and its predecessor ASEA was the first company to put a microprocessor into an industrial robot."@en ;
+    graphlist:citation </companies/robotics#citation-abb-1> .
+
+</companies/robotics#citation-abb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ABB_Group> ;
+    dcterms:title "ABB Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-boston-dynamics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boston-dynamics#id> ;
+    graphlist:rationale "An American company founded in 1992 as a spin-off from MIT, known for robots such as Spot and Atlas, and owned by Hyundai Motor Group."@en ;
+    graphlist:citation </companies/robotics#citation-boston-dynamics-1> .
+
+</companies/robotics#citation-boston-dynamics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boston_Dynamics> ;
+    dcterms:title "Boston Dynamics - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-fanuc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fanuc#id> ;
+    graphlist:rationale "A Japanese group that provides robotics and numerical control systems, and the world's largest maker of industrial robots."@en ;
+    graphlist:citation </companies/robotics#citation-fanuc-1> .
+
+</companies/robotics#citation-fanuc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fanuc> ;
+    dcterms:title "Fanuc - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-intuitive-surgical> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intuitive-surgical#id> ;
+    graphlist:rationale "An American company that develops and sells robotic products for minimally invasive surgery, most notably the da Vinci Surgical System."@en ;
+    graphlist:citation </companies/robotics#citation-intuitive-surgical-1> .
+
+</companies/robotics#citation-intuitive-surgical-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intuitive_Surgical> ;
+    dcterms:title "Intuitive Surgical - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-kuka> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kuka#id> ;
+    graphlist:rationale "A German automation and robotics company founded in 1898, which in 1973 developed FAMULUS, the first industrial robot with six electromechanically driven axes."@en ;
+    graphlist:citation </companies/robotics#citation-kuka-1> .
+
+</companies/robotics#citation-kuka-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KUKA> ;
+    dcterms:title "KUKA - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-universal-robots> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-robots#id> ;
+    graphlist:rationale "Based in Odense, Denmark, it sold the first commercially viable collaborative robot (cobot) in 2008 and has since sold over 100,000."@en ;
+    graphlist:citation </companies/robotics#citation-universal-robots-1> .
+
+</companies/robotics#citation-universal-robots-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Robots> ;
+    dcterms:title "Universal Robots - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/robotics#entry-yaskawa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yaskawa#id> ;
+    graphlist:rationale "A Japanese company founded in 1915 that makes servos, motion controllers, drives and industrial robots, including its Motoman robots for welding, packaging and assembly."@en ;
+    graphlist:citation </companies/robotics#citation-yaskawa-1> .
+
+</companies/robotics#citation-yaskawa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yaskawa_Electric_Corporation> ;
+    dcterms:title "Yaskawa Electric Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

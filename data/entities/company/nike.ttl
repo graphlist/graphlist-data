@@ -1,0 +1,4 @@
+</company/nike#id> a schema:Organization ;
+    schema:name "Nike"@en ;
+    schema:url <https://www.nike.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483915> .

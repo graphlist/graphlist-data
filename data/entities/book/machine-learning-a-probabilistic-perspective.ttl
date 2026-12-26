@@ -1,0 +1,3 @@
+</book/machine-learning-a-probabilistic-perspective#id> a schema:Book ;
+    schema:name "Machine Learning: A Probabilistic Perspective"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105611952> .

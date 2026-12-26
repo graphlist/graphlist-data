@@ -1,0 +1,92 @@
+</companies/evtol#id> a graphlist:Category ;
+    skos:prefLabel "Air Taxi (eVTOL) Companies"@en ;
+    schema:description "Companies developing electric vertical takeoff and landing aircraft for air taxis."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:related </companies/aerospace#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/evtol#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/evtol#id> ;
+    graphlist:inclusionCriteria "Companies that develop electric vertical takeoff and landing (eVTOL) aircraft, described as eVTOL developers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/evtol#entry-archer-aviation> ,
+                 </companies/evtol#entry-beta-technologies> ,
+                 </companies/evtol#entry-ehang> ,
+                 </companies/evtol#entry-joby-aviation> ,
+                 </companies/evtol#entry-vertical-aerospace> ,
+                 </companies/evtol#entry-volocopter> ,
+                 </companies/evtol#entry-wisk-aero> .
+
+</companies/evtol#entry-archer-aviation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/archer-aviation#id> ;
+    graphlist:rationale "An aerospace company in San Jose, California, developing eVTOL aircraft for urban air taxi services, with a conditional order from United Airlines for two hundred aircraft."@en ;
+    graphlist:citation </companies/evtol#citation-archer-aviation-1> .
+
+</companies/evtol#citation-archer-aviation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Archer_Aviation> ;
+    dcterms:title "Archer Aviation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-beta-technologies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beta-technologies#id> ;
+    graphlist:rationale "An American aerospace manufacturer in South Burlington, Vermont, founded in 2017 by Kyle Clark and known for developing electric vertical takeoff and landing aircraft."@en ;
+    graphlist:citation </companies/evtol#citation-beta-technologies-1> .
+
+</companies/evtol#citation-beta-technologies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beta_Technologies> ;
+    dcterms:title "Beta Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-ehang> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ehang#id> ;
+    graphlist:rationale "A company in Guangzhou, China, that develops and manufactures autonomous aerial vehicles."@en ;
+    graphlist:citation </companies/evtol#citation-ehang-1> .
+
+</companies/evtol#citation-ehang-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EHang> ;
+    dcterms:title "EHang - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-joby-aviation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/joby-aviation#id> ;
+    graphlist:rationale "An American venture-backed aviation company developing an eVTOL aircraft that it intends to operate as an air taxi service."@en ;
+    graphlist:citation </companies/evtol#citation-joby-aviation-1> .
+
+</companies/evtol#citation-joby-aviation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Joby_Aviation> ;
+    dcterms:title "Joby Aviation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-vertical-aerospace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vertical-aerospace#id> ;
+    graphlist:rationale "An aerospace manufacturer in Bristol, England, that designs and builds zero-emission eVTOL aircraft."@en ;
+    graphlist:citation </companies/evtol#citation-vertical-aerospace-1> .
+
+</companies/evtol#citation-vertical-aerospace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vertical_Aerospace> ;
+    dcterms:title "Vertical Aerospace - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-volocopter> a graphlist:SelectionEntry ;
+    graphlist:entity </company/volocopter#id> ;
+    graphlist:rationale "A German aircraft manufacturer based in Bruchsal, near Karlsruhe, formerly called E-Volo."@en ;
+    graphlist:citation </companies/evtol#citation-volocopter-1> .
+
+</companies/evtol#citation-volocopter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Volocopter> ;
+    dcterms:title "Volocopter - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/evtol#entry-wisk-aero> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wisk-aero#id> ;
+    graphlist:rationale "An aerospace manufacturer in Mountain View, California, that develops self-flying eVTOL aircraft."@en ;
+    graphlist:citation </companies/evtol#citation-wisk-aero-1> .
+
+</companies/evtol#citation-wisk-aero-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wisk_Aero> ;
+    dcterms:title "Wisk Aero - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

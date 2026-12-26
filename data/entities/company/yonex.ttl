@@ -1,0 +1,4 @@
+</company/yonex#id> a schema:Organization ;
+    schema:name "Yonex"@en ;
+    schema:url <https://www.yonex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q773924> .

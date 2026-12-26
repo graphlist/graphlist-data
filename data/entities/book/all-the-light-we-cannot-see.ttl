@@ -1,0 +1,3 @@
+</book/all-the-light-we-cannot-see#id> a schema:Book ;
+    schema:name "All the Light We Cannot See"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18109559> .

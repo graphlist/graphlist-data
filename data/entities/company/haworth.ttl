@@ -1,0 +1,4 @@
+</company/haworth#id> a schema:Organization ;
+    schema:name "Haworth"@en ;
+    schema:url <http://www.haworth.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q305249> .

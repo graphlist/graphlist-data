@@ -1,0 +1,70 @@
+</companies/supermarkets#id> a graphlist:Category ;
+    skos:prefLabel "Supermarket Chains"@en ;
+    schema:description "Grocery retailers that run supermarkets and discount stores in one or many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4711> ;
+    graphlist:memberType schema:Organization .
+
+</companies/supermarkets#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/supermarkets#id> ;
+    graphlist:inclusionCriteria "Supermarket and grocery retail chains with thousands of stores or a leading home market share, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/supermarkets#entry-aldi> ,
+                 </companies/supermarkets#entry-carrefour> ,
+                 </companies/supermarkets#entry-kroger> ,
+                 </companies/supermarkets#entry-lidl> ,
+                 </companies/supermarkets#entry-tesco> .
+
+</companies/supermarkets#entry-aldi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aldi#id> ;
+    graphlist:rationale "The brand name of two German family-owned discount supermarket chains, Aldi Nord and Aldi Süd, operating over 13,800 stores in 18 countries."@en ;
+    graphlist:citation </companies/supermarkets#citation-aldi-1> .
+
+</companies/supermarkets#citation-aldi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aldi> ;
+    dcterms:title "Aldi - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/supermarkets#entry-carrefour> a graphlist:SelectionEntry ;
+    graphlist:entity </company/carrefour#id> ;
+    graphlist:rationale "A French multinational retailer in Massy that operated 14,000 stores in 40 countries by 2024."@en ;
+    graphlist:citation </companies/supermarkets#citation-carrefour-1> .
+
+</companies/supermarkets#citation-carrefour-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carrefour> ;
+    dcterms:title "Carrefour - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/supermarkets#entry-kroger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kroger#id> ;
+    graphlist:rationale "An American grocery company in Cincinnati, founded in 1883 by Bernard Kroger, that operates supermarkets and multi-department stores across the United States."@en ;
+    graphlist:citation </companies/supermarkets#citation-kroger-1> .
+
+</companies/supermarkets#citation-kroger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kroger> ;
+    dcterms:title "Kroger - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/supermarkets#entry-lidl> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lidl#id> ;
+    graphlist:rationale "A German discount supermarket brand used by two chains, one in Germany and one in 30 other countries, both part of the Schwarz Group."@en ;
+    graphlist:citation </companies/supermarkets#citation-lidl-1> .
+
+</companies/supermarkets#citation-lidl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lidl> ;
+    dcterms:title "Lidl - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/supermarkets#entry-tesco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tesco#id> ;
+    graphlist:rationale "A British groceries and general merchandise retailer founded in Hackney, London, in 1919, with a UK grocery market share of around 28.4%."@en ;
+    graphlist:citation </companies/supermarkets#citation-tesco-1> .
+
+</companies/supermarkets#citation-tesco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tesco> ;
+    dcterms:title "Tesco - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

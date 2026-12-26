@@ -1,0 +1,13 @@
+# title: The sources cited most often
+PREFIX graphlist: <https://graphlist.net/ontology#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?source (SAMPLE(?t) AS ?title) (COUNT(?citation) AS ?citations)
+WHERE {
+  ?citation a graphlist:Citation ;
+            graphlist:source ?source ;
+            dcterms:title ?t .
+}
+GROUP BY ?source
+ORDER BY DESC(?citations) ?source
+LIMIT 20

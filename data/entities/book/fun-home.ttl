@@ -1,0 +1,3 @@
+</book/fun-home#id> a schema:Book ;
+    schema:name "Fun Home"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q428680> .

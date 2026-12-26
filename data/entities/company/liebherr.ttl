@@ -1,0 +1,4 @@
+</company/liebherr#id> a schema:Organization ;
+    schema:name "Liebherr"@en ;
+    schema:url <https://www.liebherr.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q662090> .

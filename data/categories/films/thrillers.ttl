@@ -1,0 +1,125 @@
+</films/thrillers#id> a graphlist:Category ;
+    skos:prefLabel "Thrillers"@en ;
+    schema:description "Suspense and psychological thrillers that won major awards or were chosen for national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q2484376> ;
+    skos:related </films/crime#id> , </books/thrillers#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/thrillers#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/thrillers#id> ;
+    graphlist:inclusionCriteria "Feature-length thriller films recognized years after release, with major awards or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/thrillers#entry-jaws> ,
+                 </films/thrillers#entry-memento> ,
+                 </films/thrillers#entry-north-by-northwest> ,
+                 </films/thrillers#entry-rear-window> ,
+                 </films/thrillers#entry-rebecca> ,
+                 </films/thrillers#entry-the-fugitive> ,
+                 </films/thrillers#entry-the-manchurian-candidate> ,
+                 </films/thrillers#entry-the-silence-of-the-lambs> ,
+                 </films/thrillers#entry-the-third-man> ,
+                 </films/thrillers#entry-vertigo> .
+
+</films/thrillers#entry-jaws> a graphlist:SelectionEntry ;
+    graphlist:entity </film/jaws#id> ;
+    graphlist:rationale "A 1975 thriller directed by Steven Spielberg from the 1974 novel by Peter Benchley, selected for the National Film Registry in 2001."@en ;
+    graphlist:citation </films/thrillers#citation-jaws-1> .
+
+</films/thrillers#citation-jaws-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jaws_(film)> ;
+    dcterms:title "Jaws (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-memento> a graphlist:SelectionEntry ;
+    graphlist:entity </film/memento#id> ;
+    graphlist:rationale "A 2000 neo-noir psychological thriller written and directed by Christopher Nolan, selected for the National Film Registry in 2017."@en ;
+    graphlist:citation </films/thrillers#citation-memento-1> .
+
+</films/thrillers#citation-memento-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Memento_(film)> ;
+    dcterms:title "Memento (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-north-by-northwest> a graphlist:SelectionEntry ;
+    graphlist:entity </film/north-by-northwest#id> ;
+    graphlist:rationale "A 1959 spy thriller directed by Alfred Hitchcock, nominated for three Academy Awards and selected for the National Film Registry in 1995."@en ;
+    graphlist:citation </films/thrillers#citation-north-by-northwest-1> .
+
+</films/thrillers#citation-north-by-northwest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/North_by_Northwest> ;
+    dcterms:title "North by Northwest - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-rear-window> a graphlist:SelectionEntry ;
+    graphlist:entity </film/rear-window#id> ;
+    graphlist:rationale "A 1954 mystery thriller directed by Alfred Hitchcock that received four Academy Award nominations and was selected for the National Film Registry in 1997."@en ;
+    graphlist:citation </films/thrillers#citation-rear-window-1> .
+
+</films/thrillers#citation-rear-window-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rear_Window> ;
+    dcterms:title "Rear Window - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-rebecca> a graphlist:SelectionEntry ;
+    graphlist:entity </film/rebecca#id> ;
+    graphlist:rationale "A 1940 romantic psychological thriller directed by Alfred Hitchcock that won the Academy Award for Best Picture, the only film he directed to do so."@en ;
+    graphlist:citation </films/thrillers#citation-rebecca-1> .
+
+</films/thrillers#citation-rebecca-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rebecca_(1940_film)> ;
+    dcterms:title "Rebecca (1940 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-the-fugitive> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-fugitive#id> ;
+    graphlist:rationale "A 1993 action thriller directed by Andrew Davis, nominated for seven Academy Awards including Best Picture, with Tommy Lee Jones winning Best Supporting Actor."@en ;
+    graphlist:citation </films/thrillers#citation-the-fugitive-1> .
+
+</films/thrillers#citation-the-fugitive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Fugitive_(1993_film)> ;
+    dcterms:title "The Fugitive (1993 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-the-manchurian-candidate> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-manchurian-candidate#id> ;
+    graphlist:rationale "A 1962 psychological political thriller nominated for two Academy Awards, with Angela Lansbury winning the Golden Globe Award for Best Supporting Actress."@en ;
+    graphlist:citation </films/thrillers#citation-the-manchurian-candidate-1> .
+
+</films/thrillers#citation-the-manchurian-candidate-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Manchurian_Candidate_(1962_film)> ;
+    dcterms:title "The Manchurian Candidate (1962 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-the-silence-of-the-lambs> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-silence-of-the-lambs#id> ;
+    graphlist:rationale "A 1991 psychological horror thriller directed by Jonathan Demme, the third film to win the \"Big Five\" Academy Awards."@en ;
+    graphlist:citation </films/thrillers#citation-the-silence-of-the-lambs-1> .
+
+</films/thrillers#citation-the-silence-of-the-lambs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)> ;
+    dcterms:title "The Silence of the Lambs (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-the-third-man> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-third-man#id> ;
+    graphlist:rationale "A 1949 film noir directed by Carol Reed and written by Graham Greene, whose title theme by Anton Karas topped the international music charts in 1950."@en ;
+    graphlist:citation </films/thrillers#citation-the-third-man-1> .
+
+</films/thrillers#citation-the-third-man-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Third_Man> ;
+    dcterms:title "The Third Man - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/thrillers#entry-vertigo> a graphlist:SelectionEntry ;
+    graphlist:entity </film/vertigo#id> ;
+    graphlist:rationale "A 1958 psychological thriller produced and directed by Alfred Hitchcock, one of the first 25 films selected for the National Film Registry in 1989."@en ;
+    graphlist:citation </films/thrillers#citation-vertigo-1> .
+
+</films/thrillers#citation-vertigo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vertigo_(film)> ;
+    dcterms:title "Vertigo (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

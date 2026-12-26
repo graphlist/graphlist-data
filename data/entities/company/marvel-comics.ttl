@@ -1,0 +1,4 @@
+</company/marvel-comics#id> a schema:Organization ;
+    schema:name "Marvel Comics"@en ;
+    schema:url <https://www.marvel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q173496> .

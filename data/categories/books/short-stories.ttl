@@ -1,0 +1,90 @@
+</books/short-stories#id> a graphlist:Category ;
+    skos:prefLabel "Short Story Collections"@en ;
+    schema:description "Short story collections that won the Pulitzer Prize, the Frank O'Connor Award or are called landmarks of the form."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026542> ;
+    graphlist:memberType schema:Book .
+
+</books/short-stories#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/short-stories#id> ;
+    graphlist:inclusionCriteria "Short story collections that won a major prize such as the Pulitzer Prize for Fiction or the Frank O'Connor International Short Story Award, or that independent sources rank among the greatest or most ambitious collections."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/short-stories#entry-blind-willow-sleeping-woman> ,
+                 </books/short-stories#entry-interpreter-of-maladies> ,
+                 </books/short-stories#entry-pastoralia> ,
+                 </books/short-stories#entry-unaccustomed-earth> ,
+                 </books/short-stories#entry-what-we-talk-about-when-we-talk-about-anne-frank> ,
+                 </books/short-stories#entry-what-we-talk-about-when-we-talk-about-love> .
+
+</books/short-stories#entry-blind-willow-sleeping-woman> a graphlist:SelectionEntry ;
+    graphlist:entity </book/blind-willow-sleeping-woman#id> ;
+    graphlist:rationale "Haruki Murakami's collection of 24 stories written between 1980 and 2005, winner of the 2006 Frank O'Connor International Short Story Award."@en ;
+    graphlist:citation </books/short-stories#citation-blind-willow-sleeping-woman-1> , </books/short-stories#citation-blind-willow-sleeping-woman-2> .
+
+</books/short-stories#citation-blind-willow-sleeping-woman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blind_Willow,_Sleeping_Woman> ;
+    dcterms:title "Blind Willow, Sleeping Woman - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#citation-blind-willow-sleeping-woman-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frank_O%27Connor_International_Short_Story_Award> ;
+    dcterms:title "Frank O'Connor International Short Story Award - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#entry-interpreter-of-maladies> a graphlist:SelectionEntry ;
+    graphlist:entity </book/interpreter-of-maladies#id> ;
+    graphlist:rationale "Jhumpa Lahiri's 1999 collection of nine stories, which won the Pulitzer Prize for Fiction and the Hemingway Foundation/PEN Award in 2000 and has sold over 15 million copies."@en ;
+    graphlist:citation </books/short-stories#citation-interpreter-of-maladies-1> .
+
+</books/short-stories#citation-interpreter-of-maladies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Interpreter_of_Maladies> ;
+    dcterms:title "Interpreter of Maladies - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#entry-pastoralia> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pastoralia#id> ;
+    graphlist:rationale "George Saunders's 2000 collection, ranked the fifth-greatest book of the 2000s by the literary magazine The Millions."@en ;
+    graphlist:citation </books/short-stories#citation-pastoralia-1> .
+
+</books/short-stories#citation-pastoralia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pastoralia> ;
+    dcterms:title "Pastoralia - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#entry-unaccustomed-earth> a graphlist:SelectionEntry ;
+    graphlist:entity </book/unaccustomed-earth#id> ;
+    graphlist:rationale "Jhumpa Lahiri's second collection, her first to debut at number one on the New York Times Best Seller list, winner of the 2008 Frank O'Connor International Short Story Award."@en ;
+    graphlist:citation </books/short-stories#citation-unaccustomed-earth-1> , </books/short-stories#citation-unaccustomed-earth-2> .
+
+</books/short-stories#citation-unaccustomed-earth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Unaccustomed_Earth> ;
+    dcterms:title "Unaccustomed Earth - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#citation-unaccustomed-earth-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frank_O%27Connor_International_Short_Story_Award> ;
+    dcterms:title "Frank O'Connor International Short Story Award - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#entry-what-we-talk-about-when-we-talk-about-anne-frank> a graphlist:SelectionEntry ;
+    graphlist:entity </book/what-we-talk-about-when-we-talk-about-anne-frank#id> ;
+    graphlist:rationale "Nathan Englander's 2012 collection of eight stories, a finalist for the Pulitzer Prize for Fiction and winner of the 2012 Frank O'Connor International Short Story Award."@en ;
+    graphlist:citation </books/short-stories#citation-what-we-talk-about-when-we-talk-about-anne-frank-1> .
+
+</books/short-stories#citation-what-we-talk-about-when-we-talk-about-anne-frank-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/What_We_Talk_About_When_We_Talk_About_Anne_Frank> ;
+    dcterms:title "What We Talk About When We Talk About Anne Frank - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/short-stories#entry-what-we-talk-about-when-we-talk-about-love> a graphlist:SelectionEntry ;
+    graphlist:entity </book/what-we-talk-about-when-we-talk-about-love#id> ;
+    graphlist:rationale "Raymond Carver's 1981 collection, considered by many one of the most ambitious short-story collections in American literature."@en ;
+    graphlist:citation </books/short-stories#citation-what-we-talk-about-when-we-talk-about-love-1> .
+
+</books/short-stories#citation-what-we-talk-about-when-we-talk-about-love-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/What_We_Talk_About_When_We_Talk_About_Love> ;
+    dcterms:title "What We Talk About When We Talk About Love - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

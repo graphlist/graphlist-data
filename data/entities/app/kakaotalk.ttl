@@ -1,0 +1,4 @@
+</app/kakaotalk#id> a schema:SoftwareApplication ;
+    schema:name "KakaoTalk"@en ;
+    schema:url <https://www.kakaocorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127293> .

@@ -1,0 +1,5 @@
+</app/imovie#id> a schema:SoftwareApplication ;
+    schema:name "iMovie"@en ;
+    schema:url <http://www.apple.com/imovie/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9558> .

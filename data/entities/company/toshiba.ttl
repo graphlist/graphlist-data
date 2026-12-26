@@ -1,0 +1,4 @@
+</company/toshiba#id> a schema:Organization ;
+    schema:name "Toshiba"@en ;
+    schema:url <https://www.global.toshiba/ww/top.html> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49125> .

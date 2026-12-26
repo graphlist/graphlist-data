@@ -1,0 +1,5 @@
+</app/notion#id> a schema:SoftwareApplication ;
+    schema:name "Notion"@en ;
+    schema:url <https://www.notion.com> ;
+    schema:provider </company/notion-labs#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60747998> .

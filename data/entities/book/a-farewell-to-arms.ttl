@@ -1,0 +1,3 @@
+</book/a-farewell-to-arms#id> a schema:Book ;
+    schema:name "A Farewell to Arms"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q235795> .

@@ -1,0 +1,4 @@
+</company/mistral-ai#id> a schema:Organization ;
+    schema:name "Mistral AI"@en ;
+    schema:url <https://mistral.ai/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q119718658> .

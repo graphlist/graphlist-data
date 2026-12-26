@@ -1,0 +1,4 @@
+</company/bw-group#id> a schema:Organization ;
+    schema:name "BW Group"@en ;
+    schema:url <http://www.bwgroup.net/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4836856> .

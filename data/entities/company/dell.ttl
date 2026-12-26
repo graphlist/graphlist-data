@@ -1,0 +1,4 @@
+</company/dell#id> a schema:Organization ;
+    schema:name "Dell Technologies"@en ;
+    schema:url <https://www.delltechnologies.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27500963> .

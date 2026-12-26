@@ -1,0 +1,4 @@
+</company/kitchenaid#id> a schema:Organization ;
+    schema:name "KitchenAid"@en ;
+    schema:url <https://www.kitchenaid.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1743850> .

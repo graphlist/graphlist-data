@@ -1,0 +1,3 @@
+</book/the-year-of-magical-thinking#id> a schema:Book ;
+    schema:name "The Year of Magical Thinking"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q993664> .

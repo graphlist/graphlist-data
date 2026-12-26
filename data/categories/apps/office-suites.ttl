@@ -1,0 +1,103 @@
+</apps/office-suites#id> a graphlist:Category ;
+    skos:prefLabel "Office Suites"@en ;
+    schema:description "Suites for documents, spreadsheets and presentations, both online and installed, free and paid."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Productivity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q207170> ;
+    skos:related </apps/note-taking#id> , </apps/cloud-storage#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/office-suites#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/office-suites#id> ;
+    graphlist:inclusionCriteria "Office suites with word processing, spreadsheets and presentations, described as office or productivity suites in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/office-suites#entry-collabora-online> ,
+                 </apps/office-suites#entry-google-workspace> ,
+                 </apps/office-suites#entry-iwork> ,
+                 </apps/office-suites#entry-libreoffice> ,
+                 </apps/office-suites#entry-microsoft-365> ,
+                 </apps/office-suites#entry-onlyoffice> ,
+                 </apps/office-suites#entry-wps-office> ,
+                 </apps/office-suites#entry-zoho-office-suite> .
+
+</apps/office-suites#entry-collabora-online> a graphlist:SelectionEntry ;
+    graphlist:entity </app/collabora-online#id> ;
+    graphlist:rationale "An open-source online office suite developed by Collabora for real-time collaborative editing of documents, spreadsheets and presentations in web browsers."@en ;
+    graphlist:citation </apps/office-suites#citation-collabora-online-1> .
+
+</apps/office-suites#citation-collabora-online-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Collabora_Online> ;
+    dcterms:title "Collabora Online - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-google-workspace> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-workspace#id> ;
+    graphlist:rationale "A collection of cloud productivity and collaboration tools developed by Google, including Gmail, Calendar, Meet, Drive and the Google Docs Editors suite."@en ;
+    graphlist:citation </apps/office-suites#citation-google-workspace-1> .
+
+</apps/office-suites#citation-google-workspace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Workspace> ;
+    dcterms:title "Google Workspace - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-iwork> a graphlist:SelectionEntry ;
+    graphlist:entity </app/iwork#id> ;
+    graphlist:rationale "An office suite created by Apple for macOS, iPadOS and iOS, made up of Keynote, Pages and Numbers, also available through the iCloud website."@en ;
+    graphlist:citation </apps/office-suites#citation-iwork-1> .
+
+</apps/office-suites#citation-iwork-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IWork> ;
+    dcterms:title "IWork - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-libreoffice> a graphlist:SelectionEntry ;
+    graphlist:entity </app/libreoffice#id> ;
+    graphlist:rationale "A free and open-source office suite developed by The Document Foundation, created in 2010 as a fork of OpenOffice.org."@en ;
+    graphlist:citation </apps/office-suites#citation-libreoffice-1> .
+
+</apps/office-suites#citation-libreoffice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LibreOffice> ;
+    dcterms:title "LibreOffice - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-microsoft-365> a graphlist:SelectionEntry ;
+    graphlist:entity </app/microsoft-365#id> ;
+    graphlist:rationale "A product family of productivity software, collaboration tools and cloud services developed by Microsoft, previously called Office 365, including Word, Excel and PowerPoint."@en ;
+    graphlist:citation </apps/office-suites#citation-microsoft-365-1> .
+
+</apps/office-suites#citation-microsoft-365-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_365> ;
+    dcterms:title "Microsoft 365 - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-onlyoffice> a graphlist:SelectionEntry ;
+    graphlist:entity </app/onlyoffice#id> ;
+    graphlist:rationale "An office suite and collaborative platform, formerly TeamLab, with web, desktop and mobile editors for documents, spreadsheets, presentations and PDFs."@en ;
+    graphlist:citation </apps/office-suites#citation-onlyoffice-1> .
+
+</apps/office-suites#citation-onlyoffice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OnlyOffice> ;
+    dcterms:title "OnlyOffice - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-wps-office> a graphlist:SelectionEntry ;
+    graphlist:entity </app/wps-office#id> ;
+    graphlist:rationale "An office suite for Windows, macOS, Linux, iOS and Android developed by the Chinese software company Kingsoft, previously known as Kingsoft Office."@en ;
+    graphlist:citation </apps/office-suites#citation-wps-office-1> .
+
+</apps/office-suites#citation-wps-office-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WPS_Office> ;
+    dcterms:title "WPS Office - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/office-suites#entry-zoho-office-suite> a graphlist:SelectionEntry ;
+    graphlist:entity </app/zoho-office-suite#id> ;
+    graphlist:rationale "An online office suite developed by Zoho Corporation."@en ;
+    graphlist:citation </apps/office-suites#citation-zoho-office-suite-1> .
+
+</apps/office-suites#citation-zoho-office-suite-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zoho_Office_Suite> ;
+    dcterms:title "Zoho Office Suite - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

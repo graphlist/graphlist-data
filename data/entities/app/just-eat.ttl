@@ -1,0 +1,5 @@
+</app/just-eat#id> a schema:Service ;
+    schema:name "Just Eat"@en ;
+    schema:url <https://www.justeattakeaway.com/> ;
+    schema:provider </company/just-eat-takeaway#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6315697> .

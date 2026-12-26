@@ -1,0 +1,4 @@
+</company/dior#id> a schema:Organization ;
+    schema:name "Christian Dior"@en ;
+    schema:url <https://www.dior.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q542767> .

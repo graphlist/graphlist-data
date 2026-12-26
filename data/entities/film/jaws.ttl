@@ -1,0 +1,3 @@
+</film/jaws#id> a schema:Movie ;
+    schema:name "Jaws"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q189505> .

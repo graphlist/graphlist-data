@@ -1,0 +1,4 @@
+</company/parker#id> a schema:Organization ;
+    schema:name "Parker Pen Company"@en ;
+    schema:url <https://www.parkerpen.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q546004> .

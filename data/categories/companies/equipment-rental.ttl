@@ -1,0 +1,92 @@
+</companies/equipment-rental#id> a graphlist:Category ;
+    skos:prefLabel "Equipment Rental Companies"@en ;
+    schema:description "Companies that rent construction machinery, tools and power equipment to builders and industry."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Construction"@en ;
+    skos:related </companies/construction#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/equipment-rental#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/equipment-rental#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is renting construction, industrial or power equipment, described as equipment rental or hire companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/equipment-rental#entry-aggreko> ,
+                 </companies/equipment-rental#entry-boels> ,
+                 </companies/equipment-rental#entry-herc> ,
+                 </companies/equipment-rental#entry-hss-hire> ,
+                 </companies/equipment-rental#entry-speedy-hire> ,
+                 </companies/equipment-rental#entry-sunbelt-rentals> ,
+                 </companies/equipment-rental#entry-united-rentals> .
+
+</companies/equipment-rental#entry-aggreko> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aggreko#id> ;
+    graphlist:rationale "A global supplier of mobile and modular power, temperature control equipment and energy services, headquartered in Glasgow and founded in 1962."@en ;
+    graphlist:citation </companies/equipment-rental#citation-aggreko-1> .
+
+</companies/equipment-rental#citation-aggreko-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aggreko> ;
+    dcterms:title "Aggreko - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-boels> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boels#id> ;
+    graphlist:rationale "An equipment rental company based in Sittard, Netherlands, which as of 2024 has over 8,500 employees."@en ;
+    graphlist:citation </companies/equipment-rental#citation-boels-1> .
+
+</companies/equipment-rental#citation-boels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boels_Rental> ;
+    dcterms:title "Boels Rental - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-herc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/herc#id> ;
+    graphlist:rationale "An equipment rental company, formerly a subsidiary of The Hertz Corporation until it was spun off as a separate company in 2016, providing rentals of heavy equipment."@en ;
+    graphlist:citation </companies/equipment-rental#citation-herc-1> .
+
+</companies/equipment-rental#citation-herc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Herc_Rentals> ;
+    dcterms:title "Herc Rentals - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-hss-hire> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hss-hire#id> ;
+    graphlist:rationale "A supplier of tool and equipment hire in the United Kingdom and Ireland, and a logistical and technical partner to businesses of all sizes."@en ;
+    graphlist:citation </companies/equipment-rental#citation-hss-hire-1> .
+
+</companies/equipment-rental#citation-hss-hire-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HSS_Hire> ;
+    dcterms:title "HSS Hire - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-speedy-hire> a graphlist:SelectionEntry ;
+    graphlist:entity </company/speedy-hire#id> ;
+    graphlist:rationale "A British provider of tools and equipment hire that also provides services to the construction, infrastructure and industrial markets."@en ;
+    graphlist:citation </companies/equipment-rental#citation-speedy-hire-1> .
+
+</companies/equipment-rental#citation-speedy-hire-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Speedy_Hire> ;
+    dcterms:title "Speedy Hire - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-sunbelt-rentals> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sunbelt-rentals#id> ;
+    graphlist:rationale "An American-British industrial equipment rental company based in London and South Carolina, domiciled in Delaware."@en ;
+    graphlist:citation </companies/equipment-rental#citation-sunbelt-rentals-1> .
+
+</companies/equipment-rental#citation-sunbelt-rentals-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sunbelt_Rentals> ;
+    dcterms:title "Sunbelt Rentals - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/equipment-rental#entry-united-rentals> a graphlist:SelectionEntry ;
+    graphlist:entity </company/united-rentals#id> ;
+    graphlist:rationale "An American equipment rental company with about 16 percent of the North American market as of 2022."@en ;
+    graphlist:citation </companies/equipment-rental#citation-united-rentals-1> .
+
+</companies/equipment-rental#citation-united-rentals-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Rentals> ;
+    dcterms:title "United Rentals - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

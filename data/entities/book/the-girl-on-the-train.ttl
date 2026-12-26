@@ -1,0 +1,3 @@
+</book/the-girl-on-the-train#id> a schema:Book ;
+    schema:name "The Girl on the Train"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19843206> .

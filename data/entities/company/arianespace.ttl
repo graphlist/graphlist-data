@@ -1,0 +1,4 @@
+</company/arianespace#id> a schema:Organization ;
+    schema:name "Arianespace"@en ;
+    schema:url <https://www.arianespace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q309867> .

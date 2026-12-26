@@ -1,0 +1,4 @@
+</company/dow#id> a schema:Organization ;
+    schema:name "Dow"@en ;
+    schema:url <http://www.dow.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q855639> .

@@ -1,0 +1,125 @@
+</books/fantasy#id> a graphlist:Category ;
+    skos:prefLabel "Fantasy Novels"@en ;
+    schema:description "Fantasy novels of magic, invented worlds and old myths that won major awards or shaped the genre."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026333> ;
+    skos:related </books/science-fiction#id> ;
+    graphlist:memberType schema:Book .
+
+</books/fantasy#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/fantasy#id> ;
+    graphlist:inclusionCriteria "Fantasy novels that won a major award such as the Hugo, Nebula, World Fantasy or Mythopoeic Award, or that are widely recognised as defining works of the genre in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/fantasy#entry-a-game-of-thrones> ,
+                 </books/fantasy#entry-a-wizard-of-earthsea> ,
+                 </books/fantasy#entry-american-gods> ,
+                 </books/fantasy#entry-little-big> ,
+                 </books/fantasy#entry-piranesi> ,
+                 </books/fantasy#entry-the-fifth-season> ,
+                 </books/fantasy#entry-the-hobbit> ,
+                 </books/fantasy#entry-the-last-unicorn> ,
+                 </books/fantasy#entry-the-lord-of-the-rings> ,
+                 </books/fantasy#entry-uprooted> .
+
+</books/fantasy#entry-a-game-of-thrones> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-game-of-thrones#id> ;
+    graphlist:rationale "George R. R. Martin's 1996 epic fantasy, the first book of A Song of Ice and Fire, which won the 1997 Locus Award for Best Fantasy Novel."@en ;
+    graphlist:citation </books/fantasy#citation-a-game-of-thrones-1> .
+
+</books/fantasy#citation-a-game-of-thrones-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Game_of_Thrones> ;
+    dcterms:title "A Game of Thrones - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-a-wizard-of-earthsea> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-wizard-of-earthsea#id> ;
+    graphlist:rationale "Ursula K. Le Guin's 1968 novel, regarded as a classic of children's literature and of fantasy, which won the Boston Globe–Horn Book Award in 1969."@en ;
+    graphlist:citation </books/fantasy#citation-a-wizard-of-earthsea-1> .
+
+</books/fantasy#citation-a-wizard-of-earthsea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea> ;
+    dcterms:title "A Wizard of Earthsea - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-american-gods> a graphlist:SelectionEntry ;
+    graphlist:entity </book/american-gods#id> ;
+    graphlist:rationale "Neil Gaiman's 2001 novel blending Americana with ancient and modern mythology, which won the 2002 Hugo and Nebula awards."@en ;
+    graphlist:citation </books/fantasy#citation-american-gods-1> .
+
+</books/fantasy#citation-american-gods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Gods> ;
+    dcterms:title "American Gods - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-little-big> a graphlist:SelectionEntry ;
+    graphlist:entity </book/little-big#id> ;
+    graphlist:rationale "John Crowley's 1981 contemporary fantasy novel, subtitled The Fairies' Parliament, which won the World Fantasy Award in 1982."@en ;
+    graphlist:citation </books/fantasy#citation-little-big-1> .
+
+</books/fantasy#citation-little-big-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Little,_Big> ;
+    dcterms:title "Little, Big - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-piranesi> a graphlist:SelectionEntry ;
+    graphlist:entity </book/piranesi#id> ;
+    graphlist:rationale "Susanna Clarke's 2020 speculative novel, which won the 2021 Women's Prize for Fiction and was nominated for the Hugo Award for Best Novel."@en ;
+    graphlist:citation </books/fantasy#citation-piranesi-1> .
+
+</books/fantasy#citation-piranesi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Piranesi_(novel)> ;
+    dcterms:title "Piranesi (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-the-fifth-season> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-fifth-season#id> ;
+    graphlist:rationale "N. K. Jemisin's 2015 science fantasy novel, the first volume of the Broken Earth series, which won the Hugo Award for Best Novel in 2016."@en ;
+    graphlist:citation </books/fantasy#citation-the-fifth-season-1> .
+
+</books/fantasy#citation-the-fifth-season-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Fifth_Season_(novel)> ;
+    dcterms:title "The Fifth Season (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-the-hobbit> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hobbit#id> ;
+    graphlist:rationale "J. R. R. Tolkien's 1937 children's fantasy novel, nominated for the Carnegie Medal and awarded a New York Herald Tribune prize."@en ;
+    graphlist:citation </books/fantasy#citation-the-hobbit-1> .
+
+</books/fantasy#citation-the-hobbit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hobbit> ;
+    dcterms:title "The Hobbit - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-the-last-unicorn> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-last-unicorn#id> ;
+    graphlist:rationale "Peter S. Beagle's 1968 novel about a unicorn who believes she is the last of her kind, ranked fifth in Locus's 1987 poll of all-time best fantasy novels."@en ;
+    graphlist:citation </books/fantasy#citation-the-last-unicorn-1> .
+
+</books/fantasy#citation-the-last-unicorn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Last_Unicorn> ;
+    dcterms:title "The Last Unicorn - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-the-lord-of-the-rings> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-lord-of-the-rings#id> ;
+    graphlist:rationale "J. R. R. Tolkien's high fantasy novel set in Middle-earth, considered one of the most influential fantasy books ever written."@en ;
+    graphlist:citation </books/fantasy#citation-the-lord-of-the-rings-1> .
+
+</books/fantasy#citation-the-lord-of-the-rings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lord_of_the_Rings> ;
+    dcterms:title "The Lord of the Rings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/fantasy#entry-uprooted> a graphlist:SelectionEntry ;
+    graphlist:entity </book/uprooted#id> ;
+    graphlist:rationale "Naomi Novik's 2015 high fantasy novel based on Polish folklore, which won the Nebula Award for Best Novel and the Mythopoeic Award."@en ;
+    graphlist:citation </books/fantasy#citation-uprooted-1> .
+
+</books/fantasy#citation-uprooted-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uprooted_(novel)> ;
+    dcterms:title "Uprooted (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

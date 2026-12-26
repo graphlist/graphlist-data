@@ -1,0 +1,4 @@
+</company/electrify-america#id> a schema:Organization ;
+    schema:name "Electrify America"@en ;
+    schema:url <https://www.electrifyamerica.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q59773555> .

@@ -1,0 +1,4 @@
+</company/check-point#id> a schema:Organization ;
+    schema:name "Check Point"@en ;
+    schema:url <https://www.checkpoint.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q176587> .

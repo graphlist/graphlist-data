@@ -1,0 +1,4 @@
+</company/fuchs#id> a schema:Organization ;
+    schema:name "Fuchs"@en ;
+    schema:url <http://www.fuchs-oil.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q878404> .

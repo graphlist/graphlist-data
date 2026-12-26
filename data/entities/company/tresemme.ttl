@@ -1,0 +1,4 @@
+</company/tresemme#id> a schema:Organization ;
+    schema:name "TRESemmé"@en ;
+    schema:url <http://www.tresemme.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7671316> .

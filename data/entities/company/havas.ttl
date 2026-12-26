@@ -1,0 +1,4 @@
+</company/havas#id> a schema:Organization ;
+    schema:name "Havas"@en ;
+    schema:url <https://www.havas.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q516033> .

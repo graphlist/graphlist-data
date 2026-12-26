@@ -1,0 +1,4 @@
+</company/prologis#id> a schema:Organization ;
+    schema:name "Prologis"@en ;
+    schema:url <https://www.prologis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16983765> .

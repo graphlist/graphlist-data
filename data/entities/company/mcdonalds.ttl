@@ -1,0 +1,4 @@
+</company/mcdonalds#id> a schema:Organization ;
+    schema:name "McDonald's"@en ;
+    schema:url <https://www.mcdonalds.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q38076> .

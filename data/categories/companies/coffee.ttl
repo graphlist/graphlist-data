@@ -1,0 +1,71 @@
+</companies/coffee#id> a graphlist:Category ;
+    skos:prefLabel "Coffee Companies"@en ;
+    schema:description "Companies that roast, sell and brew coffee for homes and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1083> ;
+    skos:related </companies/coffee-shops#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/coffee#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/coffee#id> ;
+    graphlist:inclusionCriteria "Coffee roasters and coffee product makers sold in many countries, described as coffee companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/coffee#entry-illy> ,
+                 </companies/coffee#entry-jde-peets> ,
+                 </companies/coffee#entry-lavazza> ,
+                 </companies/coffee#entry-nespresso> ,
+                 </companies/coffee#entry-tchibo> .
+
+</companies/coffee#entry-illy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/illy#id> ;
+    graphlist:rationale "An Italian coffee company in Trieste that specializes in espresso, founded in 1933 and still family-controlled."@en ;
+    graphlist:citation </companies/coffee#citation-illy-1> .
+
+</companies/coffee#citation-illy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Illycaff%C3%A8> ;
+    dcterms:title "Illycaffè - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/coffee#entry-jde-peets> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jde-peets#id> ;
+    graphlist:rationale "A Dutch multinational coffee and tea company in Amsterdam that owns over 50 beverage brands, formed when Jacobs Douwe Egberts merged with Peet's Coffee in December 2019."@en ;
+    graphlist:citation </companies/coffee#citation-jde-peets-1> .
+
+</companies/coffee#citation-jde-peets-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JDE_Peet's> ;
+    dcterms:title "JDE Peet's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/coffee#entry-lavazza> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lavazza#id> ;
+    graphlist:rationale "An Italian manufacturer of coffee products, founded in Turin in 1895 by Luigi Lavazza."@en ;
+    graphlist:citation </companies/coffee#citation-lavazza-1> .
+
+</companies/coffee#citation-lavazza-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lavazza> ;
+    dcterms:title "Lavazza - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/coffee#entry-nespresso> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nespresso#id> ;
+    graphlist:rationale "An operating unit of the Nestlé Group in Vevey that sells machines and coffee capsules worldwide."@en ;
+    graphlist:citation </companies/coffee#citation-nespresso-1> .
+
+</companies/coffee#citation-nespresso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nespresso> ;
+    dcterms:title "Nespresso - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/coffee#entry-tchibo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tchibo#id> ;
+    graphlist:rationale "A German chain of coffee retailers and cafés in Hamburg with over 1,000 shops, known for non-coffee products that change weekly."@en ;
+    graphlist:citation </companies/coffee#citation-tchibo-1> .
+
+</companies/coffee#citation-tchibo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tchibo> ;
+    dcterms:title "Tchibo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

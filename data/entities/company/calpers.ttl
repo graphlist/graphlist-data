@@ -1,0 +1,4 @@
+</company/calpers#id> a schema:Organization ;
+    schema:name "CalPERS"@en ;
+    schema:url <http://www.calpers.ca.gov/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2933412> .

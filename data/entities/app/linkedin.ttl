@@ -1,0 +1,5 @@
+</app/linkedin#id> a schema:SoftwareApplication ;
+    schema:name "LinkedIn"@en ;
+    schema:url <https://www.linkedin.com> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213660> .

@@ -1,0 +1,29 @@
+{
+  "$comment": "FIXTURE: fictional Facts_Cache for the fictional fixture things, used by fixture builds of graphlist-site (browser tests, Lighthouse). Same format as facts/wikidata.json. Never used in production. No logo or cover files, so fixture builds fetch no images.",
+  "schemaVersion": 1,
+  "things": {
+    "book/clean-pipelines": {
+      "facts": {
+        "P136": [{ "id": "Q9990210", "label": "software engineering" }],
+        "P407": [{ "id": "Q9990211", "label": "English" }],
+        "P50": [{ "id": "Q9990212", "label": "Bea Example" }],
+        "P577": [{ "time": "2019-03" }]
+      },
+      "label": "Clean Pipelines",
+      "retrieved": "2026-10-15",
+      "wikidata": "Q9900201"
+    },
+    "company/acme-robotics": {
+      "facts": {
+        "P112": [{ "id": "Q9990103", "label": "Ada Example" }, { "id": "Q9990104", "label": "Max Sample" }],
+        "P159": [{ "country": { "id": "Q9990102", "label": "Exampleland" }, "id": "Q9990101", "label": "Exampleville" }],
+        "P17": [{ "id": "Q9990102", "label": "Exampleland" }],
+        "P414": [{ "id": "Q9990105", "label": "Example Exchange", "qualifiers": { "P249": ["ACME"] } }],
+        "P571": [{ "time": "2015-06-01" }]
+      },
+      "label": "Acme Robotics",
+      "retrieved": "2026-10-15",
+      "wikidata": "Q9900101"
+    }
+  }
+}

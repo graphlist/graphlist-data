@@ -1,0 +1,4 @@
+</company/ubs#id> a schema:Organization ;
+    schema:name "UBS"@en ;
+    schema:url <https://www.ubs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193199> .

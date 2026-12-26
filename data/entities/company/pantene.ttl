@@ -1,0 +1,4 @@
+</company/pantene#id> a schema:Organization ;
+    schema:name "Pantene"@en ;
+    schema:url <https://www.pantene.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1353013> .

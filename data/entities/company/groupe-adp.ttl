@@ -1,0 +1,4 @@
+</company/groupe-adp#id> a schema:Organization ;
+    schema:name "Groupe ADP"@en ;
+    schema:url <https://www.parisaeroport.fr/fr/homepage-groupe> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q794563> .

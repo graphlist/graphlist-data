@@ -1,0 +1,81 @@
+</companies/insurers#id> a graphlist:Category ;
+    skos:prefLabel "Insurance Companies"@en ;
+    schema:description "Large insurance groups that sell property, life and health cover in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Insurance"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6511> , <http://data.europa.eu/ux2/nace2.1/6512> ;
+    graphlist:memberType schema:Organization .
+
+</companies/insurers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/insurers#id> ;
+    graphlist:inclusionCriteria "Insurance groups that sell insurance in many countries, described as insurance companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/insurers#entry-allianz> ,
+                 </companies/insurers#entry-axa> ,
+                 </companies/insurers#entry-chubb> ,
+                 </companies/insurers#entry-metlife> ,
+                 </companies/insurers#entry-ping-an> ,
+                 </companies/insurers#entry-zurich> .
+
+</companies/insurers#entry-allianz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/allianz#id> ;
+    graphlist:rationale "A German multinational financial services company in Munich whose core businesses are insurance and asset management."@en ;
+    graphlist:citation </companies/insurers#citation-allianz-1> .
+
+</companies/insurers#citation-allianz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Allianz> ;
+    dcterms:title "Allianz - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurers#entry-axa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/axa#id> ;
+    graphlist:rationale "A French multinational insurance company in Paris with more than 92 million customers in 52 countries in 2025, grown from a mutual society set up in Rouen in 1817."@en ;
+    graphlist:citation </companies/insurers#citation-axa-1> .
+
+</companies/insurers#citation-axa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AXA> ;
+    dcterms:title "AXA - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurers#entry-chubb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chubb#id> ;
+    graphlist:rationale "An American-Swiss company incorporated in Zürich that provides property and casualty, accident and health, reinsurance and life insurance in 55 countries and territories."@en ;
+    graphlist:citation </companies/insurers#citation-chubb-1> .
+
+</companies/insurers#citation-chubb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chubb_Limited> ;
+    dcterms:title "Chubb Limited - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurers#entry-metlife> a graphlist:SelectionEntry ;
+    graphlist:entity </company/metlife#id> ;
+    graphlist:rationale "An American provider of insurance, annuities and employee benefit programs, founded in 1868, with around 90 million customers in over 60 countries."@en ;
+    graphlist:citation </companies/insurers#citation-metlife-1> .
+
+</companies/insurers#citation-metlife-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MetLife> ;
+    dcterms:title "MetLife - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurers#entry-ping-an> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ping-an#id> ;
+    graphlist:rationale "A Chinese financial services holding company founded in 1988 in Shenzhen whose subsidiaries provide insurance, banking and asset management."@en ;
+    graphlist:citation </companies/insurers#citation-ping-an-1> .
+
+</companies/insurers#citation-ping-an-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ping_An_Insurance> ;
+    dcterms:title "Ping An Insurance - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurers#entry-zurich> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zurich#id> ;
+    graphlist:rationale "A Swiss insurance company in Zürich with 55,000 employees, organized into General Insurance, Global Life and Farmers."@en ;
+    graphlist:citation </companies/insurers#citation-zurich-1> .
+
+</companies/insurers#citation-zurich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zurich_Insurance_Group> ;
+    dcterms:title "Zurich Insurance Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

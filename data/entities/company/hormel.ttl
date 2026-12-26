@@ -1,0 +1,4 @@
+</company/hormel#id> a schema:Organization ;
+    schema:name "Hormel Foods"@en ;
+    schema:url <http://www.hormel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1454852> .

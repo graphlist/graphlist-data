@@ -1,0 +1,71 @@
+</companies/skincare#id> a graphlist:Category ;
+    skos:prefLabel "Skincare Brands"@en ;
+    schema:description "Skincare brands sold in pharmacies, department stores and supermarkets in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Beauty & personal care"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2042> ;
+    skos:related </companies/beauty#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/skincare#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/skincare#id> ;
+    graphlist:inclusionCriteria "Skincare brands sold internationally, described as skin care brands or companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/skincare#entry-cerave> ,
+                 </companies/skincare#entry-cetaphil> ,
+                 </companies/skincare#entry-clinique> ,
+                 </companies/skincare#entry-neutrogena> ,
+                 </companies/skincare#entry-olay> .
+
+</companies/skincare#entry-cerave> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cerave#id> ;
+    graphlist:rationale "A dermatology and skin care brand owned by L'Oréal, a subsidiary of L'Oréal Dermatological Beauty."@en ;
+    graphlist:citation </companies/skincare#citation-cerave-1> .
+
+</companies/skincare#citation-cerave-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CeraVe> ;
+    dcterms:title "CeraVe - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/skincare#entry-cetaphil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cetaphil#id> ;
+    graphlist:rationale "A line of skin care products from the Swiss company Galderma, developed in 1947 in Texas."@en ;
+    graphlist:citation </companies/skincare#citation-cetaphil-1> .
+
+</companies/skincare#citation-cetaphil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cetaphil> ;
+    dcterms:title "Cetaphil - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/skincare#entry-clinique> a graphlist:SelectionEntry ;
+    graphlist:entity </company/clinique#id> ;
+    graphlist:rationale "An American maker of skincare, cosmetics and fragrances, begun in 1968 at Saks Fifth Avenue and a subsidiary of the Estée Lauder Companies."@en ;
+    graphlist:citation </companies/skincare#citation-clinique-1> .
+
+</companies/skincare#citation-clinique-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Clinique> ;
+    dcterms:title "Clinique - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/skincare#entry-neutrogena> a graphlist:SelectionEntry ;
+    graphlist:entity </company/neutrogena#id> ;
+    graphlist:rationale "An American company founded in 1930 that makes cosmetics, skin care and hair care, owned by Kenvue."@en ;
+    graphlist:citation </companies/skincare#citation-neutrogena-1> .
+
+</companies/skincare#citation-neutrogena-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Neutrogena> ;
+    dcterms:title "Neutrogena - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/skincare#entry-olay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/olay#id> ;
+    graphlist:rationale "An American skin care brand owned by Procter & Gamble."@en ;
+    graphlist:citation </companies/skincare#citation-olay-1> .
+
+</companies/skincare#citation-olay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Olay> ;
+    dcterms:title "Olay - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

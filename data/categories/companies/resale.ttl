@@ -1,0 +1,82 @@
+</companies/resale#id> a graphlist:Category ;
+    skos:prefLabel "Resale and Second-Hand Companies"@en ;
+    schema:description "Marketplaces and shops where people buy and sell pre-owned fashion and luxury goods."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4779> ;
+    skos:related </companies/fashion-brands#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/resale#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/resale#id> ;
+    graphlist:inclusionCriteria "Companies that run resale or second-hand marketplaces for clothing and luxury goods, described as resale platforms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/resale#entry-depop> ,
+                 </companies/resale#entry-poshmark> ,
+                 </companies/resale#entry-the-realreal> ,
+                 </companies/resale#entry-thredup> ,
+                 </companies/resale#entry-vestiaire-collective> ,
+                 </companies/resale#entry-vinted> .
+
+</companies/resale#entry-depop> a graphlist:SelectionEntry ;
+    graphlist:entity </company/depop#id> ;
+    graphlist:rationale "A social e-commerce company headquartered in London that operates an online marketplace."@en ;
+    graphlist:citation </companies/resale#citation-depop-1> .
+
+</companies/resale#citation-depop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Depop> ;
+    dcterms:title "Depop - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/resale#entry-poshmark> a graphlist:SelectionEntry ;
+    graphlist:entity </company/poshmark#id> ;
+    graphlist:rationale "A social commerce marketplace where users buy and sell new and second-hand fashion, home goods and electronics, with over 80 million users."@en ;
+    graphlist:citation </companies/resale#citation-poshmark-1> .
+
+</companies/resale#citation-poshmark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Poshmark> ;
+    dcterms:title "Poshmark - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/resale#entry-the-realreal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/the-realreal#id> ;
+    graphlist:rationale "An online marketplace for buying and selling luxury goods authenticated by experts, started in 2011 by Julie Wainwright."@en ;
+    graphlist:citation </companies/resale#citation-the-realreal-1> .
+
+</companies/resale#citation-the-realreal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_RealReal> ;
+    dcterms:title "The RealReal - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/resale#entry-thredup> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thredup#id> ;
+    graphlist:rationale "An American company that operates an online resale platform for second-hand clothing, footwear and accessories, founded in 2009."@en ;
+    graphlist:citation </companies/resale#citation-thredup-1> .
+
+</companies/resale#citation-thredup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ThredUp> ;
+    dcterms:title "ThredUp - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/resale#entry-vestiaire-collective> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vestiaire-collective#id> ;
+    graphlist:rationale "A global platform for buying and selling pre-owned luxury and designer fashion."@en ;
+    graphlist:citation </companies/resale#citation-vestiaire-collective-1> .
+
+</companies/resale#citation-vestiaire-collective-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vestiaire_Collective> ;
+    dcterms:title "Vestiaire Collective - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/resale#entry-vinted> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vinted#id> ;
+    graphlist:rationale "A Lithuanian technology company, formerly Mano Drabužiai, best known for its peer-to-peer second-hand marketplace."@en ;
+    graphlist:citation </companies/resale#citation-vinted-1> .
+
+</companies/resale#citation-vinted-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vinted> ;
+    dcterms:title "Vinted - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

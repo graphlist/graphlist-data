@@ -1,0 +1,4 @@
+</company/julius-baer#id> a schema:Organization ;
+    schema:name "Julius Baer"@en ;
+    schema:url <https://www.juliusbaer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q671901> .

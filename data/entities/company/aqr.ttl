@@ -1,0 +1,4 @@
+</company/aqr#id> a schema:Organization ;
+    schema:name "AQR Capital Management"@en ;
+    schema:url <http://www.aqr.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4653518> .

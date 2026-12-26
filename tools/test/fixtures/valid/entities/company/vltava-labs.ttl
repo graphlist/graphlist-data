@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/vltava-labs#id> a schema:Organization ;
+    schema:name "Vltava Labs"@en ;
+    schema:url <https://vltava-labs.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900109> .

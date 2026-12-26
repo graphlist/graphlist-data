@@ -1,0 +1,92 @@
+</companies/contract-research#id> a graphlist:Category ;
+    skos:prefLabel "Contract Research Organizations"@en ;
+    schema:description "Companies that run clinical trials and research services for pharmaceutical and biotech clients."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Life science tools & services"@en ;
+    skos:related </companies/life-science-tools#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/contract-research#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/contract-research#id> ;
+    graphlist:inclusionCriteria "Contract research organizations that conduct clinical trials or research on behalf of pharmaceutical and biotechnology companies, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/contract-research#entry-charles-river> ,
+                 </companies/contract-research#entry-fortrea> ,
+                 </companies/contract-research#entry-icon> ,
+                 </companies/contract-research#entry-iqvia> ,
+                 </companies/contract-research#entry-medpace> ,
+                 </companies/contract-research#entry-parexel> ,
+                 </companies/contract-research#entry-syneos-health> .
+
+</companies/contract-research#entry-charles-river> a graphlist:SelectionEntry ;
+    graphlist:entity </company/charles-river#id> ;
+    graphlist:rationale "An American life sciences company and contract research organization in Wilmington, Massachusetts, founded in 1947, with over 20,000 employees as of 2024."@en ;
+    graphlist:citation </companies/contract-research#citation-charles-river-1> .
+
+</companies/contract-research#citation-charles-river-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Charles_River_Laboratories> ;
+    dcterms:title "Charles River Laboratories - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-fortrea> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fortrea#id> ;
+    graphlist:rationale "An American contract research organization in Durham, North Carolina, with operations in approximately 100 countries."@en ;
+    graphlist:citation </companies/contract-research#citation-fortrea-1> .
+
+</companies/contract-research#citation-fortrea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fortrea> ;
+    dcterms:title "Fortrea - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-icon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/icon#id> ;
+    graphlist:rationale "An Irish-headquartered multinational clinical research organization with approximately 40,100 employees in 55 countries as of December 2025."@en ;
+    graphlist:citation </companies/contract-research#citation-icon-1> .
+
+</companies/contract-research#citation-icon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ICON_plc> ;
+    dcterms:title "ICON plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-iqvia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/iqvia#id> ;
+    graphlist:rationale "An American health information technology and clinical research company in Durham, North Carolina, formed in 2016 by the merger of Quintiles and IMS Health."@en ;
+    graphlist:citation </companies/contract-research#citation-iqvia-1> .
+
+</companies/contract-research#citation-iqvia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IQVIA> ;
+    dcterms:title "IQVIA - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-medpace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/medpace#id> ;
+    graphlist:rationale "A global clinical research organization in Cincinnati, Ohio, employing approximately 6,500 people."@en ;
+    graphlist:citation </companies/contract-research#citation-medpace-1> .
+
+</companies/contract-research#citation-medpace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Medpace> ;
+    dcterms:title "Medpace - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-parexel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/parexel#id> ;
+    graphlist:rationale "An American contract research organization founded in 1982 that conducts clinical trials on behalf of pharmaceutical and biotechnology clients."@en ;
+    graphlist:citation </companies/contract-research#citation-parexel-1> .
+
+</companies/contract-research#citation-parexel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parexel> ;
+    dcterms:title "Parexel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/contract-research#entry-syneos-health> a graphlist:SelectionEntry ;
+    graphlist:entity </company/syneos-health#id> ;
+    graphlist:rationale "An American company in Morrisville, North Carolina, that provides contract research and commercial services to pharmaceutical and biotechnology companies."@en ;
+    graphlist:citation </companies/contract-research#citation-syneos-health-1> .
+
+</companies/contract-research#citation-syneos-health-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Syneos_Health> ;
+    dcterms:title "Syneos Health - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

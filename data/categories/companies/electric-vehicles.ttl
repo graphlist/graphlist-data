@@ -1,0 +1,91 @@
+</companies/electric-vehicles#id> a graphlist:Category ;
+    skos:prefLabel "Electric Vehicle Makers"@en ;
+    schema:description "Carmakers that design and sell electric cars, SUVs and trucks, from established brands to newer makers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/electric-vehicles#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/electric-vehicles#id> ;
+    graphlist:inclusionCriteria "Carmakers whose main business is electric vehicles, selling models to the public in at least one large market and documented in independent reference sources. Traditional carmakers with electric ranges are not included."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/electric-vehicles#entry-byd> ,
+                 </companies/electric-vehicles#entry-lucid> ,
+                 </companies/electric-vehicles#entry-nio> ,
+                 </companies/electric-vehicles#entry-polestar> ,
+                 </companies/electric-vehicles#entry-rivian> ,
+                 </companies/electric-vehicles#entry-tesla> ,
+                 </companies/electric-vehicles#entry-xpeng> .
+
+</companies/electric-vehicles#entry-byd> a graphlist:SelectionEntry ;
+    graphlist:entity </company/byd#id> ;
+    graphlist:rationale "Became the world's largest electric carmaker in 2025, building battery-electric and plug-in hybrid cars, buses and trucks with batteries from its own group."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-byd-1> .
+
+</companies/electric-vehicles#citation-byd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BYD_Auto> ;
+    dcterms:title "BYD Auto - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-lucid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lucid#id> ;
+    graphlist:rationale "Makes the Lucid Air sedan and Lucid Gravity SUV in Arizona, and supplies electric powertrain technology to other carmakers, including Aston Martin."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-lucid-1> .
+
+</companies/electric-vehicles#citation-lucid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lucid_Motors> ;
+    dcterms:title "Lucid Motors - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-nio> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nio#id> ;
+    graphlist:rationale "A Shanghai carmaker that designs electric sedans and SUVs and runs nearly 4,000 battery-swapping stations, mostly in China."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-nio-1> .
+
+</companies/electric-vehicles#citation-nio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nio_Inc.> ;
+    dcterms:title "Nio Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-polestar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/polestar#id> ;
+    graphlist:rationale "A Swedish electric car brand owned mainly by Geely and Volvo Cars, which builds its cars in Volvo and Geely factories in several countries."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-polestar-1> .
+
+</companies/electric-vehicles#citation-polestar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Polestar> ;
+    dcterms:title "Polestar - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-rivian> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rivian#id> ;
+    graphlist:rationale "Makes an electric pickup truck and SUVs on a shared \"skateboard\" platform, and an electric delivery van used by Amazon."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-rivian-1> .
+
+</companies/electric-vehicles#citation-rivian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rivian> ;
+    dcterms:title "Rivian - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-tesla> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tesla#id> ;
+    graphlist:rationale "Designs and builds battery-electric cars from the Model S to the Cybertruck, and led the battery-electric market in 2024 with a 17.6% share."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-tesla-1> .
+
+</companies/electric-vehicles#citation-tesla-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tesla,_Inc.> ;
+    dcterms:title "Tesla, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/electric-vehicles#entry-xpeng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xpeng#id> ;
+    graphlist:rationale "A Guangzhou electric carmaker that develops its own driver-assistance systems, in-car operating system and powertrain technology."@en ;
+    graphlist:citation </companies/electric-vehicles#citation-xpeng-1> .
+
+</companies/electric-vehicles#citation-xpeng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/XPeng> ;
+    dcterms:title "XPeng - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

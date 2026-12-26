@@ -1,0 +1,4 @@
+</company/lidl#id> a schema:Organization ;
+    schema:name "Lidl"@en ;
+    schema:url <https://www.lidl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q151954> .

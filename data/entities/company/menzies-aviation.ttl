@@ -1,0 +1,4 @@
+</company/menzies-aviation#id> a schema:Organization ;
+    schema:name "Menzies Aviation"@en ;
+    schema:url <https://menziesaviation.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6248483> .

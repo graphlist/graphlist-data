@@ -1,0 +1,4 @@
+</company/endava#id> a schema:Organization ;
+    schema:name "Endava"@en ;
+    schema:url <https://www.endava.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12727645> .

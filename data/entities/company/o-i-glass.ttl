@@ -1,0 +1,4 @@
+</company/o-i-glass#id> a schema:Organization ;
+    schema:name "O-I Glass"@en ;
+    schema:url <https://www.o-i.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180106> .

@@ -1,0 +1,4 @@
+</company/energy-transfer#id> a schema:Organization ;
+    schema:name "Energy Transfer"@en ;
+    schema:url <http://www.energytransfer.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5377000> .

@@ -1,0 +1,4 @@
+</company/arcelormittal#id> a schema:Organization ;
+    schema:name "ArcelorMittal"@en ;
+    schema:url <https://corporate.arcelormittal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27893> .

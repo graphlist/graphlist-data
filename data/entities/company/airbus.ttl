@@ -1,0 +1,4 @@
+</company/airbus#id> a schema:Organization ;
+    schema:name "Airbus"@en ;
+    schema:url <https://www.airbus.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2311> .

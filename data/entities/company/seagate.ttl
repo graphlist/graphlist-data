@@ -1,0 +1,4 @@
+</company/seagate#id> a schema:Organization ;
+    schema:name "Seagate Technology"@en ;
+    schema:url <http://www.seagate.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q705392> .

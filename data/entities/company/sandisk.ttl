@@ -1,0 +1,4 @@
+</company/sandisk#id> a schema:Organization ;
+    schema:name "Sandisk"@en ;
+    schema:url <https://www.sandisk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q260833> .

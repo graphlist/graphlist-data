@@ -1,0 +1,4 @@
+</company/labcorp#id> a schema:Organization ;
+    schema:name "Labcorp"@en ;
+    schema:url <https://www.labcorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6466630> .

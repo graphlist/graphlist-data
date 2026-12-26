@@ -1,0 +1,113 @@
+</books/picture-books#id> a graphlist:Category ;
+    skos:prefLabel "Picture Books"@en ;
+    schema:description "Illustrated books for young children that won major awards or became lasting classics."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Children's and young adult"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2016026096> ;
+    graphlist:memberType schema:Book .
+
+</books/picture-books#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/picture-books#id> ;
+    graphlist:inclusionCriteria "Picture books for young children that won a major illustration award such as the Caldecott Medal, or that are widely recognised as classics of children's literature in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/picture-books#entry-madeline> ,
+                 </books/picture-books#entry-make-way-for-ducklings> ,
+                 </books/picture-books#entry-owl-moon> ,
+                 </books/picture-books#entry-the-cat-in-the-hat> ,
+                 </books/picture-books#entry-the-gruffalo> ,
+                 </books/picture-books#entry-the-polar-express> ,
+                 </books/picture-books#entry-the-snowy-day> ,
+                 </books/picture-books#entry-the-very-hungry-caterpillar> ,
+                 </books/picture-books#entry-where-the-wild-things-are> .
+
+</books/picture-books#entry-madeline> a graphlist:SelectionEntry ;
+    graphlist:entity </book/madeline#id> ;
+    graphlist:rationale "Ludwig Bemelmans's 1939 book, the first of the Madeline series, considered one of the major classics of children's literature for ages 3 to 8."@en ;
+    graphlist:citation </books/picture-books#citation-madeline-1> .
+
+</books/picture-books#citation-madeline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Madeline_(book)> ;
+    dcterms:title "Madeline (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-make-way-for-ducklings> a graphlist:SelectionEntry ;
+    graphlist:entity </book/make-way-for-ducklings#id> ;
+    graphlist:rationale "Robert McCloskey's 1941 picture book about mallards raising ducklings in the Boston Public Garden, which won the 1942 Caldecott Medal."@en ;
+    graphlist:citation </books/picture-books#citation-make-way-for-ducklings-1> .
+
+</books/picture-books#citation-make-way-for-ducklings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Make_Way_for_Ducklings> ;
+    dcterms:title "Make Way for Ducklings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-owl-moon> a graphlist:SelectionEntry ;
+    graphlist:entity </book/owl-moon#id> ;
+    graphlist:rationale "Jane Yolen's 1987 picture book illustrated by John Schoenherr, which won the Caldecott Medal for its illustrations."@en ;
+    graphlist:citation </books/picture-books#citation-owl-moon-1> .
+
+</books/picture-books#citation-owl-moon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Owl_Moon> ;
+    dcterms:title "Owl Moon - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-the-cat-in-the-hat> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-cat-in-the-hat#id> ;
+    graphlist:rationale "Dr. Seuss's 1957 children's book, written as an entertaining early reader, which met with immediate critical and commercial success."@en ;
+    graphlist:citation </books/picture-books#citation-the-cat-in-the-hat-1> .
+
+</books/picture-books#citation-the-cat-in-the-hat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Cat_in_the_Hat> ;
+    dcterms:title "The Cat in the Hat - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-the-gruffalo> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-gruffalo#id> ;
+    graphlist:rationale "Julia Donaldson's 1999 rhyming picture book, illustrated by Axel Scheffler, adapted into an Academy Award-nominated animated film."@en ;
+    graphlist:citation </books/picture-books#citation-the-gruffalo-1> .
+
+</books/picture-books#citation-the-gruffalo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Gruffalo> ;
+    dcterms:title "The Gruffalo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-the-polar-express> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-polar-express#id> ;
+    graphlist:rationale "Chris Van Allsburg's 1985 picture book, described by critics and educators as a landmark in children's Christmas literature."@en ;
+    graphlist:citation </books/picture-books#citation-the-polar-express-1> .
+
+</books/picture-books#citation-the-polar-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Polar_Express> ;
+    dcterms:title "The Polar Express - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-the-snowy-day> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-snowy-day#id> ;
+    graphlist:rationale "Ezra Jack Keats's 1962 picture book about a boy exploring the first snowfall, whose collage artwork won the 1963 Caldecott Medal."@en ;
+    graphlist:citation </books/picture-books#citation-the-snowy-day-1> .
+
+</books/picture-books#citation-the-snowy-day-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Snowy_Day> ;
+    dcterms:title "The Snowy Day - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-the-very-hungry-caterpillar> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-very-hungry-caterpillar#id> ;
+    graphlist:rationale "Eric Carle's 1969 picture book, which has sold more than 55 million copies and been translated into over 70 languages."@en ;
+    graphlist:citation </books/picture-books#citation-the-very-hungry-caterpillar-1> .
+
+</books/picture-books#citation-the-very-hungry-caterpillar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Very_Hungry_Caterpillar> ;
+    dcterms:title "The Very Hungry Caterpillar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/picture-books#entry-where-the-wild-things-are> a graphlist:SelectionEntry ;
+    graphlist:entity </book/where-the-wild-things-are#id> ;
+    graphlist:rationale "Maurice Sendak's 1963 picture book, which received the Caldecott Medal in 1964."@en ;
+    graphlist:citation </books/picture-books#citation-where-the-wild-things-are-1> .
+
+</books/picture-books#citation-where-the-wild-things-are-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Where_the_Wild_Things_Are> ;
+    dcterms:title "Where the Wild Things Are - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

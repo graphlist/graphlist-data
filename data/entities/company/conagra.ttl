@@ -1,0 +1,4 @@
+</company/conagra#id> a schema:Organization ;
+    schema:name "Conagra Brands"@en ;
+    schema:url <https://www.conagrabrands.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1123399> .

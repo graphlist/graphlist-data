@@ -1,0 +1,4 @@
+</company/enbridge#id> a schema:Organization ;
+    schema:name "Enbridge"@en ;
+    schema:url <https://www.enbridge.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1339966> .

@@ -1,0 +1,82 @@
+</companies/fashion-brands#id> a graphlist:Category ;
+    skos:prefLabel "Fashion Brands"@en ;
+    schema:description "Clothing retailers and brands that sell fashion through stores and online in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4771> ;
+    skos:related </companies/luxury-fashion#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/fashion-brands#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/fashion-brands#id> ;
+    graphlist:inclusionCriteria "Clothing and fashion retailers and brands operating in many countries, described as fashion companies or clothing retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/fashion-brands#entry-gap> ,
+                 </companies/fashion-brands#entry-hm> ,
+                 </companies/fashion-brands#entry-inditex> ,
+                 </companies/fashion-brands#entry-next> ,
+                 </companies/fashion-brands#entry-uniqlo> ,
+                 </companies/fashion-brands#entry-zara> .
+
+</companies/fashion-brands#entry-gap> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gap#id> ;
+    graphlist:rationale "An American multinational clothing and accessories retailer in San Francisco, founded in 1969, with four divisions: Gap, Banana Republic, Old Navy and Athleta."@en ;
+    graphlist:citation </companies/fashion-brands#citation-gap-1> .
+
+</companies/fashion-brands#citation-gap-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gap_Inc.> ;
+    dcterms:title "Gap Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fashion-brands#entry-hm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hm#id> ;
+    graphlist:rationale "A Swedish multinational clothing company in Stockholm, founded in 1947 as Hennes, that sells apparel, accessories and homeware on a fast fashion model."@en ;
+    graphlist:citation </companies/fashion-brands#citation-hm-1> .
+
+</companies/fashion-brands#citation-hm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/H%26M> ;
+    dcterms:title "H&M - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fashion-brands#entry-inditex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/inditex#id> ;
+    graphlist:rationale "A Spanish multinational clothing company in Arteixo, Galicia, that operates over 7,200 stores in 93 markets."@en ;
+    graphlist:citation </companies/fashion-brands#citation-inditex-1> .
+
+</companies/fashion-brands#citation-inditex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Inditex> ;
+    dcterms:title "Inditex - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fashion-brands#entry-next> a graphlist:SelectionEntry ;
+    graphlist:entity </company/next#id> ;
+    graphlist:rationale "A British multinational clothing, footwear and home products retailer in Enderby, England, with around 700 stores."@en ;
+    graphlist:citation </companies/fashion-brands#citation-next-1> .
+
+</companies/fashion-brands#citation-next-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Next_plc> ;
+    dcterms:title "Next plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fashion-brands#entry-uniqlo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/uniqlo#id> ;
+    graphlist:rationale "A Japanese casual-wear designer and retailer, a subsidiary of Fast Retailing, that operated 2,499 stores as of 31 August 2026."@en ;
+    graphlist:citation </companies/fashion-brands#citation-uniqlo-1> .
+
+</companies/fashion-brands#citation-uniqlo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uniqlo> ;
+    dcterms:title "Uniqlo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fashion-brands#entry-zara> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zara#id> ;
+    graphlist:rationale "A Spanish fast fashion retailer, a subsidiary of Inditex, with its head office in Arteixo."@en ;
+    graphlist:citation </companies/fashion-brands#citation-zara-1> .
+
+</companies/fashion-brands#citation-zara-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zara_(retailer)> ;
+    dcterms:title "Zara (retailer) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/wh-group#id> a schema:Organization ;
+    schema:name "WH Group"@en ;
+    schema:url <http://www.wh-group.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17499655> .

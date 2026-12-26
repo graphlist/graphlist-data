@@ -1,0 +1,4 @@
+</company/servicenow#id> a schema:Organization ;
+    schema:name "ServiceNow"@en ;
+    schema:url <https://www.servicenow.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7455653> .

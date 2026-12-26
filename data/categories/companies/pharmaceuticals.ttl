@@ -1,0 +1,103 @@
+</companies/pharmaceuticals#id> a graphlist:Category ;
+    skos:prefLabel "Pharmaceutical Companies"@en ;
+    schema:description "Companies that research, develop and make prescription medicines and vaccines sold around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Pharma & biotech"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2120> , <http://data.europa.eu/cpv/cpv/33600000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/pharmaceuticals#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pharmaceuticals#id> ;
+    graphlist:inclusionCriteria "Research-based pharmaceutical companies among the largest in the world, selling prescription medicines or vaccines in many countries and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/pharmaceuticals#entry-astrazeneca> ,
+                 </companies/pharmaceuticals#entry-eli-lilly> ,
+                 </companies/pharmaceuticals#entry-johnson-and-johnson> ,
+                 </companies/pharmaceuticals#entry-merck> ,
+                 </companies/pharmaceuticals#entry-novartis> ,
+                 </companies/pharmaceuticals#entry-novo-nordisk> ,
+                 </companies/pharmaceuticals#entry-pfizer> ,
+                 </companies/pharmaceuticals#entry-roche> .
+
+</companies/pharmaceuticals#entry-astrazeneca> a graphlist:SelectionEntry ;
+    graphlist:entity </company/astrazeneca#id> ;
+    graphlist:rationale "A Swedish–British company, formed in 1999 by merging Astra and Zeneca, with medicines for cancer, heart disease, respiratory and other conditions."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-astrazeneca-1> .
+
+</companies/pharmaceuticals#citation-astrazeneca-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AstraZeneca> ;
+    dcterms:title "AstraZeneca - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-eli-lilly> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eli-lilly#id> ;
+    graphlist:rationale "Founded in 1876, it was the first company to mass-produce both insulin and the polio vaccine, and became the first health-care company worth $1 trillion."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-eli-lilly-1> .
+
+</companies/pharmaceuticals#citation-eli-lilly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eli_Lilly_and_Company> ;
+    dcterms:title "Eli Lilly and Company - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-johnson-and-johnson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/johnson-and-johnson#id> ;
+    graphlist:rationale "A pharmaceutical, biotechnology and medical technology company, and one of only two US companies with a AAA credit rating from S&P Global."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-johnson-and-johnson-1> .
+
+</companies/pharmaceuticals#citation-johnson-and-johnson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Johnson_&_Johnson> ;
+    dcterms:title "Johnson & Johnson - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-merck> a graphlist:SelectionEntry ;
+    graphlist:entity </company/merck#id> ;
+    graphlist:rationale "Known as MSD outside the US and Canada, it earns most of its revenue from cancer treatments and vaccines, led by Keytruda and Gardasil."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-merck-1> .
+
+</companies/pharmaceuticals#citation-merck-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Merck_&_Co.> ;
+    dcterms:title "Merck & Co. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-novartis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/novartis#id> ;
+    graphlist:rationale "Formed in Basel in 1996 by the merger of Ciba-Geigy and Sandoz, it was the eighth-largest pharmaceutical company by revenue in 2024."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-novartis-1> .
+
+</companies/pharmaceuticals#citation-novartis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Novartis> ;
+    dcterms:title "Novartis - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-novo-nordisk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/novo-nordisk#id> ;
+    graphlist:rationale "A Danish company focused on diabetes and obesity medicines, marketing its products in about 170 countries; Denmark's largest drugmaker."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-novo-nordisk-1> .
+
+</companies/pharmaceuticals#citation-novo-nordisk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Novo_(company)> ;
+    dcterms:title "Novo (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-pfizer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pfizer#id> ;
+    graphlist:rationale "Founded in New York in 1849, it develops medicines and vaccines for immunology, cancer, heart disease, hormone disorders and neurology."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-pfizer-1> .
+
+</companies/pharmaceuticals#citation-pfizer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pfizer> ;
+    dcterms:title "Pfizer - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/pharmaceuticals#entry-roche> a graphlist:SelectionEntry ;
+    graphlist:entity </company/roche#id> ;
+    graphlist:rationale "A Swiss company with pharmaceuticals and diagnostics divisions, and the leading provider of cancer treatments in the world."@en ;
+    graphlist:citation </companies/pharmaceuticals#citation-roche-1> .
+
+</companies/pharmaceuticals#citation-roche-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roche> ;
+    dcterms:title "Roche - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

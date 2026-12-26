@@ -1,0 +1,4 @@
+</company/muller#id> a schema:Organization ;
+    schema:name "Müller"@en ;
+    schema:url <https://www.muellergroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q884605> .

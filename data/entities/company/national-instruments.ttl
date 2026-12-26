@@ -1,0 +1,4 @@
+</company/national-instruments#id> a schema:Organization ;
+    schema:name "NI (National Instruments)"@en ;
+    schema:url <http://www.ni.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1544413> .

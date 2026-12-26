@@ -1,0 +1,4 @@
+</company/albemarle#id> a schema:Organization ;
+    schema:name "Albemarle"@en ;
+    schema:url <http://www.albemarle.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q127074> .

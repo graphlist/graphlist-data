@@ -1,0 +1,71 @@
+</companies/copper-mining#id> a graphlist:Category ;
+    skos:prefLabel "Copper Mining Companies"@en ;
+    schema:description "Mining companies whose main product is copper."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Mining"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/0729> ;
+    skos:related </companies/mining#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/copper-mining#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/copper-mining#id> ;
+    graphlist:inclusionCriteria "Mining companies that produce copper as a main product, described as copper miners or copper producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/copper-mining#entry-codelco> ,
+                 </companies/copper-mining#entry-first-quantum> ,
+                 </companies/copper-mining#entry-freeport-mcmoran> ,
+                 </companies/copper-mining#entry-southern-copper> ,
+                 </companies/copper-mining#entry-zijin-mining> .
+
+</companies/copper-mining#entry-codelco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/codelco#id> ;
+    graphlist:rationale "A Chilean state-owned mining company whose principal product is cathode copper, which produced 1.332 million tonnes of copper in 2025."@en ;
+    graphlist:citation </companies/copper-mining#citation-codelco-1> .
+
+</companies/copper-mining#citation-codelco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Codelco> ;
+    dcterms:title "Codelco - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/copper-mining#entry-first-quantum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/first-quantum#id> ;
+    graphlist:rationale "A Canadian-based mining and metals company whose main product is copper, listed on the Toronto Stock Exchange."@en ;
+    graphlist:citation </companies/copper-mining#citation-first-quantum-1> .
+
+</companies/copper-mining#citation-first-quantum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/First_Quantum_Minerals> ;
+    dcterms:title "First Quantum Minerals - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/copper-mining#entry-freeport-mcmoran> a graphlist:SelectionEntry ;
+    graphlist:entity </company/freeport-mcmoran#id> ;
+    graphlist:rationale "An American mining company in Phoenix, Arizona, that is a major copper producer and operates the Grasberg mine in Indonesia."@en ;
+    graphlist:citation </companies/copper-mining#citation-freeport-mcmoran-1> .
+
+</companies/copper-mining#citation-freeport-mcmoran-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Freeport-McMoRan> ;
+    dcterms:title "Freeport-McMoRan - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/copper-mining#entry-southern-copper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/southern-copper#id> ;
+    graphlist:rationale "A company headquartered in Phoenix, Arizona, that owns copper mines, smelters and refineries in Peru and Mexico, 88.9% owned by Grupo México."@en ;
+    graphlist:citation </companies/copper-mining#citation-southern-copper-1> .
+
+</companies/copper-mining#citation-southern-copper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Southern_Copper> ;
+    dcterms:title "Southern Copper - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/copper-mining#entry-zijin-mining> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zijin-mining#id> ;
+    graphlist:rationale "A partly state-owned mining company in Longyan, Fujian, and one of the largest producers of gold, copper and zinc in China."@en ;
+    graphlist:citation </companies/copper-mining#citation-zijin-mining-1> .
+
+</companies/copper-mining#citation-zijin-mining-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zijin_Mining> ;
+    dcterms:title "Zijin Mining - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

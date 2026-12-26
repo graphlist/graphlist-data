@@ -1,0 +1,4 @@
+</company/nippon-steel#id> a schema:Organization ;
+    schema:name "Nippon Steel"@en ;
+    schema:url <https://www.nipponsteel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1151693> .

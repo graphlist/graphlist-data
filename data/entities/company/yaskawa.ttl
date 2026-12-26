@@ -1,0 +1,4 @@
+</company/yaskawa#id> a schema:Organization ;
+    schema:name "Yaskawa Electric Corporation"@en ;
+    schema:url <https://www.yaskawa.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2620239> .

@@ -1,0 +1,4 @@
+</company/veradigm#id> a schema:Organization ;
+    schema:name "Veradigm"@en ;
+    schema:url <https://veradigm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4733274> .

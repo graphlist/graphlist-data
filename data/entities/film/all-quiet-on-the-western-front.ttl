@@ -1,0 +1,3 @@
+</film/all-quiet-on-the-western-front#id> a schema:Movie ;
+    schema:name "All Quiet on the Western Front"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q272599> .

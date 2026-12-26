@@ -1,0 +1,3 @@
+</film/patton#id> a schema:Movie ;
+    schema:name "Patton"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217220> .

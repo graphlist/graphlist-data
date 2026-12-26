@@ -1,0 +1,4 @@
+</company/oldendorff#id> a schema:Organization ;
+    schema:name "Oldendorff Carriers"@en ;
+    schema:url <http://www.oldendorff.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1712071> .

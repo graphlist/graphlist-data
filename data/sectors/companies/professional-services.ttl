@@ -1,0 +1,5 @@
+</companies/professional-services#id> a graphlist:Sector ;
+    skos:prefLabel "Professional services"@en ;
+    schema:description "Firms that businesses hire for expertise and support, such as consulting, accounting, law, payroll and marketing."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/N> , <http://data.europa.eu/ux2/nace2.1/O> .

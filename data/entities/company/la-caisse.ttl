@@ -1,0 +1,4 @@
+</company/la-caisse#id> a schema:Organization ;
+    schema:name "La Caisse"@en ;
+    schema:url <https://www.lacaisse.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2933291> .

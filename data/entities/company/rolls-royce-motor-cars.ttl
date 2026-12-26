@@ -1,0 +1,4 @@
+</company/rolls-royce-motor-cars#id> a schema:Organization ;
+    schema:name "Rolls-Royce Motor Cars"@en ;
+    schema:url <https://www.rolls-roycemotorcars.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q234803> .

@@ -1,0 +1,4 @@
+</company/motiva#id> a schema:Organization ;
+    schema:name "Motiva"@en ;
+    schema:url <https://www.motiva.com.br> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1121225> .

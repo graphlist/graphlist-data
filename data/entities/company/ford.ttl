@@ -1,0 +1,4 @@
+</company/ford#id> a schema:Organization ;
+    schema:name "Ford Motor Company"@en ;
+    schema:url <https://corporate.ford.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q44294> .

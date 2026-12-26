@@ -1,0 +1,125 @@
+</companies/electronic-components#id> a graphlist:Category ;
+    skos:prefLabel "Electronic Component Makers"@en ;
+    schema:description "Companies that make capacitors, connectors, sensors and other components used inside electronic products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/semiconductors#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/electronic-components#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/electronic-components#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are electronic components such as capacitors, resistors, connectors and sensors, described as electronic component manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/electronic-components#entry-amphenol> ,
+                 </companies/electronic-components#entry-kyocera> ,
+                 </companies/electronic-components#entry-molex> ,
+                 </companies/electronic-components#entry-murata> ,
+                 </companies/electronic-components#entry-samsung-electro-mechanics> ,
+                 </companies/electronic-components#entry-taiyo-yuden> ,
+                 </companies/electronic-components#entry-tdk> ,
+                 </companies/electronic-components#entry-te-connectivity> ,
+                 </companies/electronic-components#entry-vishay> ,
+                 </companies/electronic-components#entry-yageo> .
+
+</companies/electronic-components#entry-amphenol> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amphenol#id> ;
+    graphlist:rationale "An American company headquartered in Wallingford, Connecticut, that designs, manufactures and markets electrical, electronic and fiber optic connectors and interconnect systems, antennas and sensors."@en ;
+    graphlist:citation </companies/electronic-components#citation-amphenol-1> .
+
+</companies/electronic-components#citation-amphenol-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amphenol> ;
+    dcterms:title "Amphenol - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-kyocera> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kyocera#id> ;
+    graphlist:rationale "A Japanese multinational ceramics and electronics manufacturer headquartered in Kyoto, founded as the Kyoto Ceramic Company, Limited."@en ;
+    graphlist:citation </companies/electronic-components#citation-kyocera-1> .
+
+</companies/electronic-components#citation-kyocera-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kyocera> ;
+    dcterms:title "Kyocera - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-molex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/molex#id> ;
+    graphlist:rationale "A manufacturer of electronic, electrical and fiber optic connectivity systems that produces over 100,000 products for industries including data communications, medical, industrial, automotive and consumer electronics."@en ;
+    graphlist:citation </companies/electronic-components#citation-molex-1> .
+
+</companies/electronic-components#citation-molex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Molex> ;
+    dcterms:title "Molex - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-murata> a graphlist:SelectionEntry ;
+    graphlist:entity </company/murata#id> ;
+    graphlist:rationale "A Japanese manufacturer of electronic components based in Nagaokakyo, Kyoto, producing ceramic passive components, primarily capacitors."@en ;
+    graphlist:citation </companies/electronic-components#citation-murata-1> .
+
+</companies/electronic-components#citation-murata-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Murata_Manufacturing> ;
+    dcterms:title "Murata Manufacturing - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-samsung-electro-mechanics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/samsung-electro-mechanics#id> ;
+    graphlist:rationale "A multinational electronic component company headquartered in Suwon, South Korea, and a subsidiary of the Samsung Group, producing chip parts such as multi-layer ceramic capacitors."@en ;
+    graphlist:citation </companies/electronic-components#citation-samsung-electro-mechanics-1> .
+
+</companies/electronic-components#citation-samsung-electro-mechanics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Samsung_Electro-Mechanics> ;
+    dcterms:title "Samsung Electro-Mechanics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-taiyo-yuden> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taiyo-yuden#id> ;
+    graphlist:rationale "A Japanese materials and electronics company headquartered in Tokyo that helped pioneer recordable CD technology."@en ;
+    graphlist:citation </companies/electronic-components#citation-taiyo-yuden-1> .
+
+</companies/electronic-components#citation-taiyo-yuden-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taiyo_Yuden> ;
+    dcterms:title "Taiyo Yuden - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-tdk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tdk#id> ;
+    graphlist:rationale "A Japanese multinational electronics corporation that manufactures electronic components and recording and data-storage media."@en ;
+    graphlist:citation </companies/electronic-components#citation-tdk-1> .
+
+</companies/electronic-components#citation-tdk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TDK> ;
+    dcterms:title "TDK - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-te-connectivity> a graphlist:SelectionEntry ;
+    graphlist:entity </company/te-connectivity#id> ;
+    graphlist:rationale "An Irish-incorporated multinational company that designs and manufactures electrical connectors, sensors and other electronic components for the automotive, aerospace, defence, medical and energy industries."@en ;
+    graphlist:citation </companies/electronic-components#citation-te-connectivity-1> .
+
+</companies/electronic-components#citation-te-connectivity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TE_Connectivity> ;
+    dcterms:title "TE Connectivity - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-vishay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vishay#id> ;
+    graphlist:rationale "An American manufacturer of discrete semiconductors and passive electronic components, founded by the Polish-born businessman Felix Zandman, with plants in Israel, Asia, Europe and the Americas."@en ;
+    graphlist:citation </companies/electronic-components#citation-vishay-1> .
+
+</companies/electronic-components#citation-vishay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vishay_Intertechnology> ;
+    dcterms:title "Vishay Intertechnology - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronic-components#entry-yageo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yageo#id> ;
+    graphlist:rationale "A Taiwanese electronic component manufacturing company founded in 1977 by Pierre Chen, specializing in passive devices: resistors, capacitors and inductors."@en ;
+    graphlist:citation </companies/electronic-components#citation-yageo-1> .
+
+</companies/electronic-components#citation-yageo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yageo> ;
+    dcterms:title "Yageo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

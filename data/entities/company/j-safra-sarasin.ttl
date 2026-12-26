@@ -1,0 +1,4 @@
+</company/j-safra-sarasin#id> a schema:Organization ;
+    schema:name "J. Safra Sarasin"@en ;
+    schema:url <https://www.jsafrasarasin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q464629> .

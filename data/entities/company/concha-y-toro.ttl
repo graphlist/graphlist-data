@@ -1,0 +1,4 @@
+</company/concha-y-toro#id> a schema:Organization ;
+    schema:name "Concha y Toro"@en ;
+    schema:url <https://www.conchaytoro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1123957> .

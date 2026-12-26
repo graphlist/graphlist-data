@@ -1,0 +1,4 @@
+</company/penderyn#id> a schema:Organization ;
+    schema:name "Penderyn"@en ;
+    schema:url <https://www.penderyn.wales/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3036620> .

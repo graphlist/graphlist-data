@@ -1,0 +1,4 @@
+</company/genetix-biotherapeutics#id> a schema:Organization ;
+    schema:name "Genetix Biotherapeutics"@en ;
+    schema:url <https://www.bluebirdbio.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30256843> .

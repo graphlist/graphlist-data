@@ -1,0 +1,4 @@
+</company/qatar-airways#id> a schema:Organization ;
+    schema:name "Qatar Airways"@en ;
+    schema:url <https://www.qatarairways.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208033> .

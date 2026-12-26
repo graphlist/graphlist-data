@@ -1,0 +1,4 @@
+</company/qiagen#id> a schema:Organization ;
+    schema:name "Qiagen"@en ;
+    schema:url <https://www.qiagen.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q315287> .

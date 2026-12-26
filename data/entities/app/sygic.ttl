@@ -1,0 +1,4 @@
+</app/sygic#id> a schema:SoftwareApplication ;
+    schema:name "Sygic"@en ;
+    schema:url <https://www.sygic.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3979061> .

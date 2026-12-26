@@ -1,0 +1,103 @@
+</companies/retailers#id> a graphlist:Category ;
+    skos:prefLabel "Retailers"@en ;
+    schema:description "Large retail companies that sell a wide range of goods in stores and online."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:related </companies/supermarkets#id> , </companies/e-commerce#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/retailers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/retailers#id> ;
+    graphlist:inclusionCriteria "Retail companies that sell a wide range of consumer goods through stores or online at national or multinational scale, described as retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/retailers#entry-ahold-delhaize> ,
+                 </companies/retailers#entry-amazon> ,
+                 </companies/retailers#entry-best-buy> ,
+                 </companies/retailers#entry-costco> ,
+                 </companies/retailers#entry-home-depot> ,
+                 </companies/retailers#entry-marks-and-spencer> ,
+                 </companies/retailers#entry-target> ,
+                 </companies/retailers#entry-walmart> .
+
+</companies/retailers#entry-ahold-delhaize> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ahold-delhaize#id> ;
+    graphlist:rationale "A Belgian-Dutch multinational retail and wholesale holding company, formed by the 2016 merger of Ahold and Delhaize Group, headquartered in Zaandam."@en ;
+    graphlist:citation </companies/retailers#citation-ahold-delhaize-1> .
+
+</companies/retailers#citation-ahold-delhaize-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ahold_Delhaize> ;
+    dcterms:title "Ahold Delhaize - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-amazon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amazon#id> ;
+    graphlist:rationale "An American multinational conglomerate in e-commerce, cloud computing, online advertising and streaming, founded in 1994 by Jeff Bezos."@en ;
+    graphlist:citation </companies/retailers#citation-amazon-1> .
+
+</companies/retailers#citation-amazon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amazon_(company)> ;
+    dcterms:title "Amazon (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-best-buy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/best-buy#id> ;
+    graphlist:rationale "An American consumer electronics retailer in Richfield, Minnesota, founded in 1966 as the audio specialty store Sound of Music."@en ;
+    graphlist:citation </companies/retailers#citation-best-buy-1> .
+
+</companies/retailers#citation-best-buy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Best_Buy> ;
+    dcterms:title "Best Buy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-costco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/costco#id> ;
+    graphlist:rationale "An American operator of membership-only warehouse club stores, with 943 warehouses worldwide as of March 2026."@en ;
+    graphlist:citation </companies/retailers#citation-costco-1> .
+
+</companies/retailers#citation-costco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Costco> ;
+    dcterms:title "Costco - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-home-depot> a graphlist:SelectionEntry ;
+    graphlist:entity </company/home-depot#id> ;
+    graphlist:rationale "An American home improvement retailer that sells tools, construction products and building materials in the United States, Canada and Mexico."@en ;
+    graphlist:citation </companies/retailers#citation-home-depot-1> .
+
+</companies/retailers#citation-home-depot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Home_Depot> ;
+    dcterms:title "Home Depot - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-marks-and-spencer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marks-and-spencer#id> ;
+    graphlist:rationale "A British multinational retailer in London, founded in 1884 in Leeds, selling clothing, beauty, home and food products."@en ;
+    graphlist:citation </companies/retailers#citation-marks-and-spencer-1> .
+
+</companies/retailers#citation-marks-and-spencer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marks_%26_Spencer> ;
+    dcterms:title "Marks & Spencer - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-target> a graphlist:SelectionEntry ;
+    graphlist:entity </company/target#id> ;
+    graphlist:rationale "An American discount department store chain in Minneapolis, founded in 1962, operating more than 2,000 stores as of 2025."@en ;
+    graphlist:citation </companies/retailers#citation-target-1> .
+
+</companies/retailers#citation-target-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Target_Corporation> ;
+    dcterms:title "Target Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/retailers#entry-walmart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/walmart#id> ;
+    graphlist:rationale "An American multinational retail corporation in Bentonville, Arkansas, founded in 1962, operating hypermarkets, discount stores and e-commerce in 20 countries."@en ;
+    graphlist:citation </companies/retailers#citation-walmart-1> .
+
+</companies/retailers#citation-walmart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Walmart> ;
+    dcterms:title "Walmart - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

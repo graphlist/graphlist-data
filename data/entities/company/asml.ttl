@@ -1,0 +1,4 @@
+</company/asml#id> a schema:Organization ;
+    schema:name "ASML Holding"@en ;
+    schema:url <https://www.asml.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q297879> .

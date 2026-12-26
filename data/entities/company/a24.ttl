@@ -1,0 +1,4 @@
+</company/a24#id> a schema:Organization ;
+    schema:name "A24"@en ;
+    schema:url <https://a24films.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16248298> .

@@ -1,0 +1,4 @@
+</company/broadcom#id> a schema:Organization ;
+    schema:name "Broadcom"@en ;
+    schema:url <https://www.broadcom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q790060> .

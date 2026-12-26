@@ -1,0 +1,4 @@
+</company/quorn#id> a schema:Organization ;
+    schema:name "Quorn"@en ;
+    schema:url <https://www.quorn.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2123676> .

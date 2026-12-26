@@ -1,0 +1,4 @@
+</company/meditech#id> a schema:Organization ;
+    schema:name "MEDITECH"@en ;
+    schema:url <https://ehr.meditech.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6715304> .

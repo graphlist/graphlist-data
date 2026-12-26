@@ -1,0 +1,5 @@
+</app/wps-office#id> a schema:SoftwareApplication ;
+    schema:name "WPS Office"@en ;
+    schema:url <https://www.wps.com/> ;
+    schema:provider </company/kingsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1629164> .

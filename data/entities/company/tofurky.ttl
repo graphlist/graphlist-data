@@ -1,0 +1,4 @@
+</company/tofurky#id> a schema:Organization ;
+    schema:name "Tofurky"@en ;
+    schema:url <https://tofurky.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7813014> .

@@ -1,0 +1,4 @@
+</company/quantum#id> a schema:Organization ;
+    schema:name "Quantum Corporation"@en ;
+    schema:url <https://www.quantum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1413997> .

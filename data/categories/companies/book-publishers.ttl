@@ -1,0 +1,92 @@
+</companies/book-publishers#id> a graphlist:Category ;
+    skos:prefLabel "Book Publishers"@en ;
+    schema:description "Publishing houses that publish fiction, non-fiction and academic books in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Publishing & news"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5811> ;
+    graphlist:memberType schema:Organization .
+
+</companies/book-publishers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/book-publishers#id> ;
+    graphlist:inclusionCriteria "Book publishing groups that publish at international scale, described as book publishers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/book-publishers#entry-bloomsbury> ,
+                 </companies/book-publishers#entry-hachette> ,
+                 </companies/book-publishers#entry-harpercollins> ,
+                 </companies/book-publishers#entry-macmillan> ,
+                 </companies/book-publishers#entry-penguin-random-house> ,
+                 </companies/book-publishers#entry-simon-and-schuster> ,
+                 </companies/book-publishers#entry-springer-nature> .
+
+</companies/book-publishers#entry-bloomsbury> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bloomsbury#id> ;
+    graphlist:rationale "A British publishing house of fiction and non-fiction on Bedford Square in London, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/book-publishers#citation-bloomsbury-1> .
+
+</companies/book-publishers#citation-bloomsbury-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bloomsbury_Publishing> ;
+    dcterms:title "Bloomsbury Publishing - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-hachette> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hachette#id> ;
+    graphlist:rationale "A French publishing group founded in 1826 by Louis Hachette and owned by the Lagardère Group since 1981."@en ;
+    graphlist:citation </companies/book-publishers#citation-hachette-1> .
+
+</companies/book-publishers#citation-hachette-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hachette_Livre> ;
+    dcterms:title "Hachette Livre - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-harpercollins> a graphlist:SelectionEntry ;
+    graphlist:entity </company/harpercollins#id> ;
+    graphlist:rationale "A British-American publisher and News Corp subsidiary, formed from Harper & Brothers (1817) and William Collins, Sons (1819)."@en ;
+    graphlist:citation </companies/book-publishers#citation-harpercollins-1> .
+
+</companies/book-publishers#citation-harpercollins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HarperCollins> ;
+    dcterms:title "HarperCollins - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-macmillan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/macmillan#id> ;
+    graphlist:rationale "A British publishing company founded in London in 1843 by Daniel and Alexander Macmillan, wholly owned by Holtzbrinck since 1999."@en ;
+    graphlist:citation </companies/book-publishers#citation-macmillan-1> .
+
+</companies/book-publishers#citation-macmillan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Macmillan_Publishers> ;
+    dcterms:title "Macmillan Publishers - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-penguin-random-house> a graphlist:SelectionEntry ;
+    graphlist:entity </company/penguin-random-house#id> ;
+    graphlist:rationale "A British-American publishing conglomerate created in 2013 by the merger of Penguin Books and Random House and owned by Bertelsmann since 2020."@en ;
+    graphlist:citation </companies/book-publishers#citation-penguin-random-house-1> .
+
+</companies/book-publishers#citation-penguin-random-house-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Penguin_Random_House> ;
+    dcterms:title "Penguin Random House - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-simon-and-schuster> a graphlist:SelectionEntry ;
+    graphlist:entity </company/simon-and-schuster#id> ;
+    graphlist:rationale "An American publishing house founded in New York City in 1924 by Richard L. Simon and M. Lincoln Schuster, owned by KKR since 2023."@en ;
+    graphlist:citation </companies/book-publishers#citation-simon-and-schuster-1> .
+
+</companies/book-publishers#citation-simon-and-schuster-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Simon_%26_Schuster> ;
+    dcterms:title "Simon & Schuster - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/book-publishers#entry-springer-nature> a graphlist:SelectionEntry ;
+    graphlist:entity </company/springer-nature#id> ;
+    graphlist:rationale "A German-British academic publishing company created in May 2015 by the merger of Springer Science+Business Media and Nature Publishing Group, among others."@en ;
+    graphlist:citation </companies/book-publishers#citation-springer-nature-1> .
+
+</companies/book-publishers#citation-springer-nature-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Springer_Nature> ;
+    dcterms:title "Springer Nature - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

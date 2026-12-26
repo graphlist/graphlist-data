@@ -1,0 +1,4 @@
+</company/psp-investments#id> a schema:Organization ;
+    schema:name "PSP Investments"@en ;
+    schema:url <https://www.investpsp.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7257589> .

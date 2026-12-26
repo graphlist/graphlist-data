@@ -1,0 +1,4 @@
+</company/globant#id> a schema:Organization ;
+    schema:name "Globant"@en ;
+    schema:url <http://www.globant.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5570946> .

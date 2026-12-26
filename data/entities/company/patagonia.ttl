@@ -1,0 +1,4 @@
+</company/patagonia#id> a schema:Organization ;
+    schema:name "Patagonia"@en ;
+    schema:url <https://www.patagonia.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1660552> .

@@ -1,0 +1,4 @@
+</company/informa#id> a schema:Organization ;
+    schema:name "Informa"@en ;
+    schema:url <http://www.informa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q680946> .

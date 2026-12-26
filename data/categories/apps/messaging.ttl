@@ -1,0 +1,136 @@
+</apps/messaging#id> a graphlist:Category ;
+    skos:prefLabel "Messaging Apps"@en ;
+    schema:description "Apps for text messages, voice notes and calls, including encrypted and regional messengers."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Communication"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q18922759> ;
+    skos:related </apps/email#id> , </apps/video-calls#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/messaging#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/messaging#id> ;
+    graphlist:inclusionCriteria "Instant messaging apps used in one or more large markets, described as messaging services or clients in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/messaging#entry-discord> ,
+                 </apps/messaging#entry-element> ,
+                 </apps/messaging#entry-kakaotalk> ,
+                 </apps/messaging#entry-line> ,
+                 </apps/messaging#entry-messenger> ,
+                 </apps/messaging#entry-signal> ,
+                 </apps/messaging#entry-telegram> ,
+                 </apps/messaging#entry-threema> ,
+                 </apps/messaging#entry-viber> ,
+                 </apps/messaging#entry-wechat> ,
+                 </apps/messaging#entry-whatsapp> .
+
+</apps/messaging#entry-discord> a graphlist:SelectionEntry ;
+    graphlist:entity </app/discord#id> ;
+    graphlist:rationale "An American instant messaging and VoIP social platform for voice calls, video calls, text messaging and media, organized in communities called servers."@en ;
+    graphlist:citation </apps/messaging#citation-discord-1> .
+
+</apps/messaging#citation-discord-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Discord> ;
+    dcterms:title "Discord - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-element> a graphlist:SelectionEntry ;
+    graphlist:entity </app/element#id> ;
+    graphlist:rationale "A free and open-source instant messaging client implementing the Matrix protocol, formerly known as Riot and Vector."@en ;
+    graphlist:citation </apps/messaging#citation-element-1> .
+
+</apps/messaging#citation-element-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Element_(software)> ;
+    dcterms:title "Element (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-kakaotalk> a graphlist:SelectionEntry ;
+    graphlist:entity </app/kakaotalk#id> ;
+    graphlist:rationale "An instant messenger and online services platform operated by Kakao Corporation, launched in 2010 and available on mobile and desktop."@en ;
+    graphlist:citation </apps/messaging#citation-kakaotalk-1> .
+
+</apps/messaging#citation-kakaotalk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KakaoTalk> ;
+    dcterms:title "KakaoTalk - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-line> a graphlist:SelectionEntry ;
+    graphlist:entity </app/line#id> ;
+    graphlist:rationale "A Japanese app and service for instant messaging and social networking operated by LY Corporation, launched in Japan in June 2011."@en ;
+    graphlist:citation </apps/messaging#citation-line-1> .
+
+</apps/messaging#citation-line-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Line_(software)> ;
+    dcterms:title "Line (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-messenger> a graphlist:SelectionEntry ;
+    graphlist:entity </app/messenger#id> ;
+    graphlist:rationale "An American instant messaging service developed by Meta Platforms, originally developed as Facebook Chat in 2008."@en ;
+    graphlist:citation </apps/messaging#citation-messenger-1> .
+
+</apps/messaging#citation-messenger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Facebook_Messenger> ;
+    dcterms:title "Facebook Messenger - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-signal> a graphlist:SelectionEntry ;
+    graphlist:entity </app/signal#id> ;
+    graphlist:rationale "An open-source, encrypted messaging service for instant messaging, voice calls and video calls, developed by the nonprofit Signal Foundation."@en ;
+    graphlist:citation </apps/messaging#citation-signal-1> .
+
+</apps/messaging#citation-signal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Signal_(software)> ;
+    dcterms:title "Signal (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-telegram> a graphlist:SelectionEntry ;
+    graphlist:entity </app/telegram#id> ;
+    graphlist:rationale "A cloud-based, cross-platform social media and instant messaging service that launched for iOS on 14 August 2013 and Android on 20 October 2013."@en ;
+    graphlist:citation </apps/messaging#citation-telegram-1> .
+
+</apps/messaging#citation-telegram-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Telegram_(software)> ;
+    dcterms:title "Telegram (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-threema> a graphlist:SelectionEntry ;
+    graphlist:entity </app/threema#id> ;
+    graphlist:rationale "A paid, cross-platform encrypted instant messaging app developed by Threema AG in Switzerland and launched in 2012, which does not require a phone number to register."@en ;
+    graphlist:citation </apps/messaging#citation-threema-1> .
+
+</apps/messaging#citation-threema-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Threema> ;
+    dcterms:title "Threema - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-viber> a graphlist:SelectionEntry ;
+    graphlist:entity </app/viber#id> ;
+    graphlist:rationale "An Israeli cross-platform VoIP and instant messaging application launched in 2010 and owned by the Japanese technology company Rakuten Group."@en ;
+    graphlist:citation </apps/messaging#citation-viber-1> .
+
+</apps/messaging#citation-viber-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Viber> ;
+    dcterms:title "Viber - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-wechat> a graphlist:SelectionEntry ;
+    graphlist:entity </app/wechat#id> ;
+    graphlist:rationale "An instant messaging, social media and mobile payment app developed by Tencent and first released in 2011, described as a super-app."@en ;
+    graphlist:citation </apps/messaging#citation-wechat-1> .
+
+</apps/messaging#citation-wechat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WeChat> ;
+    dcterms:title "WeChat - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/messaging#entry-whatsapp> a graphlist:SelectionEntry ;
+    graphlist:entity </app/whatsapp#id> ;
+    graphlist:rationale "An American instant messaging and VoIP service owned by Meta Platforms for text, voice and video messages and voice and video calls."@en ;
+    graphlist:citation </apps/messaging#citation-whatsapp-1> .
+
+</apps/messaging#citation-whatsapp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WhatsApp> ;
+    dcterms:title "WhatsApp - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,81 @@
+</companies/luxury-hotels#id> a graphlist:Category ;
+    skos:prefLabel "Luxury Hotel Brands"@en ;
+    schema:description "Hotel companies and brands described as luxury, known for their hotels and resorts in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/travel-and-hospitality#id> ;
+    graphlist:group "Hotels & accommodation"@en ;
+    skos:related </companies/hotel-groups#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/luxury-hotels#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/luxury-hotels#id> ;
+    graphlist:inclusionCriteria "Hotel companies and brands described as luxury in independent reference sources, operating several hotels or resorts in more than one country."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/luxury-hotels#entry-aman> ,
+                 </companies/luxury-hotels#entry-four-seasons> ,
+                 </companies/luxury-hotels#entry-mandarin-oriental> ,
+                 </companies/luxury-hotels#entry-peninsula> ,
+                 </companies/luxury-hotels#entry-raffles> ,
+                 </companies/luxury-hotels#entry-rosewood> .
+
+</companies/luxury-hotels#entry-aman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aman#id> ;
+    graphlist:rationale "A Swiss-headquartered hospitality company founded by Adrian Zecha in 1988, operating 36 properties in 20 countries."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-aman-1> .
+
+</companies/luxury-hotels#citation-aman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aman_Resorts> ;
+    dcterms:title "Aman Resorts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-hotels#entry-four-seasons> a graphlist:SelectionEntry ;
+    graphlist:entity </company/four-seasons#id> ;
+    graphlist:rationale "A Canadian luxury hotel and resort company based in Toronto, operating more than 130 hotels and resorts worldwide as of 2026."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-four-seasons-1> .
+
+</companies/luxury-hotels#citation-four-seasons-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Four_Seasons_Hotels_and_Resorts> ;
+    dcterms:title "Four Seasons Hotels and Resorts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-hotels#entry-mandarin-oriental> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mandarin-oriental#id> ;
+    graphlist:rationale "A hospitality group focused on luxury hotels, resorts and residences, with 46 properties worldwide and a brand established in 1985."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-mandarin-oriental-1> .
+
+</companies/luxury-hotels#citation-mandarin-oriental-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mandarin_Oriental_Hotel_Group> ;
+    dcterms:title "Mandarin Oriental Hotel Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-hotels#entry-peninsula> a graphlist:SelectionEntry ;
+    graphlist:entity </company/peninsula#id> ;
+    graphlist:rationale "A chain of luxury hotels operated by Hongkong and Shanghai Hotels, founded by the Kadoorie family; its first hotel opened in 1928 and is the oldest in Hong Kong."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-peninsula-1> .
+
+</companies/luxury-hotels#citation-peninsula-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Peninsula_Hotels> ;
+    dcterms:title "The Peninsula Hotels - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-hotels#entry-raffles> a graphlist:SelectionEntry ;
+    graphlist:entity </company/raffles#id> ;
+    graphlist:rationale "A Singaporean chain of luxury hotels tracing its roots to the opening of the original Raffles Hotel in 1887, and part of Accor since 2015."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-raffles-1> .
+
+</companies/luxury-hotels#citation-raffles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Raffles_Hotels_%26_Resorts> ;
+    dcterms:title "Raffles Hotels & Resorts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-hotels#entry-rosewood> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rosewood#id> ;
+    graphlist:rationale "A Hong Kong–based hotel management group and the parent company of Rosewood Hotels & Resorts, which was founded in 1979."@en ;
+    graphlist:citation </companies/luxury-hotels#citation-rosewood-1> .
+
+</companies/luxury-hotels#citation-rosewood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rosewood_Hotel_Group> ;
+    dcterms:title "Rosewood Hotel Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

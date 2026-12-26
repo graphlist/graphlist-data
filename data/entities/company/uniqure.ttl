@@ -1,0 +1,4 @@
+</company/uniqure#id> a schema:Organization ;
+    schema:name "uniQure"@en ;
+    schema:url <http://www.uniqure.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30269379> .

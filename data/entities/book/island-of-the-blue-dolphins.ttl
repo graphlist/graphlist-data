@@ -1,0 +1,3 @@
+</book/island-of-the-blue-dolphins#id> a schema:Book ;
+    schema:name "Island of the Blue Dolphins"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1453053> .

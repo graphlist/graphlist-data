@@ -1,0 +1,4 @@
+</company/remondis#id> a schema:Organization ;
+    schema:name "Remondis"@en ;
+    schema:url <https://www.remondis.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q884975> .

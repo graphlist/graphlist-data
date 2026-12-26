@@ -1,0 +1,4 @@
+</company/flex#id> a schema:Organization ;
+    schema:name "Flex"@en ;
+    schema:url <https://www.flex.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1140680> .

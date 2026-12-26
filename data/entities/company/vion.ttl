@@ -1,0 +1,4 @@
+</company/vion#id> a schema:Organization ;
+    schema:name "Vion"@en ;
+    schema:url <https://www.vionfoodgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q495334> .

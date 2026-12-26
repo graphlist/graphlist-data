@@ -1,0 +1,4 @@
+</company/d-wave#id> a schema:Organization ;
+    schema:name "D-Wave Quantum"@en ;
+    schema:url <https://www.dwavequantum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5203294> .

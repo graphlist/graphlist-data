@@ -1,0 +1,3 @@
+</book/hyperion#id> a schema:Book ;
+    schema:name "Hyperion"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1798059> .

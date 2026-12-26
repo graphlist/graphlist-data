@@ -1,0 +1,3 @@
+</book/beloved#id> a schema:Book ;
+    schema:name "Beloved"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q971767> .

@@ -1,0 +1,4 @@
+</company/estee-lauder#id> a schema:Organization ;
+    schema:name "Estée Lauder Companies"@en ;
+    schema:url <https://www.elcompanies.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1260606> .

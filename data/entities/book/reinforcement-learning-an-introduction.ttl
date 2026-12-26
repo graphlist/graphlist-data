@@ -1,0 +1,3 @@
+</book/reinforcement-learning-an-introduction#id> a schema:Book ;
+    schema:name "Reinforcement Learning: An Introduction"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q111431416> .

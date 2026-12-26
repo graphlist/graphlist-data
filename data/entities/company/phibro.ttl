@@ -1,0 +1,4 @@
+</company/phibro#id> a schema:Organization ;
+    schema:name "Phibro Animal Health"@en ;
+    schema:url <https://www.pahc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q109255532> .

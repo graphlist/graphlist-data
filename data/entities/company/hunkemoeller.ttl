@@ -1,0 +1,4 @@
+</company/hunkemoeller#id> a schema:Organization ;
+    schema:name "Hunkemöller"@en ;
+    schema:url <https://www.hunkemoller.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2604175> .

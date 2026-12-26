@@ -1,0 +1,93 @@
+</companies/mining#id> a graphlist:Category ;
+    skos:prefLabel "Mining Companies"@en ;
+    schema:description "Mining groups that dig metals and minerals such as iron ore, copper, nickel and platinum."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Mining"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/07> ;
+    skos:related </companies/lithium#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/mining#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/mining#id> ;
+    graphlist:inclusionCriteria "Multinational mining companies that produce metals and minerals on several continents, described as mining companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/mining#entry-anglo-american> ,
+                 </companies/mining#entry-antofagasta> ,
+                 </companies/mining#entry-bhp> ,
+                 </companies/mining#entry-freeport-mcmoran> ,
+                 </companies/mining#entry-glencore> ,
+                 </companies/mining#entry-rio-tinto> ,
+                 </companies/mining#entry-vale> .
+
+</companies/mining#entry-anglo-american> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anglo-american#id> ;
+    graphlist:rationale "A British multinational mining company in London that produces about 40 percent of the world's platinum and also diamonds, copper, nickel and iron ore."@en ;
+    graphlist:citation </companies/mining#citation-anglo-american-1> .
+
+</companies/mining#citation-anglo-american-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anglo_American_plc> ;
+    dcterms:title "Anglo American plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-antofagasta> a graphlist:SelectionEntry ;
+    graphlist:entity </company/antofagasta#id> ;
+    graphlist:rationale "A London-based Chilean multinational conglomerate with holdings in Antofagasta Minerals and Twin Metals in Minnesota, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/mining#citation-antofagasta-1> .
+
+</companies/mining#citation-antofagasta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Antofagasta_plc> ;
+    dcterms:title "Antofagasta plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-bhp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bhp#id> ;
+    graphlist:rationale "An Australian multinational mining and metals corporation established in 1885 in Broken Hill that specializes in iron ore, copper and coal."@en ;
+    graphlist:citation </companies/mining#citation-bhp-1> .
+
+</companies/mining#citation-bhp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BHP> ;
+    dcterms:title "BHP - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-freeport-mcmoran> a graphlist:SelectionEntry ;
+    graphlist:entity </company/freeport-mcmoran#id> ;
+    graphlist:rationale "An American mining company in Phoenix, Arizona, that is the world's largest producer of molybdenum and operates the Grasberg mine in Papua, Indonesia."@en ;
+    graphlist:citation </companies/mining#citation-freeport-mcmoran-1> .
+
+</companies/mining#citation-freeport-mcmoran-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Freeport-McMoRan> ;
+    dcterms:title "Freeport-McMoRan - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-glencore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/glencore#id> ;
+    graphlist:rationale "An Anglo-Swiss commodity trading and mining company based in Baar, Switzerland, formed in 1994 and merged with Xstrata in 2013."@en ;
+    graphlist:citation </companies/mining#citation-glencore-1> .
+
+</companies/mining#citation-glencore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glencore> ;
+    dcterms:title "Glencore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-rio-tinto> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rio-tinto#id> ;
+    graphlist:rationale "A British-Australian multinational mining company founded in 1873 that produces copper, iron ore, aluminium and lithium."@en ;
+    graphlist:citation </companies/mining#citation-rio-tinto-1> .
+
+</companies/mining#citation-rio-tinto-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rio_Tinto_(corporation)> ;
+    dcterms:title "Rio Tinto (corporation) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/mining#entry-vale> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vale#id> ;
+    graphlist:rationale "A Brazilian multinational mining company, formerly Companhia Vale do Rio Doce, and the world's largest producer of iron ore and nickel."@en ;
+    graphlist:citation </companies/mining#citation-vale-1> .
+
+</companies/mining#citation-vale-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vale_(mining_company)> ;
+    dcterms:title "Vale (mining company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

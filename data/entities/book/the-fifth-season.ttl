@@ -1,0 +1,3 @@
+</book/the-fifth-season#id> a schema:Book ;
+    schema:name "The Fifth Season"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25217632> .

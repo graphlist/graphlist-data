@@ -1,0 +1,4 @@
+</company/herend#id> a schema:Organization ;
+    schema:name "Herend Porcelain Manufactory"@en ;
+    schema:url <http://herend.com/hu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q653530> .

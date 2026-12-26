@@ -1,0 +1,5 @@
+</app/brave#id> a schema:SoftwareApplication ;
+    schema:name "Brave"@en ;
+    schema:url <https://brave.com/> ;
+    schema:provider </company/brave-software#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22906900> .

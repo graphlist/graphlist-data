@@ -1,0 +1,4 @@
+</company/mondelez#id> a schema:Organization ;
+    schema:name "Mondelez International"@en ;
+    schema:url <https://www.mondelezinternational.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12857502> .

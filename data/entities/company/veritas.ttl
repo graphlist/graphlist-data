@@ -1,0 +1,4 @@
+</company/veritas#id> a schema:Organization ;
+    schema:name "Veritas Technologies"@en ;
+    schema:url <http://www.veritas.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q498397> .

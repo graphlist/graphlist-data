@@ -1,0 +1,4 @@
+</company/hilton#id> a schema:Organization ;
+    schema:name "Hilton Worldwide"@en ;
+    schema:url <https://www.hilton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1057464> .

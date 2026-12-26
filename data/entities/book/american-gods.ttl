@@ -1,0 +1,3 @@
+</book/american-gods#id> a schema:Book ;
+    schema:name "American Gods"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q430514> .

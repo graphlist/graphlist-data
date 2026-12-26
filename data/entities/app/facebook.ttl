@@ -1,0 +1,5 @@
+</app/facebook#id> a schema:SoftwareApplication ;
+    schema:name "Facebook"@en ;
+    schema:url <https://www.facebook.com> ;
+    schema:provider </company/meta-platforms#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q355> .

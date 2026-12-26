@@ -1,0 +1,4 @@
+</company/volocopter#id> a schema:Organization ;
+    schema:name "Volocopter"@en ;
+    schema:url <https://www.volocopter.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5321557> .

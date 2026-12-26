@@ -1,0 +1,70 @@
+</companies/record-labels#id> a graphlist:Category ;
+    skos:prefLabel "Record Labels"@en ;
+    schema:description "Music companies that release recordings and manage artists around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Music & audio"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5920> ;
+    graphlist:memberType schema:Organization .
+
+</companies/record-labels#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/record-labels#id> ;
+    graphlist:inclusionCriteria "Record companies and music groups that release recordings internationally, described as record labels or music companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/record-labels#entry-bmg> ,
+                 </companies/record-labels#entry-hybe> ,
+                 </companies/record-labels#entry-sony-music> ,
+                 </companies/record-labels#entry-universal-music-group> ,
+                 </companies/record-labels#entry-warner-music-group> .
+
+</companies/record-labels#entry-bmg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bmg#id> ;
+    graphlist:rationale "A German-American music company founded in Germany in 1985 and relaunched in October 2008, with its operational headquarters in Berlin."@en ;
+    graphlist:citation </companies/record-labels#citation-bmg-1> .
+
+</companies/record-labels#citation-bmg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BMG_Rights_Management> ;
+    dcterms:title "BMG Rights Management - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/record-labels#entry-hybe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hybe#id> ;
+    graphlist:rationale "A South Korean music and entertainment company in Seoul, founded in 2005 as Big Hit Entertainment, that runs a multi-label structure including BigHit Music and Pledis Entertainment."@en ;
+    graphlist:citation </companies/record-labels#citation-hybe-1> .
+
+</companies/record-labels#citation-hybe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hybe_Corporation> ;
+    dcterms:title "Hybe Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/record-labels#entry-sony-music> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sony-music#id> ;
+    graphlist:rationale "An American multinational music corporation owned by Sony Group, whose origins trace back to 1929 and which was renamed Sony Music in 1991."@en ;
+    graphlist:citation </companies/record-labels#citation-sony-music-1> .
+
+</companies/record-labels#citation-sony-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sony_Music_Entertainment> ;
+    dcterms:title "Sony Music Entertainment - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/record-labels#entry-universal-music-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-music-group#id> ;
+    graphlist:rationale "A Dutch-American multinational music corporation with headquarters in Hilversum and a catalogue of over three million recordings as of April 2024."@en ;
+    graphlist:citation </companies/record-labels#citation-universal-music-group-1> .
+
+</companies/record-labels#citation-universal-music-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Music_Group> ;
+    dcterms:title "Universal Music Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/record-labels#entry-warner-music-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/warner-music-group#id> ;
+    graphlist:rationale "An American record label conglomerate in New York City and one of the \"Big Four\" recording companies, sold by Time Warner in 2004."@en ;
+    graphlist:citation </companies/record-labels#citation-warner-music-group-1> .
+
+</companies/record-labels#citation-warner-music-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Warner_Music_Group> ;
+    dcterms:title "Warner Music Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/aisin#id> a schema:Organization ;
+    schema:name "Aisin"@en ;
+    schema:url <https://www.aisin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q409907> .

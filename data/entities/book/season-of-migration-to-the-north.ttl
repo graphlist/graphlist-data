@@ -1,0 +1,3 @@
+</book/season-of-migration-to-the-north#id> a schema:Book ;
+    schema:name "Season of Migration to the North"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q921128> .

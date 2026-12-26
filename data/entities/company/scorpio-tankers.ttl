@@ -1,0 +1,4 @@
+</company/scorpio-tankers#id> a schema:Organization ;
+    schema:name "Scorpio Tankers"@en ;
+    schema:url <https://www.scorpiotankers.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q39075113> .

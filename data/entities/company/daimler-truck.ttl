@@ -1,0 +1,4 @@
+</company/daimler-truck#id> a schema:Organization ;
+    schema:name "Daimler Truck"@en ;
+    schema:url <https://www.daimlertruck.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1157624> .

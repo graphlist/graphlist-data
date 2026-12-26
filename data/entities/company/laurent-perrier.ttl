@@ -1,0 +1,4 @@
+</company/laurent-perrier#id> a schema:Organization ;
+    schema:name "Laurent-Perrier"@en ;
+    schema:url <https://www.laurent-perrier.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2342764> .

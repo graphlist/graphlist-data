@@ -1,0 +1,4 @@
+</company/tianqi#id> a schema:Organization ;
+    schema:name "Tianqi Lithium"@en ;
+    schema:url <https://www.tianqilithium.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55635834> .

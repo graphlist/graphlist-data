@@ -1,0 +1,4 @@
+</app/deliveroo#id> a schema:Service ;
+    schema:name "Deliveroo"@en ;
+    schema:url <https://deliveroo.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22000919> .

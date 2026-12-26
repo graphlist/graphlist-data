@@ -1,0 +1,4 @@
+</company/vacheron-constantin#id> a schema:Organization ;
+    schema:name "Vacheron Constantin"@en ;
+    schema:url <https://www.vacheron-constantin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q62341> .

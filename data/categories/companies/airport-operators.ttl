@@ -1,0 +1,126 @@
+</companies/airport-operators#id> a graphlist:Category ;
+    skos:prefLabel "Airport Operators"@en ;
+    schema:description "Companies that own, manage and develop airports in one country or around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/63731000> ;
+    skos:related </companies/airlines#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/airport-operators#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/airport-operators#id> ;
+    graphlist:inclusionCriteria "Companies that own, operate or manage airports, described as airport operators or airport management companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/airport-operators#entry-airports-of-thailand> ,
+                 </companies/airport-operators#entry-avialliance> ,
+                 </companies/airport-operators#entry-flughafen-zuerich> ,
+                 </companies/airport-operators#entry-fraport> ,
+                 </companies/airport-operators#entry-groupe-adp> ,
+                 </companies/airport-operators#entry-heathrow-airport-holdings> ,
+                 </companies/airport-operators#entry-malaysia-airports> ,
+                 </companies/airport-operators#entry-manchester-airports-group> ,
+                 </companies/airport-operators#entry-schiphol> ,
+                 </companies/airport-operators#entry-vinci-airports> .
+
+</companies/airport-operators#entry-airports-of-thailand> a graphlist:SelectionEntry ;
+    graphlist:entity </company/airports-of-thailand#id> ;
+    graphlist:rationale "A public company that manages ten international airports in Thailand, established on 20 September 2002 through the privatisation of the state-owned Airports Authority of Thailand."@en ;
+    graphlist:citation </companies/airport-operators#citation-airports-of-thailand-1> .
+
+</companies/airport-operators#citation-airports-of-thailand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airports_of_Thailand> ;
+    dcterms:title "Airports of Thailand - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-avialliance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/avialliance#id> ;
+    graphlist:rationale "An airport management company headquartered in Düsseldorf, founded in 1997 as Hochtief AirPort and owned since September 2013 by a subsidiary of the Public Sector Pension Investment Board."@en ;
+    graphlist:citation </companies/airport-operators#citation-avialliance-1> .
+
+</companies/airport-operators#citation-avialliance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AviAlliance> ;
+    dcterms:title "AviAlliance - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-flughafen-zuerich> a graphlist:SelectionEntry ;
+    graphlist:entity </company/flughafen-zuerich#id> ;
+    graphlist:rationale "The owner and operator of Zurich Airport, based in Kloten, Switzerland, which also owns, co-owns and runs airports in India, Brazil, Chile, Colombia and Curaçao, established in April 2000 and listed on the SIX Swiss Exchange."@en ;
+    graphlist:citation </companies/airport-operators#citation-flughafen-zuerich-1> .
+
+</companies/airport-operators#citation-flughafen-zuerich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Flughafen_Z%C3%BCrich_AG> ;
+    dcterms:title "Flughafen Zürich AG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-fraport> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fraport#id> ;
+    graphlist:rationale "A German transport company that operates Frankfurt Airport and holds interests in the operation of several other airports around the world."@en ;
+    graphlist:citation </companies/airport-operators#citation-fraport-1> .
+
+</companies/airport-operators#citation-fraport-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fraport> ;
+    dcterms:title "Fraport - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-groupe-adp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/groupe-adp#id> ;
+    graphlist:rationale "An international airport operator based in Paris, formerly Aéroports de Paris, which owns and manages Charles de Gaulle Airport, Orly Airport and Le Bourget Airport."@en ;
+    graphlist:citation </companies/airport-operators#citation-groupe-adp-1> .
+
+</companies/airport-operators#citation-groupe-adp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Groupe_ADP> ;
+    dcterms:title "Groupe ADP - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-heathrow-airport-holdings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/heathrow-airport-holdings#id> ;
+    graphlist:rationale "The company that operates and manages Heathrow Airport in London, formed through the privatisation of the British Airports Authority as BAA plc."@en ;
+    graphlist:citation </companies/airport-operators#citation-heathrow-airport-holdings-1> .
+
+</companies/airport-operators#citation-heathrow-airport-holdings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Heathrow_Airport_Holdings> ;
+    dcterms:title "Heathrow Airport Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-malaysia-airports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/malaysia-airports#id> ;
+    graphlist:rationale "An airport management company established in 1991 that manages most of the airports in Malaysia and has been awarded the duty to manage airports in international destinations."@en ;
+    graphlist:citation </companies/airport-operators#citation-malaysia-airports-1> .
+
+</companies/airport-operators#citation-malaysia-airports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Malaysia_Airports> ;
+    dcterms:title "Malaysia Airports - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-manchester-airports-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/manchester-airports-group#id> ;
+    graphlist:rationale "A British airport operator that owns and operates three British airports: Manchester Airport, East Midlands Airport and Stansted Airport."@en ;
+    graphlist:citation </companies/airport-operators#citation-manchester-airports-group-1> .
+
+</companies/airport-operators#citation-manchester-airports-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Manchester_Airports_Group> ;
+    dcterms:title "Manchester Airports Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-schiphol> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schiphol#id> ;
+    graphlist:rationale "A Dutch airport management company, established in 1916 together with Amsterdam Airport Schiphol, responsible for operating and developing the airport throughout its existence."@en ;
+    graphlist:citation </companies/airport-operators#citation-schiphol-1> .
+
+</companies/airport-operators#citation-schiphol-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Schiphol_Group> ;
+    dcterms:title "Royal Schiphol Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airport-operators#entry-vinci-airports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vinci-airports#id> ;
+    graphlist:rationale "A subsidiary of the Vinci Group that develops and operates civil airports, with a network of 65 airports in 13 countries."@en ;
+    graphlist:citation </companies/airport-operators#citation-vinci-airports-1> .
+
+</companies/airport-operators#citation-vinci-airports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vinci_Airports> ;
+    dcterms:title "Vinci Airports - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

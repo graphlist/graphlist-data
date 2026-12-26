@@ -1,0 +1,4 @@
+</company/ge-vernova#id> a schema:Organization ;
+    schema:name "GE Vernova"@en ;
+    schema:url <https://www.gevernova.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q118957699> .

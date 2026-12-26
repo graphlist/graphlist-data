@@ -1,0 +1,5 @@
+</app/figma#id> a schema:SoftwareApplication ;
+    schema:name "Figma"@en ;
+    schema:url <https://www.figma.com> ;
+    schema:provider </company/figma-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96186334> .

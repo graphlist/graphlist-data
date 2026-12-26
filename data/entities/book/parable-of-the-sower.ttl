@@ -1,0 +1,3 @@
+</book/parable-of-the-sower#id> a schema:Book ;
+    schema:name "Parable of the Sower"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3823447> .

@@ -1,0 +1,81 @@
+</companies/packaging#id> a graphlist:Category ;
+    skos:prefLabel "Packaging Companies"@en ;
+    schema:description "Companies that make cartons, cans, flexible packaging and paper-based packaging."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Glass, paper & packaging"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1721> ;
+    graphlist:memberType schema:Organization .
+
+</companies/packaging#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/packaging#id> ;
+    graphlist:inclusionCriteria "Packaging manufacturers operating in many countries, described as packaging companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/packaging#entry-amcor> ,
+                 </companies/packaging#entry-ball> ,
+                 </companies/packaging#entry-crown-holdings> ,
+                 </companies/packaging#entry-international-paper> ,
+                 </companies/packaging#entry-smurfit-westrock> ,
+                 </companies/packaging#entry-tetra-pak> .
+
+</companies/packaging#entry-amcor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amcor#id> ;
+    graphlist:rationale "A multinational packaging company founded in Australia that makes flexible packaging, rigid containers, specialty cartons and closures."@en ;
+    graphlist:citation </companies/packaging#citation-amcor-1> .
+
+</companies/packaging#citation-amcor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amcor> ;
+    dcterms:title "Amcor - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaging#entry-ball> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ball#id> ;
+    graphlist:rationale "An American aluminum manufacturing company in Westminster, Colorado, best known for its early production of glass jars."@en ;
+    graphlist:citation </companies/packaging#citation-ball-1> .
+
+</companies/packaging#citation-ball-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ball_Corporation> ;
+    dcterms:title "Ball Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaging#entry-crown-holdings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crown-holdings#id> ;
+    graphlist:rationale "An American multinational packaging company in Tampa, Florida, that designs and makes rigid-metal packaging."@en ;
+    graphlist:citation </companies/packaging#citation-crown-holdings-1> .
+
+</companies/packaging#citation-crown-holdings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crown_Holdings> ;
+    dcterms:title "Crown Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaging#entry-international-paper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/international-paper#id> ;
+    graphlist:rationale "An American pulp and paper company with approximately 39,000 employees."@en ;
+    graphlist:citation </companies/packaging#citation-international-paper-1> .
+
+</companies/packaging#citation-international-paper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/International_Paper> ;
+    dcterms:title "International Paper - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaging#entry-smurfit-westrock> a graphlist:SelectionEntry ;
+    graphlist:entity </company/smurfit-westrock#id> ;
+    graphlist:rationale "An Irish company based in Dublin that manufactures corrugated and paper-based packaging."@en ;
+    graphlist:citation </companies/packaging#citation-smurfit-westrock-1> .
+
+</companies/packaging#citation-smurfit-westrock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Smurfit_Westrock> ;
+    dcterms:title "Smurfit Westrock - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaging#entry-tetra-pak> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tetra-pak#id> ;
+    graphlist:rationale "A Swedish multinational food packaging and processing company headquartered in Switzerland, built on a tetrahedron-shaped plastic-coated paper carton."@en ;
+    graphlist:citation </companies/packaging#citation-tetra-pak-1> .
+
+</companies/packaging#citation-tetra-pak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tetra_Pak> ;
+    dcterms:title "Tetra Pak - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/choice-hotels#id> a schema:Organization ;
+    schema:name "Choice Hotels"@en ;
+    schema:url <https://www.choicehotels.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1075788> .

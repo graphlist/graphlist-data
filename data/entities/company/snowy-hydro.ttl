@@ -1,0 +1,4 @@
+</company/snowy-hydro#id> a schema:Organization ;
+    schema:name "Snowy Hydro"@en ;
+    schema:url <https://www.snowyhydro.com.au/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7548740> .

@@ -1,0 +1,81 @@
+</companies/football-clubs#id> a graphlist:Category ;
+    skos:prefLabel "Football Clubs"@en ;
+    schema:description "Professional football clubs with long histories and large supporter bases around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Sports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/9312> ;
+    graphlist:memberType schema:Organization .
+
+</companies/football-clubs#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/football-clubs#id> ;
+    graphlist:inclusionCriteria "Professional association football clubs in Europe's top leagues with a long record of domestic and international titles, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/football-clubs#entry-bayern-munich> ,
+                 </companies/football-clubs#entry-fc-barcelona> ,
+                 </companies/football-clubs#entry-juventus> ,
+                 </companies/football-clubs#entry-liverpool-fc> ,
+                 </companies/football-clubs#entry-manchester-united> ,
+                 </companies/football-clubs#entry-real-madrid> .
+
+</companies/football-clubs#entry-bayern-munich> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bayern-munich#id> ;
+    graphlist:rationale "A German club in Munich founded in 1900, with six European Cup/UEFA Champions League titles and more than 500,000 members as of November 2026."@en ;
+    graphlist:citation </companies/football-clubs#citation-bayern-munich-1> .
+
+</companies/football-clubs#citation-bayern-munich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FC_Bayern_Munich> ;
+    dcterms:title "FC Bayern Munich - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/football-clubs#entry-fc-barcelona> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fc-barcelona#id> ;
+    graphlist:rationale "A club in Barcelona founded in 1899 and owned by its supporters, with 29 La Liga titles and five European Cup/Champions League titles."@en ;
+    graphlist:citation </companies/football-clubs#citation-fc-barcelona-1> .
+
+</companies/football-clubs#citation-fc-barcelona-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FC_Barcelona> ;
+    dcterms:title "FC Barcelona - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/football-clubs#entry-juventus> a graphlist:SelectionEntry ;
+    graphlist:entity </company/juventus#id> ;
+    graphlist:rationale "An Italian club in Turin founded in 1897, with a record 36 Italian league titles and two European Cup/Champions League titles."@en ;
+    graphlist:citation </companies/football-clubs#citation-juventus-1> .
+
+</companies/football-clubs#citation-juventus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Juventus_FC> ;
+    dcterms:title "Juventus FC - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/football-clubs#entry-liverpool-fc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/liverpool-fc#id> ;
+    graphlist:rationale "An English club in Liverpool founded in 1892 that has played at Anfield since its formation, with twenty league titles and six European Cup/Champions League titles."@en ;
+    graphlist:citation </companies/football-clubs#citation-liverpool-fc-1> .
+
+</companies/football-clubs#citation-liverpool-fc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Liverpool_F.C.> ;
+    dcterms:title "Liverpool F.C. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/football-clubs#entry-manchester-united> a graphlist:SelectionEntry ;
+    graphlist:entity </company/manchester-united#id> ;
+    graphlist:rationale "An English club in Greater Manchester founded in 1878 as Newton Heath LYR, with twenty top-flight league titles and thirteen FA Cups."@en ;
+    graphlist:citation </companies/football-clubs#citation-manchester-united-1> .
+
+</companies/football-clubs#citation-manchester-united-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Manchester_United_F.C.> ;
+    dcterms:title "Manchester United F.C. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/football-clubs#entry-real-madrid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/real-madrid#id> ;
+    graphlist:rationale "A Spanish club in Madrid founded in 1902 and owned by its members, with a record 36 La Liga titles and a record 15 European Cup/Champions League titles."@en ;
+    graphlist:citation </companies/football-clubs#citation-real-madrid-1> .
+
+</companies/football-clubs#citation-real-madrid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Real_Madrid_CF> ;
+    dcterms:title "Real Madrid CF - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

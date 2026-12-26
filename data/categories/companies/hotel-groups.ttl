@@ -1,0 +1,92 @@
+</companies/hotel-groups#id> a graphlist:Category ;
+    skos:prefLabel "Hotel Groups"@en ;
+    schema:description "Hotel companies that run and franchise hotel brands, from economy to luxury, in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/travel-and-hospitality#id> ;
+    graphlist:group "Hotels & accommodation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5510> , <http://data.europa.eu/cpv/cpv/55110000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/hotel-groups#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hotel-groups#id> ;
+    graphlist:inclusionCriteria "Hotel companies that own, manage or franchise more than a thousand hotels in many countries under several brands, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/hotel-groups#entry-accor> ,
+                 </companies/hotel-groups#entry-choice-hotels> ,
+                 </companies/hotel-groups#entry-hilton> ,
+                 </companies/hotel-groups#entry-hyatt> ,
+                 </companies/hotel-groups#entry-ihg> ,
+                 </companies/hotel-groups#entry-marriott> ,
+                 </companies/hotel-groups#entry-wyndham-hotels> .
+
+</companies/hotel-groups#entry-accor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/accor#id> ;
+    graphlist:rationale "A French company and the largest hospitality company in Europe, with more than 40 brands from ibis and Novotel to Sofitel, Raffles and Fairmont."@en ;
+    graphlist:citation </companies/hotel-groups#citation-accor-1> .
+
+</companies/hotel-groups#citation-accor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Accor> ;
+    dcterms:title "Accor - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-choice-hotels> a graphlist:SelectionEntry ;
+    graphlist:entity </company/choice-hotels#id> ;
+    graphlist:rationale "One of the largest hotel chains in the world, franchising nearly 7,600 hotels with over 650,000 rooms in 46 countries and territories."@en ;
+    graphlist:citation </companies/hotel-groups#citation-choice-hotels-1> .
+
+</companies/hotel-groups#citation-choice-hotels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Choice_Hotels> ;
+    dcterms:title "Choice Hotels - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-hilton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hilton#id> ;
+    graphlist:rationale "Founded by Conrad Hilton in 1919, its portfolio covers about 7,500 hotels, resorts and timeshare properties in 118 countries and territories."@en ;
+    graphlist:citation </companies/hotel-groups#citation-hilton-1> .
+
+</companies/hotel-groups#citation-hilton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hilton_Worldwide> ;
+    dcterms:title "Hilton Worldwide - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-hyatt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hyatt#id> ;
+    graphlist:rationale "A Chicago-based company that manages and franchises luxury and business hotels and resorts, with more than 1,350 properties in 69 countries."@en ;
+    graphlist:citation </companies/hotel-groups#citation-hyatt-1> .
+
+</companies/hotel-groups#citation-hyatt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hyatt> ;
+    dcterms:title "Hyatt - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-ihg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ihg#id> ;
+    graphlist:rationale "A British company listed in London and New York that operates, franchises and leases more than 6,800 hotels around the world."@en ;
+    graphlist:citation </companies/hotel-groups#citation-ihg-1> .
+
+</companies/hotel-groups#citation-ihg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IHG_Hotels_%26_Resorts> ;
+    dcterms:title "IHG Hotels & Resorts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-marriott> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marriott#id> ;
+    graphlist:rationale "An American company with more than 37 hotel and timeshare brands, at about 9,000 locations with nearly 1.6 million rooms."@en ;
+    graphlist:citation </companies/hotel-groups#citation-marriott-1> .
+
+</companies/hotel-groups#citation-marriott-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marriott_International> ;
+    dcterms:title "Marriott International - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/hotel-groups#entry-wyndham-hotels> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wyndham-hotels#id> ;
+    graphlist:rationale "Describes itself as the largest hotel franchisor in the world, with 9,100 locations under 25 brands including Days Inn, Ramada and Super 8."@en ;
+    graphlist:citation </companies/hotel-groups#citation-wyndham-hotels-1> .
+
+</companies/hotel-groups#citation-wyndham-hotels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wyndham_Hotels_%26_Resorts> ;
+    dcterms:title "Wyndham Hotels & Resorts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

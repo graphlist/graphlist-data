@@ -1,0 +1,4 @@
+</company/mobil-1#id> a schema:Organization ;
+    schema:name "Mobil 1"@en ;
+    schema:url <https://www.mobil1.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q837922> .

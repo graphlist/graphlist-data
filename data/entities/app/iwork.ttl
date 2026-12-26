@@ -1,0 +1,5 @@
+</app/iwork#id> a schema:SoftwareApplication ;
+    schema:name "iWork"@en ;
+    schema:url <https://www.apple.com/iwork/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q306020> .

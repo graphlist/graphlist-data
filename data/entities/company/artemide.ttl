@@ -1,0 +1,4 @@
+</company/artemide#id> a schema:Organization ;
+    schema:name "Artemide"@en ;
+    schema:url <http://www.artemide.it/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q368790> .

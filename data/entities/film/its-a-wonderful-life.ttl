@@ -1,0 +1,3 @@
+</film/its-a-wonderful-life#id> a schema:Movie ;
+    schema:name "It's a Wonderful Life"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q204191> .

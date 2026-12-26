@@ -1,0 +1,118 @@
+</books/essays#id> a graphlist:Category ;
+    skos:prefLabel "Essay Collections"@en ;
+    schema:description "Essay collections that won the PEN essay award, the National Book Critics Circle Award or are called classics."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026094> ;
+    skos:related </books/memoirs#id> ;
+    graphlist:memberType schema:Book .
+
+</books/essays#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/essays#id> ;
+    graphlist:inclusionCriteria "Books of essays that won or were finalists for a major prize such as the PEN/Diamonstein-Spielvogel Award for the Art of the Essay or the National Book Award, or that independent sources call classics or influential. Entries state facts about the books and take no side."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/essays#entry-against-interpretation> ,
+                 </books/essays#entry-arguably> ,
+                 </books/essays#entry-between-the-world-and-me> ,
+                 </books/essays#entry-me-talk-pretty-one-day> ,
+                 </books/essays#entry-men-explain-things-to-me> ,
+                 </books/essays#entry-minor-feelings> ,
+                 </books/essays#entry-notes-of-a-native-son> ,
+                 </books/essays#entry-the-fire-next-time> .
+
+</books/essays#entry-against-interpretation> a graphlist:SelectionEntry ;
+    graphlist:entity </book/against-interpretation#id> ;
+    graphlist:rationale "Susan Sontag's 1966 collection, including \"Notes on 'Camp'\", a finalist for the Arts and Letters category of the National Book Award."@en ;
+    graphlist:citation </books/essays#citation-against-interpretation-1> .
+
+</books/essays#citation-against-interpretation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Against_Interpretation> ;
+    dcterms:title "Against Interpretation - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-arguably> a graphlist:SelectionEntry ;
+    graphlist:entity </book/arguably#id> ;
+    graphlist:rationale "Christopher Hitchens's 2011 book of 107 essays on political and cultural topics, which won the 2012 PEN/Diamonstein-Spielvogel Award for the Art of the Essay."@en ;
+    graphlist:citation </books/essays#citation-arguably-1> , </books/essays#citation-arguably-2> .
+
+</books/essays#citation-arguably-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arguably> ;
+    dcterms:title "Arguably - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#citation-arguably-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PEN/Diamonstein-Spielvogel_Award_for_the_Art_of_the_Essay> ;
+    dcterms:title "PEN/Diamonstein-Spielvogel Award for the Art of the Essay - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-between-the-world-and-me> a graphlist:SelectionEntry ;
+    graphlist:entity </book/between-the-world-and-me#id> ;
+    graphlist:rationale "Ta-Nehisi Coates's 2015 book written as a letter to his son, which won the National Book Award for Nonfiction and the 2016 PEN/Diamonstein-Spielvogel Award for the Art of the Essay."@en ;
+    graphlist:citation </books/essays#citation-between-the-world-and-me-1> , </books/essays#citation-between-the-world-and-me-2> .
+
+</books/essays#citation-between-the-world-and-me-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Between_the_World_and_Me> ;
+    dcterms:title "Between the World and Me - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#citation-between-the-world-and-me-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PEN/Diamonstein-Spielvogel_Award_for_the_Art_of_the_Essay> ;
+    dcterms:title "PEN/Diamonstein-Spielvogel Award for the Art of the Essay - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-me-talk-pretty-one-day> a graphlist:SelectionEntry ;
+    graphlist:entity </book/me-talk-pretty-one-day#id> ;
+    graphlist:rationale "David Sedaris's 2000 collection of essays, several first read on This American Life, which won the 2001 Thurber Prize for American Humor."@en ;
+    graphlist:citation </books/essays#citation-me-talk-pretty-one-day-1> , </books/essays#citation-me-talk-pretty-one-day-2> .
+
+</books/essays#citation-me-talk-pretty-one-day-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Me_Talk_Pretty_One_Day> ;
+    dcterms:title "Me Talk Pretty One Day - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#citation-me-talk-pretty-one-day-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thurber_Prize_for_American_Humor> ;
+    dcterms:title "Thurber Prize for American Humor - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-men-explain-things-to-me> a graphlist:SelectionEntry ;
+    graphlist:entity </book/men-explain-things-to-me#id> ;
+    graphlist:rationale "Rebecca Solnit's 2014 essay collection, whose main essay The New Republic cited as the piece that launched the term \"mansplaining\"."@en ;
+    graphlist:citation </books/essays#citation-men-explain-things-to-me-1> .
+
+</books/essays#citation-men-explain-things-to-me-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Men_Explain_Things_to_Me> ;
+    dcterms:title "Men Explain Things to Me - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-minor-feelings> a graphlist:SelectionEntry ;
+    graphlist:entity </book/minor-feelings#id> ;
+    graphlist:rationale "Cathy Park Hong's 2020 book of seven essays on growing up Asian-American, which won the National Book Critics Circle Award for autobiography."@en ;
+    graphlist:citation </books/essays#citation-minor-feelings-1> .
+
+</books/essays#citation-minor-feelings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Minor_Feelings> ;
+    dcterms:title "Minor Feelings - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-notes-of-a-native-son> a graphlist:SelectionEntry ;
+    graphlist:entity </book/notes-of-a-native-son#id> ;
+    graphlist:rationale "James Baldwin's first nonfiction book, ten essays from 1955, placed at number 19 on the Modern Library's list of the 100 best 20th-century nonfiction books."@en ;
+    graphlist:citation </books/essays#citation-notes-of-a-native-son-1> .
+
+</books/essays#citation-notes-of-a-native-son-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Notes_of_a_Native_Son> ;
+    dcterms:title "Notes of a Native Son - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/essays#entry-the-fire-next-time> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-fire-next-time#id> ;
+    graphlist:rationale "James Baldwin's 1963 book of two essays on race in America, considered one of the most influential books about race relations in the 1960s."@en ;
+    graphlist:citation </books/essays#citation-the-fire-next-time-1> .
+
+</books/essays#citation-the-fire-next-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Fire_Next_Time> ;
+    dcterms:title "The Fire Next Time - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

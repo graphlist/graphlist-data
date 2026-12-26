@@ -1,0 +1,71 @@
+</companies/tires#id> a graphlist:Category ;
+    skos:prefLabel "Tire Makers"@en ;
+    schema:description "Manufacturers of tires for cars, trucks, motorcycles and bicycles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2211> ;
+    skos:related </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/tires#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/tires#id> ;
+    graphlist:inclusionCriteria "Tire manufacturers with products sold in many countries, described as tire manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/tires#entry-bridgestone> ,
+                 </companies/tires#entry-continental> ,
+                 </companies/tires#entry-goodyear> ,
+                 </companies/tires#entry-michelin> ,
+                 </companies/tires#entry-pirelli> .
+
+</companies/tires#entry-bridgestone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bridgestone#id> ;
+    graphlist:rationale "A Japanese multinational tire and rubber maker in Tokyo, founded in 1931, with 181 production facilities in 24 countries as of July 2018."@en ;
+    graphlist:citation </companies/tires#citation-bridgestone-1> .
+
+</companies/tires#citation-bridgestone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bridgestone> ;
+    dcterms:title "Bridgestone - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/tires#entry-continental> a graphlist:SelectionEntry ;
+    graphlist:entity </company/continental#id> ;
+    graphlist:rationale "A German manufacturer of tires and industrial rubber products in Hanover, founded in 1871."@en ;
+    graphlist:citation </companies/tires#citation-continental-1> .
+
+</companies/tires#citation-continental-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Continental_AG> ;
+    dcterms:title "Continental AG - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/tires#entry-goodyear> a graphlist:SelectionEntry ;
+    graphlist:entity </company/goodyear#id> ;
+    graphlist:rationale "An American multinational tire manufacturer in Akron, Ohio, founded in 1898 and named after Charles Goodyear."@en ;
+    graphlist:citation </companies/tires#citation-goodyear-1> .
+
+</companies/tires#citation-goodyear-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Goodyear_Tire_and_Rubber_Company> ;
+    dcterms:title "Goodyear Tire and Rubber Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/tires#entry-michelin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/michelin#id> ;
+    graphlist:rationale "A French multinational tire manufacturer that also owns Kléber, Uniroyal in North America, BFGoodrich and Riken, known for its Red and Green travel guides."@en ;
+    graphlist:citation </companies/tires#citation-michelin-1> .
+
+</companies/tires#citation-michelin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Michelin> ;
+    dcterms:title "Michelin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/tires#entry-pirelli> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pirelli#id> ;
+    graphlist:rationale "An Italian multinational tire manufacturer in Milan, listed on the Borsa Italiana since 1922 and the exclusive Formula One tire supplier since 2011."@en ;
+    graphlist:citation </companies/tires#citation-pirelli-1> .
+
+</companies/tires#citation-pirelli-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pirelli> ;
+    dcterms:title "Pirelli - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

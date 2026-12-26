@@ -1,0 +1,97 @@
+</books/mathematics#id> a graphlist:Category ;
+    skos:prefLabel "Mathematics Books"@en ;
+    schema:description "Mathematics books for general readers that won the Euler Book Prize or became best-sellers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2025026092> ;
+    skos:related </books/popular-science#id> ;
+    graphlist:memberType schema:Book .
+
+</books/mathematics#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/mathematics#id> ;
+    graphlist:inclusionCriteria "Mathematics books written for general readers that won the Euler Book Prize of the Mathematical Association of America, or that independent sources document as best-sellers or widely circulated."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/mathematics#entry-eulers-gem> ,
+                 </books/mathematics#entry-fermats-last-theorem> ,
+                 </books/mathematics#entry-how-not-to-be-wrong> ,
+                 </books/mathematics#entry-how-to-solve-it> ,
+                 </books/mathematics#entry-love-and-math> ,
+                 </books/mathematics#entry-prime-obsession> ,
+                 </books/mathematics#entry-the-princeton-companion-to-mathematics> .
+
+</books/mathematics#entry-eulers-gem> a graphlist:SelectionEntry ;
+    graphlist:entity </book/eulers-gem#id> ;
+    graphlist:rationale "David S. Richeson's 2008 book on the polyhedron formula and the birth of topology, which won the 2010 Euler Book Prize."@en ;
+    graphlist:citation </books/mathematics#citation-eulers-gem-1> .
+
+</books/mathematics#citation-eulers-gem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Euler's_Gem> ;
+    dcterms:title "Euler's Gem - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-fermats-last-theorem> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fermats-last-theorem#id> ;
+    graphlist:rationale "Simon Singh's book on the proof of Fermat's Last Theorem, the first mathematics book to become a number one seller in the United Kingdom."@en ;
+    graphlist:citation </books/mathematics#citation-fermats-last-theorem-1> .
+
+</books/mathematics#citation-fermats-last-theorem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fermat's_Last_Theorem_(book)> ;
+    dcterms:title "Fermat's Last Theorem (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-how-not-to-be-wrong> a graphlist:SelectionEntry ;
+    graphlist:entity </book/how-not-to-be-wrong#id> ;
+    graphlist:rationale "Jordan Ellenberg's 2014 New York Times bestselling book on applying mathematical thinking to everyday questions, winner of the 2016 Euler Book Prize."@en ;
+    graphlist:citation </books/mathematics#citation-how-not-to-be-wrong-1> , </books/mathematics#citation-how-not-to-be-wrong-2> .
+
+</books/mathematics#citation-how-not-to-be-wrong-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/How_Not_to_Be_Wrong> ;
+    dcterms:title "How Not to Be Wrong - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#citation-how-not-to-be-wrong-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Euler_Book_Prize> ;
+    dcterms:title "Euler Book Prize - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-how-to-solve-it> a graphlist:SelectionEntry ;
+    graphlist:entity </book/how-to-solve-it#id> ;
+    graphlist:rationale "George Pólya's book on solving mathematical problems, translated into more than 15 languages with over a million copies sold, one of the most widely circulated mathematics books in history."@en ;
+    graphlist:citation </books/mathematics#citation-how-to-solve-it-1> .
+
+</books/mathematics#citation-how-to-solve-it-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/How_to_Solve_It> ;
+    dcterms:title "How to Solve It - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-love-and-math> a graphlist:SelectionEntry ;
+    graphlist:entity </book/love-and-math#id> ;
+    graphlist:rationale "Edward Frenkel's 2013 book on the beauty of mathematics, a New York Times bestseller and the 2015 winner of the Euler Book Prize."@en ;
+    graphlist:citation </books/mathematics#citation-love-and-math-1> .
+
+</books/mathematics#citation-love-and-math-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Love_and_Math> ;
+    dcterms:title "Love and Math - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-prime-obsession> a graphlist:SelectionEntry ;
+    graphlist:entity </book/prime-obsession#id> ;
+    graphlist:rationale "John Derbyshire's 2003 history of the Riemann hypothesis, awarded the inaugural Euler Book Prize in 2007."@en ;
+    graphlist:citation </books/mathematics#citation-prime-obsession-1> .
+
+</books/mathematics#citation-prime-obsession-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prime_Obsession> ;
+    dcterms:title "Prime Obsession - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/mathematics#entry-the-princeton-companion-to-mathematics> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-princeton-companion-to-mathematics#id> ;
+    graphlist:rationale "Timothy Gowers's edited overview of modern mathematics, praised for the caliber of its contributors and the 2011 winner of the Euler Book Prize."@en ;
+    graphlist:citation </books/mathematics#citation-the-princeton-companion-to-mathematics-1> .
+
+</books/mathematics#citation-the-princeton-companion-to-mathematics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Princeton_Companion_to_Mathematics> ;
+    dcterms:title "The Princeton Companion to Mathematics - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

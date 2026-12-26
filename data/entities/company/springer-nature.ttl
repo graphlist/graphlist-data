@@ -1,0 +1,4 @@
+</company/springer-nature#id> a schema:Organization ;
+    schema:name "Springer Nature"@en ;
+    schema:url <https://www.springernature.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21096327> .

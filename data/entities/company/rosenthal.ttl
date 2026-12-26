@@ -1,0 +1,4 @@
+</company/rosenthal#id> a schema:Organization ;
+    schema:name "Rosenthal"@en ;
+    schema:url <http://www.rosenthal.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q461222> .

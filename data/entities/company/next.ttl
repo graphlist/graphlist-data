@@ -1,0 +1,4 @@
+</company/next#id> a schema:Organization ;
+    schema:name "Next"@en ;
+    schema:url <https://www.next.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q246655> .

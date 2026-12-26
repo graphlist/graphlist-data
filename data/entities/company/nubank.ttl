@@ -1,0 +1,4 @@
+</company/nubank#id> a schema:Organization ;
+    schema:name "Nubank"@en ;
+    schema:url <https://nubank.com.br/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25422888> .

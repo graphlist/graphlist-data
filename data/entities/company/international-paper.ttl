@@ -1,0 +1,4 @@
+</company/international-paper#id> a schema:Organization ;
+    schema:name "International Paper"@en ;
+    schema:url <https://www.internationalpaper.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q202972> .

@@ -1,0 +1,4 @@
+</company/starling-bank#id> a schema:Organization ;
+    schema:name "Starling Bank"@en ;
+    schema:url <https://www.starlingbank.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19903669> .

@@ -1,0 +1,4 @@
+</company/ws-audiology#id> a schema:Organization ;
+    schema:name "WS Audiology"@en ;
+    schema:url <https://www.wsa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19903650> .

@@ -1,0 +1,104 @@
+</companies/independent-labels#id> a graphlist:Category ;
+    skos:prefLabel "Independent Record Labels"@en ;
+    schema:description "Record labels outside the major music groups, known for indie, punk and electronic music."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Music & audio"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5920> ;
+    skos:related </companies/record-labels#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/independent-labels#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/independent-labels#id> ;
+    graphlist:inclusionCriteria "Independent record labels and label groups, described as independent record labels in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/independent-labels#entry-beggars-group> ,
+                 </companies/independent-labels#entry-domino> ,
+                 </companies/independent-labels#entry-epitaph> ,
+                 </companies/independent-labels#entry-matador> ,
+                 </companies/independent-labels#entry-merge> ,
+                 </companies/independent-labels#entry-sub-pop> ,
+                 </companies/independent-labels#entry-warp> ,
+                 </companies/independent-labels#entry-xl-recordings> .
+
+</companies/independent-labels#entry-beggars-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beggars-group#id> ;
+    graphlist:rationale "A British record company founded by Martin Mills that owns or holds stakes in labels including 4AD, Rough Trade Records and Matador Records."@en ;
+    graphlist:citation </companies/independent-labels#citation-beggars-group-1> .
+
+</companies/independent-labels#citation-beggars-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beggars_Group> ;
+    dcterms:title "Beggars Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-domino> a graphlist:SelectionEntry ;
+    graphlist:entity </company/domino#id> ;
+    graphlist:rationale "A British independent record label based in London, with a wing in Brooklyn, New York."@en ;
+    graphlist:citation </companies/independent-labels#citation-domino-1> .
+
+</companies/independent-labels#citation-domino-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Domino_Recording_Company> ;
+    dcterms:title "Domino Recording Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-epitaph> a graphlist:SelectionEntry ;
+    graphlist:entity </company/epitaph#id> ;
+    graphlist:rationale "An American record label owned by Brett Gurewitz, guitarist of Bad Religion."@en ;
+    graphlist:citation </companies/independent-labels#citation-epitaph-1> .
+
+</companies/independent-labels#citation-epitaph-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Epitaph_Records> ;
+    dcterms:title "Epitaph Records - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-matador> a graphlist:SelectionEntry ;
+    graphlist:entity </company/matador#id> ;
+    graphlist:rationale "An independent record label with mainly indie rock, as well as punk, experimental, alternative rock and electronic acts."@en ;
+    graphlist:citation </companies/independent-labels#citation-matador-1> .
+
+</companies/independent-labels#citation-matador-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Matador_Records> ;
+    dcterms:title "Matador Records - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-merge> a graphlist:SelectionEntry ;
+    graphlist:entity </company/merge#id> ;
+    graphlist:rationale "An independent record label in Durham, North Carolina, founded in 1989 by Laura Ballance and Mac McCaughan."@en ;
+    graphlist:citation </companies/independent-labels#citation-merge-1> .
+
+</companies/independent-labels#citation-merge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Merge_Records> ;
+    dcterms:title "Merge Records - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-sub-pop> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sub-pop#id> ;
+    graphlist:rationale "An independent record label founded in 1986 in Seattle by Bruce Pavitt and Jonathan Poneman."@en ;
+    graphlist:citation </companies/independent-labels#citation-sub-pop-1> .
+
+</companies/independent-labels#citation-sub-pop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sub_Pop> ;
+    dcterms:title "Sub Pop - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-warp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/warp#id> ;
+    graphlist:rationale "A British independent record label founded in Sheffield in 1989 that specialises in electronic and indie music."@en ;
+    graphlist:citation </companies/independent-labels#citation-warp-1> .
+
+</companies/independent-labels#citation-warp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Warp_Records> ;
+    dcterms:title "Warp Records - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/independent-labels#entry-xl-recordings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xl-recordings#id> ;
+    graphlist:rationale "A British independent record label founded in 1989 by Tim Palmer and Nick Halkes and run by Richard Russell since 1996."@en ;
+    graphlist:citation </companies/independent-labels#citation-xl-recordings-1> .
+
+</companies/independent-labels#citation-xl-recordings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/XL_Recordings> ;
+    dcterms:title "XL Recordings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

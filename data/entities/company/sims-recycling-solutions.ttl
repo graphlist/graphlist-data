@@ -1,0 +1,4 @@
+</company/sims-recycling-solutions#id> a schema:Organization ;
+    schema:name "Sims Recycling Solutions"@en ;
+    schema:url <https://www.simslifecycle.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7521240> .

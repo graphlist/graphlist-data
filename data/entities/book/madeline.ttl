@@ -1,0 +1,3 @@
+</book/madeline#id> a schema:Book ;
+    schema:name "Madeline"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18351357> .

@@ -1,0 +1,4 @@
+</company/expedia-group#id> a schema:Organization ;
+    schema:name "Expedia Group"@en ;
+    schema:url <https://www.expediagroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8085893> .

@@ -1,0 +1,4 @@
+</company/3m#id> a schema:Organization ;
+    schema:name "3M"@en ;
+    schema:url <https://www.3m.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q159433> .

@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/delta-dynamics#id> a schema:Organization ;
+    schema:name "Delta Dynamics"@en ;
+    schema:url <https://delta-dynamics.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900105> .

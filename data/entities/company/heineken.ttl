@@ -1,0 +1,4 @@
+</company/heineken#id> a schema:Organization ;
+    schema:name "Heineken"@en ;
+    schema:url <https://www.theheinekencompany.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180855> .

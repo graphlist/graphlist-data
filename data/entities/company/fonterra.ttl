@@ -1,0 +1,4 @@
+</company/fonterra#id> a schema:Organization ;
+    schema:name "Fonterra"@en ;
+    schema:url <http://www.fonterra.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q946370> .

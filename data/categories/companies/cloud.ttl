@@ -1,0 +1,103 @@
+</companies/cloud#id> a graphlist:Category ;
+    skos:prefLabel "Cloud Computing Providers"@en ;
+    schema:description "Companies that rent out computing power, storage and software over the internet to businesses and governments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Cloud & internet infrastructure"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6310> , <http://data.europa.eu/cpv/cpv/72416000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cloud#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cloud#id> ;
+    graphlist:inclusionCriteria "Companies that provide cloud computing services to businesses and governments, among the largest in the world or in their region and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/cloud#entry-alibaba-cloud> ,
+                 </companies/cloud#entry-amazon-web-services> ,
+                 </companies/cloud#entry-digitalocean> ,
+                 </companies/cloud#entry-google> ,
+                 </companies/cloud#entry-ibm> ,
+                 </companies/cloud#entry-microsoft> ,
+                 </companies/cloud#entry-oracle> ,
+                 </companies/cloud#entry-tencent-cloud> .
+
+</companies/cloud#entry-alibaba-cloud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alibaba-cloud#id> ;
+    graphlist:rationale "A subsidiary of Alibaba Group and the largest cloud computing company in China and, according to Gartner, in Asia Pacific, with data centers in 29 regions."@en ;
+    graphlist:citation </companies/cloud#citation-alibaba-cloud-1> .
+
+</companies/cloud#citation-alibaba-cloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alibaba_Cloud> ;
+    dcterms:title "Alibaba Cloud - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-amazon-web-services> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amazon-web-services#id> ;
+    graphlist:rationale "A subsidiary of Amazon that provides on-demand cloud computing platforms on a pay-as-you-go basis, and held 31% of the cloud infrastructure market in the first quarter of 2023."@en ;
+    graphlist:citation </companies/cloud#citation-amazon-web-services-1> .
+
+</companies/cloud#citation-amazon-web-services-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amazon_Web_Services> ;
+    dcterms:title "Amazon Web Services - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-digitalocean> a graphlist:SelectionEntry ;
+    graphlist:entity </company/digitalocean#id> ;
+    graphlist:rationale "An American cloud service provider in Broomfield, Colorado, offering infrastructure as a service to developers, startups and small businesses from 15 data centers."@en ;
+    graphlist:citation </companies/cloud#citation-digitalocean-1> .
+
+</companies/cloud#citation-digitalocean-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DigitalOcean> ;
+    dcterms:title "DigitalOcean - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-google> a graphlist:SelectionEntry ;
+    graphlist:entity </company/google#id> ;
+    graphlist:rationale "Offers Google Cloud, a suite of modular cloud services for computing, data storage, data analytics and machine learning, running on the infrastructure behind Google Search and Gmail."@en ;
+    graphlist:citation </companies/cloud#citation-google-1> .
+
+</companies/cloud#citation-google-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Cloud_Platform> ;
+    dcterms:title "Google Cloud Platform - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-ibm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ibm#id> ;
+    graphlist:rationale "Offers IBM Cloud, a platform that includes infrastructure as a service, platform as a service, serverless computing and managed cloud services, for public, private and hybrid use."@en ;
+    graphlist:citation </companies/cloud#citation-ibm-1> .
+
+</companies/cloud#citation-ibm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IBM_Cloud> ;
+    dcterms:title "IBM Cloud - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-microsoft> a graphlist:SelectionEntry ;
+    graphlist:entity </company/microsoft#id> ;
+    graphlist:rationale "Developed Azure, its cloud computing platform, introduced in October 2008, launched as Windows Azure in February 2010 and renamed Microsoft Azure in March 2014."@en ;
+    graphlist:citation </companies/cloud#citation-microsoft-1> .
+
+</companies/cloud#citation-microsoft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_Azure> ;
+    dcterms:title "Microsoft Azure - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-oracle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oracle#id> ;
+    graphlist:rationale "Offers Oracle Cloud, with infrastructure, platform, software and data as a service delivered from a global network of data centers it manages."@en ;
+    graphlist:citation </companies/cloud#citation-oracle-1> .
+
+</companies/cloud#citation-oracle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oracle_Cloud> ;
+    dcterms:title "Oracle Cloud - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cloud#entry-tencent-cloud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tencent-cloud#id> ;
+    graphlist:rationale "Operated by Tencent and founded in 2013, it ranked eighth globally in the last quarter of 2024 with about 2% of the cloud infrastructure market, according to Synergy Research Group."@en ;
+    graphlist:citation </companies/cloud#citation-tencent-cloud-1> .
+
+</companies/cloud#citation-tencent-cloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tencent_Cloud> ;
+    dcterms:title "Tencent Cloud - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

@@ -1,0 +1,5 @@
+</app/proton-drive#id> a schema:Service ;
+    schema:name "Proton Drive"@en ;
+    schema:url <https://proton.me/drive> ;
+    schema:provider </company/proton#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q114414086> .

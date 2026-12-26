@@ -1,0 +1,5 @@
+</app/zoho-office-suite#id> a schema:SoftwareApplication ;
+    schema:name "Zoho Office Suite"@en ;
+    schema:url <http://zoho.com> ;
+    schema:provider </company/zoho#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1139115> .

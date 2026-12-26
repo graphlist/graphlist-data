@@ -1,0 +1,4 @@
+</company/gold-fields#id> a schema:Organization ;
+    schema:name "Gold Fields"@en ;
+    schema:url <http://www.goldfields.co.za/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1534597> .

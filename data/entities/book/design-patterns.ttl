@@ -1,0 +1,3 @@
+</book/design-patterns#id> a schema:Book ;
+    schema:name "Design Patterns"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1283101> .

@@ -1,0 +1,4 @@
+</app/box#id> a schema:Service ;
+    schema:name "Box"@en ;
+    schema:url <http://www.box.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4951483> .

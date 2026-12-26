@@ -1,0 +1,5 @@
+</app/glovo#id> a schema:Service ;
+    schema:name "Glovo"@en ;
+    schema:url <http://www.glovoapp.com> ;
+    schema:provider </company/delivery-hero#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30899488> .

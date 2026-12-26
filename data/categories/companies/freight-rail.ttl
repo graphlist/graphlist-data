@@ -1,0 +1,126 @@
+</companies/freight-rail#id> a graphlist:Category ;
+    skos:prefLabel "Freight Railroads"@en ;
+    schema:description "Railway companies that haul freight across North America, Europe, Australia and Latin America."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Logistics & delivery"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/492> , <http://data.europa.eu/cpv/cpv/60200000> ;
+    skos:related </companies/rail-operators#id> , </companies/logistics#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/freight-rail#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/freight-rail#id> ;
+    graphlist:inclusionCriteria "Railway companies whose main business is hauling freight, described as freight railroads or rail freight companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/freight-rail#entry-aurizon> ,
+                 </companies/freight-rail#entry-bnsf> ,
+                 </companies/freight-rail#entry-canadian-national> ,
+                 </companies/freight-rail#entry-cpkc> ,
+                 </companies/freight-rail#entry-csx> ,
+                 </companies/freight-rail#entry-db-cargo> ,
+                 </companies/freight-rail#entry-ferromex> ,
+                 </companies/freight-rail#entry-genesee-and-wyoming> ,
+                 </companies/freight-rail#entry-norfolk-southern> ,
+                 </companies/freight-rail#entry-union-pacific> .
+
+</companies/freight-rail#entry-aurizon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aurizon#id> ;
+    graphlist:rationale "An Australian freight rail transport company, formerly named QR National, privatised from a Queensland Government-owned corporation."@en ;
+    graphlist:citation </companies/freight-rail#citation-aurizon-1> .
+
+</companies/freight-rail#citation-aurizon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aurizon> ;
+    dcterms:title "Aurizon - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-bnsf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bnsf#id> ;
+    graphlist:rationale "A freight railroad with 36,000 employees, 33,400 miles of track in 28 states and over 8,000 locomotives, one of six North American Class I railroads."@en ;
+    graphlist:citation </companies/freight-rail#citation-bnsf-1> .
+
+</companies/freight-rail#citation-bnsf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BNSF_Railway> ;
+    dcterms:title "BNSF Railway - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-canadian-national> a graphlist:SelectionEntry ;
+    graphlist:entity </company/canadian-national#id> ;
+    graphlist:rationale "A Canadian Class I freight railway headquartered in Montreal, Quebec, serving Canada and the Midwestern and Southern United States."@en ;
+    graphlist:citation </companies/freight-rail#citation-canadian-national-1> .
+
+</companies/freight-rail#citation-canadian-national-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canadian_National_Railway> ;
+    dcterms:title "Canadian National Railway - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-cpkc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cpkc#id> ;
+    graphlist:rationale "A Canadian railway holding company headquartered in Calgary whose operating subsidiaries include the Canadian Pacific Railway and the Kansas City Southern Railway."@en ;
+    graphlist:citation </companies/freight-rail#citation-cpkc-1> .
+
+</companies/freight-rail#citation-cpkc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canadian_Pacific_Kansas_City> ;
+    dcterms:title "Canadian Pacific Kansas City - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-csx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/csx#id> ;
+    graphlist:rationale "A Class I freight railroad operating in the Eastern United States and the Canadian provinces of Ontario and Quebec, with about 21,000 route miles of track."@en ;
+    graphlist:citation </companies/freight-rail#citation-csx-1> .
+
+</companies/freight-rail#citation-csx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CSX_Transportation> ;
+    dcterms:title "CSX Transportation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-db-cargo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/db-cargo#id> ;
+    graphlist:rationale "An international transport and logistics company, previously Railion and DB Schenker Rail, responsible for all rail freight activities of the German railway company Deutsche Bahn."@en ;
+    graphlist:citation </companies/freight-rail#citation-db-cargo-1> .
+
+</companies/freight-rail#citation-db-cargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DB_Cargo> ;
+    dcterms:title "DB Cargo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-ferromex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ferromex#id> ;
+    graphlist:rationale "A private rail consortium, Grupo México Transportes, operating a railway of 12,100 kilometres in Mexico together with Ferrosur."@en ;
+    graphlist:citation </companies/freight-rail#citation-ferromex-1> .
+
+</companies/freight-rail#citation-ferromex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ferromex> ;
+    dcterms:title "Ferromex - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-genesee-and-wyoming> a graphlist:SelectionEntry ;
+    graphlist:entity </company/genesee-and-wyoming#id> ;
+    graphlist:rationale "An American short line railroad holding company that owns or holds an interest in 122 railroads in the United States, Canada, Belgium, the Netherlands, Poland, Bolivia and the United Kingdom."@en ;
+    graphlist:citation </companies/freight-rail#citation-genesee-and-wyoming-1> .
+
+</companies/freight-rail#citation-genesee-and-wyoming-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Genesee_%26_Wyoming> ;
+    dcterms:title "Genesee & Wyoming - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-norfolk-southern> a graphlist:SelectionEntry ;
+    graphlist:entity </company/norfolk-southern#id> ;
+    graphlist:rationale "A Class I freight railroad headquartered in Atlanta and operating in the Eastern United States, formed in 1982 by the merger of the Norfolk and Western Railway and the Southern Railway, with 19,420 route miles."@en ;
+    graphlist:citation </companies/freight-rail#citation-norfolk-southern-1> .
+
+</companies/freight-rail#citation-norfolk-southern-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Norfolk_Southern_Railway> ;
+    dcterms:title "Norfolk Southern Railway - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/freight-rail#entry-union-pacific> a graphlist:SelectionEntry ;
+    graphlist:entity </company/union-pacific#id> ;
+    graphlist:rationale "A Class I freight-hauling railroad that operates 8,300 locomotives over 32,200 miles of routes in 23 US states west of Chicago and New Orleans."@en ;
+    graphlist:citation </companies/freight-rail#citation-union-pacific-1> .
+
+</companies/freight-rail#citation-union-pacific-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Union_Pacific_Railroad> ;
+    dcterms:title "Union Pacific Railroad - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

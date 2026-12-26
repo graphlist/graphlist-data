@@ -1,0 +1,4 @@
+</company/golden-ocean#id> a schema:Organization ;
+    schema:name "Golden Ocean Group"@en ;
+    schema:url <http://www.goldenocean.no> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2504058> .

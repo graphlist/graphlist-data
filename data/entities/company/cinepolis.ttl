@@ -1,0 +1,4 @@
+</company/cinepolis#id> a schema:Organization ;
+    schema:name "Cinépolis"@en ;
+    schema:url <https://cinepolis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5686673> .

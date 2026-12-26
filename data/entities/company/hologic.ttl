@@ -1,0 +1,4 @@
+</company/hologic#id> a schema:Organization ;
+    schema:name "Hologic"@en ;
+    schema:url <https://www.hologic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5884072> .

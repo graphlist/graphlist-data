@@ -1,0 +1,4 @@
+</company/globalfoundries#id> a schema:Organization ;
+    schema:name "GlobalFoundries"@en ;
+    schema:url <https://gf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q691592> .

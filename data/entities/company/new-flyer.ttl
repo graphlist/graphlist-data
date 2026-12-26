@@ -1,0 +1,4 @@
+</company/new-flyer#id> a schema:Organization ;
+    schema:name "New Flyer"@en ;
+    schema:url <https://newflyer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105162850> .

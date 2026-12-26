@@ -1,0 +1,4 @@
+</company/harpercollins#id> a schema:Organization ;
+    schema:name "HarperCollins"@en ;
+    schema:url <https://www.harpercollins.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q95149> .

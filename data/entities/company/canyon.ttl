@@ -1,0 +1,4 @@
+</company/canyon#id> a schema:Organization ;
+    schema:name "Canyon Bicycles"@en ;
+    schema:url <https://www.canyon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q318730> .

@@ -1,0 +1,5 @@
+</app/opera#id> a schema:SoftwareApplication ;
+    schema:name "Opera"@en ;
+    schema:url <https://www.opera.com> ;
+    schema:provider </company/opera-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q41242> .

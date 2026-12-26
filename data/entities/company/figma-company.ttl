@@ -1,0 +1,4 @@
+</company/figma-company#id> a schema:Organization ;
+    schema:name "Figma, Inc."@en ;
+    schema:url <https://figma.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q138548226> .

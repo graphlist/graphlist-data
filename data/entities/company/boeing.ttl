@@ -1,0 +1,4 @@
+</company/boeing#id> a schema:Organization ;
+    schema:name "Boeing"@en ;
+    schema:url <https://www.boeing.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q66> .

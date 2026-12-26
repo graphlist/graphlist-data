@@ -1,0 +1,4 @@
+</company/schott-music#id> a schema:Organization ;
+    schema:name "Schott Music"@en ;
+    schema:url <https://www.schott-music.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q536259> .

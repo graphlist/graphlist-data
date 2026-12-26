@@ -1,0 +1,4 @@
+</company/astralis#id> a schema:Organization ;
+    schema:name "Astralis"@en ;
+    schema:url <https://www.astralis.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22662523> .

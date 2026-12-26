@@ -1,0 +1,3 @@
+</book/structure-and-interpretation-of-computer-programs#id> a schema:Book ;
+    schema:name "Structure and Interpretation of Computer Programs"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1249747> .

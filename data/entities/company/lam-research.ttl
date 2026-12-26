@@ -1,0 +1,4 @@
+</company/lam-research#id> a schema:Organization ;
+    schema:name "Lam Research"@en ;
+    schema:url <https://www.lamresearch.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1342041> .

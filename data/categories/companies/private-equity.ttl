@@ -1,0 +1,103 @@
+</companies/private-equity#id> a graphlist:Category ;
+    skos:prefLabel "Private Equity Firms"@en ;
+    schema:description "Investment firms that buy and run companies, infrastructure and other assets on behalf of investors."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:related </companies/venture-capital#id> , </companies/asset-managers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/private-equity#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/private-equity#id> ;
+    graphlist:inclusionCriteria "Private equity and alternative investment firms with large assets under management, described as private equity firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/private-equity#entry-apollo> ,
+                 </companies/private-equity#entry-bain-capital> ,
+                 </companies/private-equity#entry-blackstone> ,
+                 </companies/private-equity#entry-carlyle> ,
+                 </companies/private-equity#entry-cvc> ,
+                 </companies/private-equity#entry-eqt> ,
+                 </companies/private-equity#entry-kkr> ,
+                 </companies/private-equity#entry-tpg> .
+
+</companies/private-equity#entry-apollo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/apollo#id> ;
+    graphlist:rationale "An American asset management firm founded in 1990 that primarily invests in alternative assets, with $1.074 trillion of assets under management as of 2026."@en ;
+    graphlist:citation </companies/private-equity#citation-apollo-1> .
+
+</companies/private-equity#citation-apollo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apollo_Global_Management> ;
+    dcterms:title "Apollo Global Management - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-bain-capital> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bain-capital#id> ;
+    graphlist:rationale "An American private investment firm in Boston with around $185 billion of assets under management, specializing in private equity and venture capital."@en ;
+    graphlist:citation </companies/private-equity#citation-bain-capital-1> .
+
+</companies/private-equity#citation-bain-capital-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bain_Capital> ;
+    dcterms:title "Bain Capital - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-blackstone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/blackstone#id> ;
+    graphlist:rationale "An American alternative investment management company in New York City, founded in 1985 as a mergers and acquisitions firm by Peter Peterson and Stephen Schwarzman."@en ;
+    graphlist:citation </companies/private-equity#citation-blackstone-1> .
+
+</companies/private-equity#citation-blackstone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blackstone_Inc.> ;
+    dcterms:title "Blackstone Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-carlyle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/carlyle#id> ;
+    graphlist:rationale "An American multinational with operations in private equity, alternative asset management and financial services, founded in 1987 in Washington, D.C."@en ;
+    graphlist:citation </companies/private-equity#citation-carlyle-1> .
+
+</companies/private-equity#citation-carlyle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carlyle_Group> ;
+    dcterms:title "Carlyle Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-cvc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cvc#id> ;
+    graphlist:rationale "A Jersey-based private equity and investment advisory firm with approximately €205 billion of assets under management."@en ;
+    graphlist:citation </companies/private-equity#citation-cvc-1> .
+
+</companies/private-equity#citation-cvc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CVC_Capital_Partners> ;
+    dcterms:title "CVC Capital Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-eqt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eqt#id> ;
+    graphlist:rationale "A Swedish global investment organization founded in 1994 whose funds invest in private equity and infrastructure, among other areas."@en ;
+    graphlist:citation </companies/private-equity#citation-eqt-1> .
+
+</companies/private-equity#citation-eqt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EQT_AB> ;
+    dcterms:title "EQT AB - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-kkr> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kkr#id> ;
+    graphlist:rationale "An American investment firm founded in 1976 by Jerome Kohlberg Jr., Henry Kravis and George R. Roberts, whose notable deals include the 1989 buyout of RJR Nabisco."@en ;
+    graphlist:citation </companies/private-equity#citation-kkr-1> .
+
+</companies/private-equity#citation-kkr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KKR_%26_Co.> ;
+    dcterms:title "KKR & Co. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/private-equity#entry-tpg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tpg#id> ;
+    graphlist:rationale "An American private equity firm based in Fort Worth, Texas, previously known as Texas Pacific Group."@en ;
+    graphlist:citation </companies/private-equity#citation-tpg-1> .
+
+</companies/private-equity#citation-tpg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TPG_Inc.> ;
+    dcterms:title "TPG Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

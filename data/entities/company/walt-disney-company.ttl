@@ -1,0 +1,4 @@
+</company/walt-disney-company#id> a schema:Organization ;
+    schema:name "The Walt Disney Company"@en ;
+    schema:url <https://thewaltdisneycompany.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7414> .

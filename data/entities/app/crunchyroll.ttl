@@ -1,0 +1,5 @@
+</app/crunchyroll#id> a schema:SoftwareApplication ;
+    schema:name "Crunchyroll"@en ;
+    schema:url <https://www.crunchyroll.com> ;
+    schema:provider </company/sony#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1142035> .

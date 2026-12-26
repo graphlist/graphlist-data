@@ -1,0 +1,4 @@
+</company/bosch#id> a schema:Organization ;
+    schema:name "Bosch"@en ;
+    schema:url <https://www.bosch.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q234021> .

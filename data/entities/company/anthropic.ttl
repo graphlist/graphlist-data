@@ -1,0 +1,4 @@
+</company/anthropic#id> a schema:Organization ;
+    schema:name "Anthropic"@en ;
+    schema:url <https://www.anthropic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q116758847> .

@@ -1,0 +1,3 @@
+</book/and-then-there-were-none#id> a schema:Book ;
+    schema:name "And Then There Were None"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q214132> .

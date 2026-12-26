@@ -1,0 +1,4 @@
+</company/keysight#id> a schema:Organization ;
+    schema:name "Keysight Technologies"@en ;
+    schema:url <http://www.keysight.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17551096> .

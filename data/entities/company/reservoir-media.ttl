@@ -1,0 +1,4 @@
+</company/reservoir-media#id> a schema:Organization ;
+    schema:name "Reservoir Media"@en ;
+    schema:url <https://www.reservoir-media.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107646339> .

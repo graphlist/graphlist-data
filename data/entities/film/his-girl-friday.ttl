@@ -1,0 +1,3 @@
+</film/his-girl-friday#id> a schema:Movie ;
+    schema:name "His Girl Friday"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1066714> .

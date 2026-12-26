@@ -1,0 +1,4 @@
+</company/volvo-group#id> a schema:Organization ;
+    schema:name "Volvo Group"@en ;
+    schema:url <https://www.volvogroup.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q163810> .

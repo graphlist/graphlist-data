@@ -1,0 +1,4 @@
+</company/patek-philippe#id> a schema:Organization ;
+    schema:name "Patek Philippe"@en ;
+    schema:url <https://www.patek.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q659096> .

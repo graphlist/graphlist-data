@@ -1,0 +1,4 @@
+</company/rothschild-and-co#id> a schema:Organization ;
+    schema:name "Rothschild & Co"@en ;
+    schema:url <https://www.rothschildandco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1537151> .

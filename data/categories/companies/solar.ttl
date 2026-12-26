@@ -1,0 +1,92 @@
+</companies/solar#id> a graphlist:Category ;
+    skos:prefLabel "Solar Energy Companies"@en ;
+    schema:description "Makers of solar panels, inverters and other equipment that turn sunlight into electricity."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Renewable energy"@en ;
+    skos:related </companies/renewable-energy#id> , </companies/wind#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/solar#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/solar#id> ;
+    graphlist:inclusionCriteria "Companies that make solar panels, solar inverters or related solar equipment, described as solar manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/solar#entry-canadian-solar> ,
+                 </companies/solar#entry-enphase-energy> ,
+                 </companies/solar#entry-first-solar> ,
+                 </companies/solar#entry-jinkosolar> ,
+                 </companies/solar#entry-longi> ,
+                 </companies/solar#entry-solaredge> ,
+                 </companies/solar#entry-trina-solar> .
+
+</companies/solar#entry-canadian-solar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/canadian-solar#id> ;
+    graphlist:rationale "A renewable energy company in Kitchener, Ontario, that makes solar PV modules and battery storage and develops utility-scale solar projects."@en ;
+    graphlist:citation </companies/solar#citation-canadian-solar-1> .
+
+</companies/solar#citation-canadian-solar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canadian_Solar> ;
+    dcterms:title "Canadian Solar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-enphase-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enphase-energy#id> ;
+    graphlist:rationale "An American energy technology company in Fremont, California, founded in 2006, that was the first to commercialize solar micro-inverters, with more than 48 million shipped."@en ;
+    graphlist:citation </companies/solar#citation-enphase-energy-1> .
+
+</companies/solar#citation-enphase-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enphase_Energy> ;
+    dcterms:title "Enphase Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-first-solar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/first-solar#id> ;
+    graphlist:rationale "An American manufacturer of solar panels that uses rigid thin-film modules with cadmium telluride, with about 14 GW of annual domestic capacity as of March 2026."@en ;
+    graphlist:citation </companies/solar#citation-first-solar-1> .
+
+</companies/solar#citation-first-solar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/First_Solar> ;
+    dcterms:title "First Solar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-jinkosolar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jinkosolar#id> ;
+    graphlist:rationale "A solar module manufacturer headquartered in Shanghai, listed on the New York Stock Exchange since 2010."@en ;
+    graphlist:citation </companies/solar#citation-jinkosolar-1> .
+
+</companies/solar#citation-jinkosolar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JinkoSolar> ;
+    dcterms:title "JinkoSolar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-longi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/longi#id> ;
+    graphlist:rationale "A Chinese photovoltaics company, a major manufacturer of solar modules and a developer of solar power projects, listed on the Shanghai Stock Exchange."@en ;
+    graphlist:citation </companies/solar#citation-longi-1> .
+
+</companies/solar#citation-longi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LONGi_Green_Energy_Technology> ;
+    dcterms:title "LONGi Green Energy Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-solaredge> a graphlist:SelectionEntry ;
+    graphlist:entity </company/solaredge#id> ;
+    graphlist:rationale "A US-domiciled company founded in 2006 that produces DC optimized inverter systems, listed on the Nasdaq since March 2015."@en ;
+    graphlist:citation </companies/solar#citation-solaredge-1> .
+
+</companies/solar#citation-solaredge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SolarEdge> ;
+    dcterms:title "SolarEdge - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/solar#entry-trina-solar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trina-solar#id> ;
+    graphlist:rationale "A Chinese photovoltaics company founded in 1997, formally Trina Solar Co., Ltd."@en ;
+    graphlist:citation </companies/solar#citation-trina-solar-1> .
+
+</companies/solar#citation-trina-solar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trina_Solar> ;
+    dcterms:title "Trina Solar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

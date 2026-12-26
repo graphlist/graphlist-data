@@ -1,0 +1,4 @@
+</company/axalta#id> a schema:Organization ;
+    schema:name "Axalta"@en ;
+    schema:url <http://www.axaltacs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26215536> .

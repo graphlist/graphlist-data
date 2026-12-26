@@ -1,0 +1,4 @@
+</company/agco#id> a schema:Organization ;
+    schema:name "AGCO"@en ;
+    schema:url <https://www.agcocorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q292292> .

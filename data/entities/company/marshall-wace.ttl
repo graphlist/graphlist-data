@@ -1,0 +1,4 @@
+</company/marshall-wace#id> a schema:Organization ;
+    schema:name "Marshall Wace"@en ;
+    schema:url <https://www.mwam.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6773832> .

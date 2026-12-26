@@ -1,0 +1,4 @@
+</company/olay#id> a schema:Organization ;
+    schema:name "Olay"@en ;
+    schema:url <https://www.olay.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1246901> .

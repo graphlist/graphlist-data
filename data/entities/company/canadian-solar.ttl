@@ -1,0 +1,4 @@
+</company/canadian-solar#id> a schema:Organization ;
+    schema:name "Canadian Solar"@en ;
+    schema:url <https://www.canadiansolar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1032353> .

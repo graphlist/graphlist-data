@@ -1,0 +1,4 @@
+</company/komatsu#id> a schema:Organization ;
+    schema:name "Komatsu"@en ;
+    schema:url <https://www.komatsu.jp/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q162257> .

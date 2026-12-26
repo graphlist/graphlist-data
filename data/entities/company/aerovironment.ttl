@@ -1,0 +1,4 @@
+</company/aerovironment#id> a schema:Organization ;
+    schema:name "AeroVironment"@en ;
+    schema:url <http://www.avinc.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q919300> .

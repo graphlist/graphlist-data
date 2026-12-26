@@ -1,0 +1,4 @@
+</company/pinterest-company#id> a schema:Organization ;
+    schema:name "Pinterest, Inc."@en ;
+    schema:url <https://www.pinterest.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96095585> .

@@ -1,0 +1,4 @@
+</company/lenovo#id> a schema:Organization ;
+    schema:name "Lenovo"@en ;
+    schema:url <https://www.lenovo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14799> .

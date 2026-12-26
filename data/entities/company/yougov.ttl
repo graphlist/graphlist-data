@@ -1,0 +1,4 @@
+</company/yougov#id> a schema:Organization ;
+    schema:name "YouGov"@en ;
+    schema:url <http://www.yougov.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1470929> .

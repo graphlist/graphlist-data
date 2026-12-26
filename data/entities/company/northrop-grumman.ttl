@@ -1,0 +1,4 @@
+</company/northrop-grumman#id> a schema:Organization ;
+    schema:name "Northrop Grumman"@en ;
+    schema:url <https://www.northropgrumman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q329953> .

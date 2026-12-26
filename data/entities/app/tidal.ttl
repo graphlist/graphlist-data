@@ -1,0 +1,5 @@
+</app/tidal#id> a schema:SoftwareApplication ;
+    schema:name "Tidal"@en ;
+    schema:url <https://www.tidal.com> ;
+    schema:provider </company/block#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19711013> .

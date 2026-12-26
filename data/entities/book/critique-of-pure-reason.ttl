@@ -1,0 +1,3 @@
+</book/critique-of-pure-reason#id> a schema:Book ;
+    schema:name "Critique of Pure Reason"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q220002> .

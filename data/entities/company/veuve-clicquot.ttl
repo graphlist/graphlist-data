@@ -1,0 +1,4 @@
+</company/veuve-clicquot#id> a schema:Organization ;
+    schema:name "Veuve Clicquot"@en ;
+    schema:url <https://www.veuve-clicquot.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q610350> .

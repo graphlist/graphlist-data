@@ -1,0 +1,70 @@
+</companies/wind#id> a graphlist:Category ;
+    skos:prefLabel "Wind Energy Companies"@en ;
+    schema:description "Companies that make wind turbines or develop wind farms, onshore and offshore."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Renewable energy"@en ;
+    skos:related </companies/renewable-energy#id> , </companies/solar#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/wind#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/wind#id> ;
+    graphlist:inclusionCriteria "Companies that make wind turbines or develop wind farms, described as wind energy manufacturers or developers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/wind#entry-ge-vernova> ,
+                 </companies/wind#entry-goldwind> ,
+                 </companies/wind#entry-nordex> ,
+                 </companies/wind#entry-orsted> ,
+                 </companies/wind#entry-vestas> .
+
+</companies/wind#entry-ge-vernova> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ge-vernova#id> ;
+    graphlist:rationale "An American energy equipment company in Cambridge, Massachusetts, formed in 2024 from General Electric, whose Wind segment makes onshore and offshore turbines and blades."@en ;
+    graphlist:citation </companies/wind#citation-ge-vernova-1> .
+
+</companies/wind#citation-ge-vernova-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GE_Vernova> ;
+    dcterms:title "GE Vernova - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wind#entry-goldwind> a graphlist:SelectionEntry ;
+    graphlist:entity </company/goldwind#id> ;
+    graphlist:rationale "A Chinese wind turbine manufacturer in Beijing that BloombergNEF ranked first for onshore and second for offshore turbine manufacturing in 2025."@en ;
+    graphlist:citation </companies/wind#citation-goldwind-1> .
+
+</companies/wind#citation-goldwind-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Goldwind> ;
+    dcterms:title "Goldwind - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wind#entry-nordex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nordex#id> ;
+    graphlist:rationale "A European company in Hamburg, founded in 1985, that designs and makes wind turbines, with about 50 GW installed in over 40 countries by the end of 2023."@en ;
+    graphlist:citation </companies/wind#citation-nordex-1> .
+
+</companies/wind#citation-nordex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nordex> ;
+    dcterms:title "Nordex - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wind#entry-orsted> a graphlist:SelectionEntry ;
+    graphlist:entity </company/orsted#id> ;
+    graphlist:rationale "A Danish energy company and, as of January 2022, the world's largest developer of offshore wind power by number of wind farms built."@en ;
+    graphlist:citation </companies/wind#citation-orsted-1> .
+
+</companies/wind#citation-orsted-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%98rsted_(company)> ;
+    dcterms:title "Ørsted (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wind#entry-vestas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vestas#id> ;
+    graphlist:rationale "A Danish manufacturer, seller, installer and servicer of wind turbines, founded in 1945, with plants in 16 countries and 37,000 employees."@en ;
+    graphlist:citation </companies/wind#citation-vestas-1> .
+
+</companies/wind#citation-vestas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vestas> ;
+    dcterms:title "Vestas - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/too-big-to-fail#id> a schema:Book ;
+    schema:name "Too Big to Fail"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7823787> .

@@ -1,0 +1,81 @@
+</companies/ev-charging#id> a graphlist:Category ;
+    skos:prefLabel "EV Charging Networks"@en ;
+    schema:description "Companies that run public charging networks for electric vehicles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Power & grid"@en ;
+    skos:related </companies/electric-vehicles#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/ev-charging#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ev-charging#id> ;
+    graphlist:inclusionCriteria "Operators of public electric vehicle charging networks, described as EV charging networks or companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/ev-charging#entry-allego> ,
+                 </companies/ev-charging#entry-chargepoint> ,
+                 </companies/ev-charging#entry-electrify-america> ,
+                 </companies/ev-charging#entry-evgo> ,
+                 </companies/ev-charging#entry-fastned> ,
+                 </companies/ev-charging#entry-ionity> .
+
+</companies/ev-charging#entry-allego> a graphlist:SelectionEntry ;
+    graphlist:entity </company/allego#id> ;
+    graphlist:rationale "The operator of a fast charging network for electric cars, based in the Netherlands."@en ;
+    graphlist:citation </companies/ev-charging#citation-allego-1> .
+
+</companies/ev-charging#citation-allego-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Allego> ;
+    dcterms:title "Allego - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ev-charging#entry-chargepoint> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chargepoint#id> ;
+    graphlist:rationale "An American electric vehicle infrastructure company in Campbell, California, formerly Coulomb Technologies."@en ;
+    graphlist:citation </companies/ev-charging#citation-chargepoint-1> .
+
+</companies/ev-charging#citation-chargepoint-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ChargePoint> ;
+    dcterms:title "ChargePoint - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ev-charging#entry-electrify-america> a graphlist:SelectionEntry ;
+    graphlist:entity </company/electrify-america#id> ;
+    graphlist:rationale "An electric vehicle DC fast-charging network in the United States with more than 1,080 stations as of August 2026."@en ;
+    graphlist:citation </companies/ev-charging#citation-electrify-america-1> .
+
+</companies/ev-charging#citation-electrify-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Electrify_America> ;
+    dcterms:title "Electrify America - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ev-charging#entry-evgo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evgo#id> ;
+    graphlist:rationale "An American company that operates a public DC fast charging network, with more than 1,200 fast-charging locations as of June 2026."@en ;
+    graphlist:citation </companies/ev-charging#citation-evgo-1> .
+
+</companies/ev-charging#citation-evgo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EVgo> ;
+    dcterms:title "EVgo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ev-charging#entry-fastned> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fastned#id> ;
+    graphlist:rationale "A Dutch company that operates a fast charging network of over 400 stations in the Netherlands, France, Germany and other countries."@en ;
+    graphlist:citation </companies/ev-charging#citation-fastned-1> .
+
+</companies/ev-charging#citation-fastned-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fastned> ;
+    dcterms:title "Fastned - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/ev-charging#entry-ionity> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ionity#id> ;
+    graphlist:rationale "A high-power charging network across 24 European countries, a joint venture of BMW, Ford, Hyundai, Mercedes-Benz and the Volkswagen Group."@en ;
+    graphlist:citation </companies/ev-charging#citation-ionity-1> .
+
+</companies/ev-charging#citation-ionity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ionity> ;
+    dcterms:title "Ionity - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/hainan-airlines#id> a schema:Organization ;
+    schema:name "Hainan Airlines"@en ;
+    schema:url <https://www.hainanairlines.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q292428> .

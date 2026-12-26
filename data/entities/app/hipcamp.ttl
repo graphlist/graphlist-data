@@ -1,0 +1,4 @@
+</app/hipcamp#id> a schema:Service ;
+    schema:name "Hipcamp"@en ;
+    schema:url <http://www.hipcamp.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20714382> .

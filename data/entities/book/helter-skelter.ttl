@@ -1,0 +1,3 @@
+</book/helter-skelter#id> a schema:Book ;
+    schema:name "Helter Skelter"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5710627> .

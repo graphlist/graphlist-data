@@ -1,0 +1,4 @@
+</company/psiquantum#id> a schema:Organization ;
+    schema:name "PsiQuantum"@en ;
+    schema:url <https://www.psiquantum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124031889> .

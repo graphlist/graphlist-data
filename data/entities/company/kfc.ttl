@@ -1,0 +1,4 @@
+</company/kfc#id> a schema:Organization ;
+    schema:name "KFC"@en ;
+    schema:url <https://www.kfc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q524757> .

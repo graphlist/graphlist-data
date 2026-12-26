@@ -1,0 +1,4 @@
+</company/aurora#id> a schema:Organization ;
+    schema:name "Aurora Innovation"@en ;
+    schema:url <https://aurora.tech/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q101606525> .

@@ -1,0 +1,147 @@
+</apps/streaming#id> a graphlist:Category ;
+    skos:prefLabel "Streaming Services"@en ;
+    schema:description "Subscription video services for films, series, anime and Asian drama, available in many countries."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Entertainment"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q59152282> ;
+    skos:related </apps/music-streaming#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/streaming#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/streaming#id> ;
+    graphlist:inclusionCriteria "Video streaming services used in one or more large markets, described as subscription or over-the-top streaming services in independent reference sources, and actively offered today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/streaming#entry-apple-tv> ,
+                 </apps/streaming#entry-crunchyroll> ,
+                 </apps/streaming#entry-disney-plus> ,
+                 </apps/streaming#entry-disney-plus-hotstar> ,
+                 </apps/streaming#entry-hulu> ,
+                 </apps/streaming#entry-iqiyi> ,
+                 </apps/streaming#entry-mubi> ,
+                 </apps/streaming#entry-netflix> ,
+                 </apps/streaming#entry-peacock> ,
+                 </apps/streaming#entry-prime-video> ,
+                 </apps/streaming#entry-rakuten-viki> ,
+                 </apps/streaming#entry-viu> .
+
+</apps/streaming#entry-apple-tv> a graphlist:SelectionEntry ;
+    graphlist:entity </app/apple-tv#id> ;
+    graphlist:rationale "A subscription streaming service owned by Apple, launched on November 1, 2019, that offers original films and series called Apple Originals."@en ;
+    graphlist:citation </apps/streaming#citation-apple-tv-1> .
+
+</apps/streaming#citation-apple-tv-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_TV_(streaming_service)> ;
+    dcterms:title "Apple TV (streaming service) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-crunchyroll> a graphlist:SelectionEntry ;
+    graphlist:entity </app/crunchyroll#id> ;
+    graphlist:rationale "An American subscription streaming service owned by the Sony Group Corporation that primarily distributes Japanese anime series and films, as well as other East Asian media."@en ;
+    graphlist:citation </apps/streaming#citation-crunchyroll-1> .
+
+</apps/streaming#citation-crunchyroll-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crunchyroll> ;
+    dcterms:title "Crunchyroll - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-disney-plus> a graphlist:SelectionEntry ;
+    graphlist:entity </app/disney-plus#id> ;
+    graphlist:rationale "An American subscription streaming service owned by the Walt Disney Company, with hubs for Disney, Pixar, Marvel, Star Wars and National Geographic."@en ;
+    graphlist:citation </apps/streaming#citation-disney-plus-1> .
+
+</apps/streaming#citation-disney-plus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Disney%2B> ;
+    dcterms:title "Disney+ - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-disney-plus-hotstar> a graphlist:SelectionEntry ;
+    graphlist:entity </app/disney-plus-hotstar#id> ;
+    graphlist:rationale "An Indian subscription streaming service owned by JioStar, known as JioHotstar in India, carrying films, series, live sports and original programming."@en ;
+    graphlist:citation </apps/streaming#citation-disney-plus-hotstar-1> .
+
+</apps/streaming#citation-disney-plus-hotstar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Disney%2B_Hotstar> ;
+    dcterms:title "Disney+ Hotstar - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-hulu> a graphlist:SelectionEntry ;
+    graphlist:entity </app/hulu#id> ;
+    graphlist:rationale "An American subscription streaming television service owned by The Walt Disney Company, established in October 2007 and publicly launched in March 2008."@en ;
+    graphlist:citation </apps/streaming#citation-hulu-1> .
+
+</apps/streaming#citation-hulu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hulu> ;
+    dcterms:title "Hulu - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-iqiyi> a graphlist:SelectionEntry ;
+    graphlist:entity </app/iqiyi#id> ;
+    graphlist:rationale "A Chinese subscription streaming television service owned by Baidu that distributes original and acquired films and television shows."@en ;
+    graphlist:citation </apps/streaming#citation-iqiyi-1> .
+
+</apps/streaming#citation-iqiyi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IQIYI> ;
+    dcterms:title "IQIYI - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-mubi> a graphlist:SelectionEntry ;
+    graphlist:entity </app/mubi#id> ;
+    graphlist:rationale "A British subscription streaming platform, production company and film distributor whose catalogue consists of world cinema, arthouse, documentary and independent films."@en ;
+    graphlist:citation </apps/streaming#citation-mubi-1> .
+
+</apps/streaming#citation-mubi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mubi_(streaming_service)> ;
+    dcterms:title "Mubi (streaming service) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-netflix> a graphlist:SelectionEntry ;
+    graphlist:entity </app/netflix#id> ;
+    graphlist:rationale "An American subscription streaming service launched in 2007 that distributes original and acquired films and television shows, available internationally in multiple languages."@en ;
+    graphlist:citation </apps/streaming#citation-netflix-1> .
+
+</apps/streaming#citation-netflix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Netflix> ;
+    dcterms:title "Netflix - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-peacock> a graphlist:SelectionEntry ;
+    graphlist:entity </app/peacock#id> ;
+    graphlist:rationale "An American subscription streaming service owned and operated by Comcast through NBCUniversal, launched on July 15, 2020, carrying shows and films from NBCUniversal brands."@en ;
+    graphlist:citation </apps/streaming#citation-peacock-1> .
+
+</apps/streaming#citation-peacock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Peacock_(streaming_service)> ;
+    dcterms:title "Peacock (streaming service) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-prime-video> a graphlist:SelectionEntry ;
+    graphlist:entity </app/prime-video#id> ;
+    graphlist:rationale "An American subscription streaming service owned by Amazon, offered on its own and as part of Amazon's Prime subscription, with Amazon Originals and live sport."@en ;
+    graphlist:citation </apps/streaming#citation-prime-video-1> .
+
+</apps/streaming#citation-prime-video-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amazon_Prime_Video> ;
+    dcterms:title "Amazon Prime Video - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-rakuten-viki> a graphlist:SelectionEntry ;
+    graphlist:entity </app/rakuten-viki#id> ;
+    graphlist:rationale "An American streaming service owned by Rakuten that specializes in Asian series and films, with subtitles in more than 200 languages from a crowdsourced translation system."@en ;
+    graphlist:citation </apps/streaming#citation-rakuten-viki-1> .
+
+</apps/streaming#citation-rakuten-viki-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rakuten_Viki> ;
+    dcterms:title "Rakuten Viki - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/streaming#entry-viu> a graphlist:SelectionEntry ;
+    graphlist:entity </app/viu#id> ;
+    graphlist:rationale "A Hong Kong-based streaming service from PCCW Media Group, funded by subscriptions and advertising, offering content from providers across Asia with local language subtitles."@en ;
+    graphlist:citation </apps/streaming#citation-viu-1> .
+
+</apps/streaming#citation-viu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Viu_(streaming_service)> ;
+    dcterms:title "Viu (streaming service) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

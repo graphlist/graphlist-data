@@ -1,0 +1,4 @@
+</company/away#id> a schema:Organization ;
+    schema:name "Away"@en ;
+    schema:url <https://www.awaytravel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48743138> .

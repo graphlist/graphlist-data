@@ -1,0 +1,13 @@
+# title: All lists, with their number of picks
+PREFIX graphlist: <https://graphlist.net/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?category ?name (COUNT(?entry) AS ?picks)
+WHERE {
+  ?category a graphlist:Category ;
+            skos:prefLabel ?name .
+  ?selection graphlist:forCategory ?category ;
+             graphlist:hasEntry ?entry .
+}
+GROUP BY ?category ?name
+ORDER BY ?name

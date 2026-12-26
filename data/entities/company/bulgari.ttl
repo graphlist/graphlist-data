@@ -1,0 +1,4 @@
+</company/bulgari#id> a schema:Organization ;
+    schema:name "Bulgari"@en ;
+    schema:url <https://www.bulgari.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q752515> .

@@ -1,0 +1,69 @@
+</companies/eyewear#id> a graphlist:Category ;
+    skos:prefLabel "Eyewear Brands"@en ;
+    schema:description "Companies and brands that make and sell glasses and sunglasses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/eyewear#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/eyewear#id> ;
+    graphlist:inclusionCriteria "Eyewear brands and makers sold in many countries, described as eyewear companies or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/eyewear#entry-essilorluxottica> ,
+                 </companies/eyewear#entry-oakley> ,
+                 </companies/eyewear#entry-ray-ban> ,
+                 </companies/eyewear#entry-safilo> ,
+                 </companies/eyewear#entry-warby-parker> .
+
+</companies/eyewear#entry-essilorluxottica> a graphlist:SelectionEntry ;
+    graphlist:entity </company/essilorluxottica#id> ;
+    graphlist:rationale "A Franco-Italian vertically integrated multinational holding company formed from the merger of Essilor and Luxottica, headquartered in Paris and Milan."@en ;
+    graphlist:citation </companies/eyewear#citation-essilorluxottica-1> .
+
+</companies/eyewear#citation-essilorluxottica-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EssilorLuxottica> ;
+    dcterms:title "EssilorLuxottica - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/eyewear#entry-oakley> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oakley#id> ;
+    graphlist:rationale "A company in Foothill Ranch, California, that designs and makes sports performance eyewear, an autonomous subsidiary of Luxottica."@en ;
+    graphlist:citation </companies/eyewear#citation-oakley-1> .
+
+</companies/eyewear#citation-oakley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oakley,_Inc.> ;
+    dcterms:title "Oakley, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/eyewear#entry-ray-ban> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ray-ban#id> ;
+    graphlist:rationale "An American-Italian-owned brand of sunglasses and glasses created in 1936 by Bausch & Lomb, known for the Wayfarer and Aviator."@en ;
+    graphlist:citation </companies/eyewear#citation-ray-ban-1> .
+
+</companies/eyewear#citation-ray-ban-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ray-Ban> ;
+    dcterms:title "Ray-Ban - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/eyewear#entry-safilo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/safilo#id> ;
+    graphlist:rationale "An Italian company that designs, makes and distributes prescription frames, sunglasses and sports eyewear."@en ;
+    graphlist:citation </companies/eyewear#citation-safilo-1> .
+
+</companies/eyewear#citation-safilo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Safilo> ;
+    dcterms:title "Safilo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/eyewear#entry-warby-parker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/warby-parker#id> ;
+    graphlist:rationale "An American eyewear brand and retailer in New York City that sells prescription glasses, contact lenses and sunglasses and offers eye exams."@en ;
+    graphlist:citation </companies/eyewear#citation-warby-parker-1> .
+
+</companies/eyewear#citation-warby-parker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Warby_Parker> ;
+    dcterms:title "Warby Parker - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

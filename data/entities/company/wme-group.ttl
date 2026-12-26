@@ -1,0 +1,4 @@
+</company/wme-group#id> a schema:Organization ;
+    schema:name "WME Group"@en ;
+    schema:url <https://www.endeavorco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1515039> .

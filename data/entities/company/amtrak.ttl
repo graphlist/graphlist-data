@@ -1,0 +1,4 @@
+</company/amtrak#id> a schema:Organization ;
+    schema:name "Amtrak"@en ;
+    schema:url <https://www.amtrak.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23239> .

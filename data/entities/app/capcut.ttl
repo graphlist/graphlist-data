@@ -1,0 +1,5 @@
+</app/capcut#id> a schema:SoftwareApplication ;
+    schema:name "CapCut"@en ;
+    schema:url <https://capcut.com/> ;
+    schema:provider </company/bytedance#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q117172093> .

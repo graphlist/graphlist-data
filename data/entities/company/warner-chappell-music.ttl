@@ -1,0 +1,4 @@
+</company/warner-chappell-music#id> a schema:Organization ;
+    schema:name "Warner Chappell Music"@en ;
+    schema:url <http://www.warnerchappell.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4355510> .

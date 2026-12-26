@@ -1,0 +1,4 @@
+</company/namecheap#id> a schema:Organization ;
+    schema:name "Namecheap"@en ;
+    schema:url <https://www.namecheap.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6544704> .

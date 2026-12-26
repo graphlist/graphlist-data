@@ -1,0 +1,4 @@
+</company/china-hongqiao#id> a schema:Organization ;
+    schema:name "China Hongqiao Group"@en ;
+    schema:url <http://hongqiaochina.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10874559> .

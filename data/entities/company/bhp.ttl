@@ -1,0 +1,4 @@
+</company/bhp#id> a schema:Organization ;
+    schema:name "BHP"@en ;
+    schema:url <https://www.bhp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q625713> .

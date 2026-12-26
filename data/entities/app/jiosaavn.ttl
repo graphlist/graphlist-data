@@ -1,0 +1,4 @@
+</app/jiosaavn#id> a schema:SoftwareApplication ;
+    schema:name "JioSaavn"@en ;
+    schema:url <https://www.jiosaavn.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7395748> .

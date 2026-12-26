@@ -1,0 +1,5 @@
+</app/talabat#id> a schema:Service ;
+    schema:name "Talabat"@en ;
+    schema:url <https://www.talabat.com/> ;
+    schema:provider </company/delivery-hero#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q39058477> .

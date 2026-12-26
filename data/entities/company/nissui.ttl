@@ -1,0 +1,4 @@
+</company/nissui#id> a schema:Organization ;
+    schema:name "Nissui"@en ;
+    schema:url <https://www.nissui.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7039672> .

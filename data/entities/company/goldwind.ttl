@@ -1,0 +1,4 @@
+</company/goldwind#id> a schema:Organization ;
+    schema:name "Goldwind"@en ;
+    schema:url <https://www.goldwind.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1090900> .

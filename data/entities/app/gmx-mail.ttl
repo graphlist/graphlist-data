@@ -1,0 +1,5 @@
+</app/gmx-mail#id> a schema:Service ;
+    schema:name "GMX Mail"@en ;
+    schema:url <https://www.gmx.fr> ;
+    schema:provider </company/ionos#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q353410> .

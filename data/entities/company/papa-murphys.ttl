@@ -1,0 +1,4 @@
+</company/papa-murphys#id> a schema:Organization ;
+    schema:name "Papa Murphy's"@en ;
+    schema:url <https://www.papamurphys.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7132349> .

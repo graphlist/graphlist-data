@@ -1,0 +1,4 @@
+</company/kla#id> a schema:Organization ;
+    schema:name "KLA Corporation"@en ;
+    schema:url <https://www.kla.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q624649> .

@@ -1,0 +1,4 @@
+</company/postman#id> a schema:Organization ;
+    schema:name "Postman"@en ;
+    schema:url <https://www.postman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105538901> .

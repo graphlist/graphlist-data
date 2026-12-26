@@ -1,0 +1,4 @@
+</company/posco#id> a schema:Organization ;
+    schema:name "POSCO"@en ;
+    schema:url <http://www.posco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483946> .

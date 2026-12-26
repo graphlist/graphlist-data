@@ -1,0 +1,4 @@
+</company/axs#id> a schema:Organization ;
+    schema:name "AXS"@en ;
+    schema:url <https://www.axs.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16243325> .

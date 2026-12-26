@@ -1,0 +1,4 @@
+</company/traton#id> a schema:Organization ;
+    schema:name "Traton"@en ;
+    schema:url <https://traton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28228137> .

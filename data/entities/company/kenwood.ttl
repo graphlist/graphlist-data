@@ -1,0 +1,4 @@
+</company/kenwood#id> a schema:Organization ;
+    schema:name "Kenwood"@en ;
+    schema:url <https://www.kenwoodworld.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1739094> .

@@ -1,0 +1,3 @@
+</film/spider-man-into-the-spider-verse#id> a schema:Movie ;
+    schema:name "Spider-Man: Into the Spider-Verse"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29588607> .

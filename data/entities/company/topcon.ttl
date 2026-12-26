@@ -1,0 +1,4 @@
+</company/topcon#id> a schema:Organization ;
+    schema:name "Topcon"@en ;
+    schema:url <http://www.topcon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2035924> .

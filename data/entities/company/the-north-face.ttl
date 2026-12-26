@@ -1,0 +1,4 @@
+</company/the-north-face#id> a schema:Organization ;
+    schema:name "The North Face"@en ;
+    schema:url <https://www.thenorthface.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152784> .

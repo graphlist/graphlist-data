@@ -1,0 +1,3 @@
+</book/the-oatmeal#id> a schema:Book ;
+    schema:name "The Oatmeal"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2015830> .

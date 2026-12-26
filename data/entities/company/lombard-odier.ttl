@@ -1,0 +1,4 @@
+</company/lombard-odier#id> a schema:Organization ;
+    schema:name "Lombard Odier"@en ;
+    schema:url <https://www.lombardodier.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q691607> .

@@ -1,0 +1,4 @@
+</company/marfrig#id> a schema:Organization ;
+    schema:name "Marfrig"@en ;
+    schema:url <http://www.marfrig.com.br> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3064573> .

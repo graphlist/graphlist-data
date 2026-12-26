@@ -1,0 +1,4 @@
+</company/emerson#id> a schema:Organization ;
+    schema:name "Emerson Electric"@en ;
+    schema:url <https://www.emerson.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1335585> .

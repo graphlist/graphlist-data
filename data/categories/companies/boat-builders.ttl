@@ -1,0 +1,114 @@
+</companies/boat-builders#id> a graphlist:Category ;
+    skos:prefLabel "Yacht and Boat Builders"@en ;
+    schema:description "Shipyards and boat brands that build luxury yachts, superyachts and recreational boats."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:related </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/boat-builders#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/boat-builders#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is building yachts or boats, described as yacht builders, shipyards or boat manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/boat-builders#entry-bayliner> ,
+                 </companies/boat-builders#entry-beneteau> ,
+                 </companies/boat-builders#entry-feadship> ,
+                 </companies/boat-builders#entry-ferretti> ,
+                 </companies/boat-builders#entry-luerssen> ,
+                 </companies/boat-builders#entry-oceanco> ,
+                 </companies/boat-builders#entry-princess-yachts> ,
+                 </companies/boat-builders#entry-sanlorenzo> ,
+                 </companies/boat-builders#entry-sunseeker> .
+
+</companies/boat-builders#entry-bayliner> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bayliner#id> ;
+    graphlist:rationale "A manufacturer of recreational boats established in 1957 by Orin Edson, with over 400 dealers in over 60 countries and part of the Brunswick Boat Group."@en ;
+    graphlist:citation </companies/boat-builders#citation-bayliner-1> .
+
+</companies/boat-builders#citation-bayliner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bayliner> ;
+    dcterms:title "Bayliner - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-beneteau> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beneteau#id> ;
+    graphlist:rationale "A French sail and motorboat manufacturer with production facilities in France and in the United States."@en ;
+    graphlist:citation </companies/boat-builders#citation-beneteau-1> .
+
+</companies/boat-builders#citation-beneteau-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beneteau> ;
+    dcterms:title "Beneteau - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-feadship> a graphlist:SelectionEntry ;
+    graphlist:entity </company/feadship#id> ;
+    graphlist:rationale "A cooperative venture between two Dutch shipyards, Royal Van Lent Shipyard and Koninklijke De Vries Scheepsbouw, that designs and constructs high-end luxury yachts."@en ;
+    graphlist:citation </companies/boat-builders#citation-feadship-1> .
+
+</companies/boat-builders#citation-feadship-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Feadship> ;
+    dcterms:title "Feadship - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-ferretti> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ferretti#id> ;
+    graphlist:rationale "A multinational shipbuilding company headquartered in Forlì that specialises in the design, construction and sale of luxury motor yachts."@en ;
+    graphlist:citation </companies/boat-builders#citation-ferretti-1> .
+
+</companies/boat-builders#citation-ferretti-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ferretti_Group> ;
+    dcterms:title "Ferretti Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-luerssen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/luerssen#id> ;
+    graphlist:rationale "A German shipyard with headquarters in Bremen-Vegesack and shipbuilding facilities in Lemwerder, Rendsburg, Wolgast, Hamburg and Bremen."@en ;
+    graphlist:citation </companies/boat-builders#citation-luerssen-1> .
+
+</companies/boat-builders#citation-luerssen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/L%C3%BCrssen> ;
+    dcterms:title "Lürssen - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-oceanco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oceanco#id> ;
+    graphlist:rationale "A privately owned custom yacht builder based in the Netherlands that has been building full displacement yachts in the 80-metre range since 1987."@en ;
+    graphlist:citation </companies/boat-builders#citation-oceanco-1> .
+
+</companies/boat-builders#citation-oceanco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oceanco> ;
+    dcterms:title "Oceanco - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-princess-yachts> a graphlist:SelectionEntry ;
+    graphlist:entity </company/princess-yachts#id> ;
+    graphlist:rationale "A British motor yacht manufacturer based in Plymouth, Devon, England."@en ;
+    graphlist:citation </companies/boat-builders#citation-princess-yachts-1> .
+
+</companies/boat-builders#citation-princess-yachts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Princess_Yachts> ;
+    dcterms:title "Princess Yachts - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-sanlorenzo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sanlorenzo#id> ;
+    graphlist:rationale "An Italian shipbuilder specialised in luxury yachts and superyachts from 24 to 70 metres in length, headquartered in Ameglia, near La Spezia."@en ;
+    graphlist:citation </companies/boat-builders#citation-sanlorenzo-1> .
+
+</companies/boat-builders#citation-sanlorenzo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sanlorenzo> ;
+    dcterms:title "Sanlorenzo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/boat-builders#entry-sunseeker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sunseeker#id> ;
+    graphlist:rationale "A British luxury performance motor yacht brand, originally named Poole Power Boats, founded by the brothers Robert and John Braithwaite in 1969."@en ;
+    graphlist:citation </companies/boat-builders#citation-sunseeker-1> .
+
+</companies/boat-builders#citation-sunseeker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sunseeker> ;
+    dcterms:title "Sunseeker - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

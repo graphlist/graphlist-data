@@ -1,0 +1,3 @@
+</book/truman#id> a schema:Book ;
+    schema:name "Truman"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7847688> .

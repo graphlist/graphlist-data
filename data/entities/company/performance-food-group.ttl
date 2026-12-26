@@ -1,0 +1,4 @@
+</company/performance-food-group#id> a schema:Organization ;
+    schema:name "Performance Food Group"@en ;
+    schema:url <https://www.pfgc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2070689> .

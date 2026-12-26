@@ -1,0 +1,70 @@
+</companies/elevators#id> a graphlist:Category ;
+    skos:prefLabel "Elevator and Escalator Companies"@en ;
+    schema:description "Companies that make, install and service elevators, escalators and moving walkways."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2822> ;
+    graphlist:memberType schema:Organization .
+
+</companies/elevators#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/elevators#id> ;
+    graphlist:inclusionCriteria "Companies that make and service elevators and escalators in many countries, described as elevator manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/elevators#entry-fujitec> ,
+                 </companies/elevators#entry-kone> ,
+                 </companies/elevators#entry-mitsubishi-electric> ,
+                 </companies/elevators#entry-otis> ,
+                 </companies/elevators#entry-schindler> .
+
+</companies/elevators#entry-fujitec> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fujitec#id> ;
+    graphlist:rationale "A Japanese elevator manufacturer founded in February 1948, with 11 manufacturing facilities and a 560-foot research tower in Japan."@en ;
+    graphlist:citation </companies/elevators#citation-fujitec-1> .
+
+</companies/elevators#citation-fujitec-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fujitec> ;
+    dcterms:title "Fujitec - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/elevators#entry-kone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kone#id> ;
+    graphlist:rationale "A Finnish multinational elevator engineering company with over 60,000 employees in 60 countries, controlled by the Herlin family since 1924."@en ;
+    graphlist:citation </companies/elevators#citation-kone-1> .
+
+</companies/elevators#citation-kone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kone> ;
+    dcterms:title "Kone - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/elevators#entry-mitsubishi-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mitsubishi-electric#id> ;
+    graphlist:rationale "A Japanese multinational electronics and electrical equipment maker in Tokyo whose products include elevators and escalators."@en ;
+    graphlist:citation </companies/elevators#citation-mitsubishi-electric-1> .
+
+</companies/elevators#citation-mitsubishi-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mitsubishi_Electric> ;
+    dcterms:title "Mitsubishi Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/elevators#entry-otis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/otis#id> ;
+    graphlist:rationale "An American company in Farmington, Connecticut, that makes and markets elevators, escalators and moving walkways, independent again since April 2020."@en ;
+    graphlist:citation </companies/elevators#citation-otis-1> .
+
+</companies/elevators#citation-otis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Otis_Worldwide> ;
+    dcterms:title "Otis Worldwide - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/elevators#entry-schindler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schindler#id> ;
+    graphlist:rationale "A Swiss multinational founded in 1874 that makes escalators, moving walkways and elevators, present in over 140 countries with more than 66,000 employees."@en ;
+    graphlist:citation </companies/elevators#citation-schindler-1> .
+
+</companies/elevators#citation-schindler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schindler_Group> ;
+    dcterms:title "Schindler Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/the-silence-of-the-lambs#id> a schema:Book ;
+    schema:name "The Silence of the Lambs"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q897685> .

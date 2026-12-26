@@ -1,0 +1,91 @@
+</companies/sportswear#id> a graphlist:Category ;
+    skos:prefLabel "Sportswear Brands"@en ;
+    schema:description "Companies that make athletic footwear, apparel and equipment, among the largest sportswear makers in the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/sportswear#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/sportswear#id> ;
+    graphlist:inclusionCriteria "Companies that design and sell athletic footwear and apparel in many countries, among the largest or longest established in sportswear and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/sportswear#entry-adidas> ,
+                 </companies/sportswear#entry-anta> ,
+                 </companies/sportswear#entry-asics> ,
+                 </companies/sportswear#entry-lululemon> ,
+                 </companies/sportswear#entry-new-balance> ,
+                 </companies/sportswear#entry-nike> ,
+                 </companies/sportswear#entry-puma> .
+
+</companies/sportswear#entry-adidas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/adidas#id> ;
+    graphlist:rationale "A German company that is the largest sportswear manufacturer in Europe and the second largest in the world, after Nike."@en ;
+    graphlist:citation </companies/sportswear#citation-adidas-1> .
+
+</companies/sportswear#citation-adidas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adidas> ;
+    dcterms:title "Adidas - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-anta> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anta#id> ;
+    graphlist:rationale "A Chinese company founded in 1991 that is the world's third-largest sportswear company by revenue, behind Nike and Adidas."@en ;
+    graphlist:citation </companies/sportswear#citation-anta-1> .
+
+</companies/sportswear#citation-anta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anta_Sports> ;
+    dcterms:title "Anta Sports - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-asics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asics#id> ;
+    graphlist:rationale "A Japanese company in Kobe, formed in 1977, particularly known for its running shoes; the name is an acronym of the Latin \"anima sana in corpore sano\"."@en ;
+    graphlist:citation </companies/sportswear#citation-asics-1> .
+
+</companies/sportswear#citation-asics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Asics> ;
+    dcterms:title "Asics - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-lululemon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lululemon#id> ;
+    graphlist:rationale "A Canadian-American company founded in 1998 as a retailer of yoga wear that now also sells sportswear, shoes and accessories, with 811 stores."@en ;
+    graphlist:citation </companies/sportswear#citation-lululemon-1> .
+
+</companies/sportswear#citation-lululemon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lululemon> ;
+    dcterms:title "Lululemon - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-new-balance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/new-balance#id> ;
+    graphlist:rationale "An American company founded in Boston in 1906 and one of the oldest established athletic footwear makers in the United States."@en ;
+    graphlist:citation </companies/sportswear#citation-new-balance-1> .
+
+</companies/sportswear#citation-new-balance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Balance> ;
+    dcterms:title "New Balance - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-nike> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nike#id> ;
+    graphlist:rationale "An American company and the world's largest supplier of athletic shoes and apparel, founded in 1964 as Blue Ribbon Sports."@en ;
+    graphlist:citation </companies/sportswear#citation-nike-1> .
+
+</companies/sportswear#citation-nike-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nike,_Inc.> ;
+    dcterms:title "Nike, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/sportswear#entry-puma> a graphlist:SelectionEntry ;
+    graphlist:entity </company/puma#id> ;
+    graphlist:rationale "A German company founded in 1948 by Rudolf Dassler after he and his brother Adolf split their shoe factory, and the world's third-largest sportswear manufacturer."@en ;
+    graphlist:citation </companies/sportswear#citation-puma-1> .
+
+</companies/sportswear#citation-puma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Puma_(brand)> ;
+    dcterms:title "Puma (brand) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

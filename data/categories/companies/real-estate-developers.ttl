@@ -1,0 +1,92 @@
+</companies/real-estate-developers#id> a graphlist:Category ;
+    skos:prefLabel "Real Estate Developers"@en ;
+    schema:description "Companies that develop, own and manage residential and commercial property around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Real estate"@en ;
+    skos:related </companies/commercial-real-estate#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/real-estate-developers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/real-estate-developers#id> ;
+    graphlist:inclusionCriteria "Real estate developers and property companies with large portfolios, described as real estate developers or property companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/real-estate-developers#entry-emaar> ,
+                 </companies/real-estate-developers#entry-greystar> ,
+                 </companies/real-estate-developers#entry-hines> ,
+                 </companies/real-estate-developers#entry-lendlease> ,
+                 </companies/real-estate-developers#entry-sun-hung-kai> ,
+                 </companies/real-estate-developers#entry-vanke> ,
+                 </companies/real-estate-developers#entry-vonovia> .
+
+</companies/real-estate-developers#entry-emaar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/emaar#id> ;
+    graphlist:rationale "An Emirati real estate development company known for large-scale projects such as the Burj Khalifa, listed on the Dubai Financial Market."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-emaar-1> .
+
+</companies/real-estate-developers#citation-emaar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emaar_Properties> ;
+    dcterms:title "Emaar Properties - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-greystar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/greystar#id> ;
+    graphlist:rationale "An international real estate developer and manager based in the United States, with over 798,272 apartment units under management in 2024."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-greystar-1> .
+
+</companies/real-estate-developers#citation-greystar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Greystar> ;
+    dcterms:title "Greystar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-hines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hines#id> ;
+    graphlist:rationale "An American privately held company that invests in and develops real estate, with a presence in 30 countries as of 2023."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-hines-1> .
+
+</companies/real-estate-developers#citation-hines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hines_(company)> ;
+    dcterms:title "Hines (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-lendlease> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lendlease#id> ;
+    graphlist:rationale "An Australian multinational construction and real estate company headquartered in Barangaroo, Sydney."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-lendlease-1> .
+
+</companies/real-estate-developers#citation-lendlease-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lendlease> ;
+    dcterms:title "Lendlease - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-sun-hung-kai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sun-hung-kai#id> ;
+    graphlist:rationale "A listed Hong Kong corporation and one of the largest property developers there, with businesses in sales, rental, hotels and logistics."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-sun-hung-kai-1> .
+
+</companies/real-estate-developers#citation-sun-hung-kai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sun_Hung_Kai_Properties> ;
+    dcterms:title "Sun Hung Kai Properties - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-vanke> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vanke#id> ;
+    graphlist:rationale "A large residential real estate developer in China, operating in more than 60 mainland Chinese cities and headquartered in Shenzhen."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-vanke-1> .
+
+</companies/real-estate-developers#citation-vanke-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vanke> ;
+    dcterms:title "Vanke - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/real-estate-developers#entry-vonovia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vonovia#id> ;
+    graphlist:rationale "A European multinational real estate company in Bochum that owns around 530,979 apartments in Germany and other countries."@en ;
+    graphlist:citation </companies/real-estate-developers#citation-vonovia-1> .
+
+</companies/real-estate-developers#citation-vonovia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vonovia> ;
+    dcterms:title "Vonovia - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/planet-labs#id> a schema:Organization ;
+    schema:name "Planet Labs"@en ;
+    schema:url <https://www.planet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17085620> .

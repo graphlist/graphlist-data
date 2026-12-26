@@ -1,0 +1,4 @@
+</company/arup#id> a schema:Organization ;
+    schema:name "Arup"@en ;
+    schema:url <https://www.arup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q716737> .

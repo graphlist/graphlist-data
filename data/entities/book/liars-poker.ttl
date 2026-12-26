@@ -1,0 +1,3 @@
+</book/liars-poker#id> a schema:Book ;
+    schema:name "Liar's Poker"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16386669> .

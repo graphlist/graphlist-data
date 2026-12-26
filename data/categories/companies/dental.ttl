@@ -1,0 +1,93 @@
+</companies/dental#id> a graphlist:Category ;
+    skos:prefLabel "Dental Companies"@en ;
+    schema:description "Companies that make dental equipment, implants and aligners or supply dental practices."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Medical devices"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/325> , <http://data.europa.eu/cpv/cpv/33130000> ;
+    skos:related </companies/medical-devices#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/dental#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/dental#id> ;
+    graphlist:inclusionCriteria "Companies that make dental equipment, implants, aligners or consumables, or distribute them to dental practices, described as dental companies in independent reference sources. Entries state facts only and give no medical advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/dental#entry-align-technology> ,
+                 </companies/dental#entry-dentsply-sirona> ,
+                 </companies/dental#entry-henry-schein> ,
+                 </companies/dental#entry-ivoclar> ,
+                 </companies/dental#entry-nobel-biocare> ,
+                 </companies/dental#entry-planmeca> ,
+                 </companies/dental#entry-straumann> .
+
+</companies/dental#entry-align-technology> a graphlist:SelectionEntry ;
+    graphlist:entity </company/align-technology#id> ;
+    graphlist:rationale "An American manufacturer of 3D digital scanners and Invisalign clear aligners used in orthodontics, founded in 1997 and headquartered in Tempe, Arizona."@en ;
+    graphlist:citation </companies/dental#citation-align-technology-1> .
+
+</companies/dental#citation-align-technology-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Align_Technology> ;
+    dcterms:title "Align Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-dentsply-sirona> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dentsply-sirona#id> ;
+    graphlist:rationale "An American dental equipment manufacturer and dental consumables producer that markets its products in over 120 countries and has factories in 21 countries."@en ;
+    graphlist:citation </companies/dental#citation-dentsply-sirona-1> .
+
+</companies/dental#citation-dentsply-sirona-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dentsply_Sirona> ;
+    dcterms:title "Dentsply Sirona - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-henry-schein> a graphlist:SelectionEntry ;
+    graphlist:entity </company/henry-schein#id> ;
+    graphlist:rationale "An American distributor of health care products and services to office-based dental and medical practitioners, with operations in 33 countries and territories."@en ;
+    graphlist:citation </companies/dental#citation-henry-schein-1> .
+
+</companies/dental#citation-henry-schein-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Henry_Schein> ;
+    dcterms:title "Henry Schein - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-ivoclar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ivoclar#id> ;
+    graphlist:rationale "A worldwide dental company that produces a range of products and systems for dentists and dental technicians."@en ;
+    graphlist:citation </companies/dental#citation-ivoclar-1> .
+
+</companies/dental#citation-ivoclar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ivoclar> ;
+    dcterms:title "Ivoclar - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-nobel-biocare> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nobel-biocare#id> ;
+    graphlist:rationale "A Swiss company originally founded in Sweden for manufacturing dental implants, now headquartered in Kloten, which originates from a 1978 partnership with the researcher Per-Ingvar Brånemark."@en ;
+    graphlist:citation </companies/dental#citation-nobel-biocare-1> .
+
+</companies/dental#citation-nobel-biocare-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nobel_Biocare> ;
+    dcterms:title "Nobel Biocare - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-planmeca> a graphlist:SelectionEntry ;
+    graphlist:entity </company/planmeca#id> ;
+    graphlist:rationale "A Finnish manufacturer of high-tech dental equipment established in 1971, producing 3D and 2D digital imaging devices, dental units and CAD/CAM solutions in Helsinki."@en ;
+    graphlist:citation </companies/dental#citation-planmeca-1> .
+
+</companies/dental#citation-planmeca-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planmeca> ;
+    dcterms:title "Planmeca - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/dental#entry-straumann> a graphlist:SelectionEntry ;
+    graphlist:entity </company/straumann#id> ;
+    graphlist:rationale "A Swiss group based in Basel that researches, develops and manufactures dental implants, instruments, biomaterials, CAD/CAM prosthetics, digital equipment, software and clear aligners."@en ;
+    graphlist:citation </companies/dental#citation-straumann-1> .
+
+</companies/dental#citation-straumann-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Straumann> ;
+    dcterms:title "Straumann - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

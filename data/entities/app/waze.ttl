@@ -1,0 +1,5 @@
+</app/waze#id> a schema:SoftwareApplication ;
+    schema:name "Waze"@en ;
+    schema:url <https://www.waze.com> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q942327> .

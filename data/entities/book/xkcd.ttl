@@ -1,0 +1,3 @@
+</book/xkcd#id> a schema:Book ;
+    schema:name "xkcd"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13915> .

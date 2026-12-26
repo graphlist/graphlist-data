@@ -1,0 +1,93 @@
+</companies/steel#id> a graphlist:Category ;
+    skos:prefLabel "Steel Companies"@en ;
+    schema:description "Steelmakers that run mills and produce millions of tons of steel a year."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Metals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2410> ;
+    skos:related </companies/mining#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/steel#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/steel#id> ;
+    graphlist:inclusionCriteria "Steel manufacturers with large annual output, described as steel producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/steel#entry-arcelormittal> ,
+                 </companies/steel#entry-baowu> ,
+                 </companies/steel#entry-nippon-steel> ,
+                 </companies/steel#entry-nucor> ,
+                 </companies/steel#entry-posco> ,
+                 </companies/steel#entry-ssab> ,
+                 </companies/steel#entry-tata-steel> .
+
+</companies/steel#entry-arcelormittal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arcelormittal#id> ;
+    graphlist:rationale "A multinational steel manufacturer in Luxembourg City with steelmaking in 14 countries, which produced 55.6 million tons of steel in 2025."@en ;
+    graphlist:citation </companies/steel#citation-arcelormittal-1> .
+
+</companies/steel#citation-arcelormittal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ArcelorMittal> ;
+    dcterms:title "ArcelorMittal - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-baowu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/baowu#id> ;
+    graphlist:rationale "A Chinese state-owned iron and steel company in Shanghai, formed when Baosteel Group absorbed Wuhan Iron and Steel Corporation in 2016."@en ;
+    graphlist:citation </companies/steel#citation-baowu-1> .
+
+</companies/steel#citation-baowu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baowu> ;
+    dcterms:title "Baowu - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-nippon-steel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nippon-steel#id> ;
+    graphlist:rationale "A Japanese steel company in Tokyo with four business segments: steelmaking, engineering, chemicals and systems solutions."@en ;
+    graphlist:citation </companies/steel#citation-nippon-steel-1> .
+
+</companies/steel#citation-nippon-steel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Steel> ;
+    dcterms:title "Nippon Steel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-nucor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nucor#id> ;
+    graphlist:rationale "An American steel producer in Charlotte, North Carolina, and the largest steel producer in the United States and the largest scrap recycler in North America."@en ;
+    graphlist:citation </companies/steel#citation-nucor-1> .
+
+</companies/steel#citation-nucor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nucor> ;
+    dcterms:title "Nucor - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-posco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/posco#id> ;
+    graphlist:rationale "A South Korean steel manufacturer, formerly Pohang Iron and Steel Company, that operates integrated mills in Pohang and Gwangyang."@en ;
+    graphlist:citation </companies/steel#citation-posco-1> .
+
+</companies/steel#citation-posco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/POSCO> ;
+    dcterms:title "POSCO - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-ssab> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ssab#id> ;
+    graphlist:rationale "A Swedish company formed in 1978 that specializes in producing steel, with LKAB and the Government of Finland as its largest shareholders."@en ;
+    graphlist:citation </companies/steel#citation-ssab-1> .
+
+</companies/steel#citation-ssab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SSAB> ;
+    dcterms:title "SSAB - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/steel#entry-tata-steel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tata-steel#id> ;
+    graphlist:rationale "An Indian steel company in Mumbai established in 1907 in Jamshedpur, with about 78,300 employees in 26 countries as of 2024."@en ;
+    graphlist:citation </companies/steel#citation-tata-steel-1> .
+
+</companies/steel#citation-tata-steel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tata_Steel> ;
+    dcterms:title "Tata Steel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

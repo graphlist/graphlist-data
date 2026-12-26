@@ -1,0 +1,4 @@
+</company/luerssen#id> a schema:Organization ;
+    schema:name "Lürssen"@en ;
+    schema:url <http://www.luerssen.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q657096> .

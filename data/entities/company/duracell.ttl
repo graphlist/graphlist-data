@@ -1,0 +1,4 @@
+</company/duracell#id> a schema:Organization ;
+    schema:name "Duracell"@en ;
+    schema:url <https://www.duracell.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q858702> .

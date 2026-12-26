@@ -1,0 +1,125 @@
+</companies/academic-publishers#id> a graphlist:Category ;
+    skos:prefLabel "Academic Publishers"@en ;
+    schema:description "Publishers of scholarly journals, research books and academic reference works."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Publishing & news"@en ;
+    skos:related </companies/book-publishers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/academic-publishers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/academic-publishers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is publishing scholarly journals, academic books or research content, described as academic publishers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/academic-publishers#entry-cambridge-university-press> ,
+                 </companies/academic-publishers#entry-de-gruyter-brill> ,
+                 </companies/academic-publishers#entry-elsevier> ,
+                 </companies/academic-publishers#entry-emerald> ,
+                 </companies/academic-publishers#entry-mdpi> ,
+                 </companies/academic-publishers#entry-oxford-university-press> ,
+                 </companies/academic-publishers#entry-sage> ,
+                 </companies/academic-publishers#entry-springer-nature> ,
+                 </companies/academic-publishers#entry-taylor-and-francis> ,
+                 </companies/academic-publishers#entry-wiley> .
+
+</companies/academic-publishers#entry-cambridge-university-press> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cambridge-university-press#id> ;
+    graphlist:rationale "The university press of the University of Cambridge, granted letters patent by King Henry VIII in 1534, and the oldest university press in the world."@en ;
+    graphlist:citation </companies/academic-publishers#citation-cambridge-university-press-1> .
+
+</companies/academic-publishers#citation-cambridge-university-press-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cambridge_University_Press> ;
+    dcterms:title "Cambridge University Press - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-de-gruyter-brill> a graphlist:SelectionEntry ;
+    graphlist:entity </company/de-gruyter-brill#id> ;
+    graphlist:rationale "A German scholarly publishing house specializing in academic literature, known as De Gruyter until 2024, when it merged with the Dutch publisher Brill."@en ;
+    graphlist:citation </companies/academic-publishers#citation-de-gruyter-brill-1> .
+
+</companies/academic-publishers#citation-de-gruyter-brill-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/De_Gruyter_Brill> ;
+    dcterms:title "De Gruyter Brill - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-elsevier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/elsevier#id> ;
+    graphlist:rationale "A Dutch academic publishing company specializing in scientific, technical and medical content, whose products include The Lancet, Cell, ScienceDirect and Scopus."@en ;
+    graphlist:citation </companies/academic-publishers#citation-elsevier-1> .
+
+</companies/academic-publishers#citation-elsevier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Elsevier> ;
+    dcterms:title "Elsevier - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-emerald> a graphlist:SelectionEntry ;
+    graphlist:entity </company/emerald#id> ;
+    graphlist:rationale "A scholarly publisher of academic journals and books headquartered in Leeds, England, originally focused on social sciences and management."@en ;
+    graphlist:citation </companies/academic-publishers#citation-emerald-1> .
+
+</companies/academic-publishers#citation-emerald-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emerald_Publishing> ;
+    dcterms:title "Emerald Publishing - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-mdpi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mdpi#id> ;
+    graphlist:rationale "A publisher of open-access scientific journals that publishes over 390 peer-reviewed journals and was founded by Shu-Kun Lin."@en ;
+    graphlist:citation </companies/academic-publishers#citation-mdpi-1> .
+
+</companies/academic-publishers#citation-mdpi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MDPI> ;
+    dcterms:title "MDPI - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-oxford-university-press> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oxford-university-press#id> ;
+    graphlist:rationale "The publishing house of the University of Oxford, whose first book was printed in Oxford in 1478 and which is a department of the university."@en ;
+    graphlist:citation </companies/academic-publishers#citation-oxford-university-press-1> .
+
+</companies/academic-publishers#citation-oxford-university-press-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oxford_University_Press> ;
+    dcterms:title "Oxford University Press - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-sage> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sage#id> ;
+    graphlist:rationale "An American independent academic publishing company founded in 1965 in New York City by Sara Miller McCune, now based in Thousand Oaks, California."@en ;
+    graphlist:citation </companies/academic-publishers#citation-sage-1> .
+
+</companies/academic-publishers#citation-sage-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sage_Publishing> ;
+    dcterms:title "Sage Publishing - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-springer-nature> a graphlist:SelectionEntry ;
+    graphlist:entity </company/springer-nature#id> ;
+    graphlist:rationale "A German-British academic publishing company created by the May 2015 merger of Springer Science+Business Media and Holtzbrinck Publishing Group's Nature Publishing Group, Palgrave Macmillan and Macmillan Education."@en ;
+    graphlist:citation </companies/academic-publishers#citation-springer-nature-1> .
+
+</companies/academic-publishers#citation-springer-nature-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Springer_Nature> ;
+    dcterms:title "Springer Nature - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-taylor-and-francis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taylor-and-francis#id> ;
+    graphlist:rationale "A British company that publishes books and academic journals, whose parts include Routledge, CRC Press and Dovepress, and a division of Informa."@en ;
+    graphlist:citation </companies/academic-publishers#citation-taylor-and-francis-1> .
+
+</companies/academic-publishers#citation-taylor-and-francis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taylor_%26_Francis> ;
+    dcterms:title "Taylor & Francis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/academic-publishers#entry-wiley> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wiley#id> ;
+    graphlist:rationale "An American multinational publishing company founded in 1807 that focuses on academic publishing and instructional materials, producing books, journals and encyclopedias."@en ;
+    graphlist:citation </companies/academic-publishers#citation-wiley-1> .
+
+</companies/academic-publishers#citation-wiley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wiley_(publisher)> ;
+    dcterms:title "Wiley (publisher) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

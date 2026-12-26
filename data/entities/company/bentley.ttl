@@ -1,0 +1,4 @@
+</company/bentley#id> a schema:Organization ;
+    schema:name "Bentley"@en ;
+    schema:url <https://www.bentleymotors.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27224> .

@@ -1,0 +1,4 @@
+</company/ams-osram#id> a schema:Organization ;
+    schema:name "ams OSRAM"@en ;
+    schema:url <https://ams-osram.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q477875> .

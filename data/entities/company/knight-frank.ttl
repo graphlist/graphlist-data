@@ -1,0 +1,4 @@
+</company/knight-frank#id> a schema:Organization ;
+    schema:name "Knight Frank"@en ;
+    schema:url <https://www.knightfrank.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3197998> .

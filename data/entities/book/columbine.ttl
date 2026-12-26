@@ -1,0 +1,3 @@
+</book/columbine#id> a schema:Book ;
+    schema:name "Columbine"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5149962> .

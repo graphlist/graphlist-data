@@ -1,0 +1,4 @@
+</app/kiwi-com#id> a schema:Service ;
+    schema:name "Kiwi.com"@en ;
+    schema:url <https://www.kiwi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14890229> .

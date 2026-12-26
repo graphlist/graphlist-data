@@ -1,0 +1,4 @@
+</company/evonik#id> a schema:Organization ;
+    schema:name "Evonik Industries"@en ;
+    schema:url <https://www.evonik.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q473513> .

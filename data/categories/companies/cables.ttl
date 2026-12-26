@@ -1,0 +1,93 @@
+</companies/cables#id> a graphlist:Category ;
+    skos:prefLabel "Cable and Wire Makers"@en ;
+    schema:description "Companies that make electrical power cables, telecommunication cables and optical fiber cables."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Electrical equipment"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/273> , <http://data.europa.eu/cpv/cpv/31300000> ;
+    skos:related </companies/electrical-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cables#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cables#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are electrical, power, telecommunication or optical fiber cables and wire, described as cable manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/cables#entry-fujikura> ,
+                 </companies/cables#entry-leoni> ,
+                 </companies/cables#entry-ls-cable> ,
+                 </companies/cables#entry-nexans> ,
+                 </companies/cables#entry-nkt> ,
+                 </companies/cables#entry-prysmian> ,
+                 </companies/cables#entry-sumitomo-electric> .
+
+</companies/cables#entry-fujikura> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fujikura#id> ;
+    graphlist:rationale "A Tokyo-based electrical equipment manufacturer developing and manufacturing power and telecommunication systems products, including devices for optical fibers such as cutters and splicers."@en ;
+    graphlist:citation </companies/cables#citation-fujikura-1> .
+
+</companies/cables#citation-fujikura-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fujikura> ;
+    dcterms:title "Fujikura - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-leoni> a graphlist:SelectionEntry ;
+    graphlist:entity </company/leoni#id> ;
+    graphlist:rationale "A cable and harnessing manufacturing firm based in Nuremberg, Germany, with branches throughout the world, listed on the Frankfurt Stock Exchange and a member of the MDAX index."@en ;
+    graphlist:citation </companies/cables#citation-leoni-1> .
+
+</companies/cables#citation-leoni-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leoni_AG> ;
+    dcterms:title "Leoni AG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-ls-cable> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ls-cable#id> ;
+    graphlist:rationale "A South Korea-based industrial corporation with global operations whose products comprise power and telecommunication cables and systems as well as integrated modules and related industrial materials."@en ;
+    graphlist:citation </companies/cables#citation-ls-cable-1> .
+
+</companies/cables#citation-ls-cable-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LS_Cable_%26_System> ;
+    dcterms:title "LS Cable & System - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-nexans> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nexans#id> ;
+    graphlist:rationale "A French manufacturer of electrical cables and cabling systems whose products include copper and fiber-optic cables used in energy infrastructure, telecommunications, data networks and buildings, listed on Euronext Paris."@en ;
+    graphlist:citation </companies/cables#citation-nexans-1> .
+
+</companies/cables#citation-nexans-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nexans> ;
+    dcterms:title "Nexans - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-nkt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nkt#id> ;
+    graphlist:rationale "A Danish power cable producer and accessory manufacturer based in Copenhagen, with approximately 6,000 employees and production in 10 European countries, best known for its offshore high-voltage DC cables."@en ;
+    graphlist:citation </companies/cables#citation-nkt-1> .
+
+</companies/cables#citation-nkt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NKT_A/S> ;
+    dcterms:title "NKT A/S - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-prysmian> a graphlist:SelectionEntry ;
+    graphlist:entity </company/prysmian#id> ;
+    graphlist:rationale "A multinational company headquartered in Milan, Italy, specializing in the production, installation and maintenance of electrical cables and optical cables for digital connections, with 109 plants."@en ;
+    graphlist:citation </companies/cables#citation-prysmian-1> .
+
+</companies/cables#citation-prysmian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prysmian_Group> ;
+    dcterms:title "Prysmian Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cables#entry-sumitomo-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sumitomo-electric#id> ;
+    graphlist:rationale "A manufacturer of electric wire and optical fiber cables headquartered in Osaka, Japan, listed on the Tokyo, Nagoya and Fukuoka stock exchanges."@en ;
+    graphlist:citation </companies/cables#citation-sumitomo-electric-1> .
+
+</companies/cables#citation-sumitomo-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sumitomo_Electric_Industries> ;
+    dcterms:title "Sumitomo Electric Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

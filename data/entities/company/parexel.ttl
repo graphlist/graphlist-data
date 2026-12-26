@@ -1,0 +1,4 @@
+</company/parexel#id> a schema:Organization ;
+    schema:name "Parexel"@en ;
+    schema:url <https://www.parexel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q824467> .

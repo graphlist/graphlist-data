@@ -1,0 +1,4 @@
+</company/rolex#id> a schema:Organization ;
+    schema:name "Rolex"@en ;
+    schema:url <https://www.rolex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q62288> .

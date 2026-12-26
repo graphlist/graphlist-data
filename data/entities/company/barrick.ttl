@@ -1,0 +1,4 @@
+</company/barrick#id> a schema:Organization ;
+    schema:name "Barrick Mining"@en ;
+    schema:url <https://www.barrick.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q808908> .

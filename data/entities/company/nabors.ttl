@@ -1,0 +1,4 @@
+</company/nabors#id> a schema:Organization ;
+    schema:name "Nabors Industries"@en ;
+    schema:url <http://www.nabors.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1962059> .

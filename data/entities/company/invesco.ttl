@@ -1,0 +1,4 @@
+</company/invesco#id> a schema:Organization ;
+    schema:name "Invesco"@en ;
+    schema:url <https://www.invesco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q522617> .

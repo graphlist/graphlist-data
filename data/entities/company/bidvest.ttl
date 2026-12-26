@@ -1,0 +1,4 @@
+</company/bidvest#id> a schema:Organization ;
+    schema:name "Bidvest Group"@en ;
+    schema:url <http://www.bidvest.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q857015> .

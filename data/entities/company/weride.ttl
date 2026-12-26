@@ -1,0 +1,4 @@
+</company/weride#id> a schema:Organization ;
+    schema:name "WeRide"@en ;
+    schema:url <https://www.weride.ai/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q112892633> .

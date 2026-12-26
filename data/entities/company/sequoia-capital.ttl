@@ -1,0 +1,4 @@
+</company/sequoia-capital#id> a schema:Organization ;
+    schema:name "Sequoia Capital"@en ;
+    schema:url <https://www.sequoiacap.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1852025> .

@@ -1,0 +1,4 @@
+</company/cinemark#id> a schema:Organization ;
+    schema:name "Cinemark"@en ;
+    schema:url <https://www.cinemark.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q707530> .

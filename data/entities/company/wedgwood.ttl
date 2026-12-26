@@ -1,0 +1,4 @@
+</company/wedgwood#id> a schema:Organization ;
+    schema:name "Wedgwood"@en ;
+    schema:url <http://www.wedgwood.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q595544> .

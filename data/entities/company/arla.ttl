@@ -1,0 +1,4 @@
+</company/arla#id> a schema:Organization ;
+    schema:name "Arla Foods"@en ;
+    schema:url <https://www.arla.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q674575> .

@@ -1,0 +1,71 @@
+</companies/reinsurance#id> a graphlist:Category ;
+    skos:prefLabel "Reinsurers"@en ;
+    schema:description "Companies that insure insurance companies, spreading the risk of large losses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Insurance"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6520> ;
+    skos:related </companies/insurers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/reinsurance#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/reinsurance#id> ;
+    graphlist:inclusionCriteria "Reinsurance companies operating internationally, described as reinsurers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/reinsurance#entry-everest> ,
+                 </companies/reinsurance#entry-hannover-re> ,
+                 </companies/reinsurance#entry-munich-re> ,
+                 </companies/reinsurance#entry-scor> ,
+                 </companies/reinsurance#entry-swiss-re> .
+
+</companies/reinsurance#entry-everest> a graphlist:SelectionEntry ;
+    graphlist:entity </company/everest#id> ;
+    graphlist:rationale "A Delaware-based provider of reinsurance and insurance operating for close to 50 years through subsidiaries in the US, Europe, Singapore, Canada and Bermuda."@en ;
+    graphlist:citation </companies/reinsurance#citation-everest-1> .
+
+</companies/reinsurance#citation-everest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Everest_Group> ;
+    dcterms:title "Everest Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reinsurance#entry-hannover-re> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hannover-re#id> ;
+    graphlist:rationale "A reinsurance company based in Hannover, Germany, with gross premiums of around €33 billion."@en ;
+    graphlist:citation </companies/reinsurance#citation-hannover-re-1> .
+
+</companies/reinsurance#citation-hannover-re-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hannover_Re> ;
+    dcterms:title "Hannover Re - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reinsurance#entry-munich-re> a graphlist:SelectionEntry ;
+    graphlist:entity </company/munich-re#id> ;
+    graphlist:rationale "A German multinational insurance company based in Munich, also known as Munich Reinsurance Company."@en ;
+    graphlist:citation </companies/reinsurance#citation-munich-re-1> .
+
+</companies/reinsurance#citation-munich-re-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Munich_Re> ;
+    dcterms:title "Munich Re - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reinsurance#entry-scor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/scor#id> ;
+    graphlist:rationale "A French reinsurance company created in 1970 that provides property and casualty and life reinsurance."@en ;
+    graphlist:citation </companies/reinsurance#citation-scor-1> .
+
+</companies/reinsurance#citation-scor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SCOR_SE> ;
+    dcterms:title "SCOR SE - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reinsurance#entry-swiss-re> a graphlist:SelectionEntry ;
+    graphlist:entity </company/swiss-re#id> ;
+    graphlist:rationale "A Swiss reinsurance company founded in 1863 and headquartered in Zürich."@en ;
+    graphlist:citation </companies/reinsurance#citation-swiss-re-1> .
+
+</companies/reinsurance#citation-swiss-re-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Swiss_Re> ;
+    dcterms:title "Swiss Re - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

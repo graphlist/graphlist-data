@@ -1,0 +1,4 @@
+</company/frieslandcampina#id> a schema:Organization ;
+    schema:name "FrieslandCampina"@en ;
+    schema:url <http://www.frieslandcampina.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q248711> .

@@ -1,0 +1,4 @@
+</company/minerva#id> a schema:Organization ;
+    schema:name "Minerva Foods"@en ;
+    schema:url <http://www.minervafoods.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18475659> .

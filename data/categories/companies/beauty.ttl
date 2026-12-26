@@ -1,0 +1,70 @@
+</companies/beauty#id> a graphlist:Category ;
+    skos:prefLabel "Beauty Companies"@en ;
+    schema:description "Cosmetics and personal care companies that make makeup, skincare, fragrance and hair care."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Beauty & personal care"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2042> ;
+    graphlist:memberType schema:Organization .
+
+</companies/beauty#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/beauty#id> ;
+    graphlist:inclusionCriteria "Multinational cosmetics and personal care companies, described as beauty or cosmetics companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/beauty#entry-beiersdorf> ,
+                 </companies/beauty#entry-coty> ,
+                 </companies/beauty#entry-estee-lauder> ,
+                 </companies/beauty#entry-loreal> ,
+                 </companies/beauty#entry-shiseido> .
+
+</companies/beauty#entry-beiersdorf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beiersdorf#id> ;
+    graphlist:rationale "A German multinational in Hamburg that makes personal-care products and adhesives, with brands including Nivea, Eucerin, Elastoplast and La Prairie."@en ;
+    graphlist:citation </companies/beauty#citation-beiersdorf-1> .
+
+</companies/beauty#citation-beiersdorf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beiersdorf> ;
+    dcterms:title "Beiersdorf - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/beauty#entry-coty> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coty#id> ;
+    graphlist:rationale "A multinational beauty company founded in Paris in 1904 by François Coty, now with its global headquarters in Amsterdam."@en ;
+    graphlist:citation </companies/beauty#citation-coty-1> .
+
+</companies/beauty#citation-coty-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coty_Inc.> ;
+    dcterms:title "Coty Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/beauty#entry-estee-lauder> a graphlist:SelectionEntry ;
+    graphlist:entity </company/estee-lauder#id> ;
+    graphlist:rationale "An American multinational cosmetics company in New York City whose brands include La Mer, Jo Malone London, Clinique and Tom Ford."@en ;
+    graphlist:citation </companies/beauty#citation-estee-lauder-1> .
+
+</companies/beauty#citation-estee-lauder-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Est%C3%A9e_Lauder_Companies> ;
+    dcterms:title "Estée Lauder Companies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/beauty#entry-loreal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/loreal#id> ;
+    graphlist:rationale "A French multinational personal care corporation headquartered in Clichy that owned 36 brands in the early 2020s."@en ;
+    graphlist:citation </companies/beauty#citation-loreal-1> .
+
+</companies/beauty#citation-loreal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/L'Or%C3%A9al> ;
+    dcterms:title "L'Oréal - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/beauty#entry-shiseido> a graphlist:SelectionEntry ;
+    graphlist:entity </company/shiseido#id> ;
+    graphlist:rationale "A Japanese multinational cosmetic company founded in Tokyo in 1872, one of the oldest cosmetic companies in the world."@en ;
+    graphlist:citation </companies/beauty#citation-shiseido-1> .
+
+</companies/beauty#citation-shiseido-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shiseido> ;
+    dcterms:title "Shiseido - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

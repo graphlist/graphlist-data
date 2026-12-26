@@ -1,0 +1,126 @@
+</companies/lighting#id> a graphlist:Category ;
+    skos:prefLabel "Lighting Companies"@en ;
+    schema:description "Companies that make luminaires, lamps, LEDs and lighting controls for homes, offices and cities."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Electrical equipment"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/274> , <http://data.europa.eu/cpv/cpv/31500000> ;
+    skos:related </companies/electrical-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/lighting#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/lighting#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are lighting fixtures, lamps, LEDs or lighting controls, described as lighting companies or lighting manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/lighting#entry-acuity-brands> ,
+                 </companies/lighting#entry-ams-osram> ,
+                 </companies/lighting#entry-artemide> ,
+                 </companies/lighting#entry-fagerhult> ,
+                 </companies/lighting#entry-ledvance> ,
+                 </companies/lighting#entry-louis-poulsen> ,
+                 </companies/lighting#entry-lumileds> ,
+                 </companies/lighting#entry-signify> ,
+                 </companies/lighting#entry-trilux> ,
+                 </companies/lighting#entry-zumtobel> .
+
+</companies/lighting#entry-acuity-brands> a graphlist:SelectionEntry ;
+    graphlist:entity </company/acuity-brands#id> ;
+    graphlist:rationale "An industrial technology company headquartered in Atlanta, Georgia, with approximately 12,000 employees and net sales of $3.84 billion in the fiscal year, operating in North America, Europe and Asia."@en ;
+    graphlist:citation </companies/lighting#citation-acuity-brands-1> .
+
+</companies/lighting#citation-acuity-brands-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Acuity_Brands> ;
+    dcterms:title "Acuity Brands - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-ams-osram> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ams-osram#id> ;
+    graphlist:rationale "An Austrian semiconductor manufacturer headquartered in Premstätten, Austria, with a co-headquarters in Munich, which makes sensors and emitter components and acquired the German lighting company OSRAM in 2020."@en ;
+    graphlist:citation </companies/lighting#citation-ams-osram-1> .
+
+</companies/lighting#citation-ams-osram-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AMS-Osram> ;
+    dcterms:title "AMS-Osram - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-artemide> a graphlist:SelectionEntry ;
+    graphlist:entity </company/artemide#id> ;
+    graphlist:rationale "A design-oriented Italian manufacturer founded by Ernesto Gismondi and Sergio Mazza in 1960 and based near Milan, specializing in lighting designed by designers and architects."@en ;
+    graphlist:citation </companies/lighting#citation-artemide-1> .
+
+</companies/lighting#citation-artemide-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Artemide> ;
+    dcterms:title "Artemide - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-fagerhult> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fagerhult#id> ;
+    graphlist:rationale "A group of companies that create lighting fixtures, with approximately 4,100 employees in 27 countries and twelve brands including Fagerhult and iGuzzini."@en ;
+    graphlist:citation </companies/lighting#citation-fagerhult-1> .
+
+</companies/lighting#citation-fagerhult-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fagerhult_Group> ;
+    dcterms:title "Fagerhult Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-ledvance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ledvance#id> ;
+    graphlist:rationale "A general lighting and smart home technology company headquartered in Garching bei München, established in 2016 as a spin-off from Osram Licht and wholly owned since April 2018 by the Chinese lighting company MLS."@en ;
+    graphlist:citation </companies/lighting#citation-ledvance-1> .
+
+</companies/lighting#citation-ledvance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ledvance> ;
+    dcterms:title "Ledvance - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-louis-poulsen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/louis-poulsen#id> ;
+    graphlist:rationale "A Danish lighting manufacturer founded in 1874 and represented by subsidiaries, distribution offices and agents in Scandinavia, Europe, Japan and the United States."@en ;
+    graphlist:citation </companies/lighting#citation-louis-poulsen-1> .
+
+</companies/lighting#citation-louis-poulsen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Louis_Poulsen> ;
+    dcterms:title "Louis Poulsen - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-lumileds> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lumileds#id> ;
+    graphlist:rationale "A private lighting company that develops, manufactures and distributes LEDs and related products for automotive, general and specialty lighting."@en ;
+    graphlist:citation </companies/lighting#citation-lumileds-1> .
+
+</companies/lighting#citation-lumileds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lumileds> ;
+    dcterms:title "Lumileds - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-signify> a graphlist:SelectionEntry ;
+    graphlist:entity </company/signify#id> ;
+    graphlist:rationale "A Dutch multinational lighting corporation formed in 2016 as the spin-off of the lighting division of Philips, which manufactures electric lights, light fixtures and control systems for consumers and professionals."@en ;
+    graphlist:citation </companies/lighting#citation-signify-1> .
+
+</companies/lighting#citation-signify-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Signify_N.V.> ;
+    dcterms:title "Signify N.V. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-trilux> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trilux#id> ;
+    graphlist:rationale "A company based in Arnsberg, Germany, that develops and produces electric lights and light fixtures."@en ;
+    graphlist:citation </companies/lighting#citation-trilux-1> .
+
+</companies/lighting#citation-trilux-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trilux> ;
+    dcterms:title "Trilux - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lighting#entry-zumtobel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zumtobel#id> ;
+    graphlist:rationale "An Austrian company headquartered in Dornbirn that specializes in lighting and engages in the development, production and sales of lighting, luminaires, lighting management and lighting components."@en ;
+    graphlist:citation </companies/lighting#citation-zumtobel-1> .
+
+</companies/lighting#citation-zumtobel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zumtobel_Group> ;
+    dcterms:title "Zumtobel Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,113 @@
+</books/translated-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Translated Novels"@en ;
+    schema:description "Novels first written in another language, most of them winners of the International Booker Prize."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q4350036> ;
+    graphlist:memberType schema:Book .
+
+</books/translated-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/translated-fiction#id> ;
+    graphlist:inclusionCriteria "Novels first published in a language other than English that won the International Booker Prize, or that independent sources name among the best novels of their language."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/translated-fiction#entry-at-night-all-blood-is-black> ,
+                 </books/translated-fiction#entry-celestial-bodies> ,
+                 </books/translated-fiction#entry-flights> ,
+                 </books/translated-fiction#entry-kairos> ,
+                 </books/translated-fiction#entry-season-of-migration-to-the-north> ,
+                 </books/translated-fiction#entry-the-discomfort-of-evening> ,
+                 </books/translated-fiction#entry-the-vegetarian> ,
+                 </books/translated-fiction#entry-time-shelter> ,
+                 </books/translated-fiction#entry-tomb-of-sand> .
+
+</books/translated-fiction#entry-at-night-all-blood-is-black> a graphlist:SelectionEntry ;
+    graphlist:entity </book/at-night-all-blood-is-black#id> ;
+    graphlist:rationale "David Diop's novel, which won the Prix Goncourt des Lycéens in 2018 and, in Anna Moschovakis's English translation, the 2021 International Booker Prize."@en ;
+    graphlist:citation </books/translated-fiction#citation-at-night-all-blood-is-black-1> .
+
+</books/translated-fiction#citation-at-night-all-blood-is-black-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/At_Night_All_Blood_Is_Black> ;
+    dcterms:title "At Night All Blood Is Black - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-celestial-bodies> a graphlist:SelectionEntry ;
+    graphlist:entity </book/celestial-bodies#id> ;
+    graphlist:rationale "Jokha Alharthi's novel, which in Marilyn Booth's translation won the 2019 International Booker Prize, the first novel translated from Arabic to do so."@en ;
+    graphlist:citation </books/translated-fiction#citation-celestial-bodies-1> .
+
+</books/translated-fiction#citation-celestial-bodies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Celestial_Bodies> ;
+    dcterms:title "Celestial Bodies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-flights> a graphlist:SelectionEntry ;
+    graphlist:entity </book/flights#id> ;
+    graphlist:rationale "Olga Tokarczuk's novel, which won the Man Booker International Prize in 2018, the first time a Polish author received the award."@en ;
+    graphlist:citation </books/translated-fiction#citation-flights-1> .
+
+</books/translated-fiction#citation-flights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Flights_(novel)> ;
+    dcterms:title "Flights (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-kairos> a graphlist:SelectionEntry ;
+    graphlist:entity </book/kairos#id> ;
+    graphlist:rationale "Jenny Erpenbeck's novel, translated by Michael Hofmann, which won the 2024 International Booker Prize and was shortlisted for the US National Book Award for Translated Literature."@en ;
+    graphlist:citation </books/translated-fiction#citation-kairos-1> .
+
+</books/translated-fiction#citation-kairos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kairos_(novel)> ;
+    dcterms:title "Kairos (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-season-of-migration-to-the-north> a graphlist:SelectionEntry ;
+    graphlist:entity </book/season-of-migration-to-the-north#id> ;
+    graphlist:rationale "Tayeb Salih's novel, named by the Damascus-based Arab Literary Academy one of the best novels in Arabic of the 20th century."@en ;
+    graphlist:citation </books/translated-fiction#citation-season-of-migration-to-the-north-1> .
+
+</books/translated-fiction#citation-season-of-migration-to-the-north-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North> ;
+    dcterms:title "Season of Migration to the North - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-the-discomfort-of-evening> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-discomfort-of-evening#id> ;
+    graphlist:rationale "Marieke Lucas Rijneveld's novel, which in Michele Hutchison's translation won the 2020 International Booker Prize, the first for a Dutch writer."@en ;
+    graphlist:citation </books/translated-fiction#citation-the-discomfort-of-evening-1> .
+
+</books/translated-fiction#citation-the-discomfort-of-evening-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Discomfort_of_Evening> ;
+    dcterms:title "The Discomfort of Evening - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-the-vegetarian> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-vegetarian#id> ;
+    graphlist:rationale "Han Kang's 2007 novel, which won the 2016 Man Booker International Prize, the first awarded after the prize was reconfigured in 2015."@en ;
+    graphlist:citation </books/translated-fiction#citation-the-vegetarian-1> .
+
+</books/translated-fiction#citation-the-vegetarian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Vegetarian> ;
+    dcterms:title "The Vegetarian - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-time-shelter> a graphlist:SelectionEntry ;
+    graphlist:entity </book/time-shelter#id> ;
+    graphlist:rationale "Georgi Gospodinov's novel, which in Angela Rodel's translation became the first Bulgarian-language novel to win the International Booker Prize, in 2023."@en ;
+    graphlist:citation </books/translated-fiction#citation-time-shelter-1> .
+
+</books/translated-fiction#citation-time-shelter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Time_Shelter> ;
+    dcterms:title "Time Shelter - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/translated-fiction#entry-tomb-of-sand> a graphlist:SelectionEntry ;
+    graphlist:entity </book/tomb-of-sand#id> ;
+    graphlist:rationale "Geetanjali Shree's novel, which in 2022 became the first novel translated from an Indian language to win the International Booker Prize."@en ;
+    graphlist:citation </books/translated-fiction#citation-tomb-of-sand-1> .
+
+</books/translated-fiction#citation-tomb-of-sand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tomb_of_Sand> ;
+    dcterms:title "Tomb of Sand - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

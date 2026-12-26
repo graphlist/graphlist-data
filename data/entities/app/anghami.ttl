@@ -1,0 +1,4 @@
+</app/anghami#id> a schema:SoftwareApplication ;
+    schema:name "Anghami"@en ;
+    schema:url <https://www.anghami.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16526979> .

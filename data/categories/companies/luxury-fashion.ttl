@@ -1,0 +1,102 @@
+</companies/luxury-fashion#id> a graphlist:Category ;
+    skos:prefLabel "Luxury Fashion Houses"@en ;
+    schema:description "Fashion houses described as luxury houses that design clothing, leather goods and accessories sold around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/luxury-fashion#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/luxury-fashion#id> ;
+    graphlist:inclusionCriteria "Fashion houses described as luxury houses in independent reference sources, with a long history and products such as ready-to-wear, leather goods and accessories sold in many countries."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/luxury-fashion#entry-balenciaga> ,
+                 </companies/luxury-fashion#entry-burberry> ,
+                 </companies/luxury-fashion#entry-chanel> ,
+                 </companies/luxury-fashion#entry-dior> ,
+                 </companies/luxury-fashion#entry-gucci> ,
+                 </companies/luxury-fashion#entry-hermes> ,
+                 </companies/luxury-fashion#entry-louis-vuitton> ,
+                 </companies/luxury-fashion#entry-prada> .
+
+</companies/luxury-fashion#entry-balenciaga> a graphlist:SelectionEntry ;
+    graphlist:entity </company/balenciaga#id> ;
+    graphlist:rationale "A French luxury fashion house of Spanish origin, founded in San Sebastián in 1919 and established in Paris in 1937, and owned by Kering since 2001."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-balenciaga-1> .
+
+</companies/luxury-fashion#citation-balenciaga-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Balenciaga> ;
+    dcterms:title "Balenciaga - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-burberry> a graphlist:SelectionEntry ;
+    graphlist:entity </company/burberry#id> ;
+    graphlist:rationale "A British luxury fashion house established in 1856 by Thomas Burberry that designs ready-to-wear, including trench coats, leather accessories and footwear."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-burberry-1> .
+
+</companies/luxury-fashion#citation-burberry-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Burberry> ;
+    dcterms:title "Burberry - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-chanel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chanel#id> ;
+    graphlist:rationale "An Anglo-French luxury fashion house founded in Paris in 1910 by Coco Chanel, well known for its No. 5 perfume and the Chanel Suit."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-chanel-1> .
+
+</companies/luxury-fashion#citation-chanel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chanel> ;
+    dcterms:title "Chanel - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-dior> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dior#id> ;
+    graphlist:rationale "A French fashion house founded by Christian Dior in 1946 to make haute couture, known for introducing the \"New Look\" silhouette in 1947."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-dior-1> .
+
+</companies/luxury-fashion#citation-dior-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dior> ;
+    dcterms:title "Dior - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-gucci> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gucci#id> ;
+    graphlist:rationale "An Italian luxury fashion house founded in Florence in 1921 by Guccio Gucci, a subsidiary of Kering since 1999 with €7.65 billion in sales in 2024."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-gucci-1> .
+
+</companies/luxury-fashion#citation-gucci-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gucci> ;
+    dcterms:title "Gucci - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-hermes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hermes#id> ;
+    graphlist:rationale "A French luxury goods company founded in 1837 that began in saddlery and harness making; leather goods are now its core business, and the founder's descendants still control it."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-hermes-1> .
+
+</companies/luxury-fashion#citation-hermes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Herm%C3%A8s> ;
+    dcterms:title "Hermès - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-louis-vuitton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/louis-vuitton#id> ;
+    graphlist:rationale "A French luxury fashion house founded in 1854, known for its LV monogram, and named the world's most valuable luxury brand six years in a row from 2006 to 2012."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-louis-vuitton-1> .
+
+</companies/luxury-fashion#citation-louis-vuitton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Louis_Vuitton> ;
+    dcterms:title "Louis Vuitton - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/luxury-fashion#entry-prada> a graphlist:SelectionEntry ;
+    graphlist:entity </company/prada#id> ;
+    graphlist:rationale "An Italian luxury fashion house founded in Milan in 1913 by Mario Prada, which began by selling imported English leather goods."@en ;
+    graphlist:citation </companies/luxury-fashion#citation-prada-1> .
+
+</companies/luxury-fashion#citation-prada-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prada> ;
+    dcterms:title "Prada - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

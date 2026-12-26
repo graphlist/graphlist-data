@@ -1,0 +1,4 @@
+</company/ntt-data#id> a schema:Organization ;
+    schema:name "NTT Data Group"@en ;
+    schema:url <https://www.nttdata.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1030691> .

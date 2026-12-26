@@ -1,0 +1,3 @@
+</book/gone-with-the-wind#id> a schema:Book ;
+    schema:name "Gone with the Wind"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2870> .

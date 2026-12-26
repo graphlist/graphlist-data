@@ -1,0 +1,4 @@
+</company/staedtler#id> a schema:Organization ;
+    schema:name "Staedtler"@en ;
+    schema:url <https://www.staedtler.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q691150> .

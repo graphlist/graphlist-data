@@ -1,0 +1,4 @@
+</app/ifood#id> a schema:Service ;
+    schema:name "iFood"@en ;
+    schema:url <http://www.ifood.com.br/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56346600> .

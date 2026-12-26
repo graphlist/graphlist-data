@@ -1,0 +1,4 @@
+</company/icon#id> a schema:Organization ;
+    schema:name "ICON"@en ;
+    schema:url <https://iconplc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78151302> .

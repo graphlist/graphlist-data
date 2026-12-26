@@ -1,0 +1,3 @@
+</film/spirited-away#id> a schema:Movie ;
+    schema:name "Spirited Away"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q155653> .

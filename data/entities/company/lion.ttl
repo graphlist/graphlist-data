@@ -1,0 +1,4 @@
+</company/lion#id> a schema:Organization ;
+    schema:name "Lion Corporation"@en ;
+    schema:url <http://www.lion.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1131297> .

@@ -1,0 +1,3 @@
+</book/pedro-paramo#id> a schema:Book ;
+    schema:name "Pedro Páramo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1427966> .

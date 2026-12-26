@@ -1,0 +1,103 @@
+</companies/data-storage#id> a graphlist:Category ;
+    skos:prefLabel "Data Storage Companies"@en ;
+    schema:description "Companies that make hard drives, flash memory and storage systems, or software to protect stored data."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/semiconductors#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/data-storage#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/data-storage#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is data storage hardware, storage systems or data management, described as data storage companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/data-storage#entry-everpure> ,
+                 </companies/data-storage#entry-kioxia> ,
+                 </companies/data-storage#entry-netapp> ,
+                 </companies/data-storage#entry-quantum> ,
+                 </companies/data-storage#entry-sandisk> ,
+                 </companies/data-storage#entry-seagate> ,
+                 </companies/data-storage#entry-veritas> ,
+                 </companies/data-storage#entry-western-digital> .
+
+</companies/data-storage#entry-everpure> a graphlist:SelectionEntry ;
+    graphlist:entity </company/everpure#id> ;
+    graphlist:rationale "An American publicly traded technology company headquartered in Santa Clara, California, formerly known as Pure Storage, which originally focused on all-flash data storage hardware and software."@en ;
+    graphlist:citation </companies/data-storage#citation-everpure-1> .
+
+</companies/data-storage#citation-everpure-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Everpure> ;
+    dcterms:title "Everpure - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-kioxia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kioxia#id> ;
+    graphlist:rationale "A Japanese semiconductor memory and data-storage group headquartered in Tokyo and headed by the publicly traded holding company Kioxia Holdings Corporation."@en ;
+    graphlist:citation </companies/data-storage#citation-kioxia-1> .
+
+</companies/data-storage#citation-kioxia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kioxia> ;
+    dcterms:title "Kioxia - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-netapp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/netapp#id> ;
+    graphlist:rationale "An American data infrastructure company based in San Jose, California, providing unified data storage, integrated data services and cloud operations solutions to enterprise customers."@en ;
+    graphlist:citation </companies/data-storage#citation-netapp-1> .
+
+</companies/data-storage#citation-netapp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NetApp> ;
+    dcterms:title "NetApp - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-quantum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/quantum#id> ;
+    graphlist:rationale "A data storage, management and protection company whose technology stores, manages, archives and protects video and unstructured data throughout its life cycle."@en ;
+    graphlist:citation </companies/data-storage#citation-quantum-1> .
+
+</companies/data-storage#citation-quantum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Quantum_Corporation> ;
+    dcterms:title "Quantum Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-sandisk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sandisk#id> ;
+    graphlist:rationale "An American multinational computer semiconductor company based in Milpitas, California, founded in 1988, that designs and manufactures flash memory products."@en ;
+    graphlist:citation </companies/data-storage#citation-sandisk-1> .
+
+</companies/data-storage#citation-sandisk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sandisk> ;
+    dcterms:title "Sandisk - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-seagate> a graphlist:SelectionEntry ;
+    graphlist:entity </company/seagate#id> ;
+    graphlist:rationale "A multinational data storage company headquartered in the United States, incorporated in 1978 as Shugart Technology and in business since 1979."@en ;
+    graphlist:citation </companies/data-storage#citation-seagate-1> .
+
+</companies/data-storage#citation-seagate-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Seagate_Technology> ;
+    dcterms:title "Seagate Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-veritas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veritas#id> ;
+    graphlist:rationale "An American international data management company headquartered in Santa Clara, California, with origins in Tolerant Systems, founded in 1983 and later renamed Veritas Software."@en ;
+    graphlist:citation </companies/data-storage#citation-veritas-1> .
+
+</companies/data-storage#citation-veritas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veritas_Technologies> ;
+    dcterms:title "Veritas Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/data-storage#entry-western-digital> a graphlist:SelectionEntry ;
+    graphlist:entity </company/western-digital#id> ;
+    graphlist:rationale "An American data storage company headquartered in San Jose, California, established in 1970 and a manufacturer of hard disk drives."@en ;
+    graphlist:citation </companies/data-storage#citation-western-digital-1> .
+
+</companies/data-storage#citation-western-digital-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Western_Digital> ;
+    dcterms:title "Western Digital - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

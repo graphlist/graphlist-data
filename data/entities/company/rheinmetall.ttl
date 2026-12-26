@@ -1,0 +1,4 @@
+</company/rheinmetall#id> a schema:Organization ;
+    schema:name "Rheinmetall"@en ;
+    schema:url <https://www.rheinmetall.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q161544> .

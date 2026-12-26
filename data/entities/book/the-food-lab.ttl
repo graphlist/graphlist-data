@@ -1,0 +1,3 @@
+</book/the-food-lab#id> a schema:Book ;
+    schema:name "The Food Lab"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25327111> .

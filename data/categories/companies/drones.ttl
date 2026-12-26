@@ -1,0 +1,92 @@
+</companies/drones#id> a graphlist:Category ;
+    skos:prefLabel "Drone Companies"@en ;
+    schema:description "Companies that build drones for photography, delivery, inspection and defense."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/robotics#id> , </companies/evtol#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/drones#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/drones#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is designing, manufacturing or operating unmanned aerial vehicles, described as drone or unmanned aircraft companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/drones#entry-aerovironment> ,
+                 </companies/drones#entry-dji> ,
+                 </companies/drones#entry-insitu> ,
+                 </companies/drones#entry-parrot> ,
+                 </companies/drones#entry-skydio> ,
+                 </companies/drones#entry-wing> ,
+                 </companies/drones#entry-zipline> .
+
+</companies/drones#entry-aerovironment> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aerovironment#id> ;
+    graphlist:rationale "An American defense technology company headquartered in Arlington, Virginia, that designs and manufactures autonomous systems, counter-UAS systems and space systems."@en ;
+    graphlist:citation </companies/drones#citation-aerovironment-1> .
+
+</companies/drones#citation-aerovironment-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AeroVironment> ;
+    dcterms:title "AeroVironment - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-dji> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dji#id> ;
+    graphlist:rationale "A Chinese technology company headquartered in Shenzhen that manufactures commercial unmanned aerial vehicles for aerial photography and videography, as well as camera systems and gimbal stabilizers."@en ;
+    graphlist:citation </companies/drones#citation-dji-1> .
+
+</companies/drones#citation-dji-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DJI> ;
+    dcterms:title "DJI - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-insitu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/insitu#id> ;
+    graphlist:rationale "An American company that designs, develops and manufactures unmanned aerial systems and is a wholly owned subsidiary of the Boeing Company."@en ;
+    graphlist:citation </companies/drones#citation-insitu-1> .
+
+</companies/drones#citation-insitu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Insitu> ;
+    dcterms:title "Insitu - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-parrot> a graphlist:SelectionEntry ;
+    graphlist:entity </company/parrot#id> ;
+    graphlist:rationale "A French wireless products manufacturer based in Paris, founded in 1994 by Henri Seydoux, Christine de Tourvel and Jean-Pierre Talvard, which since 2017 has focused exclusively on drone manufacturing."@en ;
+    graphlist:citation </companies/drones#citation-parrot-1> .
+
+</companies/drones#citation-parrot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parrot_SA> ;
+    dcterms:title "Parrot SA - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-skydio> a graphlist:SelectionEntry ;
+    graphlist:entity </company/skydio#id> ;
+    graphlist:rationale "An American drone manufacturer headquartered in San Mateo, California, making drones for battlefield situation awareness, policing and inspection."@en ;
+    graphlist:citation </companies/drones#citation-skydio-1> .
+
+</companies/drones#citation-skydio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skydio> ;
+    dcterms:title "Skydio - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-wing> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wing#id> ;
+    graphlist:rationale "A subsidiary of Alphabet that develops a drone delivery system and unmanned traffic management systems and completed its first deliveries in 2014."@en ;
+    graphlist:citation </companies/drones#citation-wing-1> .
+
+</companies/drones#citation-wing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wing_Aviation> ;
+    dcterms:title "Wing Aviation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/drones#entry-zipline> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zipline#id> ;
+    graphlist:rationale "An American company that designs, manufactures and operates delivery drones, with distribution centers in the United States, Rwanda, Ghana, Japan, Nigeria, Côte d'Ivoire and Kenya."@en ;
+    graphlist:citation </companies/drones#citation-zipline-1> .
+
+</companies/drones#citation-zipline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)> ;
+    dcterms:title "Zipline (drone delivery company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

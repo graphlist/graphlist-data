@@ -1,0 +1,103 @@
+</companies/logistics#id> a graphlist:Category ;
+    skos:prefLabel "Logistics Companies"@en ;
+    schema:description "Companies that move goods for other businesses by sea, air and road, and run warehouses and supply chains."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Logistics & delivery"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5225> ;
+    graphlist:memberType schema:Organization .
+
+</companies/logistics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/logistics#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is freight transport and logistics for other businesses, among the largest in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/logistics#entry-ceva-logistics> ,
+                 </companies/logistics#entry-ch-robinson> ,
+                 </companies/logistics#entry-dhl-group> ,
+                 </companies/logistics#entry-dsv> ,
+                 </companies/logistics#entry-expeditors> ,
+                 </companies/logistics#entry-kuehne-nagel> ,
+                 </companies/logistics#entry-maersk> ,
+                 </companies/logistics#entry-schenker> .
+
+</companies/logistics#entry-ceva-logistics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ceva-logistics#id> ;
+    graphlist:rationale "A French logistics and supply chain company founded in 2007 and headquartered in Marseille, a subsidiary of CMA CGM since 2019."@en ;
+    graphlist:citation </companies/logistics#citation-ceva-logistics-1> .
+
+</companies/logistics#citation-ceva-logistics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CEVA_Logistics> ;
+    dcterms:title "CEVA Logistics - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-ch-robinson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ch-robinson#id> ;
+    graphlist:rationale "An American transportation company that offers third-party logistics, including freight transportation, brokerage and warehousing by truck, air, intermodal and ocean."@en ;
+    graphlist:citation </companies/logistics#citation-ch-robinson-1> .
+
+</companies/logistics#citation-ch-robinson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/C._H._Robinson> ;
+    dcterms:title "C. H. Robinson - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-dhl-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dhl-group#id> ;
+    graphlist:rationale "A German package delivery and supply chain management company in Bonn, and successor to the Deutsche Bundespost, which was privatized in 1995."@en ;
+    graphlist:citation </companies/logistics#citation-dhl-group-1> .
+
+</companies/logistics#citation-dhl-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DHL_Group> ;
+    dcterms:title "DHL Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-dsv> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dsv#id> ;
+    graphlist:rationale "A Danish transport and logistics company founded in 1976 by nine independent Danish hauliers, with offices in more than 80 countries."@en ;
+    graphlist:citation </companies/logistics#citation-dsv-1> .
+
+</companies/logistics#citation-dsv-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DSV_(company)> ;
+    dcterms:title "DSV (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-expeditors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/expeditors#id> ;
+    graphlist:rationale "An American logistics company in Bellevue, Washington, with over 340 locations in more than 100 countries that owns none of the aircraft, ships or trucks it uses."@en ;
+    graphlist:citation </companies/logistics#citation-expeditors-1> .
+
+</companies/logistics#citation-expeditors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Expeditors_International> ;
+    dcterms:title "Expeditors International - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-kuehne-nagel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kuehne-nagel#id> ;
+    graphlist:rationale "A Swiss transport and logistics company founded in Bremen in 1890, providing sea and air freight forwarding, contract logistics and overland transport."@en ;
+    graphlist:citation </companies/logistics#citation-kuehne-nagel-1> .
+
+</companies/logistics#citation-kuehne-nagel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kuehne_+_Nagel> ;
+    dcterms:title "Kuehne + Nagel - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-maersk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/maersk#id> ;
+    graphlist:rationale "A Danish shipping and logistics company founded in 1904, with ocean shipping, port operation, warehousing and air freight, and offices in about 130 countries."@en ;
+    graphlist:citation </companies/logistics#citation-maersk-1> .
+
+</companies/logistics#citation-maersk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maersk> ;
+    dcterms:title "Maersk - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/logistics#entry-schenker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schenker#id> ;
+    graphlist:rationale "A German logistics company, doing business as DB Schenker, with divisions for air, land and sea freight and contract logistics; DSV completed its purchase in April 2025."@en ;
+    graphlist:citation </companies/logistics#citation-schenker-1> .
+
+</companies/logistics#citation-schenker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DB_Schenker> ;
+    dcterms:title "DB Schenker - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

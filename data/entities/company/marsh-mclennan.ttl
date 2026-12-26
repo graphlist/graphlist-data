@@ -1,0 +1,4 @@
+</company/marsh-mclennan#id> a schema:Organization ;
+    schema:name "Marsh McLennan"@en ;
+    schema:url <http://www.mmc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1786345> .

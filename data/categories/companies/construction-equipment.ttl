@@ -1,0 +1,93 @@
+</companies/construction-equipment#id> a graphlist:Category ;
+    skos:prefLabel "Construction and Mining Equipment Makers"@en ;
+    schema:description "Manufacturers of excavators, loaders, cranes and other heavy machines for building and mining."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2892> ;
+    skos:related </companies/mining#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/construction-equipment#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/construction-equipment#id> ;
+    graphlist:inclusionCriteria "Manufacturers of construction, mining and heavy equipment sold in many countries, described as construction equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/construction-equipment#entry-caterpillar> ,
+                 </companies/construction-equipment#entry-john-deere> ,
+                 </companies/construction-equipment#entry-komatsu> ,
+                 </companies/construction-equipment#entry-liebherr> ,
+                 </companies/construction-equipment#entry-sany> ,
+                 </companies/construction-equipment#entry-volvo-construction-equipment> ,
+                 </companies/construction-equipment#entry-xcmg> .
+
+</companies/construction-equipment#entry-caterpillar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/caterpillar#id> ;
+    graphlist:rationale "An American manufacturer of construction, mining and other engineering equipment, tracing its origins to the 1925 merger of Holt Manufacturing and C. L. Best Tractor."@en ;
+    graphlist:citation </companies/construction-equipment#citation-caterpillar-1> .
+
+</companies/construction-equipment#citation-caterpillar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Caterpillar_Inc.> ;
+    dcterms:title "Caterpillar Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-john-deere> a graphlist:SelectionEntry ;
+    graphlist:entity </company/john-deere#id> ;
+    graphlist:rationale "An American corporation in Moline, Illinois, that makes agricultural machinery, heavy equipment, forestry machinery and diesel engines."@en ;
+    graphlist:citation </companies/construction-equipment#citation-john-deere-1> .
+
+</companies/construction-equipment#citation-john-deere-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deere_%26_Company> ;
+    dcterms:title "Deere & Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-komatsu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/komatsu#id> ;
+    graphlist:rationale "A Japanese multinational that makes construction, mining, forestry and military heavy equipment, with manufacturing in Japan, Asia, the Americas and Europe."@en ;
+    graphlist:citation </companies/construction-equipment#citation-komatsu-1> .
+
+</companies/construction-equipment#citation-komatsu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Komatsu_Limited> ;
+    dcterms:title "Komatsu Limited - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-liebherr> a graphlist:SelectionEntry ;
+    graphlist:entity </company/liebherr#id> ;
+    graphlist:rationale "A German-Swiss equipment manufacturer based in Bulle, established in 1949 by Hans Liebherr, with over 130 companies in 11 divisions and entirely family owned."@en ;
+    graphlist:citation </companies/construction-equipment#citation-liebherr-1> .
+
+</companies/construction-equipment#citation-liebherr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Liebherr> ;
+    dcterms:title "Liebherr - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-sany> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sany#id> ;
+    graphlist:rationale "A Chinese heavy equipment maker in Changsha, Hunan, with approximately 90,000 employees and a global No. 1 ranking in concrete machinery."@en ;
+    graphlist:citation </companies/construction-equipment#citation-sany-1> .
+
+</companies/construction-equipment#citation-sany-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sany> ;
+    dcterms:title "Sany - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-volvo-construction-equipment> a graphlist:SelectionEntry ;
+    graphlist:entity </company/volvo-construction-equipment#id> ;
+    graphlist:rationale "A subsidiary of the Volvo Group that develops, makes and markets equipment for construction and related industries."@en ;
+    graphlist:citation </companies/construction-equipment#citation-volvo-construction-equipment-1> .
+
+</companies/construction-equipment#citation-volvo-construction-equipment-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Volvo_Construction_Equipment> ;
+    dcterms:title "Volvo Construction Equipment - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/construction-equipment#entry-xcmg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xcmg#id> ;
+    graphlist:rationale "A Chinese state-owned manufacturer of construction and heavy machinery in Xuzhou, whose products are sold in more than 180 countries and regions."@en ;
+    graphlist:citation </companies/construction-equipment#citation-xcmg-1> .
+
+</companies/construction-equipment#citation-xcmg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/XCMG> ;
+    dcterms:title "XCMG - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

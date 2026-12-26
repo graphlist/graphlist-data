@@ -1,0 +1,4 @@
+</company/novo-nordisk#id> a schema:Organization ;
+    schema:name "Novo Nordisk"@en ;
+    schema:url <https://www.novonordisk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q818846> .

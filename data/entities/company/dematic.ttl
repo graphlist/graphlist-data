@@ -1,0 +1,4 @@
+</company/dematic#id> a schema:Organization ;
+    schema:name "Dematic"@en ;
+    schema:url <https://www.dematic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q826437> .

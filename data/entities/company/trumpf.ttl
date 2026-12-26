@@ -1,0 +1,4 @@
+</company/trumpf#id> a schema:Organization ;
+    schema:name "Trumpf"@en ;
+    schema:url <https://www.trumpf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q724429> .

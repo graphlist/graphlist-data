@@ -1,0 +1,4 @@
+</app/airbnb#id> a schema:Service ;
+    schema:name "Airbnb"@en ;
+    schema:url <https://www.airbnb.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q63327> .

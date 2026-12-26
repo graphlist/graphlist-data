@@ -1,0 +1,4 @@
+</company/american-tower#id> a schema:Organization ;
+    schema:name "American Tower"@en ;
+    schema:url <https://www.americantower.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4745263> .

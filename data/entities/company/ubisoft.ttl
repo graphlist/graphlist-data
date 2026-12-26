@@ -1,0 +1,4 @@
+</company/ubisoft#id> a schema:Organization ;
+    schema:name "Ubisoft"@en ;
+    schema:url <https://www.ubisoft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188273> .

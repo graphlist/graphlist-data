@@ -1,0 +1,3 @@
+</book/little-big#id> a schema:Book ;
+    schema:name "Little, Big"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2906934> .

@@ -1,0 +1,4 @@
+</company/cgn#id> a schema:Organization ;
+    schema:name "China General Nuclear Power Group"@en ;
+    schema:url <http://www.cgnpc.com.cn/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1769991> .

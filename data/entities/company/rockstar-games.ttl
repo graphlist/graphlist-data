@@ -1,0 +1,4 @@
+</company/rockstar-games#id> a schema:Organization ;
+    schema:name "Rockstar Games"@en ;
+    schema:url <https://www.rockstargames.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q94912> .

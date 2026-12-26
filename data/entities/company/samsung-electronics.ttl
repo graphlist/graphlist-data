@@ -1,0 +1,4 @@
+</company/samsung-electronics#id> a schema:Organization ;
+    schema:name "Samsung Electronics"@en ;
+    schema:url <https://www.samsung.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20718> .

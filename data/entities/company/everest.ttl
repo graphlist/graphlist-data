@@ -1,0 +1,4 @@
+</company/everest#id> a schema:Organization ;
+    schema:name "Everest Group"@en ;
+    schema:url <https://www.everestglobal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1381973> .

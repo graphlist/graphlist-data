@@ -1,0 +1,4 @@
+</company/national-express#id> a schema:Organization ;
+    schema:name "National Express"@en ;
+    schema:url <https://www.nationalexpress.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13479582> .

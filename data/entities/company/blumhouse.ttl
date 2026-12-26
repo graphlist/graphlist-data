@@ -1,0 +1,4 @@
+</company/blumhouse#id> a schema:Organization ;
+    schema:name "Blumhouse Productions"@en ;
+    schema:url <https://www.blumhouse.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16984664> .

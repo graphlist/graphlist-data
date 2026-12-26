@@ -1,0 +1,4 @@
+</company/stonemaier-games#id> a schema:Organization ;
+    schema:name "Stonemaier Games"@en ;
+    schema:url <https://stonemaiergames.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q97385241> .

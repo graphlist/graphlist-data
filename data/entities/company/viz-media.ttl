@@ -1,0 +1,4 @@
+</company/viz-media#id> a schema:Organization ;
+    schema:name "Viz Media"@en ;
+    schema:url <https://www.viz.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q660288> .

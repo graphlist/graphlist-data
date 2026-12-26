@@ -1,0 +1,4 @@
+</company/united-talent-agency#id> a schema:Organization ;
+    schema:name "United Talent Agency"@en ;
+    schema:url <https://www.unitedtalent.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7893586> .

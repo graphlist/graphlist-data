@@ -1,0 +1,3 @@
+</film/dunkirk#id> a schema:Movie ;
+    schema:name "Dunkirk"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21935651> .

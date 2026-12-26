@@ -1,0 +1,4 @@
+</company/wyndham-hotels#id> a schema:Organization ;
+    schema:name "Wyndham Hotels & Resorts"@en ;
+    schema:url <https://www.wyndhamhotels.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8040120> .

@@ -1,0 +1,7 @@
+# FIXTURE: fictional test data.
+
+# schema:Corporation is a subclass of the category's member type schema:Organization.
+</company/cobalt-cloud#id> a schema:Corporation ;
+    schema:name "Cobalt Cloud"@en ;
+    schema:url <https://cobalt-cloud.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900104> .

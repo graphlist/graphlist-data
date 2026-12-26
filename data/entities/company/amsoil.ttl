@@ -1,0 +1,4 @@
+</company/amsoil#id> a schema:Organization ;
+    schema:name "AMSOIL"@en ;
+    schema:url <http://www.amsoil.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4748801> .

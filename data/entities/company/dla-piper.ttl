@@ -1,0 +1,4 @@
+</company/dla-piper#id> a schema:Organization ;
+    schema:name "DLA Piper"@en ;
+    schema:url <https://www.dlapiper.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1154482> .

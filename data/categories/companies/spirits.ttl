@@ -1,0 +1,125 @@
+</companies/spirits#id> a graphlist:Category ;
+    skos:prefLabel "Spirits Companies"@en ;
+    schema:description "Companies that distill, blend and sell spirits such as whisky, rum, cognac, tequila and baijiu."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:related </companies/breweries#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/spirits#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/spirits#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is producing, distilling or distributing spirits, described as spirits or alcoholic beverage companies in independent reference sources. Entries state facts only and do not recommend or promote any product."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/spirits#entry-bacardi> ,
+                 </companies/spirits#entry-brown-forman> ,
+                 </companies/spirits#entry-campari> ,
+                 </companies/spirits#entry-diageo> ,
+                 </companies/spirits#entry-kweichow-moutai> ,
+                 </companies/spirits#entry-pernod-ricard> ,
+                 </companies/spirits#entry-proximo-spirits> ,
+                 </companies/spirits#entry-remy-cointreau> ,
+                 </companies/spirits#entry-suntory> ,
+                 </companies/spirits#entry-william-grant> .
+
+</companies/spirits#entry-bacardi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bacardi#id> ;
+    graphlist:rationale "A privately held, family-owned spirits company, originally known for its Bacardí white rum."@en ;
+    graphlist:citation </companies/spirits#citation-bacardi-1> .
+
+</companies/spirits#citation-bacardi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bacardi> ;
+    dcterms:title "Bacardi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-brown-forman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brown-forman#id> ;
+    graphlist:rationale "An American family-controlled, publicly traded company based in Louisville, Kentucky, that makes spirits and wine."@en ;
+    graphlist:citation </companies/spirits#citation-brown-forman-1> .
+
+</companies/spirits#citation-brown-forman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brown-Forman> ;
+    dcterms:title "Brown-Forman - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-campari> a graphlist:SelectionEntry ;
+    graphlist:entity </company/campari#id> ;
+    graphlist:rationale "An Italian company active since 1860 in the branded beverage industry, producing spirits, wines and non-alcoholic apéritifs."@en ;
+    graphlist:citation </companies/spirits#citation-campari-1> .
+
+</companies/spirits#citation-campari-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Campari_Group> ;
+    dcterms:title "Campari Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-diageo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/diageo#id> ;
+    graphlist:rationale "A British multinational alcoholic beverage company headquartered in London that operates from 110 sites in 180 countries, with brands such as Guinness, Johnnie Walker and Smirnoff."@en ;
+    graphlist:citation </companies/spirits#citation-diageo-1> .
+
+</companies/spirits#citation-diageo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Diageo> ;
+    dcterms:title "Diageo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-kweichow-moutai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kweichow-moutai#id> ;
+    graphlist:rationale "A Chinese company specializing in the production, sale and distribution of Maotai, a style of baijiu made in the town of Maotai in Guizhou province."@en ;
+    graphlist:citation </companies/spirits#citation-kweichow-moutai-1> .
+
+</companies/spirits#citation-kweichow-moutai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kweichow_Moutai> ;
+    dcterms:title "Kweichow Moutai - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-pernod-ricard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pernod-ricard#id> ;
+    graphlist:rationale "A French company best known for its anise-flavoured pastis apéritifs Pernod Anise and Ricard Pastis."@en ;
+    graphlist:citation </companies/spirits#citation-pernod-ricard-1> .
+
+</companies/spirits#citation-pernod-ricard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pernod_Ricard> ;
+    dcterms:title "Pernod Ricard - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-proximo-spirits> a graphlist:SelectionEntry ;
+    graphlist:entity </company/proximo-spirits#id> ;
+    graphlist:rationale "An American multinational alcoholic beverage company headquartered in Jersey City, New Jersey, and a distributor of tequila and other spirits."@en ;
+    graphlist:citation </companies/spirits#citation-proximo-spirits-1> .
+
+</companies/spirits#citation-proximo-spirits-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Proximo_Spirits> ;
+    dcterms:title "Proximo Spirits - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-remy-cointreau> a graphlist:SelectionEntry ;
+    graphlist:entity </company/remy-cointreau#id> ;
+    graphlist:rationale "A French, family-owned business group specialized in the production and distribution of alcoholic beverages, including cognac and triple sec."@en ;
+    graphlist:citation </companies/spirits#citation-remy-cointreau-1> .
+
+</companies/spirits#citation-remy-cointreau-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/R%C3%A9my_Cointreau> ;
+    dcterms:title "Rémy Cointreau - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-suntory> a graphlist:SelectionEntry ;
+    graphlist:entity </company/suntory#id> ;
+    graphlist:rationale "A Japanese multinational brewing and distilling company established in 1899, one of the oldest companies in the distribution of Western-style alcoholic beverages in Japan."@en ;
+    graphlist:citation </companies/spirits#citation-suntory-1> .
+
+</companies/spirits#citation-suntory-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Suntory> ;
+    dcterms:title "Suntory - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/spirits#entry-william-grant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/william-grant#id> ;
+    graphlist:rationale "A family-owned company headquartered in Dufftown, Scotland, that distills Scotch whisky and other spirits, established in 1887 by William Grant."@en ;
+    graphlist:citation </companies/spirits#citation-william-grant-1> .
+
+</companies/spirits#citation-william-grant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/William_Grant_%26_Sons> ;
+    dcterms:title "William Grant & Sons - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

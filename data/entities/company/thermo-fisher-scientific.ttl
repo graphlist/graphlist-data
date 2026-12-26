@@ -1,0 +1,4 @@
+</company/thermo-fisher-scientific#id> a schema:Organization ;
+    schema:name "Thermo Fisher Scientific"@en ;
+    schema:url <https://www.thermofisher.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q643674> .

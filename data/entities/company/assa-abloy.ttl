@@ -1,0 +1,4 @@
+</company/assa-abloy#id> a schema:Organization ;
+    schema:name "Assa Abloy"@en ;
+    schema:url <http://www.assaabloy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q738421> .

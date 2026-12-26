@@ -1,0 +1,71 @@
+</companies/film-studios#id> a graphlist:Category ;
+    skos:prefLabel "Film Studios"@en ;
+    schema:description "Hollywood studios that produce and distribute films worldwide."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5911> ;
+    skos:related </companies/animation-studios#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/film-studios#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/film-studios#id> ;
+    graphlist:inclusionCriteria "Major film studios that produce and distribute motion pictures internationally, described as film studios in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/film-studios#entry-lionsgate> ,
+                 </companies/film-studios#entry-paramount-pictures> ,
+                 </companies/film-studios#entry-sony-pictures> ,
+                 </companies/film-studios#entry-universal-pictures> ,
+                 </companies/film-studios#entry-walt-disney-studios> .
+
+</companies/film-studios#entry-lionsgate> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lionsgate#id> ;
+    graphlist:rationale "A Canadian-American film and television production and distribution company in Vancouver and Santa Monica, formed on May 14, 2024."@en ;
+    graphlist:citation </companies/film-studios#citation-lionsgate-1> .
+
+</companies/film-studios#citation-lionsgate-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lionsgate_Studios> ;
+    dcterms:title "Lionsgate Studios - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/film-studios#entry-paramount-pictures> a graphlist:SelectionEntry ;
+    graphlist:entity </company/paramount-pictures#id> ;
+    graphlist:rationale "An American film studio founded on May 8, 1912, whose franchises include Star Trek, Indiana Jones, Top Gun and Mission: Impossible."@en ;
+    graphlist:citation </companies/film-studios#citation-paramount-pictures-1> .
+
+</companies/film-studios#citation-paramount-pictures-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Paramount_Pictures> ;
+    dcterms:title "Paramount Pictures - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/film-studios#entry-sony-pictures> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sony-pictures#id> ;
+    graphlist:rationale "A Japanese-owned American media company based in Culver City, California, and one of the \"Big Four\" major American film studios."@en ;
+    graphlist:citation </companies/film-studios#citation-sony-pictures-1> .
+
+</companies/film-studios#citation-sony-pictures-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sony_Pictures_Entertainment> ;
+    dcterms:title "Sony Pictures Entertainment - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/film-studios#entry-universal-pictures> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-pictures#id> ;
+    graphlist:rationale "An American film production and distribution company in Universal City, California, founded on April 30, 1912, and the oldest surviving film studio in the United States."@en ;
+    graphlist:citation </companies/film-studios#citation-universal-pictures-1> .
+
+</companies/film-studios#citation-universal-pictures-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Pictures> ;
+    dcterms:title "Universal Pictures - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/film-studios#entry-walt-disney-studios> a graphlist:SelectionEntry ;
+    graphlist:entity </company/walt-disney-studios#id> ;
+    graphlist:rationale "A division of the Walt Disney Company in Burbank, California, founded on October 16, 1923, that includes Pixar, Marvel Studios and Lucasfilm."@en ;
+    graphlist:citation </companies/film-studios#citation-walt-disney-studios-1> .
+
+</companies/film-studios#citation-walt-disney-studios-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Walt_Disney_Studios_(division)> ;
+    dcterms:title "Walt Disney Studios (division) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/messer#id> a schema:Organization ;
+    schema:name "Messer"@en ;
+    schema:url <https://www.messergroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1924132> .

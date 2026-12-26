@@ -1,0 +1,4 @@
+</company/golds-gym#id> a schema:Organization ;
+    schema:name "Gold's Gym"@en ;
+    schema:url <https://www.goldsgym.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1536234> .

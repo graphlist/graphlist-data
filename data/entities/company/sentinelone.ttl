@@ -1,0 +1,4 @@
+</company/sentinelone#id> a schema:Organization ;
+    schema:name "SentinelOne"@en ;
+    schema:url <https://www.sentinelone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104844406> .

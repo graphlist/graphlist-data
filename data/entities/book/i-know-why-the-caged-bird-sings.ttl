@@ -1,0 +1,3 @@
+</book/i-know-why-the-caged-bird-sings#id> a schema:Book ;
+    schema:name "I Know Why the Caged Bird Sings"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3163506> .

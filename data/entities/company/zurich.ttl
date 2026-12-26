@@ -1,0 +1,4 @@
+</company/zurich#id> a schema:Organization ;
+    schema:name "Zurich Insurance Group"@en ;
+    schema:url <https://www.zurich.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q230426> .

@@ -1,0 +1,4 @@
+</app/osmand#id> a schema:SoftwareApplication ;
+    schema:name "OsmAnd"@en ;
+    schema:url <https://osmand.net> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3087512> .

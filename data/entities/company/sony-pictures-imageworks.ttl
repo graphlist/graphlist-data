@@ -1,0 +1,4 @@
+</company/sony-pictures-imageworks#id> a schema:Organization ;
+    schema:name "Sony Pictures Imageworks"@en ;
+    schema:url <https://www.imageworks.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1783801> .

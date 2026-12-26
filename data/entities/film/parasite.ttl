@@ -1,0 +1,3 @@
+</film/parasite#id> a schema:Movie ;
+    schema:name "Parasite"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61448040> .

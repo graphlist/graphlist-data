@@ -1,0 +1,4 @@
+</company/jcb#id> a schema:Organization ;
+    schema:name "JCB"@en ;
+    schema:url <https://www.global.jcb> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1328890> .

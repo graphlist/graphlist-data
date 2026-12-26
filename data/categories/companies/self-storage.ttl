@@ -1,0 +1,70 @@
+</companies/self-storage#id> a graphlist:Category ;
+    skos:prefLabel "Self-Storage Companies"@en ;
+    schema:description "Companies that rent storage units to households and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Real estate"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5210> ;
+    graphlist:memberType schema:Organization .
+
+</companies/self-storage#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/self-storage#id> ;
+    graphlist:inclusionCriteria "Self-storage operators with many facilities, described as self-storage companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/self-storage#entry-big-yellow> ,
+                 </companies/self-storage#entry-cubesmart> ,
+                 </companies/self-storage#entry-extra-space-storage> ,
+                 </companies/self-storage#entry-public-storage> ,
+                 </companies/self-storage#entry-safestore> .
+
+</companies/self-storage#entry-big-yellow> a graphlist:SelectionEntry ;
+    graphlist:entity </company/big-yellow#id> ;
+    graphlist:rationale "A self-storage company in Bagshot, England, and the largest in the United Kingdom."@en ;
+    graphlist:citation </companies/self-storage#citation-big-yellow-1> .
+
+</companies/self-storage#citation-big-yellow-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Big_Yellow_Group> ;
+    dcterms:title "Big Yellow Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/self-storage#entry-cubesmart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cubesmart#id> ;
+    graphlist:rationale "A real estate investment trust that owned 631 self-storage properties in the United States as of December 31, 2024."@en ;
+    graphlist:citation </companies/self-storage#citation-cubesmart-1> .
+
+</companies/self-storage#citation-cubesmart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CubeSmart> ;
+    dcterms:title "CubeSmart - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/self-storage#entry-extra-space-storage> a graphlist:SelectionEntry ;
+    graphlist:entity </company/extra-space-storage#id> ;
+    graphlist:rationale "An American real estate investment trust in Cottonwood Heights, Utah, that invests in self-storage facilities."@en ;
+    graphlist:citation </companies/self-storage#citation-extra-space-storage-1> .
+
+</companies/self-storage#citation-extra-space-storage-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Extra_Space_Storage> ;
+    dcterms:title "Extra Space Storage - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/self-storage#entry-public-storage> a graphlist:SelectionEntry ;
+    graphlist:entity </company/public-storage#id> ;
+    graphlist:rationale "A real estate investment trust in Frisco, Texas, that invests in self storage, founded in 1972."@en ;
+    graphlist:citation </companies/self-storage#citation-public-storage-1> .
+
+</companies/self-storage#citation-public-storage-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Public_Storage> ;
+    dcterms:title "Public Storage - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/self-storage#entry-safestore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/safestore#id> ;
+    graphlist:rationale "A self-storage provider and the UK's largest, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/self-storage#citation-safestore-1> .
+
+</companies/self-storage#citation-safestore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Safestore> ;
+    dcterms:title "Safestore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

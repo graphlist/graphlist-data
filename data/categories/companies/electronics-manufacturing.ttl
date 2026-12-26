@@ -1,0 +1,125 @@
+</companies/electronics-manufacturing#id> a graphlist:Category ;
+    skos:prefLabel "Electronics Manufacturing Services Companies"@en ;
+    schema:description "Contract manufacturers that build electronics for other brands, from Foxconn and Jabil to Flex and Celestica."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/electronic-components#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/electronics-manufacturing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/electronics-manufacturing#id> ;
+    graphlist:inclusionCriteria "Contract electronics manufacturers and original design manufacturers that build products for other brands, described as electronics manufacturing services (EMS) providers, contract manufacturers or original design manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/electronics-manufacturing#entry-benchmark-electronics> ,
+                 </companies/electronics-manufacturing#entry-celestica> ,
+                 </companies/electronics-manufacturing#entry-compal> ,
+                 </companies/electronics-manufacturing#entry-flex> ,
+                 </companies/electronics-manufacturing#entry-foxconn> ,
+                 </companies/electronics-manufacturing#entry-jabil> ,
+                 </companies/electronics-manufacturing#entry-pegatron> ,
+                 </companies/electronics-manufacturing#entry-quanta-computer> ,
+                 </companies/electronics-manufacturing#entry-sanmina> ,
+                 </companies/electronics-manufacturing#entry-wistron> .
+
+</companies/electronics-manufacturing#entry-benchmark-electronics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/benchmark-electronics#id> ;
+    graphlist:rationale "An American engineering and manufacturing company headquartered in Tempe, Arizona, founded in 1979, providing engineering and manufacturing services to original equipment manufacturers."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-benchmark-electronics-1> .
+
+</companies/electronics-manufacturing#citation-benchmark-electronics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Benchmark_Electronics> ;
+    dcterms:title "Benchmark Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-celestica> a graphlist:SelectionEntry ;
+    graphlist:entity </company/celestica#id> ;
+    graphlist:rationale "A Canadian multinational design, manufacturing, hardware platform and supply chain electronics manufacturing services company headquartered in Toronto, operating 50 sites across 15 countries."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-celestica-1> .
+
+</companies/electronics-manufacturing#citation-celestica-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Celestica> ;
+    dcterms:title "Celestica - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-compal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/compal#id> ;
+    graphlist:rationale "A Taiwanese original design manufacturer that produces notebook computers, smartphones, tablets, televisions and wearable devices for a variety of clients."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-compal-1> .
+
+</companies/electronics-manufacturing#citation-compal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Compal_Electronics> ;
+    dcterms:title "Compal Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-flex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/flex#id> ;
+    graphlist:rationale "A Singaporean multinational manufacturing company, previously Flextronics International, active in electronics manufacturing services and original design manufacturing."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-flex-1> .
+
+</companies/electronics-manufacturing#citation-flex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Flex_Ltd.> ;
+    dcterms:title "Flex Ltd. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-foxconn> a graphlist:SelectionEntry ;
+    graphlist:entity </company/foxconn#id> ;
+    graphlist:rationale "A Taiwanese multinational electronics contract manufacturer, doing business as Hon Hai Technology Group in Taiwan and Foxconn internationally."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-foxconn-1> .
+
+</companies/electronics-manufacturing#citation-foxconn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Foxconn> ;
+    dcterms:title "Foxconn - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-jabil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jabil#id> ;
+    graphlist:rationale "An American multinational manufacturing company involved in the design, engineering and manufacturing of electronic circuit board assemblies and systems, with supply chain services for original equipment manufacturers."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-jabil-1> .
+
+</companies/electronics-manufacturing#citation-jabil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jabil> ;
+    dcterms:title "Jabil - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-pegatron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pegatron#id> ;
+    graphlist:rationale "A Taiwanese electronics manufacturer specializing in developing and producing computing, communications and consumer electronics for major brands."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-pegatron-1> .
+
+</companies/electronics-manufacturing#citation-pegatron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pegatron> ;
+    dcterms:title "Pegatron - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-quanta-computer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/quanta-computer#id> ;
+    graphlist:rationale "A Taiwanese contract manufacturer of electronic hardware whose business extends to enterprise network systems, home entertainment, mobile communication and automotive electronics."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-quanta-computer-1> .
+
+</companies/electronics-manufacturing#citation-quanta-computer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Quanta_Computer> ;
+    dcterms:title "Quanta Computer - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-sanmina> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sanmina#id> ;
+    graphlist:rationale "An American electronics manufacturing services provider headquartered in San Jose, California, serving original equipment manufacturers in communications and computer hardware."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-sanmina-1> .
+
+</companies/electronics-manufacturing#citation-sanmina-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sanmina_Corporation> ;
+    dcterms:title "Sanmina Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electronics-manufacturing#entry-wistron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wistron#id> ;
+    graphlist:rationale "A Taiwan-based electronics manufacturer that was the manufacturing arm of Acer until it was spun off in 2000, working as an original design manufacturer."@en ;
+    graphlist:citation </companies/electronics-manufacturing#citation-wistron-1> .
+
+</companies/electronics-manufacturing#citation-wistron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wistron> ;
+    dcterms:title "Wistron - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

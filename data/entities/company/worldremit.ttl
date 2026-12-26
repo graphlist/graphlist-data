@@ -1,0 +1,4 @@
+</company/worldremit#id> a schema:Organization ;
+    schema:name "WorldRemit"@en ;
+    schema:url <http://www.worldremit.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22909828> .

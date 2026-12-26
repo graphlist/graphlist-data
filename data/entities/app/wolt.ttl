@@ -1,0 +1,4 @@
+</app/wolt#id> a schema:Service ;
+    schema:name "Wolt"@en ;
+    schema:url <https://wolt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30024526> .

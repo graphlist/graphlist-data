@@ -1,0 +1,3 @@
+</film/nosferatu#id> a schema:Movie ;
+    schema:name "Nosferatu"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q151895> .

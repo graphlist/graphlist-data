@@ -1,0 +1,4 @@
+</company/sqm#id> a schema:Organization ;
+    schema:name "SQM"@en ;
+    schema:url <https://www.sqm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3067064> .

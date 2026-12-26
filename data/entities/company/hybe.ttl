@@ -1,0 +1,4 @@
+</company/hybe#id> a schema:Organization ;
+    schema:name "Hybe"@en ;
+    schema:url <https://hybecorp.com/eng/main/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16161254> .

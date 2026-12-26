@@ -1,0 +1,4 @@
+</company/volvo-construction-equipment#id> a schema:Organization ;
+    schema:name "Volvo Construction Equipment"@en ;
+    schema:url <https://www.volvoce.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q617322> .

@@ -1,0 +1,4 @@
+</company/fluor#id> a schema:Organization ;
+    schema:name "Fluor"@en ;
+    schema:url <https://www.fluor.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q653581> .

@@ -1,0 +1,4 @@
+</company/ferrari#id> a schema:Organization ;
+    schema:name "Ferrari"@en ;
+    schema:url <https://www.ferrari.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27586> .

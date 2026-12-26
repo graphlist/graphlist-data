@@ -1,0 +1,4 @@
+</company/bruker#id> a schema:Organization ;
+    schema:name "Bruker"@en ;
+    schema:url <https://www.bruker.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q431454> .

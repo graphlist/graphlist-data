@@ -1,0 +1,4 @@
+</company/jll#id> a schema:Organization ;
+    schema:name "JLL"@en ;
+    schema:url <https://www.jll.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1703389> .

@@ -1,0 +1,4 @@
+</company/tokyo-electron#id> a schema:Organization ;
+    schema:name "Tokyo Electron"@en ;
+    schema:url <https://www.tel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1351484> .

@@ -1,0 +1,4 @@
+</company/roland-berger#id> a schema:Organization ;
+    schema:name "Roland Berger"@en ;
+    schema:url <https://www.rolandberger.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78459> .

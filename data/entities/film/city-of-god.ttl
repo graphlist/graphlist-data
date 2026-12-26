@@ -1,0 +1,3 @@
+</film/city-of-god#id> a schema:Movie ;
+    schema:name "City of God"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q220741> .

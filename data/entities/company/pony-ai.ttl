@@ -1,0 +1,4 @@
+</company/pony-ai#id> a schema:Organization ;
+    schema:name "Pony.ai"@en ;
+    schema:url <https://www.pony.ai/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65056153> .

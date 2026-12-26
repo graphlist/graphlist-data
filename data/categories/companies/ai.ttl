@@ -1,0 +1,103 @@
+</companies/ai#id> a graphlist:Category ;
+    skos:prefLabel "AI Companies"@en ;
+    schema:description "Companies whose models, tools and chips shape how artificial intelligence is built and used today."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Emerging technology"@en ;
+    graphlist:memberType schema:Organization ;
+    skos:related </books/programming#id> .
+
+</companies/ai#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ai#id> ;
+    graphlist:inclusionCriteria "Companies that build widely used AI models, the open platforms that share them, or the hardware they are trained on, with a documented track record of releases."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-10-22"^^xsd:date ;
+    schema:lastReviewed "2026-12-12"^^xsd:date ;
+    graphlist:hasEntry </companies/ai#entry-anthropic> ,
+                 </companies/ai#entry-cohere> ,
+                 </companies/ai#entry-deepseek> ,
+                 </companies/ai#entry-google-deepmind> ,
+                 </companies/ai#entry-hugging-face> ,
+                 </companies/ai#entry-mistral-ai> ,
+                 </companies/ai#entry-nvidia> ,
+                 </companies/ai#entry-openai> .
+
+</companies/ai#entry-anthropic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anthropic#id> ;
+    graphlist:rationale "Makes the Claude models; founded in 2021 by former OpenAI members over disagreements on AI safety, it researches interpretability, safety and alignment."@en ;
+    graphlist:citation </companies/ai#citation-anthropic-1> .
+
+</companies/ai#citation-anthropic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anthropic> ;
+    dcterms:title "Anthropic - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-cohere> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cohere#id> ;
+    graphlist:rationale "A Toronto company specializing in large language models and AI products for regulated industries such as finance, healthcare and the public sector."@en ;
+    graphlist:citation </companies/ai#citation-cohere-1> .
+
+</companies/ai#citation-cohere-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cohere> ;
+    dcterms:title "Cohere - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-deepseek> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deepseek#id> ;
+    graphlist:rationale "A Hangzhou company known for releasing open-weight language models designed for low-cost inference and high efficiency, including DeepSeek-R1."@en ;
+    graphlist:citation </companies/ai#citation-deepseek-1> .
+
+</companies/ai#citation-deepseek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DeepSeek> ;
+    dcterms:title "DeepSeek - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-google-deepmind> a graphlist:SelectionEntry ;
+    graphlist:entity </company/google-deepmind#id> ;
+    graphlist:rationale "The lab behind AlphaGo, AlphaFold's protein structure predictions and the Gemini models, spanning games, science and everyday products."@en ;
+    graphlist:citation </companies/ai#citation-google-deepmind-1> .
+
+</companies/ai#citation-google-deepmind-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_DeepMind> ;
+    dcterms:title "Google DeepMind - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-hugging-face> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hugging-face#id> ;
+    graphlist:rationale "Runs an online platform where users share machine learning models and datasets, and develops open-source libraries such as Transformers."@en ;
+    graphlist:citation </companies/ai#citation-hugging-face-1> .
+
+</companies/ai#citation-hugging-face-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hugging_Face> ;
+    dcterms:title "Hugging Face - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-mistral-ai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mistral-ai#id> ;
+    graphlist:rationale "A Paris company founded in 2023 that develops large language models, such as Mistral Large 4, and is central to Europe's push for digital sovereignty."@en ;
+    graphlist:citation </companies/ai#citation-mistral-ai-1> .
+
+</companies/ai#citation-mistral-ai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mistral_AI> ;
+    dcterms:title "Mistral AI - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-nvidia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nvidia#id> ;
+    graphlist:rationale "Its graphics chips power AI data centers, and demand for that hardware made it the first company worth more than $4 trillion and $5 trillion."@en ;
+    graphlist:citation </companies/ai#citation-nvidia-1> .
+
+</companies/ai#citation-nvidia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nvidia> ;
+    dcterms:title "Nvidia - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</companies/ai#entry-openai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/openai#id> ;
+    graphlist:rationale "Develops the GPT models; its release of ChatGPT in November 2022 accelerated an AI boom and made generative AI widely used."@en ;
+    graphlist:citation </companies/ai#citation-openai-1> .
+
+</companies/ai#citation-openai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OpenAI> ;
+    dcterms:title "OpenAI - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/evergreen#id> a schema:Organization ;
+    schema:name "Evergreen Marine"@en ;
+    schema:url <https://www.evergreen-marine.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q706946> .

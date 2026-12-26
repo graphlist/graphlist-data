@@ -1,0 +1,4 @@
+</company/manchester-airports-group#id> a schema:Organization ;
+    schema:name "Manchester Airports Group"@en ;
+    schema:url <https://www.magairports.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6747270> .

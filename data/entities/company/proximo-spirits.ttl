@@ -1,0 +1,4 @@
+</company/proximo-spirits#id> a schema:Organization ;
+    schema:name "Proximo Spirits"@en ;
+    schema:url <http://www.proximospirits.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16967856> .

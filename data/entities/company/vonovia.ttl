@@ -1,0 +1,4 @@
+</company/vonovia#id> a schema:Organization ;
+    schema:name "Vonovia"@en ;
+    schema:url <https://www.vonovia.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1202053> .

@@ -1,0 +1,102 @@
+</books/history#id> a graphlist:Category ;
+    skos:prefLabel "History Books"@en ;
+    schema:description "History books for general readers that won the Pulitzer, the Wolfson and other major prizes."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q10916116> ;
+    graphlist:memberType schema:Book .
+
+</books/history#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/history#id> ;
+    graphlist:inclusionCriteria "History books for general readers that won a major prize such as the Pulitzer Prize, the National Book Award or the Wolfson History Prize, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/history#entry-battle-cry-of-freedom> ,
+                 </books/history#entry-spqr> ,
+                 </books/history#entry-stalingrad> ,
+                 </books/history#entry-the-guns-of-august> ,
+                 </books/history#entry-the-making-of-the-atomic-bomb> ,
+                 </books/history#entry-the-rise-and-fall-of-the-third-reich> ,
+                 </books/history#entry-the-swerve> ,
+                 </books/history#entry-the-warmth-of-other-suns> .
+
+</books/history#entry-battle-cry-of-freedom> a graphlist:SelectionEntry ;
+    graphlist:entity </book/battle-cry-of-freedom#id> ;
+    graphlist:rationale "James M. McPherson's 1988 history of the American Civil War, part of the Oxford History of the United States, which won the 1989 Pulitzer Prize for History."@en ;
+    graphlist:citation </books/history#citation-battle-cry-of-freedom-1> .
+
+</books/history#citation-battle-cry-of-freedom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Battle_Cry_of_Freedom_(book)> ;
+    dcterms:title "Battle Cry of Freedom (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-spqr> a graphlist:SelectionEntry ;
+    graphlist:entity </book/spqr#id> ;
+    graphlist:rationale "Mary Beard's 2015 history of ancient Rome, a finalist for the 2015 National Book Critics Circle Award for nonfiction."@en ;
+    graphlist:citation </books/history#citation-spqr-1> .
+
+</books/history#citation-spqr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome> ;
+    dcterms:title "SPQR: A History of Ancient Rome - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-stalingrad> a graphlist:SelectionEntry ;
+    graphlist:entity </book/stalingrad#id> ;
+    graphlist:rationale "Antony Beevor's 1998 narrative history of the Battle of Stalingrad, which won the first Samuel Johnson Prize, the Wolfson History Prize and the Hawthornden Prize."@en ;
+    graphlist:citation </books/history#citation-stalingrad-1> .
+
+</books/history#citation-stalingrad-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stalingrad_(Beevor_book)> ;
+    dcterms:title "Stalingrad (Beevor book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-the-guns-of-august> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-guns-of-august#id> ;
+    graphlist:rationale "Barbara W. Tuchman's 1962 book on the first month of World War I, awarded the Pulitzer Prize for General Nonfiction."@en ;
+    graphlist:citation </books/history#citation-the-guns-of-august-1> .
+
+</books/history#citation-the-guns-of-august-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Guns_of_August> ;
+    dcterms:title "The Guns of August - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-the-making-of-the-atomic-bomb> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-making-of-the-atomic-bomb#id> ;
+    graphlist:rationale "Richard Rhodes's 1986 history of the atomic bomb, which won multiple awards including the Pulitzer Prize for General Nonfiction."@en ;
+    graphlist:citation </books/history#citation-the-making-of-the-atomic-bomb-1> .
+
+</books/history#citation-the-making-of-the-atomic-bomb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Making_of_the_Atomic_Bomb> ;
+    dcterms:title "The Making of the Atomic Bomb - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-the-rise-and-fall-of-the-third-reich> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-rise-and-fall-of-the-third-reich#id> ;
+    graphlist:rationale "William L. Shirer's history of Nazi Germany from Hitler's birth to the end of World War II, which received the National Book Award for non-fiction."@en ;
+    graphlist:citation </books/history#citation-the-rise-and-fall-of-the-third-reich-1> .
+
+</books/history#citation-the-rise-and-fall-of-the-third-reich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich> ;
+    dcterms:title "The Rise and Fall of the Third Reich - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-the-swerve> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-swerve#id> ;
+    graphlist:rationale "Stephen Greenblatt's 2011 book on the rediscovery of Lucretius in the 15th century, which won the 2012 Pulitzer Prize for General Nonfiction and the 2011 National Book Award for Nonfiction."@en ;
+    graphlist:citation </books/history#citation-the-swerve-1> .
+
+</books/history#citation-the-swerve-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Swerve> ;
+    dcterms:title "The Swerve - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/history#entry-the-warmth-of-other-suns> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-warmth-of-other-suns#id> ;
+    graphlist:rationale "Isabel Wilkerson's 2010 study of the Great Migration of African Americans, winner of the National Book Critics Circle Award."@en ;
+    graphlist:citation </books/history#citation-the-warmth-of-other-suns-1> .
+
+</books/history#citation-the-warmth-of-other-suns-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Warmth_of_Other_Suns> ;
+    dcterms:title "The Warmth of Other Suns - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/the-dark-phoenix-saga#id> a schema:Book ;
+    schema:name "The Dark Phoenix Saga"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60349> .

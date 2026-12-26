@@ -1,0 +1,4 @@
+</company/coherent#id> a schema:Organization ;
+    schema:name "Coherent"@en ;
+    schema:url <https://www.coherent.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15109887> .

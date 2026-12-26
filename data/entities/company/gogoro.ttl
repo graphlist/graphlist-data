@@ -1,0 +1,4 @@
+</company/gogoro#id> a schema:Organization ;
+    schema:name "Gogoro"@en ;
+    schema:url <https://www.gogoro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19880591> .

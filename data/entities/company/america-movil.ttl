@@ -1,0 +1,4 @@
+</company/america-movil#id> a schema:Organization ;
+    schema:name "América Móvil"@en ;
+    schema:url <https://www.americamovil.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q482267> .

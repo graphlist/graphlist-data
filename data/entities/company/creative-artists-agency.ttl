@@ -1,0 +1,4 @@
+</company/creative-artists-agency#id> a schema:Organization ;
+    schema:name "Creative Artists Agency"@en ;
+    schema:url <http://www.caa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3002407> .

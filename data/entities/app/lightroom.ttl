@@ -1,0 +1,5 @@
+</app/lightroom#id> a schema:SoftwareApplication ;
+    schema:name "Adobe Lightroom"@en ;
+    schema:url <https://www.adobe.com/products/photoshop-lightroom.html> ;
+    schema:provider </company/adobe#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q360403> .

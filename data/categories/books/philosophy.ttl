@@ -1,0 +1,102 @@
+</books/philosophy#id> a graphlist:Category ;
+    skos:prefLabel "Philosophy Books"@en ;
+    schema:description "Philosophy works that independent sources call among the most influential."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q13408937> ;
+    graphlist:memberType schema:Book .
+
+</books/philosophy#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/philosophy#id> ;
+    graphlist:inclusionCriteria "Works of philosophy that reference sources such as Wikipedia describe as among the most influential or significant in their field or period. Entries state facts about the books only and take no side in any philosophical dispute."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/philosophy#entry-critique-of-pure-reason> ,
+                 </books/philosophy#entry-discourse-on-the-method> ,
+                 </books/philosophy#entry-leviathan> ,
+                 </books/philosophy#entry-nicomachean-ethics> ,
+                 </books/philosophy#entry-phenomenology-of-spirit> ,
+                 </books/philosophy#entry-sophies-world> ,
+                 </books/philosophy#entry-the-republic> ,
+                 </books/philosophy#entry-tractatus-logico-philosophicus> .
+
+</books/philosophy#entry-critique-of-pure-reason> a graphlist:SelectionEntry ;
+    graphlist:entity </book/critique-of-pure-reason#id> ;
+    graphlist:rationale "Immanuel Kant's 1781 book on the limits and scope of metaphysics, considered a culmination of several centuries of early modern philosophy and an inauguration of late modern philosophy."@en ;
+    graphlist:citation </books/philosophy#citation-critique-of-pure-reason-1> .
+
+</books/philosophy#citation-critique-of-pure-reason-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Critique_of_Pure_Reason> ;
+    dcterms:title "Critique of Pure Reason - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-discourse-on-the-method> a graphlist:SelectionEntry ;
+    graphlist:entity </book/discourse-on-the-method#id> ;
+    graphlist:rationale "René Descartes's work, best known as the source of \"I think, therefore I am\" and one of the most influential works in the history of modern philosophy."@en ;
+    graphlist:citation </books/philosophy#citation-discourse-on-the-method-1> .
+
+</books/philosophy#citation-discourse-on-the-method-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Discourse_on_the_Method> ;
+    dcterms:title "Discourse on the Method - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-leviathan> a graphlist:SelectionEntry ;
+    graphlist:entity </book/leviathan#id> ;
+    graphlist:rationale "Thomas Hobbes's work of social and political theory, regarded as one of the earliest and most influential examples of social contract theory."@en ;
+    graphlist:citation </books/philosophy#citation-leviathan-1> .
+
+</books/philosophy#citation-leviathan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)> ;
+    dcterms:title "Leviathan (Hobbes book) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-nicomachean-ethics> a graphlist:SelectionEntry ;
+    graphlist:entity </book/nicomachean-ethics#id> ;
+    graphlist:rationale "Aristotle's best-known work on ethics, on the good for human life and how best to live."@en ;
+    graphlist:citation </books/philosophy#citation-nicomachean-ethics-1> .
+
+</books/philosophy#citation-nicomachean-ethics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nicomachean_Ethics> ;
+    dcterms:title "Nicomachean Ethics - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-phenomenology-of-spirit> a graphlist:SelectionEntry ;
+    graphlist:entity </book/phenomenology-of-spirit#id> ;
+    graphlist:rationale "G. W. F. Hegel's first major work, from 1807, considered one of the most important and difficult works of German idealism."@en ;
+    graphlist:citation </books/philosophy#citation-phenomenology-of-spirit-1> .
+
+</books/philosophy#citation-phenomenology-of-spirit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Phenomenology_of_Spirit> ;
+    dcterms:title "The Phenomenology of Spirit - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-sophies-world> a graphlist:SelectionEntry ;
+    graphlist:entity </book/sophies-world#id> ;
+    graphlist:rationale "Jostein Gaarder's 1991 novel on the history of philosophy, which won the Deutscher Jugendliteraturpreis in 1994 and sold over forty million copies by 2011."@en ;
+    graphlist:citation </books/philosophy#citation-sophies-world-1> .
+
+</books/philosophy#citation-sophies-world-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sophie's_World> ;
+    dcterms:title "Sophie's World - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-the-republic> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-republic#id> ;
+    graphlist:rationale "Plato's Socratic dialogue on justice and the just city-state, written around 375 BC and one of the most influential works of philosophy and political theory."@en ;
+    graphlist:citation </books/philosophy#citation-the-republic-1> .
+
+</books/philosophy#citation-the-republic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Republic_(Plato)> ;
+    dcterms:title "Republic (Plato) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/philosophy#entry-tractatus-logico-philosophicus> a graphlist:SelectionEntry ;
+    graphlist:entity </book/tractatus-logico-philosophicus#id> ;
+    graphlist:rationale "Ludwig Wittgenstein's only book-length philosophical work published in his lifetime, recognized by philosophers as one of the most significant of the twentieth century."@en ;
+    graphlist:citation </books/philosophy#citation-tractatus-logico-philosophicus-1> .
+
+</books/philosophy#citation-tractatus-logico-philosophicus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus> ;
+    dcterms:title "Tractatus Logico-Philosophicus - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

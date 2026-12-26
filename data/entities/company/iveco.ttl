@@ -1,0 +1,4 @@
+</company/iveco#id> a schema:Organization ;
+    schema:name "Iveco"@en ;
+    schema:url <https://www.iveco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29913> .

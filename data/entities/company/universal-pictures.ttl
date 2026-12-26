@@ -1,0 +1,4 @@
+</company/universal-pictures#id> a schema:Organization ;
+    schema:name "Universal Pictures"@en ;
+    schema:url <http://universalpictures.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q168383> .

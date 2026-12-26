@@ -1,0 +1,4 @@
+</company/here-technologies#id> a schema:Organization ;
+    schema:name "HERE Technologies"@en ;
+    schema:url <https://www.here.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q129911> .

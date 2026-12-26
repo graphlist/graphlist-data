@@ -1,0 +1,3 @@
+</book/birthday-letters#id> a schema:Book ;
+    schema:name "Birthday Letters"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4917058> .

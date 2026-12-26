@@ -1,0 +1,4 @@
+</company/ping-an#id> a schema:Organization ;
+    schema:name "Ping An Insurance"@en ;
+    schema:url <https://www.pingan.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1256188> .

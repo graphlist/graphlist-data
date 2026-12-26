@@ -1,0 +1,3 @@
+</film/the-usual-suspects#id> a schema:Movie ;
+    schema:name "The Usual Suspects"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132351> .

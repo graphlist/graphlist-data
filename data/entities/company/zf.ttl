@@ -1,0 +1,4 @@
+</company/zf#id> a schema:Organization ;
+    schema:name "ZF Friedrichshafen"@en ;
+    schema:url <https://www.zf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q136119> .

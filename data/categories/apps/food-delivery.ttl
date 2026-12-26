@@ -1,0 +1,136 @@
+</apps/food-delivery#id> a graphlist:Category ;
+    skos:prefLabel "Food Delivery Apps"@en ;
+    schema:description "Apps for ordering meals and groceries from restaurants and shops for delivery."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Shopping and food"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q10932402> ;
+    skos:related </apps/ride-hailing#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/food-delivery#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/food-delivery#id> ;
+    graphlist:inclusionCriteria "App-based services whose main business is online food ordering and delivery, described as food delivery platforms or companies in independent reference sources, and operating today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/food-delivery#entry-deliveroo> ,
+                 </apps/food-delivery#entry-doordash> ,
+                 </apps/food-delivery#entry-foodpanda> ,
+                 </apps/food-delivery#entry-glovo> ,
+                 </apps/food-delivery#entry-ifood> ,
+                 </apps/food-delivery#entry-just-eat> ,
+                 </apps/food-delivery#entry-swiggy> ,
+                 </apps/food-delivery#entry-talabat> ,
+                 </apps/food-delivery#entry-uber-eats> ,
+                 </apps/food-delivery#entry-wolt> ,
+                 </apps/food-delivery#entry-zomato> .
+
+</apps/food-delivery#entry-deliveroo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/deliveroo#id> ;
+    graphlist:rationale "A British online food delivery company based in London, owned by DoorDash since October 2025, that also provides on-demand grocery delivery to UK retailers."@en ;
+    graphlist:citation </apps/food-delivery#citation-deliveroo-1> .
+
+</apps/food-delivery#citation-deliveroo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deliveroo> ;
+    dcterms:title "Deliveroo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-doordash> a graphlist:SelectionEntry ;
+    graphlist:entity </app/doordash#id> ;
+    graphlist:rationale "An American company operating online food ordering and food delivery, founded by Tony Xu, Andy Fang, Stanley Tang and Evan Moore."@en ;
+    graphlist:citation </apps/food-delivery#citation-doordash-1> .
+
+</apps/food-delivery#citation-doordash-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DoorDash> ;
+    dcterms:title "DoorDash - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-foodpanda> a graphlist:SelectionEntry ;
+    graphlist:entity </app/foodpanda#id> ;
+    graphlist:rationale "A Singaporean online food and grocery delivery platform owned by Berlin-based Delivery Hero and its lead brand in Asia."@en ;
+    graphlist:citation </apps/food-delivery#citation-foodpanda-1> .
+
+</apps/food-delivery#citation-foodpanda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Foodpanda> ;
+    dcterms:title "Foodpanda - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-glovo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/glovo#id> ;
+    graphlist:rationale "A Spanish on-demand delivery company headquartered in Barcelona whose app connects customers with local businesses and couriers, majority-owned by Delivery Hero since July 2022."@en ;
+    graphlist:citation </apps/food-delivery#citation-glovo-1> .
+
+</apps/food-delivery#citation-glovo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glovo> ;
+    dcterms:title "Glovo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-ifood> a graphlist:SelectionEntry ;
+    graphlist:entity </app/ifood#id> ;
+    graphlist:rationale "A Brazilian online food ordering and delivery platform owned by Prosus and its Brazilian investment firm Movile."@en ;
+    graphlist:citation </apps/food-delivery#citation-ifood-1> .
+
+</apps/food-delivery#citation-ifood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IFood> ;
+    dcterms:title "IFood - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-just-eat> a graphlist:SelectionEntry ;
+    graphlist:entity </app/just-eat#id> ;
+    graphlist:rationale "An online food ordering and delivery platform founded in 2001 in Kolding, Denmark, that acts as an intermediary between independent takeaway outlets and customers."@en ;
+    graphlist:citation </apps/food-delivery#citation-just-eat-1> .
+
+</apps/food-delivery#citation-just-eat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Just_Eat> ;
+    dcterms:title "Just Eat - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-swiggy> a graphlist:SelectionEntry ;
+    graphlist:entity </app/swiggy#id> ;
+    graphlist:rationale "An Indian online food ordering and delivery company headquartered in Bengaluru that operates food delivery in more than 700 Indian cities."@en ;
+    graphlist:citation </apps/food-delivery#citation-swiggy-1> .
+
+</apps/food-delivery#citation-swiggy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Swiggy> ;
+    dcterms:title "Swiggy - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-talabat> a graphlist:SelectionEntry ;
+    graphlist:entity </app/talabat#id> ;
+    graphlist:rationale "An online food ordering company founded in Kuwait in 2004, operating across Middle Eastern countries and a subsidiary of Delivery Hero since 2016."@en ;
+    graphlist:citation </apps/food-delivery#citation-talabat-1> .
+
+</apps/food-delivery#citation-talabat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Talabat> ;
+    dcterms:title "Talabat - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-uber-eats> a graphlist:SelectionEntry ;
+    graphlist:entity </app/uber-eats#id> ;
+    graphlist:rationale "An American online food ordering and delivery platform launched by the ride-hailing company Uber on August 26, 2014."@en ;
+    graphlist:citation </apps/food-delivery#citation-uber-eats-1> .
+
+</apps/food-delivery#citation-uber-eats-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uber_Eats> ;
+    dcterms:title "Uber Eats - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-wolt> a graphlist:SelectionEntry ;
+    graphlist:entity </app/wolt#id> ;
+    graphlist:rationale "A Finnish food delivery company headquartered in Helsinki whose apps and website let customers order food and household goods from restaurant and merchant partners."@en ;
+    graphlist:citation </apps/food-delivery#citation-wolt-1> .
+
+</apps/food-delivery#citation-wolt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wolt> ;
+    dcterms:title "Wolt - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/food-delivery#entry-zomato> a graphlist:SelectionEntry ;
+    graphlist:entity </app/zomato#id> ;
+    graphlist:rationale "An Indian online food ordering and delivery service owned by Eternal Limited, created in 2008 by Deepinder Goyal and Pankaj Chaddah."@en ;
+    graphlist:citation </apps/food-delivery#citation-zomato-1> .
+
+</apps/food-delivery#citation-zomato-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zomato> ;
+    dcterms:title "Zomato - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/mandarin-oriental#id> a schema:Organization ;
+    schema:name "Mandarin Oriental Hotel Group"@en ;
+    schema:url <https://www.mandarinoriental.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1236521> .

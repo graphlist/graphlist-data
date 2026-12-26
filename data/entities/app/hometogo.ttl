@@ -1,0 +1,4 @@
+</app/hometogo#id> a schema:Service ;
+    schema:name "HomeToGo"@en ;
+    schema:url <https://www.hometogo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q108650452> .

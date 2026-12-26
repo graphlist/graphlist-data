@@ -1,0 +1,4 @@
+</company/form-energy#id> a schema:Organization ;
+    schema:name "Form Energy"@en ;
+    schema:url <https://formenergy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107803062> .

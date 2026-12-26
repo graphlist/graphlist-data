@@ -1,0 +1,4 @@
+</company/hf-sinclair#id> a schema:Organization ;
+    schema:name "HF Sinclair"@en ;
+    schema:url <http://www.hollyfrontier.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5881864> .

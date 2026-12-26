@@ -1,0 +1,81 @@
+</companies/engineering#id> a graphlist:Category ;
+    skos:prefLabel "Engineering Firms"@en ;
+    schema:description "Engineering and construction management firms that design and deliver large infrastructure projects."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Architecture, engineering & testing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7112> ;
+    graphlist:memberType schema:Organization .
+
+</companies/engineering#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/engineering#id> ;
+    graphlist:inclusionCriteria "International engineering, project management and infrastructure consulting firms, described as engineering firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/engineering#entry-aecom> ,
+                 </companies/engineering#entry-arup> ,
+                 </companies/engineering#entry-bechtel> ,
+                 </companies/engineering#entry-fluor> ,
+                 </companies/engineering#entry-jacobs> ,
+                 </companies/engineering#entry-wsp> .
+
+</companies/engineering#entry-aecom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aecom#id> ;
+    graphlist:rationale "An American multinational infrastructure consulting firm in Dallas with approximately 51,000 employees as of 2023."@en ;
+    graphlist:citation </companies/engineering#citation-aecom-1> .
+
+</companies/engineering#citation-aecom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AECOM> ;
+    dcterms:title "AECOM - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/engineering#entry-arup> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arup#id> ;
+    graphlist:rationale "A British professional services firm in London providing design, engineering, architecture, planning and advisory services, with about 17,000 people in 35 countries."@en ;
+    graphlist:citation </companies/engineering#citation-arup-1> .
+
+</companies/engineering#citation-arup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arup_Group> ;
+    dcterms:title "Arup Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/engineering#entry-bechtel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bechtel#id> ;
+    graphlist:rationale "An American company founded in San Francisco in 1898 that provides engineering, procurement, construction and project management services."@en ;
+    graphlist:citation </companies/engineering#citation-bechtel-1> .
+
+</companies/engineering#citation-bechtel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bechtel> ;
+    dcterms:title "Bechtel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/engineering#entry-fluor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fluor#id> ;
+    graphlist:rationale "An American engineering and construction firm in Irving, Texas, founded in 1912, working in oil and gas, industrial and infrastructure, and government and power."@en ;
+    graphlist:citation </companies/engineering#citation-fluor-1> .
+
+</companies/engineering#citation-fluor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fluor_Corporation> ;
+    dcterms:title "Fluor Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/engineering#entry-jacobs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jacobs#id> ;
+    graphlist:rationale "An American technical professional services firm in Dallas that provides engineering, technical, professional and construction services."@en ;
+    graphlist:citation </companies/engineering#citation-jacobs-1> .
+
+</companies/engineering#citation-jacobs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jacobs_Solutions> ;
+    dcterms:title "Jacobs Solutions - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/engineering#entry-wsp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wsp#id> ;
+    graphlist:rationale "A Canadian engineering and professional services consulting firm listed on the Toronto Stock Exchange, with annual revenues exceeding C$16 billion in 2024."@en ;
+    graphlist:citation </companies/engineering#citation-wsp-1> .
+
+</companies/engineering#citation-wsp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WSP_Global> ;
+    dcterms:title "WSP Global - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

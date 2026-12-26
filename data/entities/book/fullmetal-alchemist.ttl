@@ -1,0 +1,3 @@
+</book/fullmetal-alchemist#id> a schema:Book ;
+    schema:name "Fullmetal Alchemist"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q189562> .

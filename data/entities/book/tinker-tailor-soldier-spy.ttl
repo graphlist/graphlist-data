@@ -1,0 +1,3 @@
+</book/tinker-tailor-soldier-spy#id> a schema:Book ;
+    schema:name "Tinker Tailor Soldier Spy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q582811> .

@@ -1,0 +1,4 @@
+</company/neste#id> a schema:Organization ;
+    schema:name "Neste"@en ;
+    schema:url <https://www.neste.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q616376> .

@@ -1,0 +1,4 @@
+</company/alaska-permanent-fund#id> a schema:Organization ;
+    schema:name "Alaska Permanent Fund"@en ;
+    schema:url <http://www.apfc.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2061000> .

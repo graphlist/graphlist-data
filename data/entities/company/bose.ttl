@@ -1,0 +1,4 @@
+</company/bose#id> a schema:Organization ;
+    schema:name "Bose"@en ;
+    schema:url <https://www.bose.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q328568> .

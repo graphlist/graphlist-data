@@ -1,0 +1,4 @@
+</company/ingersoll-rand#id> a schema:Organization ;
+    schema:name "Ingersoll Rand"@en ;
+    schema:url <https://company.ingersollrand.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55453962> .

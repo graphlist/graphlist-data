@@ -1,0 +1,4 @@
+</company/anglogold#id> a schema:Organization ;
+    schema:name "AngloGold Ashanti"@en ;
+    schema:url <http://www.anglogoldashanti.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q541076> .

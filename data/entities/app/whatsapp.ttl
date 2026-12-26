@@ -1,0 +1,5 @@
+</app/whatsapp#id> a schema:SoftwareApplication ;
+    schema:name "WhatsApp"@en ;
+    schema:url <https://whatsapp.com> ;
+    schema:provider </company/meta-platforms#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1049511> .

@@ -1,0 +1,4 @@
+</app/moovit#id> a schema:SoftwareApplication ;
+    schema:name "Moovit"@en ;
+    schema:url <https://moovitapp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16336073> .

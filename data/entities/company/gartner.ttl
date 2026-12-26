@@ -1,0 +1,4 @@
+</company/gartner#id> a schema:Organization ;
+    schema:name "Gartner"@en ;
+    schema:url <https://www.gartner.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q174198> .

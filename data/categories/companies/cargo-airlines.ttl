@@ -1,0 +1,126 @@
+</companies/cargo-airlines#id> a graphlist:Category ;
+    skos:prefLabel "Cargo Airlines"@en ;
+    schema:description "Airlines that fly freight and parcels on dedicated cargo aircraft."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5121> , <http://data.europa.eu/cpv/cpv/60400000> ;
+    skos:related </companies/airlines#id> , </companies/logistics#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cargo-airlines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cargo-airlines#id> ;
+    graphlist:inclusionCriteria "Airlines whose main business is cargo transport, described as cargo airlines in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/cargo-airlines#entry-asl-airlines-belgium> ,
+                 </companies/cargo-airlines#entry-atlas-air> ,
+                 </companies/cargo-airlines#entry-cargolux> ,
+                 </companies/cargo-airlines#entry-china-cargo-airlines> ,
+                 </companies/cargo-airlines#entry-emirates-skycargo> ,
+                 </companies/cargo-airlines#entry-fedex-express> ,
+                 </companies/cargo-airlines#entry-kalitta-air> ,
+                 </companies/cargo-airlines#entry-lufthansa-cargo> ,
+                 </companies/cargo-airlines#entry-polar-air-cargo> ,
+                 </companies/cargo-airlines#entry-ups-airlines> .
+
+</companies/cargo-airlines#entry-asl-airlines-belgium> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asl-airlines-belgium#id> ;
+    graphlist:rationale "A Belgian cargo airline, formerly TNT Airways, operating chartered flights mainly to European destinations from its hub at Liège Airport."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-asl-airlines-belgium-1> .
+
+</companies/cargo-airlines#citation-asl-airlines-belgium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ASL_Airlines_Belgium> ;
+    dcterms:title "ASL Airlines Belgium - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-atlas-air> a graphlist:SelectionEntry ;
+    graphlist:entity </company/atlas-air#id> ;
+    graphlist:rationale "An American cargo airline, passenger charter airline and aircraft lessor based in White Plains, New York, and a wholly owned subsidiary of Atlas Air Worldwide Holdings."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-atlas-air-1> .
+
+</companies/cargo-airlines#citation-atlas-air-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Atlas_Air> ;
+    dcterms:title "Atlas Air - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-cargolux> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cargolux#id> ;
+    graphlist:rationale "The flag carrier cargo airline of Luxembourg, with its headquarters and hub at Luxembourg Airport and a global network."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-cargolux-1> .
+
+</companies/cargo-airlines#citation-cargolux-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cargolux> ;
+    dcterms:title "Cargolux - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-china-cargo-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/china-cargo-airlines#id> ;
+    graphlist:rationale "A cargo airline with its head office in Shanghai, China's first all-cargo airline, operating dedicated freight services."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-china-cargo-airlines-1> .
+
+</companies/cargo-airlines#citation-china-cargo-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Cargo_Airlines> ;
+    dcterms:title "China Cargo Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-emirates-skycargo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/emirates-skycargo#id> ;
+    graphlist:rationale "A cargo airline based in Dubai, United Arab Emirates."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-emirates-skycargo-1> .
+
+</companies/cargo-airlines#citation-emirates-skycargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emirates_SkyCargo> ;
+    dcterms:title "Emirates SkyCargo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-fedex-express> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fedex-express#id> ;
+    graphlist:rationale "An American cargo airline based in Memphis, Tennessee, the namesake and leading subsidiary of FedEx Corporation, delivering freight and packages."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-fedex-express-1> .
+
+</companies/cargo-airlines#citation-fedex-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FedEx_Express> ;
+    dcterms:title "FedEx Express - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-kalitta-air> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kalitta-air#id> ;
+    graphlist:rationale "An American cargo airline headquartered at Willow Run Airport in Michigan, operating international scheduled and cargo charter services, with its call sign \"Connie\" taken from its founder Connie Kalitta."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-kalitta-air-1> .
+
+</companies/cargo-airlines#citation-kalitta-air-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kalitta_Air> ;
+    dcterms:title "Kalitta Air - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-lufthansa-cargo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lufthansa-cargo#id> ;
+    graphlist:rationale "A German cargo airline and wholly owned subsidiary of Lufthansa, headquartered at Frankfurt Airport, operating worldwide air freight and logistics services."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-lufthansa-cargo-1> .
+
+</companies/cargo-airlines#citation-lufthansa-cargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lufthansa_Cargo> ;
+    dcterms:title "Lufthansa Cargo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-polar-air-cargo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/polar-air-cargo#id> ;
+    graphlist:rationale "A cargo airline based in Purchase, New York, operating scheduled all-cargo services to North America, Asia and Europe, with its main base at Cincinnati/Northern Kentucky International Airport."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-polar-air-cargo-1> .
+
+</companies/cargo-airlines#citation-polar-air-cargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Polar_Air_Cargo> ;
+    dcterms:title "Polar Air Cargo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/cargo-airlines#entry-ups-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ups-airlines#id> ;
+    graphlist:rationale "A major American cargo airline based in Louisville, Kentucky, flying to 815 destinations worldwide and a wholly owned subsidiary of United Parcel Service."@en ;
+    graphlist:citation </companies/cargo-airlines#citation-ups-airlines-1> .
+
+</companies/cargo-airlines#citation-ups-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UPS_Airlines> ;
+    dcterms:title "UPS Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

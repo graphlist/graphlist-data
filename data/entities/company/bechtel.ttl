@@ -1,0 +1,4 @@
+</company/bechtel#id> a schema:Organization ;
+    schema:name "Bechtel"@en ;
+    schema:url <https://www.bechtel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q813639> .

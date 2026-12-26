@@ -1,0 +1,3 @@
+</book/the-naked-and-the-dead#id> a schema:Book ;
+    schema:name "The Naked and the Dead"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q646361> .

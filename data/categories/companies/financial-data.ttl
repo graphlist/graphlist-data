@@ -1,0 +1,81 @@
+</companies/financial-data#id> a graphlist:Category ;
+    skos:prefLabel "Financial Data Providers"@en ;
+    schema:description "Companies that sell market data, credit ratings, indices and research to investors."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Markets & financial data"@en ;
+    skos:related </companies/stock-exchanges#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/financial-data#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/financial-data#id> ;
+    graphlist:inclusionCriteria "Providers of financial data, ratings, indices or investment research to financial firms, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/financial-data#entry-bloomberg> ,
+                 </companies/financial-data#entry-factset> ,
+                 </companies/financial-data#entry-moodys> ,
+                 </companies/financial-data#entry-morningstar> ,
+                 </companies/financial-data#entry-msci> ,
+                 </companies/financial-data#entry-sp-global> .
+
+</companies/financial-data#entry-bloomberg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bloomberg#id> ;
+    graphlist:rationale "An American privately held financial, software, data and media company in Midtown Manhattan, with 176 locations and nearly 20,000 employees as of 2019."@en ;
+    graphlist:citation </companies/financial-data#citation-bloomberg-1> .
+
+</companies/financial-data#citation-bloomberg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bloomberg_L.P.> ;
+    dcterms:title "Bloomberg L.P. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/financial-data#entry-factset> a graphlist:SelectionEntry ;
+    graphlist:entity </company/factset#id> ;
+    graphlist:rationale "An American financial data and software company headquartered in Norwalk, Connecticut."@en ;
+    graphlist:citation </companies/financial-data#citation-factset-1> .
+
+</companies/financial-data#citation-factset-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FactSet> ;
+    dcterms:title "FactSet - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/financial-data#entry-moodys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moodys#id> ;
+    graphlist:rationale "An American business and financial services company founded by John Moody in 1909, the holding company for Moody's Ratings."@en ;
+    graphlist:citation </companies/financial-data#citation-moodys-1> .
+
+</companies/financial-data#citation-moodys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moody's_Corporation> ;
+    dcterms:title "Moody's Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/financial-data#entry-morningstar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/morningstar#id> ;
+    graphlist:rationale "An American financial services firm in Chicago, founded by Joe Mansueto in 1984, that provides investment research in 29 countries."@en ;
+    graphlist:citation </companies/financial-data#citation-morningstar-1> .
+
+</companies/financial-data#citation-morningstar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Morningstar,_Inc.> ;
+    dcterms:title "Morningstar, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/financial-data#entry-msci> a graphlist:SelectionEntry ;
+    graphlist:entity </company/msci#id> ;
+    graphlist:rationale "An American finance company in New York City, formerly Morgan Stanley Capital International, that licenses its indices to index funds."@en ;
+    graphlist:citation </companies/financial-data#citation-msci-1> .
+
+</companies/financial-data#citation-msci-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MSCI> ;
+    dcterms:title "MSCI - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/financial-data#entry-sp-global> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sp-global#id> ;
+    graphlist:rationale "An American publicly traded corporation, formerly McGraw Hill Financial and The McGraw-Hill Companies."@en ;
+    graphlist:citation </companies/financial-data#citation-sp-global-1> .
+
+</companies/financial-data#citation-sp-global-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S%26P_Global> ;
+    dcterms:title "S&P Global - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

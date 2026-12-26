@@ -1,0 +1,3 @@
+</film/alien#id> a schema:Movie ;
+    schema:name "Alien"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q103569> .

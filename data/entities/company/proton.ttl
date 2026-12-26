@@ -1,0 +1,4 @@
+</company/proton#id> a schema:Organization ;
+    schema:name "Proton"@en ;
+    schema:url <https://proton.me> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30537036> .

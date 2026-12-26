@@ -1,0 +1,3 @@
+</book/doubt#id> a schema:Book ;
+    schema:name "Doubt: A Parable"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3793880> .

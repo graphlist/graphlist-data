@@ -1,0 +1,4 @@
+</company/faber-castell#id> a schema:Organization ;
+    schema:name "Faber-Castell"@en ;
+    schema:url <https://www.faber-castell.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q455476> .

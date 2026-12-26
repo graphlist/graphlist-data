@@ -1,0 +1,3 @@
+</book/modernist-cuisine#id> a schema:Book ;
+    schema:name "Modernist Cuisine"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3317889> .

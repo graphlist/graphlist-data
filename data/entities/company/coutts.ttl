@@ -1,0 +1,4 @@
+</company/coutts#id> a schema:Organization ;
+    schema:name "Coutts"@en ;
+    schema:url <https://www.coutts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3696285> .

@@ -1,0 +1,4 @@
+</company/crowdstrike#id> a schema:Organization ;
+    schema:name "CrowdStrike"@en ;
+    schema:url <https://www.crowdstrike.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24890758> .

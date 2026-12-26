@@ -1,0 +1,4 @@
+</company/alexander-dennis#id> a schema:Organization ;
+    schema:name "Alexander Dennis"@en ;
+    schema:url <https://www.alexander-dennis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q167362> .

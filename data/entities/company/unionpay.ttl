@@ -1,0 +1,4 @@
+</company/unionpay#id> a schema:Organization ;
+    schema:name "UnionPay"@en ;
+    schema:url <https://www.unionpayintl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q719625> .

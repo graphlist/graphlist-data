@@ -1,0 +1,4 @@
+</company/tata-steel#id> a schema:Organization ;
+    schema:name "Tata Steel"@en ;
+    schema:url <https://www.tatasteel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q963101> .

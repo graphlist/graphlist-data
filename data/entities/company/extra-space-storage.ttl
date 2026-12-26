@@ -1,0 +1,4 @@
+</company/extra-space-storage#id> a schema:Organization ;
+    schema:name "Extra Space Storage"@en ;
+    schema:url <https://www.extraspace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5422162> .

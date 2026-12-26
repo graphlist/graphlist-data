@@ -1,0 +1,4 @@
+</company/marks-and-spencer#id> a schema:Organization ;
+    schema:name "Marks & Spencer"@en ;
+    schema:url <https://www.marksandspencer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q714491> .

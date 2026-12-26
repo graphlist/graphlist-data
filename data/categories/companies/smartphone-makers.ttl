@@ -1,0 +1,70 @@
+</companies/smartphone-makers#id> a graphlist:Category ;
+    skos:prefLabel "Smartphone Makers"@en ;
+    schema:description "Companies that design and sell smartphones in markets around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware & electronics"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2630> ;
+    graphlist:memberType schema:Organization .
+
+</companies/smartphone-makers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/smartphone-makers#id> ;
+    graphlist:inclusionCriteria "Smartphone makers with products sold in many countries, described as smartphone or consumer electronics makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/smartphone-makers#entry-apple> ,
+                 </companies/smartphone-makers#entry-motorola> ,
+                 </companies/smartphone-makers#entry-oppo> ,
+                 </companies/smartphone-makers#entry-samsung-electronics> ,
+                 </companies/smartphone-makers#entry-xiaomi> .
+
+</companies/smartphone-makers#entry-apple> a graphlist:SelectionEntry ;
+    graphlist:entity </company/apple#id> ;
+    graphlist:rationale "An American technology company in Cupertino, California, founded in 1976, whose product lineup includes the iPhone, iPad, Mac and Apple Watch."@en ;
+    graphlist:citation </companies/smartphone-makers#citation-apple-1> .
+
+</companies/smartphone-makers#citation-apple-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_Inc.> ;
+    dcterms:title "Apple Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/smartphone-makers#entry-motorola> a graphlist:SelectionEntry ;
+    graphlist:entity </company/motorola#id> ;
+    graphlist:rationale "An American consumer electronics maker of Android smartphones, formed on January 4, 2011, in the split of Motorola Inc."@en ;
+    graphlist:citation </companies/smartphone-makers#citation-motorola-1> .
+
+</companies/smartphone-makers#citation-motorola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Motorola_Mobility> ;
+    dcterms:title "Motorola Mobility - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/smartphone-makers#entry-oppo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oppo#id> ;
+    graphlist:rationale "A private Chinese consumer electronics maker in Shenzhen, founded in 2004, that also owns the Realme and OnePlus smartphone brands."@en ;
+    graphlist:citation </companies/smartphone-makers#citation-oppo-1> .
+
+</companies/smartphone-makers#citation-oppo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oppo> ;
+    dcterms:title "Oppo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/smartphone-makers#entry-samsung-electronics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/samsung-electronics#id> ;
+    graphlist:rationale "A South Korean consumer electronics and semiconductor corporation founded in 1969, best known for its Samsung Galaxy smartphones."@en ;
+    graphlist:citation </companies/smartphone-makers#citation-samsung-electronics-1> .
+
+</companies/smartphone-makers#citation-samsung-electronics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Samsung_Electronics> ;
+    dcterms:title "Samsung Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/smartphone-makers#entry-xiaomi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xiaomi#id> ;
+    graphlist:rationale "A Chinese consumer electronics and technology company in Beijing, founded in 2010 by Lei Jun and six associates."@en ;
+    graphlist:citation </companies/smartphone-makers#citation-xiaomi-1> .
+
+</companies/smartphone-makers#citation-xiaomi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Xiaomi> ;
+    dcterms:title "Xiaomi - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

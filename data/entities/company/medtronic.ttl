@@ -1,0 +1,4 @@
+</company/medtronic#id> a schema:Organization ;
+    schema:name "Medtronic"@en ;
+    schema:url <https://www.medtronic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q642189> .

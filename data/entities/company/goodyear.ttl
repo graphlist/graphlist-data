@@ -1,0 +1,4 @@
+</company/goodyear#id> a schema:Organization ;
+    schema:name "Goodyear"@en ;
+    schema:url <https://www.goodyear.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q620875> .

@@ -1,0 +1,4 @@
+</company/vitra#id> a schema:Organization ;
+    schema:name "Vitra"@en ;
+    schema:url <https://www.vitra.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q646959> .

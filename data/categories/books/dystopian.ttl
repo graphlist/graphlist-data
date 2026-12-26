@@ -1,0 +1,114 @@
+</books/dystopian#id> a graphlist:Category ;
+    skos:prefLabel "Dystopian Novels"@en ;
+    schema:description "Novels of repressive or collapsing societies that won major science fiction prizes or appear on lists of the best novels."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026302> ;
+    skos:related </books/science-fiction#id> ;
+    graphlist:memberType schema:Book .
+
+</books/dystopian#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/dystopian#id> ;
+    graphlist:inclusionCriteria "Dystopian novels that won a major prize such as the Arthur C. Clarke Award, or that appear on independent lists of the best novels such as those of Time and the Modern Library."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/dystopian#entry-a-clockwork-orange> ,
+                 </books/dystopian#entry-brave-new-world> ,
+                 </books/dystopian#entry-fahrenheit-451> ,
+                 </books/dystopian#entry-never-let-me-go> ,
+                 </books/dystopian#entry-nineteen-eighty-four> ,
+                 </books/dystopian#entry-parable-of-the-sower> ,
+                 </books/dystopian#entry-station-eleven> ,
+                 </books/dystopian#entry-the-handmaids-tale> ,
+                 </books/dystopian#entry-the-hunger-games> .
+
+</books/dystopian#entry-a-clockwork-orange> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-clockwork-orange#id> ;
+    graphlist:rationale "Anthony Burgess's 1962 novel, included on Time's list of the 100 best English-language novels since 1923 and on the Modern Library's list of the 100 best of the 20th century."@en ;
+    graphlist:citation </books/dystopian#citation-a-clockwork-orange-1> .
+
+</books/dystopian#citation-a-clockwork-orange-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Clockwork_Orange_(novel)> ;
+    dcterms:title "A Clockwork Orange (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-brave-new-world> a graphlist:SelectionEntry ;
+    graphlist:entity </book/brave-new-world#id> ;
+    graphlist:rationale "Aldous Huxley's 1932 novel, ranked number 5 on the Modern Library's list of the 100 best English-language novels of the 20th century."@en ;
+    graphlist:citation </books/dystopian#citation-brave-new-world-1> .
+
+</books/dystopian#citation-brave-new-world-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brave_New_World> ;
+    dcterms:title "Brave New World - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-fahrenheit-451> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fahrenheit-451#id> ;
+    graphlist:rationale "Ray Bradbury's 1953 novel, which won the American Academy of Arts and Letters Award in Literature in 1954 and the Prometheus Hall of Fame Award in 1984."@en ;
+    graphlist:citation </books/dystopian#citation-fahrenheit-451-1> .
+
+</books/dystopian#citation-fahrenheit-451-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fahrenheit_451> ;
+    dcterms:title "Fahrenheit 451 - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-never-let-me-go> a graphlist:SelectionEntry ;
+    graphlist:entity </book/never-let-me-go#id> ;
+    graphlist:rationale "Kazuo Ishiguro's 2005 novel, shortlisted for the Booker Prize and the Arthur C. Clarke Award and named the best novel of 2005 by Time."@en ;
+    graphlist:citation </books/dystopian#citation-never-let-me-go-1> .
+
+</books/dystopian#citation-never-let-me-go-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Never_Let_Me_Go_(novel)> ;
+    dcterms:title "Never Let Me Go (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-nineteen-eighty-four> a graphlist:SelectionEntry ;
+    graphlist:entity </book/nineteen-eighty-four#id> ;
+    graphlist:rationale "George Orwell's 1949 novel, on Time's list of the 100 best English-language novels and number 8 in the BBC's 2003 Big Read survey."@en ;
+    graphlist:citation </books/dystopian#citation-nineteen-eighty-four-1> .
+
+</books/dystopian#citation-nineteen-eighty-four-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nineteen_Eighty-Four> ;
+    dcterms:title "Nineteen Eighty-Four - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-parable-of-the-sower> a graphlist:SelectionEntry ;
+    graphlist:entity </book/parable-of-the-sower#id> ;
+    graphlist:rationale "Octavia E. Butler's 1993 novel, a 1994 New York Times Notable Book that readers of the paper picked in 2021 as the top science fiction nomination for the best book of the last 125 years."@en ;
+    graphlist:citation </books/dystopian#citation-parable-of-the-sower-1> .
+
+</books/dystopian#citation-parable-of-the-sower-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)> ;
+    dcterms:title "Parable of the Sower (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-station-eleven> a graphlist:SelectionEntry ;
+    graphlist:entity </book/station-eleven#id> ;
+    graphlist:rationale "Emily St. John Mandel's 2014 novel, which won the 2015 Arthur C. Clarke Award and had sold 1.5 million copies by 2020."@en ;
+    graphlist:citation </books/dystopian#citation-station-eleven-1> .
+
+</books/dystopian#citation-station-eleven-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Station_Eleven> ;
+    dcterms:title "Station Eleven - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-the-handmaids-tale> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-handmaids-tale#id> ;
+    graphlist:rationale "Margaret Atwood's 1985 novel, which won the 1985 Governor General's Award and the first Arthur C. Clarke Award in 1987."@en ;
+    graphlist:citation </books/dystopian#citation-the-handmaids-tale-1> .
+
+</books/dystopian#citation-the-handmaids-tale-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Handmaid's_Tale> ;
+    dcterms:title "The Handmaid's Tale - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/dystopian#entry-the-hunger-games> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hunger-games#id> ;
+    graphlist:rationale "Suzanne Collins's 2008 novel, which won the California Young Reader Medal and was named one of Publishers Weekly's best books of 2008."@en ;
+    graphlist:citation </books/dystopian#citation-the-hunger-games-1> .
+
+</books/dystopian#citation-the-hunger-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)> ;
+    dcterms:title "The Hunger Games (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

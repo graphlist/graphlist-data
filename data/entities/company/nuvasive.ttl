@@ -1,0 +1,4 @@
+</company/nuvasive#id> a schema:Organization ;
+    schema:name "NuVasive"@en ;
+    schema:url <http://www.nuvasive.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7067716> .

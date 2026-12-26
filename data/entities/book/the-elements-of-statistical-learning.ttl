@@ -1,0 +1,3 @@
+</book/the-elements-of-statistical-learning#id> a schema:Book ;
+    schema:name "The Elements of Statistical Learning"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22670871> .

@@ -1,0 +1,4 @@
+</company/tesla-energy#id> a schema:Organization ;
+    schema:name "Tesla Energy"@en ;
+    schema:url <https://www.tesla.com/energy> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106868050> .

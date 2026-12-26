@@ -1,0 +1,4 @@
+</company/ice#id> a schema:Organization ;
+    schema:name "Intercontinental Exchange"@en ;
+    schema:url <https://www.ice.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q841458> .

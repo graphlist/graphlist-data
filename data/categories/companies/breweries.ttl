@@ -1,0 +1,70 @@
+</companies/breweries#id> a graphlist:Category ;
+    skos:prefLabel "Breweries"@en ;
+    schema:description "Brewing companies that make beer sold in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1105> ;
+    graphlist:memberType schema:Organization .
+
+</companies/breweries#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/breweries#id> ;
+    graphlist:inclusionCriteria "Brewing companies with international distribution, described as breweries or brewing companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/breweries#entry-ab-inbev> ,
+                 </companies/breweries#entry-asahi> ,
+                 </companies/breweries#entry-carlsberg> ,
+                 </companies/breweries#entry-heineken> ,
+                 </companies/breweries#entry-molson-coors> .
+
+</companies/breweries#entry-ab-inbev> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ab-inbev#id> ;
+    graphlist:rationale "A Belgian multinational drink and brewing company in Leuven, formed in 2008 when InBev acquired Anheuser-Busch."@en ;
+    graphlist:citation </companies/breweries#citation-ab-inbev-1> .
+
+</companies/breweries#citation-ab-inbev-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anheuser-Busch_InBev> ;
+    dcterms:title "Anheuser-Busch InBev - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/breweries#entry-asahi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asahi#id> ;
+    graphlist:rationale "A Japanese beverage holding company in Sumida, Tokyo, with alcoholic beverages, soft drinks and food businesses."@en ;
+    graphlist:citation </companies/breweries#citation-asahi-1> .
+
+</companies/breweries#citation-asahi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Asahi_Group_Holdings> ;
+    dcterms:title "Asahi Group Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/breweries#entry-carlsberg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/carlsberg#id> ;
+    graphlist:rationale "A Danish multinational brewer founded in 1847 by J. C. Jacobsen and headquartered in Copenhagen."@en ;
+    graphlist:citation </companies/breweries#citation-carlsberg-1> .
+
+</companies/breweries#citation-carlsberg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carlsberg_Group> ;
+    dcterms:title "Carlsberg Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/breweries#entry-heineken> a graphlist:SelectionEntry ;
+    graphlist:entity </company/heineken#id> ;
+    graphlist:rationale "A Dutch multinational brewing company founded in 1864 in Amsterdam, which owned over 165 breweries as of 2019."@en ;
+    graphlist:citation </companies/breweries#citation-heineken-1> .
+
+</companies/breweries#citation-heineken-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Heineken_N.V.> ;
+    dcterms:title "Heineken N.V. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/breweries#entry-molson-coors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/molson-coors#id> ;
+    graphlist:rationale "A Canadian-American drink and brewing company whose brands include Blue Moon, Carling, Coors Light and Miller Lite."@en ;
+    graphlist:citation </companies/breweries#citation-molson-coors-1> .
+
+</companies/breweries#citation-molson-coors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Molson_Coors_Beverage_Company> ;
+    dcterms:title "Molson Coors Beverage Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

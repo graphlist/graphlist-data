@@ -1,0 +1,71 @@
+</companies/reits#id> a graphlist:Category ;
+    skos:prefLabel "Real Estate Investment Trusts (REITs)"@en ;
+    schema:description "Listed companies that own and run income-producing property such as warehouses, towers and malls."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Real estate"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6820> ;
+    skos:related </companies/self-storage#id> , </companies/commercial-real-estate#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/reits#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/reits#id> ;
+    graphlist:inclusionCriteria "Real estate investment trusts that own large property portfolios, described as REITs in independent reference sources. Company facts only, not investment advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/reits#entry-american-tower> ,
+                 </companies/reits#entry-prologis> ,
+                 </companies/reits#entry-realty-income> ,
+                 </companies/reits#entry-simon-property-group> ,
+                 </companies/reits#entry-welltower> .
+
+</companies/reits#entry-american-tower> a graphlist:SelectionEntry ;
+    graphlist:entity </company/american-tower#id> ;
+    graphlist:rationale "An American real estate investment trust that owns and operates wireless and broadcast communications sites, with 149,686 sites as of December 31, 2025."@en ;
+    graphlist:citation </companies/reits#citation-american-tower-1> .
+
+</companies/reits#citation-american-tower-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Tower> ;
+    dcterms:title "American Tower - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reits#entry-prologis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/prologis#id> ;
+    graphlist:rationale "A real estate investment trust headquartered in San Francisco that invests in logistics facilities."@en ;
+    graphlist:citation </companies/reits#citation-prologis-1> .
+
+</companies/reits#citation-prologis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prologis> ;
+    dcterms:title "Prologis - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reits#entry-realty-income> a graphlist:SelectionEntry ;
+    graphlist:entity </company/realty-income#id> ;
+    graphlist:rationale "A real estate investment trust that invests in free-standing, single-tenant commercial properties in the United States, the United Kingdom and elsewhere."@en ;
+    graphlist:citation </companies/reits#citation-realty-income-1> .
+
+</companies/reits#citation-realty-income-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Realty_Income> ;
+    dcterms:title "Realty Income - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reits#entry-simon-property-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/simon-property-group#id> ;
+    graphlist:rationale "An American real estate investment trust that invests in shopping malls, outlet centers and community and lifestyle centers."@en ;
+    graphlist:citation </companies/reits#citation-simon-property-group-1> .
+
+</companies/reits#citation-simon-property-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Simon_Property_Group> ;
+    dcterms:title "Simon Property Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/reits#entry-welltower> a graphlist:SelectionEntry ;
+    graphlist:entity </company/welltower#id> ;
+    graphlist:rationale "An American real estate investment trust that invests in healthcare facilities such as retirement and nursing homes, with about 3,000 properties at the end of 2022."@en ;
+    graphlist:citation </companies/reits#citation-welltower-1> .
+
+</companies/reits#citation-welltower-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Welltower> ;
+    dcterms:title "Welltower - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

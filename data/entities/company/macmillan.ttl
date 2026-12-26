@@ -1,0 +1,4 @@
+</company/macmillan#id> a schema:Organization ;
+    schema:name "Macmillan Publishers"@en ;
+    schema:url <https://us.macmillan.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2108217> .

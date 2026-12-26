@@ -1,0 +1,4 @@
+</company/winsor-and-newton#id> a schema:Organization ;
+    schema:name "Winsor & Newton"@en ;
+    schema:url <https://www.winsornewton.com/row/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8025993> .

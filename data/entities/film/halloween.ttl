@@ -1,0 +1,3 @@
+</film/halloween#id> a schema:Movie ;
+    schema:name "Halloween"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q221103> .

@@ -1,0 +1,3 @@
+</book/deep-learning#id> a schema:Book ;
+    schema:name "Deep Learning"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27986935> .

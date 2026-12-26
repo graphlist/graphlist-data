@@ -1,0 +1,81 @@
+</companies/theme-parks#id> a graphlist:Category ;
+    skos:prefLabel "Theme Park Operators"@en ;
+    schema:description "Companies and parks that run theme parks and resorts for millions of visitors a year."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Live entertainment & venues"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/9321> ;
+    graphlist:memberType schema:Organization .
+
+</companies/theme-parks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/theme-parks#id> ;
+    graphlist:inclusionCriteria "Theme park operators and parks with millions of visitors a year, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/theme-parks#entry-efteling> ,
+                 </companies/theme-parks#entry-europa-park> ,
+                 </companies/theme-parks#entry-merlin-entertainments> ,
+                 </companies/theme-parks#entry-parques-reunidos> ,
+                 </companies/theme-parks#entry-six-flags> ,
+                 </companies/theme-parks#entry-universal-destinations> .
+
+</companies/theme-parks#entry-efteling> a graphlist:SelectionEntry ;
+    graphlist:entity </company/efteling#id> ;
+    graphlist:rationale "A fantasy-themed park in Kaatsheuvel, the Netherlands, opened on May 31, 1952, with more than 5 million visitors a year."@en ;
+    graphlist:citation </companies/theme-parks#citation-efteling-1> .
+
+</companies/theme-parks#citation-efteling-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Efteling> ;
+    dcterms:title "Efteling - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/theme-parks#entry-europa-park> a graphlist:SelectionEntry ;
+    graphlist:entity </company/europa-park#id> ;
+    graphlist:rationale "A theme park and resort in Rust, Germany, with twenty themed areas and fourteen roller coasters, which received 5.4 million visitors in 2022."@en ;
+    graphlist:citation </companies/theme-parks#citation-europa-park-1> .
+
+</companies/theme-parks#citation-europa-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Europa-Park> ;
+    dcterms:title "Europa-Park - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/theme-parks#entry-merlin-entertainments> a graphlist:SelectionEntry ;
+    graphlist:entity </company/merlin-entertainments#id> ;
+    graphlist:rationale "A global entertainment company in London that operates theme park resorts and other visitor attractions."@en ;
+    graphlist:citation </companies/theme-parks#citation-merlin-entertainments-1> .
+
+</companies/theme-parks#citation-merlin-entertainments-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Merlin_Entertainments> ;
+    dcterms:title "Merlin Entertainments - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/theme-parks#entry-parques-reunidos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/parques-reunidos#id> ;
+    graphlist:rationale "An entertainment operator in Madrid that runs over 60 parks in nine countries, including theme and water parks, zoos and cable cars."@en ;
+    graphlist:citation </companies/theme-parks#citation-parques-reunidos-1> .
+
+</companies/theme-parks#citation-parques-reunidos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parques_Reunidos> ;
+    dcterms:title "Parques Reunidos - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/theme-parks#entry-six-flags> a graphlist:SelectionEntry ;
+    graphlist:entity </company/six-flags#id> ;
+    graphlist:rationale "An American amusement park company formed on July 1, 2024, by the merger of Cedar Fair and the former Six Flags, with 34 properties in North America and 47.4 million guests in 2025."@en ;
+    graphlist:citation </companies/theme-parks#citation-six-flags-1> .
+
+</companies/theme-parks#citation-six-flags-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Six_Flags> ;
+    dcterms:title "Six Flags - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/theme-parks#entry-universal-destinations> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-destinations#id> ;
+    graphlist:rationale "The theme park unit of NBCUniversal, based in Orlando, Florida, that operates Universal theme parks and resorts around the world."@en ;
+    graphlist:citation </companies/theme-parks#citation-universal-destinations-1> .
+
+</companies/theme-parks#citation-universal-destinations-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Destinations_%26_Experiences> ;
+    dcterms:title "Universal Destinations & Experiences - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,117 @@
+</books/cookbooks#id> a graphlist:Category ;
+    skos:prefLabel "Cookbooks"@en ;
+    schema:description "Cookbooks that won James Beard Foundation awards, entered its Cookbook Hall of Fame or sold millions of copies."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2011026169> ;
+    graphlist:memberType schema:Book .
+
+</books/cookbooks#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/cookbooks#id> ;
+    graphlist:inclusionCriteria "Cookbooks and kitchen references that won a James Beard Foundation Book Award, were inducted into its Cookbook Hall of Fame, or that independent sources document as best-sellers or among the most important cookbooks of their century."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/cookbooks#entry-fat> ,
+                 </books/cookbooks#entry-joy-of-cooking> ,
+                 </books/cookbooks#entry-mastering-the-art-of-french-cooking> ,
+                 </books/cookbooks#entry-modernist-cuisine> ,
+                 </books/cookbooks#entry-on-food-and-cooking> ,
+                 </books/cookbooks#entry-the-food-lab> ,
+                 </books/cookbooks#entry-the-taste-of-country-cooking> ,
+                 </books/cookbooks#entry-vegetarian-cooking-for-everyone> .
+
+</books/cookbooks#entry-fat> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fat#id> ;
+    graphlist:rationale "Jennifer McLagan's cookbook on the history of animal fat in the diet, with recipes, which in 2009 received the James Beard Foundation Award and the IACP Cookbook Award."@en ;
+    graphlist:citation </books/cookbooks#citation-fat-1> .
+
+</books/cookbooks#citation-fat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fat_(cookbook)> ;
+    dcterms:title "Fat (cookbook) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-joy-of-cooking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/joy-of-cooking#id> ;
+    graphlist:rationale "Irma S. Rombauer's cookbook, first published privately in 1931, one of the most-published US cookbooks, in print continuously since 1936 with more than 20 million copies sold."@en ;
+    graphlist:citation </books/cookbooks#citation-joy-of-cooking-1> .
+
+</books/cookbooks#citation-joy-of-cooking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Joy_of_Cooking> ;
+    dcterms:title "Joy of Cooking - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-mastering-the-art-of-french-cooking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/mastering-the-art-of-french-cooking#id> ;
+    graphlist:rationale "Simone Beck, Louisette Bertholle and Julia Child's two-volume French cookbook of 1961 and 1970, whose success gave Child her own television show, The French Chef."@en ;
+    graphlist:citation </books/cookbooks#citation-mastering-the-art-of-french-cooking-1> .
+
+</books/cookbooks#citation-mastering-the-art-of-french-cooking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mastering_the_Art_of_French_Cooking> ;
+    dcterms:title "Mastering the Art of French Cooking - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-modernist-cuisine> a graphlist:SelectionEntry ;
+    graphlist:entity </book/modernist-cuisine#id> ;
+    graphlist:rationale "Nathan Myhrvold, Chris Young and Maxime Bilet's 2011 encyclopedia of the science of contemporary cooking, named Cookbook of the Year at the 2012 James Beard Foundation Book Awards."@en ;
+    graphlist:citation </books/cookbooks#citation-modernist-cuisine-1> , </books/cookbooks#citation-modernist-cuisine-2> .
+
+</books/cookbooks#citation-modernist-cuisine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Modernist_Cuisine> ;
+    dcterms:title "Modernist Cuisine - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#citation-modernist-cuisine-2> a graphlist:Citation ;
+    graphlist:source <https://jbf-media.s3.amazonaws.com/archive/jbf-2013/static/additional/050712_JBF_WINNERS.pdf> ;
+    dcterms:title "2012 James Beard Foundation Book, Broadcast & Journalism Awards Winners - James Beard Foundation" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-on-food-and-cooking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/on-food-and-cooking#id> ;
+    graphlist:rationale "Harold McGee's 1984 reference on the science of food and cooking, revised in 2004, inducted into the James Beard Foundation Cookbook Hall of Fame in 2011."@en ;
+    graphlist:citation </books/cookbooks#citation-on-food-and-cooking-1> , </books/cookbooks#citation-on-food-and-cooking-2> .
+
+</books/cookbooks#citation-on-food-and-cooking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/On_Food_and_Cooking> ;
+    dcterms:title "On Food and Cooking - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#citation-on-food-and-cooking-2> a graphlist:Citation ;
+    graphlist:source <https://archive.jamesbeard.org/blog/awards-watch-book-awards-recap> ;
+    dcterms:title "Awards Watch: Book Awards Recap - James Beard Foundation" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-the-food-lab> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-food-lab#id> ;
+    graphlist:rationale "J. Kenji López-Alt's 2015 cookbook applying the scientific method to American recipes, winner of the 2016 James Beard Foundation Award for General Cooking and the 2016 IACP Cookbook of the Year."@en ;
+    graphlist:citation </books/cookbooks#citation-the-food-lab-1> .
+
+</books/cookbooks#citation-the-food-lab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Food_Lab> ;
+    dcterms:title "The Food Lab - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-the-taste-of-country-cooking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-taste-of-country-cooking#id> ;
+    graphlist:rationale "Edna Lewis's 1976 cookbook, considered one of the most important cookbooks of the 20th century and credited with inspiring the farm-to-table movement."@en ;
+    graphlist:citation </books/cookbooks#citation-the-taste-of-country-cooking-1> .
+
+</books/cookbooks#citation-the-taste-of-country-cooking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Taste_of_Country_Cooking> ;
+    dcterms:title "The Taste of Country Cooking - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#entry-vegetarian-cooking-for-everyone> a graphlist:SelectionEntry ;
+    graphlist:entity </book/vegetarian-cooking-for-everyone#id> ;
+    graphlist:rationale "Deborah Madison's 1997 cookbook of 1,400 vegetarian recipes, which won a James Beard Book Award in 1998; the Foundation inducted Madison into its Cookbook Hall of Fame in 2016."@en ;
+    graphlist:citation </books/cookbooks#citation-vegetarian-cooking-for-everyone-1> , </books/cookbooks#citation-vegetarian-cooking-for-everyone-2> .
+
+</books/cookbooks#citation-vegetarian-cooking-for-everyone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vegetarian_Cooking_for_Everyone> ;
+    dcterms:title "Vegetarian Cooking for Everyone - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/cookbooks#citation-vegetarian-cooking-for-everyone-2> a graphlist:Citation ;
+    graphlist:source <https://www.jamesbeard.org/stories/2016-jbf-cookbook-hall-of-fame-deborah-madison> ;
+    dcterms:title "2016 JBF Cookbook Hall of Fame: Deborah Madison - James Beard Foundation" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

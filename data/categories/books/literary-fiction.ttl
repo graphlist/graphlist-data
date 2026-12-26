@@ -1,0 +1,134 @@
+</books/literary-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Literary Novels"@en ;
+    schema:description "Novels that won the Booker, the Pulitzer or other major literary prizes, or became modern classics."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    graphlist:memberType schema:Book .
+
+</books/literary-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/literary-fiction#id> ;
+    graphlist:inclusionCriteria "Novels that won a major literary prize such as the Booker Prize or the Pulitzer Prize for Fiction, or that are widely recognised as modern classics in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/literary-fiction#entry-beloved> ,
+                 </books/literary-fiction#entry-lincoln-in-the-bardo> ,
+                 </books/literary-fiction#entry-midnights-children> ,
+                 </books/literary-fiction#entry-one-hundred-years-of-solitude> ,
+                 </books/literary-fiction#entry-the-god-of-small-things> ,
+                 </books/literary-fiction#entry-the-remains-of-the-day> ,
+                 </books/literary-fiction#entry-the-road> ,
+                 </books/literary-fiction#entry-the-underground-railroad> ,
+                 </books/literary-fiction#entry-things-fall-apart> ,
+                 </books/literary-fiction#entry-to-kill-a-mockingbird> ,
+                 </books/literary-fiction#entry-wolf-hall> .
+
+</books/literary-fiction#entry-beloved> a graphlist:SelectionEntry ;
+    graphlist:entity </book/beloved#id> ;
+    graphlist:rationale "Toni Morrison's 1987 novel about formerly enslaved people after the Civil War, which won the Pulitzer Prize for Fiction and was ranked the best American fiction of 1981–2006 in a New York Times survey."@en ;
+    graphlist:citation </books/literary-fiction#citation-beloved-1> .
+
+</books/literary-fiction#citation-beloved-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beloved_(novel)> ;
+    dcterms:title "Beloved (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-lincoln-in-the-bardo> a graphlist:SelectionEntry ;
+    graphlist:entity </book/lincoln-in-the-bardo#id> ;
+    graphlist:rationale "George Saunders's 2017 experimental novel, his first full-length novel, which won the 2017 Booker Prize."@en ;
+    graphlist:citation </books/literary-fiction#citation-lincoln-in-the-bardo-1> .
+
+</books/literary-fiction#citation-lincoln-in-the-bardo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo> ;
+    dcterms:title "Lincoln in the Bardo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-midnights-children> a graphlist:SelectionEntry ;
+    graphlist:entity </book/midnights-children#id> ;
+    graphlist:rationale "Salman Rushdie's 1981 novel about India's transition to independence and partition, which won the Booker Prize and later the Booker of Bookers and the Best of the Booker."@en ;
+    graphlist:citation </books/literary-fiction#citation-midnights-children-1> .
+
+</books/literary-fiction#citation-midnights-children-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Midnight's_Children> ;
+    dcterms:title "Midnight's Children - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-one-hundred-years-of-solitude> a graphlist:SelectionEntry ;
+    graphlist:entity </book/one-hundred-years-of-solitude#id> ;
+    graphlist:rationale "Gabriel García Márquez's 1967 novel of the Buendía family, translated into 46 languages with more than 50 million copies sold."@en ;
+    graphlist:citation </books/literary-fiction#citation-one-hundred-years-of-solitude-1> .
+
+</books/literary-fiction#citation-one-hundred-years-of-solitude-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude> ;
+    dcterms:title "One Hundred Years of Solitude - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-the-god-of-small-things> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-god-of-small-things#id> ;
+    graphlist:rationale "Arundhati Roy's 1997 debut novel about the twins Estha and Rahel, which became a bestseller and won the 1997 Booker Prize."@en ;
+    graphlist:citation </books/literary-fiction#citation-the-god-of-small-things-1> .
+
+</books/literary-fiction#citation-the-god-of-small-things-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_God_of_Small_Things> ;
+    dcterms:title "The God of Small Things - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-the-remains-of-the-day> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-remains-of-the-day#id> ;
+    graphlist:rationale "Kazuo Ishiguro's 1989 novel about Stevens, a butler at Darlington Hall, which won the Booker Prize for Fiction in 1989."@en ;
+    graphlist:citation </books/literary-fiction#citation-the-remains-of-the-day-1> .
+
+</books/literary-fiction#citation-the-remains-of-the-day-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Remains_of_the_Day> ;
+    dcterms:title "The Remains of the Day - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-the-road> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-road#id> ;
+    graphlist:rationale "Cormac McCarthy's 2006 post-apocalyptic novel about a father and son, which won the 2007 Pulitzer Prize for Fiction and the James Tait Black Memorial Prize."@en ;
+    graphlist:citation </books/literary-fiction#citation-the-road-1> .
+
+</books/literary-fiction#citation-the-road-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Road> ;
+    dcterms:title "The Road - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-the-underground-railroad> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-underground-railroad#id> ;
+    graphlist:rationale "Colson Whitehead's 2016 alternate history novel, which won the Pulitzer Prize for Fiction and the National Book Award for Fiction."@en ;
+    graphlist:citation </books/literary-fiction#citation-the-underground-railroad-1> .
+
+</books/literary-fiction#citation-the-underground-railroad-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Underground_Railroad_(novel)> ;
+    dcterms:title "The Underground Railroad (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-things-fall-apart> a graphlist:SelectionEntry ;
+    graphlist:entity </book/things-fall-apart#id> ;
+    graphlist:rationale "Chinua Achebe's 1958 debut novel set in colonial Nigeria, translated into over fifty languages and listed on Time's 100 best English-language novels."@en ;
+    graphlist:citation </books/literary-fiction#citation-things-fall-apart-1> .
+
+</books/literary-fiction#citation-things-fall-apart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Things_Fall_Apart> ;
+    dcterms:title "Things Fall Apart - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-to-kill-a-mockingbird> a graphlist:SelectionEntry ;
+    graphlist:entity </book/to-kill-a-mockingbird#id> ;
+    graphlist:rationale "Harper Lee's 1960 Southern Gothic novel, which won the Pulitzer Prize a year after its release and became a classic of modern American literature."@en ;
+    graphlist:citation </books/literary-fiction#citation-to-kill-a-mockingbird-1> .
+
+</books/literary-fiction#citation-to-kill-a-mockingbird-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird> ;
+    dcterms:title "To Kill a Mockingbird - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/literary-fiction#entry-wolf-hall> a graphlist:SelectionEntry ;
+    graphlist:entity </book/wolf-hall#id> ;
+    graphlist:rationale "Hilary Mantel's 2009 historical novel about Thomas Cromwell's rise, which won both the Booker Prize and the National Book Critics Circle Award."@en ;
+    graphlist:citation </books/literary-fiction#citation-wolf-hall-1> .
+
+</books/literary-fiction#citation-wolf-hall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wolf_Hall> ;
+    dcterms:title "Wolf Hall - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

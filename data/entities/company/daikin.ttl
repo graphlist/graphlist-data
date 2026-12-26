@@ -1,0 +1,4 @@
+</company/daikin#id> a schema:Organization ;
+    schema:name "Daikin"@en ;
+    schema:url <https://www.daikin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1157589> .

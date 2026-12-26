@@ -1,0 +1,5 @@
+</app/booking-com#id> a schema:Service ;
+    schema:name "Booking.com"@en ;
+    schema:url <https://www.booking.com> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4035313> .

@@ -1,0 +1,103 @@
+</companies/space#id> a graphlist:Category ;
+    skos:prefLabel "Space Companies"@en ;
+    schema:description "Companies that build and launch rockets, spacecraft and satellites, or run services from orbit."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3031> , <http://data.europa.eu/cpv/cpv/34700000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/space#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/space#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is launching rockets, building spacecraft or satellites, or operating satellite services, with a record of missions documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/space#entry-airbus-defence-and-space> ,
+                 </companies/space#entry-arianespace> ,
+                 </companies/space#entry-blue-origin> ,
+                 </companies/space#entry-planet-labs> ,
+                 </companies/space#entry-rocket-lab> ,
+                 </companies/space#entry-spacex> ,
+                 </companies/space#entry-thales-alenia-space> ,
+                 </companies/space#entry-united-launch-alliance> .
+
+</companies/space#entry-airbus-defence-and-space> a graphlist:SelectionEntry ;
+    graphlist:entity </company/airbus-defence-and-space#id> ;
+    graphlist:rationale "The military and space systems division of Airbus, formed in 2014 from Astrium and other EADS units, and described as the second-largest space company in the world."@en ;
+    graphlist:citation </companies/space#citation-airbus-defence-and-space-1> .
+
+</companies/space#citation-airbus-defence-and-space-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airbus_Defence_and_Space> ;
+    dcterms:title "Airbus Defence and Space - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-arianespace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arianespace#id> ;
+    graphlist:rationale "Founded in 1980 as the world's first commercial launch service provider, it operates the Ariane 6 rocket and had flown 355 missions by October 2025."@en ;
+    graphlist:citation </companies/space#citation-arianespace-1> .
+
+</companies/space#citation-arianespace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arianespace> ;
+    dcterms:title "Arianespace - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-blue-origin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/blue-origin#id> ;
+    graphlist:rationale "Founded by Jeff Bezos in 2000, it flies the New Shepard and New Glenn rockets and supplies engines for United Launch Alliance's Vulcan Centaur."@en ;
+    graphlist:citation </companies/space#citation-blue-origin-1> .
+
+</companies/space#citation-blue-origin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blue_Origin> ;
+    dcterms:title "Blue Origin - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-planet-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/planet-labs#id> ;
+    graphlist:rationale "An Earth imaging company whose constellation of small Dove satellites aims to photograph the whole planet every day."@en ;
+    graphlist:citation </companies/space#citation-planet-labs-1> .
+
+</companies/space#citation-planet-labs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planet_Labs> ;
+    dcterms:title "Planet Labs - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-rocket-lab> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rocket-lab#id> ;
+    graphlist:rationale "Its Electron rocket is the most prolific small-lift launch vehicle in operation, with more than 100 missions, and it also builds satellites."@en ;
+    graphlist:citation </companies/space#citation-rocket-lab-1> .
+
+</companies/space#citation-rocket-lab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rocket_Lab> ;
+    dcterms:title "Rocket Lab - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-spacex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/spacex#id> ;
+    graphlist:rationale "Flies the Falcon 9, Falcon Heavy and Starship rockets and the Dragon spacecraft, conducts more orbital launches a year than anyone, and runs Starlink."@en ;
+    graphlist:citation </companies/space#citation-spacex-1> .
+
+</companies/space#citation-spacex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SpaceX> ;
+    dcterms:title "SpaceX - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-thales-alenia-space> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thales-alenia-space#id> ;
+    graphlist:rationale "A French–Italian joint venture that builds satellites and space station modules, including the Cupola, and is a key contributor to the Galileo navigation system."@en ;
+    graphlist:citation </companies/space#citation-thales-alenia-space-1> .
+
+</companies/space#citation-thales-alenia-space-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thales_Alenia_Space> ;
+    dcterms:title "Thales Alenia Space - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/space#entry-united-launch-alliance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/united-launch-alliance#id> ;
+    graphlist:rationale "A Lockheed Martin and Boeing joint venture formed in 2006 that launches rockets mainly for NASA and the US Department of Defense, now with the Vulcan Centaur."@en ;
+    graphlist:citation </companies/space#citation-united-launch-alliance-1> .
+
+</companies/space#citation-united-launch-alliance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Launch_Alliance> ;
+    dcterms:title "United Launch Alliance - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

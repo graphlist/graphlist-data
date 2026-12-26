@@ -1,0 +1,5 @@
+</app/viber#id> a schema:SoftwareApplication ;
+    schema:name "Viber"@en ;
+    schema:url <https://www.viber.com/> ;
+    schema:provider </company/rakuten#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q332707> .

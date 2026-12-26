@@ -1,0 +1,4 @@
+</company/morgan-stanley#id> a schema:Organization ;
+    schema:name "Morgan Stanley"@en ;
+    schema:url <https://www.morganstanley.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q334204> .

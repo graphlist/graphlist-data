@@ -1,0 +1,4 @@
+</company/evgo#id> a schema:Organization ;
+    schema:name "EVgo"@en ;
+    schema:url <https://www.evgo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61803820> .

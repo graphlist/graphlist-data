@@ -1,0 +1,82 @@
+</companies/rail-operators#id> a graphlist:Category ;
+    skos:prefLabel "Rail Operators"@en ;
+    schema:description "National and regional railway companies that run passenger trains."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Rail & road passenger transport"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4911> ;
+    skos:related </companies/rail-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/rail-operators#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/rail-operators#id> ;
+    graphlist:inclusionCriteria "Railway companies that run passenger train services at national scale, described as railway companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/rail-operators#entry-amtrak> ,
+                 </companies/rail-operators#entry-deutsche-bahn> ,
+                 </companies/rail-operators#entry-jr-east> ,
+                 </companies/rail-operators#entry-renfe> ,
+                 </companies/rail-operators#entry-sncf> ,
+                 </companies/rail-operators#entry-trenitalia> .
+
+</companies/rail-operators#entry-amtrak> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amtrak#id> ;
+    graphlist:rationale "The national passenger railroad company of the United States, founded in 1971, with 535 stations and a record 37.1 million passengers in fiscal year 2026."@en ;
+    graphlist:citation </companies/rail-operators#citation-amtrak-1> .
+
+</companies/rail-operators#citation-amtrak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amtrak> ;
+    dcterms:title "Amtrak - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-operators#entry-deutsche-bahn> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deutsche-bahn#id> ;
+    graphlist:rationale "The national railway company of Germany, a state-owned enterprise founded in 1994 from the merger of Deutsche Bundesbahn and Deutsche Reichsbahn."@en ;
+    graphlist:citation </companies/rail-operators#citation-deutsche-bahn-1> .
+
+</companies/rail-operators#citation-deutsche-bahn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deutsche_Bahn> ;
+    dcterms:title "Deutsche Bahn - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-operators#entry-jr-east> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jr-east#id> ;
+    graphlist:rationale "A major passenger railway company in Japan and the largest of the seven Japan Railways Group companies."@en ;
+    graphlist:citation </companies/rail-operators#citation-jr-east-1> .
+
+</companies/rail-operators#citation-jr-east-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/East_Japan_Railway_Company> ;
+    dcterms:title "East Japan Railway Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-operators#entry-renfe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/renfe#id> ;
+    graphlist:rationale "Spain's national state-owned railway company, created in 2005."@en ;
+    graphlist:citation </companies/rail-operators#citation-renfe-1> .
+
+</companies/rail-operators#citation-renfe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Renfe> ;
+    dcterms:title "Renfe - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-operators#entry-sncf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sncf#id> ;
+    graphlist:rationale "The national railway company of France and the main business of the SNCF Group."@en ;
+    graphlist:citation </companies/rail-operators#citation-sncf-1> .
+
+</companies/rail-operators#citation-sncf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SNCF> ;
+    dcterms:title "SNCF - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/rail-operators#entry-trenitalia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trenitalia#id> ;
+    graphlist:rationale "The primary train operator of Italy, established in 2000 and a subsidiary of Ferrovie dello Stato Italiane."@en ;
+    graphlist:citation </companies/rail-operators#citation-trenitalia-1> .
+
+</companies/rail-operators#citation-trenitalia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trenitalia> ;
+    dcterms:title "Trenitalia - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

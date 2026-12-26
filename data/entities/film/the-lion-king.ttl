@@ -1,0 +1,3 @@
+</film/the-lion-king#id> a schema:Movie ;
+    schema:name "The Lion King"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q36479> .

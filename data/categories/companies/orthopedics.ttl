@@ -1,0 +1,115 @@
+</companies/orthopedics#id> a graphlist:Category ;
+    skos:prefLabel "Orthopedic Companies"@en ;
+    schema:description "Companies that make joint replacements, spine and trauma implants and other orthopedic products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Medical devices"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/325> ;
+    skos:related </companies/medical-devices#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/orthopedics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/orthopedics#id> ;
+    graphlist:inclusionCriteria "Companies that make orthopedic implants, devices or related products, described as orthopedic companies or as makers of orthopedic products in independent reference sources. Entries state facts only and give no medical advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/orthopedics#entry-depuy-synthes> ,
+                 </companies/orthopedics#entry-enovis> ,
+                 </companies/orthopedics#entry-globus-medical> ,
+                 </companies/orthopedics#entry-limacorporate> ,
+                 </companies/orthopedics#entry-nuvasive> ,
+                 </companies/orthopedics#entry-ossur> ,
+                 </companies/orthopedics#entry-smith-and-nephew> ,
+                 </companies/orthopedics#entry-stryker> ,
+                 </companies/orthopedics#entry-zimmer-biomet> .
+
+</companies/orthopedics#entry-depuy-synthes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/depuy-synthes#id> ;
+    graphlist:rationale "A franchise of orthopaedic and neurosurgery companies, acquired by Johnson & Johnson in 1998, which develops products under the Codman, DePuy Mitek, DePuy Orthopaedics and DePuy Spine brands."@en ;
+    graphlist:citation </companies/orthopedics#citation-depuy-synthes-1> .
+
+</companies/orthopedics#citation-depuy-synthes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DePuy_Synthes> ;
+    dcterms:title "DePuy Synthes - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-enovis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enovis#id> ;
+    graphlist:rationale "A medical technology company with a focus in orthopedics, founded by the brothers Mitchell and Steven Rales as the Colfax Corporation in 1995 and headquartered in Dallas, Texas."@en ;
+    graphlist:citation </companies/orthopedics#citation-enovis-1> .
+
+</companies/orthopedics#citation-enovis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enovis> ;
+    dcterms:title "Enovis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-globus-medical> a graphlist:SelectionEntry ;
+    graphlist:entity </company/globus-medical#id> ;
+    graphlist:rationale "A publicly traded orthopedic medical device company headquartered in Audubon, Pennsylvania, focused on products that enable surgeons to promote healing in patients with musculoskeletal disorders."@en ;
+    graphlist:citation </companies/orthopedics#citation-globus-medical-1> .
+
+</companies/orthopedics#citation-globus-medical-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Globus_Medical> ;
+    dcterms:title "Globus Medical - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-limacorporate> a graphlist:SelectionEntry ;
+    graphlist:entity </company/limacorporate#id> ;
+    graphlist:rationale "A medical device company based in Italy that manufactures joint implants, extremities and fixation products, with both Italian production plants certified to ISO 14001."@en ;
+    graphlist:citation </companies/orthopedics#citation-limacorporate-1> .
+
+</companies/orthopedics#citation-limacorporate-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lima_Corporate> ;
+    dcterms:title "Lima Corporate - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-nuvasive> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nuvasive#id> ;
+    graphlist:rationale "A medical devices company based in San Diego, California, founded in 1997, which primarily develops devices and procedures for minimally invasive spine surgery."@en ;
+    graphlist:citation </companies/orthopedics#citation-nuvasive-1> .
+
+</companies/orthopedics#citation-nuvasive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NuVasive> ;
+    dcterms:title "NuVasive - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-ossur> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ossur#id> ;
+    graphlist:rationale "A company based in Iceland that develops, manufactures and sells non-invasive equipment for orthopaedics, including bracing and support products, compression therapy and prosthetics."@en ;
+    graphlist:citation </companies/orthopedics#citation-ossur-1> .
+
+</companies/orthopedics#citation-ossur-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%96ssur> ;
+    dcterms:title "Össur - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-smith-and-nephew> a graphlist:SelectionEntry ;
+    graphlist:entity </company/smith-and-nephew#id> ;
+    graphlist:rationale "A British multinational medical equipment manufacturer headquartered in Watford, England, producing advanced wound management, arthroscopy, trauma and clinical therapy and orthopaedic reconstruction products."@en ;
+    graphlist:citation </companies/orthopedics#citation-smith-and-nephew-1> .
+
+</companies/orthopedics#citation-smith-and-nephew-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Smith_%26_Nephew> ;
+    dcterms:title "Smith & Nephew - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-stryker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stryker#id> ;
+    graphlist:rationale "An American multinational medical technologies corporation based in Portage, Michigan, whose history begins in 1941 with The Orthopedic Frame Company, founded by the orthopedist Homer Stryker."@en ;
+    graphlist:citation </companies/orthopedics#citation-stryker-1> .
+
+</companies/orthopedics#citation-stryker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stryker_Corporation> ;
+    dcterms:title "Stryker Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/orthopedics#entry-zimmer-biomet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zimmer-biomet#id> ;
+    graphlist:rationale "A publicly traded American medical device company founded in 1927 to produce aluminum splints, headquartered in Warsaw, Indiana, which designs and markets orthopedic products including knee, hip, shoulder, elbow, foot and ankle artificial joints."@en ;
+    graphlist:citation </companies/orthopedics#citation-zimmer-biomet-1> .
+
+</companies/orthopedics#citation-zimmer-biomet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zimmer_Biomet> ;
+    dcterms:title "Zimmer Biomet - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

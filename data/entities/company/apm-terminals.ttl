@@ -1,0 +1,4 @@
+</company/apm-terminals#id> a schema:Organization ;
+    schema:name "APM Terminals"@en ;
+    schema:url <https://www.apmterminals.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4653345> .

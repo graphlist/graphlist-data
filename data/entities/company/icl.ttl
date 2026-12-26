@@ -1,0 +1,4 @@
+</company/icl#id> a schema:Organization ;
+    schema:name "ICL Group"@en ;
+    schema:url <https://www.icl-group.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q903957> .

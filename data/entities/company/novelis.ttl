@@ -1,0 +1,4 @@
+</company/novelis#id> a schema:Organization ;
+    schema:name "Novelis"@en ;
+    schema:url <https://novelis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2002891> .

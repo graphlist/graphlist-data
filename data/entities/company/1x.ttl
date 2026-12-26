@@ -1,0 +1,4 @@
+</company/1x#id> a schema:Organization ;
+    schema:name "1X Technologies"@en ;
+    schema:url <https://1x.tech/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q63790046> .

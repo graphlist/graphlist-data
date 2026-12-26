@@ -1,0 +1,4 @@
+</company/kawasaki-heavy-industries#id> a schema:Organization ;
+    schema:name "Kawasaki Heavy Industries"@en ;
+    schema:url <https://global.kawasaki.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q748148> .

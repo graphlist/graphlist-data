@@ -1,0 +1,4 @@
+</company/sodexo#id> a schema:Organization ;
+    schema:name "Sodexo"@en ;
+    schema:url <https://www.sodexo.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1475554> .

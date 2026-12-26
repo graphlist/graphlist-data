@@ -1,0 +1,74 @@
+</books/humorous-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Humorous Novels"@en ;
+    schema:description "Comic novels that won humor prizes or are widely loved best-sellers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026377> ;
+    graphlist:memberType schema:Book .
+
+</books/humorous-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/humorous-fiction#id> ;
+    graphlist:inclusionCriteria "Novels that their Wikipedia article describes as comic, humorous or satirical and that won a humor prize such as the Bollinger Everyman Wodehouse Prize or the Thurber Prize, or rank high in a public poll such as the BBC Big Read."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/humorous-fiction#entry-a-short-history-of-tractors-in-ukrainian> ,
+                 </books/humorous-fiction#entry-cold-comfort-farm> ,
+                 </books/humorous-fiction#entry-good-omens> ,
+                 </books/humorous-fiction#entry-no-way-to-treat-a-first-lady> ,
+                 </books/humorous-fiction#entry-the-hitchhikers-guide-to-the-galaxy> .
+
+</books/humorous-fiction#entry-a-short-history-of-tractors-in-ukrainian> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-short-history-of-tractors-in-ukrainian#id> ;
+    graphlist:rationale "Marina Lewycka's 2005 humorous novel, which won the Bollinger Everyman Wodehouse Prize and the Waverton Good Read Award and was shortlisted for the Orange Prize."@en ;
+    graphlist:citation </books/humorous-fiction#citation-a-short-history-of-tractors-in-ukrainian-1> .
+
+</books/humorous-fiction#citation-a-short-history-of-tractors-in-ukrainian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Short_History_of_Tractors_in_Ukrainian> ;
+    dcterms:title "A Short History of Tractors in Ukrainian - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/humorous-fiction#entry-cold-comfort-farm> a graphlist:SelectionEntry ;
+    graphlist:entity </book/cold-comfort-farm#id> ;
+    graphlist:rationale "Stella Gibbons's 1932 comic novel parodying romanticised accounts of rural life, awarded the Femina Vie Heureuse Prize in 1933."@en ;
+    graphlist:citation </books/humorous-fiction#citation-cold-comfort-farm-1> .
+
+</books/humorous-fiction#citation-cold-comfort-farm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cold_Comfort_Farm> ;
+    dcterms:title "Cold Comfort Farm - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/humorous-fiction#entry-good-omens> a graphlist:SelectionEntry ;
+    graphlist:entity </book/good-omens#id> ;
+    graphlist:rationale "Terry Pratchett and Neil Gaiman's 1990 comedy about the birth of the son of Satan and the coming of the End Times, listed at number 68 in the BBC's 2003 Big Read."@en ;
+    graphlist:citation </books/humorous-fiction#citation-good-omens-1> .
+
+</books/humorous-fiction#citation-good-omens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Good_Omens> ;
+    dcterms:title "Good Omens - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/humorous-fiction#entry-no-way-to-treat-a-first-lady> a graphlist:SelectionEntry ;
+    graphlist:entity </book/no-way-to-treat-a-first-lady#id> ;
+    graphlist:rationale "Christopher Buckley's 2002 satirical novel about a First Lady accused of murdering the President, which won the 2004 Thurber Prize for American Humor."@en ;
+    graphlist:citation </books/humorous-fiction#citation-no-way-to-treat-a-first-lady-1> , </books/humorous-fiction#citation-no-way-to-treat-a-first-lady-2> .
+
+</books/humorous-fiction#citation-no-way-to-treat-a-first-lady-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/No_Way_to_Treat_a_First_Lady> ;
+    dcterms:title "No Way to Treat a First Lady - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/humorous-fiction#citation-no-way-to-treat-a-first-lady-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thurber_Prize_for_American_Humor> ;
+    dcterms:title "Thurber Prize for American Humor - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/humorous-fiction#entry-the-hitchhikers-guide-to-the-galaxy> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hitchhikers-guide-to-the-galaxy#id> ;
+    graphlist:rationale "Douglas Adams's 1979 science fiction comedy novel about the misadventures of Arthur Dent, ranked fourth in the BBC's Big Read poll."@en ;
+    graphlist:citation </books/humorous-fiction#citation-the-hitchhikers-guide-to-the-galaxy-1> .
+
+</books/humorous-fiction#citation-the-hitchhikers-guide-to-the-galaxy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(novel)> ;
+    dcterms:title "The Hitchhiker's Guide to the Galaxy (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

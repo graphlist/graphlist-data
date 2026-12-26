@@ -1,0 +1,4 @@
+</company/wasserman#id> a schema:Organization ;
+    schema:name "Wasserman"@en ;
+    schema:url <https://the.team/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22078150> .

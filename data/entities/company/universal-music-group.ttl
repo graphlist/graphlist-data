@@ -1,0 +1,4 @@
+</company/universal-music-group#id> a schema:Organization ;
+    schema:name "Universal Music Group"@en ;
+    schema:url <https://www.universalmusic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q38903> .

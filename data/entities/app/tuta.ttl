@@ -1,0 +1,4 @@
+</app/tuta#id> a schema:Service ;
+    schema:name "Tuta"@en ;
+    schema:url <https://tuta.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21659489> .

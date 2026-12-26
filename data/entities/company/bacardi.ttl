@@ -1,0 +1,4 @@
+</company/bacardi#id> a schema:Organization ;
+    schema:name "Bacardi"@en ;
+    schema:url <https://www.bacardi.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q685395> .

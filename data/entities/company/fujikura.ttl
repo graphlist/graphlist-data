@@ -1,0 +1,4 @@
+</company/fujikura#id> a schema:Organization ;
+    schema:name "Fujikura"@en ;
+    schema:url <https://www.fujikura.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5507432> .

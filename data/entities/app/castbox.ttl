@@ -1,0 +1,4 @@
+</app/castbox#id> a schema:SoftwareApplication ;
+    schema:name "Castbox"@en ;
+    schema:url <https://castbox.fm> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60852314> .

@@ -1,0 +1,4 @@
+</company/scania#id> a schema:Organization ;
+    schema:name "Scania"@en ;
+    schema:url <https://www.scania.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q219960> .

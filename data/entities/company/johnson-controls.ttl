@@ -1,0 +1,4 @@
+</company/johnson-controls#id> a schema:Organization ;
+    schema:name "Johnson Controls"@en ;
+    schema:url <https://www.johnsoncontrols.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q667865> .

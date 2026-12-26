@@ -1,0 +1,4 @@
+</company/cpp-investments#id> a schema:Organization ;
+    schema:name "CPP Investments"@en ;
+    schema:url <http://cppib.com/en/home.html> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5013693> .

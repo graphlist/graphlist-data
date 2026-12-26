@@ -1,0 +1,114 @@
+</companies/test-and-measurement#id> a graphlist:Category ;
+    skos:prefLabel "Test and Measurement Companies"@en ;
+    schema:description "Companies that make electronic test equipment, measuring instruments and automatic test systems."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/semiconductor-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/test-and-measurement#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/test-and-measurement#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are electronic test and measurement equipment, instruments or automatic test systems, described as test equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/test-and-measurement#entry-advantest> ,
+                 </companies/test-and-measurement#entry-anritsu> ,
+                 </companies/test-and-measurement#entry-fluke> ,
+                 </companies/test-and-measurement#entry-keysight> ,
+                 </companies/test-and-measurement#entry-national-instruments> ,
+                 </companies/test-and-measurement#entry-rohde-and-schwarz> ,
+                 </companies/test-and-measurement#entry-tektronix> ,
+                 </companies/test-and-measurement#entry-teradyne> ,
+                 </companies/test-and-measurement#entry-yokogawa> .
+
+</companies/test-and-measurement#entry-advantest> a graphlist:SelectionEntry ;
+    graphlist:entity </company/advantest#id> ;
+    graphlist:rationale "A Japanese manufacturer of automatic test equipment for the semiconductor industry and of measuring instruments used in the design, production and maintenance of electronic systems."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-advantest-1> .
+
+</companies/test-and-measurement#citation-advantest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Advantest> ;
+    dcterms:title "Advantest - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-anritsu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anritsu#id> ;
+    graphlist:rationale "A Japanese multinational corporation in the telecommunications electronics equipment market and a pioneer in producing the world's first wireless telephone network."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-anritsu-1> .
+
+</companies/test-and-measurement#citation-anritsu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anritsu> ;
+    dcterms:title "Anritsu - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-fluke> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fluke#id> ;
+    graphlist:rationale "An American manufacturer of industrial test, measurement and diagnostic equipment, including electronic test equipment, started in 1948 by John Fluke Sr."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-fluke-1> .
+
+</companies/test-and-measurement#citation-fluke-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fluke_Corporation> ;
+    dcterms:title "Fluke Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-keysight> a graphlist:SelectionEntry ;
+    graphlist:entity </company/keysight#id> ;
+    graphlist:rationale "A company headquartered in Santa Rosa, California, that makes electronic testing equipment and software used to design, develop and evaluate technologies."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-keysight-1> .
+
+</companies/test-and-measurement#citation-keysight-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Keysight> ;
+    dcterms:title "Keysight - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-national-instruments> a graphlist:SelectionEntry ;
+    graphlist:entity </company/national-instruments#id> ;
+    graphlist:rationale "An American multinational company headquartered in Austin, Texas, producing automated test equipment, semiconductor production equipment and virtual instrumentation software."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-national-instruments-1> .
+
+</companies/test-and-measurement#citation-national-instruments-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Instruments> ;
+    dcterms:title "National Instruments - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-rohde-and-schwarz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rohde-and-schwarz#id> ;
+    graphlist:rationale "A German multinational electronics group specializing in electronic test equipment, broadcast and media, cybersecurity, radiomonitoring and radiolocation."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-rohde-and-schwarz-1> .
+
+</companies/test-and-measurement#citation-rohde-and-schwarz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rohde_%26_Schwarz> ;
+    dcterms:title "Rohde & Schwarz - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-tektronix> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tektronix#id> ;
+    graphlist:rationale "An American company best known for manufacturing electronic testing and measurement devices such as oscilloscopes, logic analyzers, and video and mobile test protocol equipment."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-tektronix-1> .
+
+</companies/test-and-measurement#citation-tektronix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tektronix> ;
+    dcterms:title "Tektronix - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-teradyne> a graphlist:SelectionEntry ;
+    graphlist:entity </company/teradyne#id> ;
+    graphlist:rationale "An American automatic test equipment designer and manufacturer based in North Reading, Massachusetts, whose customers include Samsung, Qualcomm, Intel, Analog Devices, Texas Instruments and IBM."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-teradyne-1> .
+
+</companies/test-and-measurement#citation-teradyne-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Teradyne> ;
+    dcterms:title "Teradyne - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/test-and-measurement#entry-yokogawa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yokogawa#id> ;
+    graphlist:rationale "A Japanese multinational electrical engineering and software company with businesses based on its measurement, control and information technologies."@en ;
+    graphlist:citation </companies/test-and-measurement#citation-yokogawa-1> .
+
+</companies/test-and-measurement#citation-yokogawa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yokogawa_Electric> ;
+    dcterms:title "Yokogawa Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

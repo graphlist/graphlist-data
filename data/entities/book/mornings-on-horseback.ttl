@@ -1,0 +1,3 @@
+</book/mornings-on-horseback#id> a schema:Book ;
+    schema:name "Mornings on Horseback"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6912953> .

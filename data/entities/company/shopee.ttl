@@ -1,0 +1,4 @@
+</company/shopee#id> a schema:Organization ;
+    schema:name "Shopee"@en ;
+    schema:url <https://shopee.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54863641> .

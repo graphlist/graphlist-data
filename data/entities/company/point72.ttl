@@ -1,0 +1,4 @@
+</company/point72#id> a schema:Organization ;
+    schema:name "Point72 Asset Management"@en ;
+    schema:url <https://point72.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2204741> .

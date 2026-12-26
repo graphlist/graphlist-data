@@ -1,0 +1,4 @@
+</company/regeneron#id> a schema:Organization ;
+    schema:name "Regeneron Pharmaceuticals"@en ;
+    schema:url <https://www.regeneron.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7308054> .

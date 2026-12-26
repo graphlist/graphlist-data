@@ -1,0 +1,4 @@
+</company/manpowergroup#id> a schema:Organization ;
+    schema:name "ManpowerGroup"@en ;
+    schema:url <https://www.manpowergroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1472539> .

@@ -1,0 +1,5 @@
+</app/firefox#id> a schema:SoftwareApplication ;
+    schema:name "Firefox"@en ;
+    schema:url <https://www.firefox.com> ;
+    schema:provider </company/mozilla#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q698> .

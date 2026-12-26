@@ -1,0 +1,4 @@
+</app/vsco#id> a schema:SoftwareApplication ;
+    schema:name "VSCO"@en ;
+    schema:url <https://vsco.co/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29364760> .

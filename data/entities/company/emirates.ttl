@@ -1,0 +1,4 @@
+</company/emirates#id> a schema:Organization ;
+    schema:name "Emirates"@en ;
+    schema:url <https://www.emirates.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180432> .

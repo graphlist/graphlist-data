@@ -1,0 +1,4 @@
+</company/squarespace#id> a schema:Organization ;
+    schema:name "Squarespace"@en ;
+    schema:url <https://www.squarespace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7582097> .

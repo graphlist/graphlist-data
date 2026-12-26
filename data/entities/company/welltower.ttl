@@ -1,0 +1,4 @@
+</company/welltower#id> a schema:Organization ;
+    schema:name "Welltower"@en ;
+    schema:url <https://welltower.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20486917> .

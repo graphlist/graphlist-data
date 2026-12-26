@@ -1,0 +1,4 @@
+</company/steinway#id> a schema:Organization ;
+    schema:name "Steinway & Sons"@en ;
+    schema:url <https://www.steinway.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q156391> .

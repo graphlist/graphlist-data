@@ -1,0 +1,4 @@
+</company/ultratech#id> a schema:Organization ;
+    schema:name "UltraTech Cement"@en ;
+    schema:url <http://www.ultratechcement.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7880419> .

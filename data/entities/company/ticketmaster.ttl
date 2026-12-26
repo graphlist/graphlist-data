@@ -1,0 +1,4 @@
+</company/ticketmaster#id> a schema:Organization ;
+    schema:name "Ticketmaster"@en ;
+    schema:url <https://www.ticketmaster.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2609162> .

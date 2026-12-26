@@ -1,0 +1,5 @@
+</app/edreams#id> a schema:Service ;
+    schema:name "eDreams"@en ;
+    schema:url <https://www.edreams.it/> ;
+    schema:provider </company/edreams-odigeo#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q696009> .

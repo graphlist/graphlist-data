@@ -1,0 +1,4 @@
+</company/yutong#id> a schema:Organization ;
+    schema:name "Yutong"@en ;
+    schema:url <http://www.yutong.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2389456> .

@@ -1,0 +1,4 @@
+</company/koelnmesse#id> a schema:Organization ;
+    schema:name "Koelnmesse"@en ;
+    schema:url <http://www.koelnmesse.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q280255> .

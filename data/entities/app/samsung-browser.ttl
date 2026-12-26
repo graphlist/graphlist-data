@@ -1,0 +1,5 @@
+</app/samsung-browser#id> a schema:SoftwareApplication ;
+    schema:name "Samsung Browser"@en ;
+    schema:url <https://www.samsung.com/us/apps/samsung-browser/> ;
+    schema:provider </company/samsung-electronics#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30589050> .

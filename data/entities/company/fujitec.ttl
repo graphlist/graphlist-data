@@ -1,0 +1,4 @@
+</company/fujitec#id> a schema:Organization ;
+    schema:name "Fujitec"@en ;
+    schema:url <http://www.fujitec.co.jp/english/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1005532> .

@@ -1,0 +1,114 @@
+</companies/seafood#id> a graphlist:Category ;
+    skos:prefLabel "Seafood Companies"@en ;
+    schema:description "Companies that farm, catch, process and sell fish and seafood."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:related </companies/meat-and-poultry#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/seafood#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/seafood#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is farming, catching, processing or selling fish and seafood, described as seafood or marine products companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/seafood#entry-american-seafoods> ,
+                 </companies/seafood#entry-austevoll> ,
+                 </companies/seafood#entry-grieg-seafood> ,
+                 </companies/seafood#entry-high-liner> ,
+                 </companies/seafood#entry-leroy> ,
+                 </companies/seafood#entry-mowi> ,
+                 </companies/seafood#entry-nissui> ,
+                 </companies/seafood#entry-salmar> ,
+                 </companies/seafood#entry-thai-union> .
+
+</companies/seafood#entry-american-seafoods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/american-seafoods#id> ;
+    graphlist:rationale "An American seafood company based in Seattle that owns and operates six large catcher-processor vessels, which harvest and process onboard the fish caught in US waters."@en ;
+    graphlist:citation </companies/seafood#citation-american-seafoods-1> .
+
+</companies/seafood#citation-american-seafoods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Seafoods> ;
+    dcterms:title "American Seafoods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-austevoll> a graphlist:SelectionEntry ;
+    graphlist:entity </company/austevoll#id> ;
+    graphlist:rationale "A Norwegian seafood company traded on the Oslo Stock Exchange, which is the majority owner of the Norwegian seafood company Lerøy."@en ;
+    graphlist:citation </companies/seafood#citation-austevoll-1> .
+
+</companies/seafood#citation-austevoll-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Austevoll_Seafood> ;
+    dcterms:title "Austevoll Seafood - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-grieg-seafood> a graphlist:SelectionEntry ;
+    graphlist:entity </company/grieg-seafood#id> ;
+    graphlist:rationale "An international seafood company with fish farms in Rogaland and Finnmark in Norway, British Columbia and Shetland."@en ;
+    graphlist:citation </companies/seafood#citation-grieg-seafood-1> .
+
+</companies/seafood#citation-grieg-seafood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grieg_Seafood> ;
+    dcterms:title "Grieg Seafood - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-high-liner> a graphlist:SelectionEntry ;
+    graphlist:entity </company/high-liner#id> ;
+    graphlist:rationale "A Canadian processor and marketer of frozen seafood, whose retail branded products are sold throughout the United States, Canada and Mexico."@en ;
+    graphlist:citation </companies/seafood#citation-high-liner-1> .
+
+</companies/seafood#citation-high-liner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/High_Liner_Foods> ;
+    dcterms:title "High Liner Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-leroy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/leroy#id> ;
+    graphlist:rationale "A seafood production and distribution company based in Bergen, Norway, which started operation in the 19th century when the fisherman Ole Mikkel Lerøen began selling fish."@en ;
+    graphlist:citation </companies/seafood#citation-leroy-1> .
+
+</companies/seafood#citation-leroy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ler%C3%B8y> ;
+    dcterms:title "Lerøy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-mowi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mowi#id> ;
+    graphlist:rationale "A Norwegian seafood company with operations in a number of countries, known as Marine Harvest until 2019, whose primary interest is fish farming."@en ;
+    graphlist:citation </companies/seafood#citation-mowi-1> .
+
+</companies/seafood#citation-mowi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mowi> ;
+    dcterms:title "Mowi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-nissui> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nissui#id> ;
+    graphlist:rationale "A marine products company based in Tokyo, formerly known as Nippon Suisan Kaisha."@en ;
+    graphlist:citation </companies/seafood#citation-nissui-1> .
+
+</companies/seafood#citation-nissui-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nissui> ;
+    dcterms:title "Nissui - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-salmar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/salmar#id> ;
+    graphlist:rationale "A Norwegian fish farm company whose main activities include marine-phase farming, broodfish and smolt production, and processing and sale of farmed salmon."@en ;
+    graphlist:citation </companies/seafood#citation-salmar-1> .
+
+</companies/seafood#citation-salmar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SalMar> ;
+    dcterms:title "SalMar - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/seafood#entry-thai-union> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thai-union#id> ;
+    graphlist:rationale "A Thailand-based producer of seafood-based products, founded in 1977 and listed on the Stock Exchange of Thailand on 22 November 1994."@en ;
+    graphlist:citation </companies/seafood#citation-thai-union-1> .
+
+</companies/seafood#citation-thai-union-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thai_Union_Group> ;
+    dcterms:title "Thai Union Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

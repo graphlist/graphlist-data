@@ -1,0 +1,3 @@
+</film/wall-e#id> a schema:Movie ;
+    schema:name "WALL-E"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104905> .

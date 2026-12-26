@@ -1,0 +1,4 @@
+</company/raffles#id> a schema:Organization ;
+    schema:name "Raffles Hotels & Resorts"@en ;
+    schema:url <https://www.raffles.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4306661> .

@@ -1,0 +1,71 @@
+</companies/executive-search#id> a graphlist:Category ;
+    skos:prefLabel "Executive Search Firms"@en ;
+    schema:description "Firms that recruit senior executives and board members for companies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Staffing & HR"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7810> ;
+    skos:related </companies/recruitment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/executive-search#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/executive-search#id> ;
+    graphlist:inclusionCriteria "Executive search and leadership advisory firms with offices in many countries, described as executive search firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/executive-search#entry-egon-zehnder> ,
+                 </companies/executive-search#entry-heidrick-and-struggles> ,
+                 </companies/executive-search#entry-korn-ferry> ,
+                 </companies/executive-search#entry-russell-reynolds> ,
+                 </companies/executive-search#entry-spencer-stuart> .
+
+</companies/executive-search#entry-egon-zehnder> a graphlist:SelectionEntry ;
+    graphlist:entity </company/egon-zehnder#id> ;
+    graphlist:rationale "A global management consulting and executive search firm with annual revenue of CHF 804 million."@en ;
+    graphlist:citation </companies/executive-search#citation-egon-zehnder-1> .
+
+</companies/executive-search#citation-egon-zehnder-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Egon_Zehnder> ;
+    dcterms:title "Egon Zehnder - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/executive-search#entry-heidrick-and-struggles> a graphlist:SelectionEntry ;
+    graphlist:entity </company/heidrick-and-struggles#id> ;
+    graphlist:rationale "An American executive search and management consulting company in Chicago, with offices in 56 cities as of 2026."@en ;
+    graphlist:citation </companies/executive-search#citation-heidrick-and-struggles-1> .
+
+</companies/executive-search#citation-heidrick-and-struggles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Heidrick_%26_Struggles> ;
+    dcterms:title "Heidrick & Struggles - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/executive-search#entry-korn-ferry> a graphlist:SelectionEntry ;
+    graphlist:entity </company/korn-ferry#id> ;
+    graphlist:rationale "An American management consulting firm in Los Angeles, founded in 1969, that operated 111 offices in 53 countries as of 2019."@en ;
+    graphlist:citation </companies/executive-search#citation-korn-ferry-1> .
+
+</companies/executive-search#citation-korn-ferry-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Korn_Ferry> ;
+    dcterms:title "Korn Ferry - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/executive-search#entry-russell-reynolds> a graphlist:SelectionEntry ;
+    graphlist:entity </company/russell-reynolds#id> ;
+    graphlist:rationale "An American management consulting firm in New York, established in 1969, that provides leadership advisory and executive recruiting services."@en ;
+    graphlist:citation </companies/executive-search#citation-russell-reynolds-1> .
+
+</companies/executive-search#citation-russell-reynolds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Russell_Reynolds_Associates> ;
+    dcterms:title "Russell Reynolds Associates - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/executive-search#entry-spencer-stuart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/spencer-stuart#id> ;
+    graphlist:rationale "An American multinational executive search and leadership consulting firm based in Chicago."@en ;
+    graphlist:citation </companies/executive-search#citation-spencer-stuart-1> .
+
+</companies/executive-search#citation-spencer-stuart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spencer_Stuart> ;
+    dcterms:title "Spencer Stuart - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

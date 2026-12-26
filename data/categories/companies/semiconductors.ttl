@@ -1,0 +1,104 @@
+</companies/semiconductors#id> a graphlist:Category ;
+    skos:prefLabel "Semiconductor Companies"@en ;
+    schema:description "Companies that design or make the chips inside phones, computers, data centers and cars."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Semiconductors"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2611> ;
+    graphlist:memberType schema:Organization ;
+    skos:related </companies/ai#id> .
+
+</companies/semiconductors#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/semiconductors#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is designing or manufacturing semiconductor chips, or the processor designs other chipmakers use, with products in widely used devices worldwide. Equipment makers are not included."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/semiconductors#entry-amd> ,
+                 </companies/semiconductors#entry-arm> ,
+                 </companies/semiconductors#entry-broadcom> ,
+                 </companies/semiconductors#entry-intel> ,
+                 </companies/semiconductors#entry-nvidia> ,
+                 </companies/semiconductors#entry-qualcomm> ,
+                 </companies/semiconductors#entry-sk-hynix> ,
+                 </companies/semiconductors#entry-tsmc> .
+
+</companies/semiconductors#entry-amd> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amd#id> ;
+    graphlist:rationale "Designs CPUs, graphics chips, FPGAs and systems-on-chip used in personal computers, gaming, data centers and embedded systems."@en ;
+    graphlist:citation </companies/semiconductors#citation-amd-1> .
+
+</companies/semiconductors#citation-amd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AMD> ;
+    dcterms:title "AMD - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-arm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arm#id> ;
+    graphlist:rationale "Designs the CPU cores of the ARM architecture, licensed to chipmakers and found in virtually all modern smartphones and many other devices."@en ;
+    graphlist:citation </companies/semiconductors#citation-arm-1> .
+
+</companies/semiconductors#citation-arm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arm_Holdings> ;
+    dcterms:title "Arm Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-broadcom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/broadcom#id> ;
+    graphlist:rationale "Supplies a wide range of chips for data centers, networking, broadband, wireless and storage, alongside its infrastructure software."@en ;
+    graphlist:citation </companies/semiconductors#citation-broadcom-1> .
+
+</companies/semiconductors#citation-broadcom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Broadcom> ;
+    dcterms:title "Broadcom - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-intel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intel#id> ;
+    graphlist:rationale "Made the first commercial microprocessor, the 4004, in 1971, and still designs and manufactures the Core and Xeon processors found in many PCs and servers."@en ;
+    graphlist:citation </companies/semiconductors#citation-intel-1> .
+
+</companies/semiconductors#citation-intel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intel> ;
+    dcterms:title "Intel - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-nvidia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nvidia#id> ;
+    graphlist:rationale "Began with graphics chips for gaming and broadened into AI, supercomputing and professional graphics, with soaring demand for its AI data center hardware."@en ;
+    graphlist:citation </companies/semiconductors#citation-nvidia-1> .
+
+</companies/semiconductors#citation-nvidia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nvidia> ;
+    dcterms:title "Nvidia - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-qualcomm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/qualcomm#id> ;
+    graphlist:rationale "Its Snapdragon processors are used in smartphones from many manufacturers, and it holds essential patents for mobile standards up to 5G."@en ;
+    graphlist:citation </companies/semiconductors#citation-qualcomm-1> .
+
+</companies/semiconductors#citation-qualcomm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qualcomm> ;
+    dcterms:title "Qualcomm - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-sk-hynix> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sk-hynix#id> ;
+    graphlist:rationale "Makes DRAM and flash memory chips, and is one of the \"Big Three\" memory manufacturers alongside Samsung Electronics and Micron."@en ;
+    graphlist:citation </companies/semiconductors#citation-sk-hynix-1> .
+
+</companies/semiconductors#citation-sk-hynix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SK_Hynix> ;
+    dcterms:title "SK Hynix - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/semiconductors#entry-tsmc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tsmc#id> ;
+    graphlist:rationale "The leading contract chipmaker, with about 70% of the foundry market, making chips for Nvidia, Apple, Broadcom and Qualcomm."@en ;
+    graphlist:citation </companies/semiconductors#citation-tsmc-1> .
+
+</companies/semiconductors#citation-tsmc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TSMC> ;
+    dcterms:title "TSMC - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

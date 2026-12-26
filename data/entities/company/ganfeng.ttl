@@ -1,0 +1,4 @@
+</company/ganfeng#id> a schema:Organization ;
+    schema:name "Ganfeng Lithium"@en ;
+    schema:url <https://www.ganfenglithium.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10954805> .

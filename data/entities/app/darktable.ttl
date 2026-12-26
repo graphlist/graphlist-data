@@ -1,0 +1,4 @@
+</app/darktable#id> a schema:SoftwareApplication ;
+    schema:name "darktable"@en ;
+    schema:url <https://www.darktable.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1936840> .

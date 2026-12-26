@@ -1,0 +1,92 @@
+</companies/food-machinery#id> a graphlist:Category ;
+    skos:prefLabel "Food Processing Machinery Makers"@en ;
+    schema:description "Companies that make processing, packaging and filling equipment for food and beverage producers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:related </companies/packaging#id> , </companies/dairy#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/food-machinery#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/food-machinery#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are processing, packaging or filling machinery for food and beverages, described as food processing equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/food-machinery#entry-alfa-laval> ,
+                 </companies/food-machinery#entry-buhler> ,
+                 </companies/food-machinery#entry-gea> ,
+                 </companies/food-machinery#entry-krones> ,
+                 </companies/food-machinery#entry-marel> ,
+                 </companies/food-machinery#entry-middleby> ,
+                 </companies/food-machinery#entry-tetra-pak> .
+
+</companies/food-machinery#entry-alfa-laval> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alfa-laval#id> ;
+    graphlist:rationale "A Swedish company founded in 1883 by Gustaf de Laval and Oscar Lamm that started by providing centrifuges to dairies to separate cream from milk and now deals in specialized products and engineering solutions."@en ;
+    graphlist:citation </companies/food-machinery#citation-alfa-laval-1> .
+
+</companies/food-machinery#citation-alfa-laval-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alfa_Laval> ;
+    dcterms:title "Alfa Laval - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-buhler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/buhler#id> ;
+    graphlist:rationale "A Swiss multinational plant equipment manufacturer based in Uzwil, known for plant equipment and related services for processing foods and manufacturing advanced materials."@en ;
+    graphlist:citation </companies/food-machinery#citation-buhler-1> .
+
+</companies/food-machinery#citation-buhler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/B%C3%BChler_Group> ;
+    dcterms:title "Bühler Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-gea> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gea#id> ;
+    graphlist:rationale "A German corporation headquartered in Düsseldorf, mostly active in the food and beverages sector."@en ;
+    graphlist:citation </companies/food-machinery#citation-gea-1> .
+
+</companies/food-machinery#citation-gea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GEA_Group> ;
+    dcterms:title "GEA Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-krones> a graphlist:SelectionEntry ;
+    graphlist:entity </company/krones#id> ;
+    graphlist:rationale "A German packaging and bottling machine manufacturer that produces lines for filling beverages in plastic and glass bottles and beverage cans."@en ;
+    graphlist:citation </companies/food-machinery#citation-krones-1> .
+
+</companies/food-machinery#citation-krones-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Krones> ;
+    dcterms:title "Krones - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-marel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marel#id> ;
+    graphlist:rationale "A multinational food processing company based in Iceland and headquartered in Garðabær that makes equipment and services for food processing in the poultry, meat and fish industries."@en ;
+    graphlist:citation </companies/food-machinery#citation-marel-1> .
+
+</companies/food-machinery#citation-marel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marel> ;
+    dcterms:title "Marel - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-middleby> a graphlist:SelectionEntry ;
+    graphlist:entity </company/middleby#id> ;
+    graphlist:rationale "A publicly traded American company based in Elgin, Illinois, that manufactures commercial cooking equipment, industrial processing equipment and residential appliances."@en ;
+    graphlist:citation </companies/food-machinery#citation-middleby-1> .
+
+</companies/food-machinery#citation-middleby-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Middleby_Corporation> ;
+    dcterms:title "Middleby Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-machinery#entry-tetra-pak> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tetra-pak#id> ;
+    graphlist:rationale "A Swedish multinational food packaging and processing company headquartered in Switzerland, offering packaging, filling machines and processing for dairy, beverages, cheese, ice cream and prepared food."@en ;
+    graphlist:citation </companies/food-machinery#citation-tetra-pak-1> .
+
+</companies/food-machinery#citation-tetra-pak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tetra_Pak> ;
+    dcterms:title "Tetra Pak - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,5 @@
+</companies/manufacturing-and-industrials#id> a graphlist:Sector ;
+    skos:prefLabel "Manufacturing & industrials"@en ;
+    schema:description "Makers of machinery, vehicles, aircraft, chemicals, materials and other industrial goods."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/C> .

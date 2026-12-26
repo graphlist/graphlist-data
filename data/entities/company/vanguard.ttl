@@ -1,0 +1,4 @@
+</company/vanguard#id> a schema:Organization ;
+    schema:name "The Vanguard Group"@en ;
+    schema:url <https://www.vanguard.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q849363> .

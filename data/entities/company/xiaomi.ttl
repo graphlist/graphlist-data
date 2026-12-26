@@ -1,0 +1,4 @@
+</company/xiaomi#id> a schema:Organization ;
+    schema:name "Xiaomi"@en ;
+    schema:url <https://www.mi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1636958> .

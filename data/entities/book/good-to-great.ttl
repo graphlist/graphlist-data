@@ -1,0 +1,3 @@
+</book/good-to-great#id> a schema:Book ;
+    schema:name "Good to Great"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5583158> .

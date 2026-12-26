@@ -1,0 +1,4 @@
+</company/fedex-express#id> a schema:Organization ;
+    schema:name "FedEx Express"@en ;
+    schema:url <https://www.fedex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q782557> .

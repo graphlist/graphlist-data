@@ -1,0 +1,4 @@
+</company/eli-lilly#id> a schema:Organization ;
+    schema:name "Eli Lilly and Company"@en ;
+    schema:url <https://www.lilly.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q632240> .

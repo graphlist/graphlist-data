@@ -1,0 +1,4 @@
+</company/campari#id> a schema:Organization ;
+    schema:name "Campari Group"@en ;
+    schema:url <https://www.camparigroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q753685> .

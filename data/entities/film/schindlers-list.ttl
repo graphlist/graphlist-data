@@ -1,0 +1,3 @@
+</film/schindlers-list#id> a schema:Movie ;
+    schema:name "Schindler's List"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483941> .

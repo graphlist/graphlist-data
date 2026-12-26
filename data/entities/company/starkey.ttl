@@ -1,0 +1,4 @@
+</company/starkey#id> a schema:Organization ;
+    schema:name "Starkey Hearing Technologies"@en ;
+    schema:url <https://www.starkey.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20709906> .

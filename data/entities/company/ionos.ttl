@@ -1,0 +1,4 @@
+</company/ionos#id> a schema:Organization ;
+    schema:name "IONOS"@en ;
+    schema:url <https://www.ionos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q882107> .

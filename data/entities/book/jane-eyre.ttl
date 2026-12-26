@@ -1,0 +1,3 @@
+</book/jane-eyre#id> a schema:Book ;
+    schema:name "Jane Eyre"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q182961> .

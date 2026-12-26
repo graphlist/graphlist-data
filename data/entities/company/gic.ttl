@@ -1,0 +1,4 @@
+</company/gic#id> a schema:Organization ;
+    schema:name "GIC"@en ;
+    schema:url <http://www.gic.com.sg> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q539627> .

@@ -1,0 +1,3 @@
+</film/back-to-the-future#id> a schema:Movie ;
+    schema:name "Back to the Future"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q91540> .

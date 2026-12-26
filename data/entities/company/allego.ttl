@@ -1,0 +1,4 @@
+</company/allego#id> a schema:Organization ;
+    schema:name "Allego"@en ;
+    schema:url <https://www.allego.eu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q75560554> .

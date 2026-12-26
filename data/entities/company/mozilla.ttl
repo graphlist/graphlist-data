@@ -1,0 +1,4 @@
+</company/mozilla#id> a schema:Organization ;
+    schema:name "Mozilla Corporation"@en ;
+    schema:url <https://www.mozilla.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q169925> .

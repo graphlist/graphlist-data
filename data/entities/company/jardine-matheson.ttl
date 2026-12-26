@@ -1,0 +1,4 @@
+</company/jardine-matheson#id> a schema:Organization ;
+    schema:name "Jardine Matheson"@en ;
+    schema:url <http://www.jardines.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1683452> .

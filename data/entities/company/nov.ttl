@@ -1,0 +1,4 @@
+</company/nov#id> a schema:Organization ;
+    schema:name "NOV"@en ;
+    schema:url <http://www.nov.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1817417> .

@@ -1,0 +1,4 @@
+</company/hyundai-mobis#id> a schema:Organization ;
+    schema:name "Hyundai Mobis"@en ;
+    schema:url <https://www.mobis.co.kr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q497534> .

@@ -1,0 +1,4 @@
+</company/cts-eventim#id> a schema:Organization ;
+    schema:name "CTS Eventim"@en ;
+    schema:url <http://www.eventim.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1024514> .

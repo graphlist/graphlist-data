@@ -1,0 +1,102 @@
+</apps/web-browsers#id> a graphlist:Category ;
+    skos:prefLabel "Web Browsers"@en ;
+    schema:description "Web browsers for desktop and mobile, from the default browsers to privacy-focused ones."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Everyday"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q6368> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/web-browsers#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/web-browsers#id> ;
+    graphlist:inclusionCriteria "Web browsers available today on one or more major platforms, described as web browsers in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/web-browsers#entry-brave> ,
+                 </apps/web-browsers#entry-chrome> ,
+                 </apps/web-browsers#entry-edge> ,
+                 </apps/web-browsers#entry-firefox> ,
+                 </apps/web-browsers#entry-opera> ,
+                 </apps/web-browsers#entry-safari> ,
+                 </apps/web-browsers#entry-samsung-browser> ,
+                 </apps/web-browsers#entry-vivaldi> .
+
+</apps/web-browsers#entry-brave> a graphlist:SelectionEntry ;
+    graphlist:entity </app/brave#id> ;
+    graphlist:rationale "A free and open-source web browser first released in 2016, developed by Brave Software, Inc. and based on Chromium, with built-in ad blocking."@en ;
+    graphlist:citation </apps/web-browsers#citation-brave-1> .
+
+</apps/web-browsers#citation-brave-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brave_(web_browser)> ;
+    dcterms:title "Brave (web browser) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-chrome> a graphlist:SelectionEntry ;
+    graphlist:entity </app/chrome#id> ;
+    graphlist:rationale "A cross-platform web browser developed by Google, launched in September 2008 for Microsoft Windows and later for Linux, macOS, iOS and Android."@en ;
+    graphlist:citation </apps/web-browsers#citation-chrome-1> .
+
+</apps/web-browsers#citation-chrome-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Chrome> ;
+    dcterms:title "Google Chrome - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-edge> a graphlist:SelectionEntry ;
+    graphlist:entity </app/edge#id> ;
+    graphlist:rationale "A proprietary cross-platform web browser created by Microsoft and based on the Chromium open-source project."@en ;
+    graphlist:citation </apps/web-browsers#citation-edge-1> .
+
+</apps/web-browsers#citation-edge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_Edge> ;
+    dcterms:title "Microsoft Edge - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-firefox> a graphlist:SelectionEntry ;
+    graphlist:entity </app/firefox#id> ;
+    graphlist:rationale "A free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation, using the Gecko rendering engine."@en ;
+    graphlist:citation </apps/web-browsers#citation-firefox-1> .
+
+</apps/web-browsers#citation-firefox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Firefox> ;
+    dcterms:title "Firefox - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-opera> a graphlist:SelectionEntry ;
+    graphlist:entity </app/opera#id> ;
+    graphlist:rationale "A multi-platform web browser developed by its namesake company Opera, based on Chromium, available on Windows, macOS, Linux, Android and iOS."@en ;
+    graphlist:citation </apps/web-browsers#citation-opera-1> .
+
+</apps/web-browsers#citation-opera-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Opera_(web_browser)> ;
+    dcterms:title "Opera (web browser) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-safari> a graphlist:SelectionEntry ;
+    graphlist:entity </app/safari#id> ;
+    graphlist:rationale "A web browser developed by Apple and built into macOS, iOS, iPadOS and visionOS, using Apple's open-source browser engine WebKit."@en ;
+    graphlist:citation </apps/web-browsers#citation-safari-1> .
+
+</apps/web-browsers#citation-safari-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Safari_(web_browser)> ;
+    dcterms:title "Safari (web browser) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-samsung-browser> a graphlist:SelectionEntry ;
+    graphlist:entity </app/samsung-browser#id> ;
+    graphlist:rationale "A web browser developed by Samsung Electronics, formerly known as Samsung Internet, made for Samsung Galaxy smartphones and based on Chromium."@en ;
+    graphlist:citation </apps/web-browsers#citation-samsung-browser-1> .
+
+</apps/web-browsers#citation-samsung-browser-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Samsung_Browser> ;
+    dcterms:title "Samsung Browser - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/web-browsers#entry-vivaldi> a graphlist:SelectionEntry ;
+    graphlist:entity </app/vivaldi#id> ;
+    graphlist:rationale "A cross-platform freeware web browser with a built-in email client developed by Vivaldi Technologies, initially released on 27 January 2015."@en ;
+    graphlist:citation </apps/web-browsers#citation-vivaldi-1> .
+
+</apps/web-browsers#citation-vivaldi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vivaldi_(web_browser)> ;
+    dcterms:title "Vivaldi (web browser) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,126 @@
+</companies/car-makers#id> a graphlist:Category ;
+    skos:prefLabel "Car Makers"@en ;
+    schema:description "The largest companies that design and build cars, vans and light trucks, selling them in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2910> , <http://data.europa.eu/cpv/cpv/34110000> ;
+    skos:related </companies/electric-vehicles#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/car-makers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/car-makers#id> ;
+    graphlist:inclusionCriteria "Automakers among the largest in the world by vehicles produced or revenue, selling in many countries and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/car-makers#entry-bmw> ,
+                 </companies/car-makers#entry-ford> ,
+                 </companies/car-makers#entry-general-motors> ,
+                 </companies/car-makers#entry-honda> ,
+                 </companies/car-makers#entry-hyundai> ,
+                 </companies/car-makers#entry-mercedes-benz> ,
+                 </companies/car-makers#entry-nissan> ,
+                 </companies/car-makers#entry-stellantis> ,
+                 </companies/car-makers#entry-toyota> ,
+                 </companies/car-makers#entry-volkswagen> .
+
+</companies/car-makers#entry-bmw> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bmw#id> ;
+    graphlist:rationale "A German maker of luxury vehicles and motorcycles that sells cars as BMW, Mini and Rolls-Royce, and was the ninth-largest producer of motor vehicles in the world in 2023."@en ;
+    graphlist:citation </companies/car-makers#citation-bmw-1> .
+
+</companies/car-makers#citation-bmw-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BMW> ;
+    dcterms:title "BMW - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-ford> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ford#id> ;
+    graphlist:rationale "An American automaker founded by Henry Ford and incorporated in 1903, selling cars under the Ford and Lincoln brands; it sold about 4.4 million vehicles in 2025."@en ;
+    graphlist:citation </companies/car-makers#citation-ford-1> .
+
+</companies/car-makers#citation-ford-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ford_Motor_Company> ;
+    dcterms:title "Ford Motor Company - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-general-motors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/general-motors#id> ;
+    graphlist:rationale "An American automaker in Detroit known for Chevrolet, Buick, GMC and Cadillac, and the largest in the world for 77 years until Toyota took the title in 2008."@en ;
+    graphlist:citation </companies/car-makers#citation-general-motors-1> .
+
+</companies/car-makers#citation-general-motors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/General_Motors> ;
+    dcterms:title "General Motors - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-honda> a graphlist:SelectionEntry ;
+    graphlist:entity </company/honda#id> ;
+    graphlist:rationale "A Japanese company founded in 1946 that has been the world's largest motorcycle maker since 1959 and became the second-largest Japanese automaker in 2001."@en ;
+    graphlist:citation </companies/car-makers#citation-honda-1> .
+
+</companies/car-makers#citation-honda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Honda> ;
+    dcterms:title "Honda - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-hyundai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hyundai#id> ;
+    graphlist:rationale "A South Korean automaker established in 1967 and, as of November 2024, the world's third-largest carmaker by production, behind Toyota and Volkswagen."@en ;
+    graphlist:citation </companies/car-makers#citation-hyundai-1> .
+
+</companies/car-makers#citation-hyundai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hyundai_Motor_Company> ;
+    dcterms:title "Hyundai Motor Company - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-mercedes-benz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mercedes-benz#id> ;
+    graphlist:rationale "A German company formed in 1926 as Daimler-Benz by merging Benz & Cie., the world's oldest car company, with Daimler Motoren Gesellschaft; the seventh-largest car maker by revenue in 2023."@en ;
+    graphlist:citation </companies/car-makers#citation-mercedes-benz-1> .
+
+</companies/car-makers#citation-mercedes-benz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mercedes-Benz_Group> ;
+    dcterms:title "Mercedes-Benz Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-nissan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nissan#id> ;
+    graphlist:rationale "A Japanese automaker in Yokohama that sells under the Nissan and Infiniti brands and has been part of the Renault–Nissan–Mitsubishi Alliance since 1999."@en ;
+    graphlist:citation </companies/car-makers#citation-nissan-1> .
+
+</companies/car-makers#citation-nissan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nissan> ;
+    dcterms:title "Nissan - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-stellantis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stellantis#id> ;
+    graphlist:rationale "An automaker formed in 2021 by merging the French PSA Group and Fiat Chrysler, with 14 brands including Jeep, Peugeot, Fiat and Alfa Romeo, and manufacturing in 30 countries."@en ;
+    graphlist:citation </companies/car-makers#citation-stellantis-1> .
+
+</companies/car-makers#citation-stellantis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stellantis> ;
+    dcterms:title "Stellantis - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-toyota> a graphlist:SelectionEntry ;
+    graphlist:entity </company/toyota#id> ;
+    graphlist:rationale "A Japanese company founded in 1937 and the largest automobile manufacturer in the world, producing about 10 million vehicles a year under brands including Lexus."@en ;
+    graphlist:citation </companies/car-makers#citation-toyota-1> .
+
+</companies/car-makers#citation-toyota-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Toyota> ;
+    dcterms:title "Toyota - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/car-makers#entry-volkswagen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/volkswagen#id> ;
+    graphlist:rationale "A German group that in 2025 was the world's second-largest automaker by vehicle sales and the largest in Europe, with brands including Audi, Škoda and Porsche."@en ;
+    graphlist:citation </companies/car-makers#citation-volkswagen-1> .
+
+</companies/car-makers#citation-volkswagen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Volkswagen_Group> ;
+    dcterms:title "Volkswagen Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

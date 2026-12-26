@@ -1,0 +1,4 @@
+</company/pathe#id> a schema:Organization ;
+    schema:name "Pathé"@en ;
+    schema:url <https://www.pathe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1544011> .

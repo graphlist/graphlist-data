@@ -1,0 +1,4 @@
+</company/ionity#id> a schema:Organization ;
+    schema:name "Ionity"@en ;
+    schema:url <https://ionity.eu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q42717773> .

@@ -1,0 +1,71 @@
+</companies/warehouse-automation#id> a graphlist:Category ;
+    skos:prefLabel "Warehouse Automation Companies"@en ;
+    schema:description "Companies that make automated storage, picking and handling systems for warehouses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2822> ;
+    skos:related </companies/robotics#id> , </companies/logistics#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/warehouse-automation#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/warehouse-automation#id> ;
+    graphlist:inclusionCriteria "Suppliers of automated storage, retrieval and materials handling systems for warehouses, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/warehouse-automation#entry-autostore> ,
+                 </companies/warehouse-automation#entry-dematic> ,
+                 </companies/warehouse-automation#entry-ocado> ,
+                 </companies/warehouse-automation#entry-swisslog> ,
+                 </companies/warehouse-automation#entry-symbotic> .
+
+</companies/warehouse-automation#entry-autostore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/autostore#id> ;
+    graphlist:rationale "A Norwegian manufacturer of automated storage and retrieval systems that combine automation, software and AI."@en ;
+    graphlist:citation </companies/warehouse-automation#citation-autostore-1> .
+
+</companies/warehouse-automation#citation-autostore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AutoStore> ;
+    dcterms:title "AutoStore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/warehouse-automation#entry-dematic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dematic#id> ;
+    graphlist:rationale "An American supplier of materials handling systems, software and services in Atlanta, part of KION Group since November 2016."@en ;
+    graphlist:citation </companies/warehouse-automation#citation-dematic-1> .
+
+</companies/warehouse-automation#citation-dematic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dematic> ;
+    dcterms:title "Dematic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/warehouse-automation#entry-ocado> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ocado#id> ;
+    graphlist:rationale "A British business in Hatfield, England, that licenses grocery technology."@en ;
+    graphlist:citation </companies/warehouse-automation#citation-ocado-1> .
+
+</companies/warehouse-automation#citation-ocado-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ocado> ;
+    dcterms:title "Ocado - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/warehouse-automation#entry-swisslog> a graphlist:SelectionEntry ;
+    graphlist:entity </company/swisslog#id> ;
+    graphlist:rationale "A Swiss company that supplies automation systems and software for warehouses and distribution centers."@en ;
+    graphlist:citation </companies/warehouse-automation#citation-swisslog-1> .
+
+</companies/warehouse-automation#citation-swisslog-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Swisslog> ;
+    dcterms:title "Swisslog - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/warehouse-automation#entry-symbotic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/symbotic#id> ;
+    graphlist:rationale "An American robotics and warehouse automation company in Wilmington, Massachusetts, that builds and operates automated warehouse systems."@en ;
+    graphlist:citation </companies/warehouse-automation#citation-symbotic-1> .
+
+</companies/warehouse-automation#citation-symbotic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Symbotic> ;
+    dcterms:title "Symbotic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

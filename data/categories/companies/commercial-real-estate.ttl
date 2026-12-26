@@ -1,0 +1,81 @@
+</companies/commercial-real-estate#id> a graphlist:Category ;
+    skos:prefLabel "Commercial Real Estate Services Firms"@en ;
+    schema:description "Firms that broker, manage and advise on offices, shops and other commercial property."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Real estate"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6831> ;
+    graphlist:memberType schema:Organization .
+
+</companies/commercial-real-estate#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/commercial-real-estate#id> ;
+    graphlist:inclusionCriteria "Commercial real estate services firms with offices in many countries, described as real estate services or consultancy firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/commercial-real-estate#entry-cbre> ,
+                 </companies/commercial-real-estate#entry-colliers> ,
+                 </companies/commercial-real-estate#entry-cushman-and-wakefield> ,
+                 </companies/commercial-real-estate#entry-jll> ,
+                 </companies/commercial-real-estate#entry-knight-frank> ,
+                 </companies/commercial-real-estate#entry-savills> .
+
+</companies/commercial-real-estate#entry-cbre> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cbre#id> ;
+    graphlist:rationale "An American commercial real estate services and investment firm headquartered in Dallas that serves approximately 90 of the Fortune 100 companies."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-cbre-1> .
+
+</companies/commercial-real-estate#citation-cbre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CBRE_Group> ;
+    dcterms:title "CBRE Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/commercial-real-estate#entry-colliers> a graphlist:SelectionEntry ;
+    graphlist:entity </company/colliers#id> ;
+    graphlist:rationale "A Canadian diversified professional services and investment management company with approximately 29,000 employees in more than 400 offices in 65 countries."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-colliers-1> .
+
+</companies/commercial-real-estate#citation-colliers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Colliers_International> ;
+    dcterms:title "Colliers International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/commercial-real-estate#entry-cushman-and-wakefield> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cushman-and-wakefield#id> ;
+    graphlist:rationale "A commercial real estate services firm in Chicago with approximately 53,000 employees across more than 350 offices in nearly 60 countries as of 2025."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-cushman-and-wakefield-1> .
+
+</companies/commercial-real-estate#citation-cushman-and-wakefield-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cushman_%26_Wakefield> ;
+    dcterms:title "Cushman & Wakefield - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/commercial-real-estate#entry-jll> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jll#id> ;
+    graphlist:rationale "A global real estate services company headquartered in Chicago with offices in 80 countries."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-jll-1> .
+
+</companies/commercial-real-estate#citation-jll-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JLL_(company)> ;
+    dcterms:title "JLL (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/commercial-real-estate#entry-knight-frank> a graphlist:SelectionEntry ;
+    graphlist:entity </company/knight-frank#id> ;
+    graphlist:rationale "A global real estate consultancy and estate agency in London with approximately 600 offices and 20,000 people."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-knight-frank-1> .
+
+</companies/commercial-real-estate#citation-knight-frank-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Knight_Frank> ;
+    dcterms:title "Knight Frank - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/commercial-real-estate#entry-savills> a graphlist:SelectionEntry ;
+    graphlist:entity </company/savills#id> ;
+    graphlist:rationale "A British multinational real estate services company in London, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/commercial-real-estate#citation-savills-1> .
+
+</companies/commercial-real-estate#citation-savills-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Savills> ;
+    dcterms:title "Savills - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

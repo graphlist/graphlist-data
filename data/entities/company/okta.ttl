@@ -1,0 +1,4 @@
+</company/okta#id> a schema:Organization ;
+    schema:name "Okta"@en ;
+    schema:url <https://www.okta.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55627388> .

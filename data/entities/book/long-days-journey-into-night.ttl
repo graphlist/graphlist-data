@@ -1,0 +1,3 @@
+</book/long-days-journey-into-night#id> a schema:Book ;
+    schema:name "Long Day's Journey into Night"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q618430> .

@@ -1,0 +1,3 @@
+</film/the-day-the-earth-stood-still#id> a schema:Movie ;
+    schema:name "The Day the Earth Stood Still"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q425992> .

@@ -1,0 +1,4 @@
+</company/deutsche-bahn#id> a schema:Organization ;
+    schema:name "Deutsche Bahn"@en ;
+    schema:url <https://www.deutschebahn.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9322> .

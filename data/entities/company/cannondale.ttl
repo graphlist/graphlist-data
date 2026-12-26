@@ -1,0 +1,4 @@
+</company/cannondale#id> a schema:Organization ;
+    schema:name "Cannondale"@en ;
+    schema:url <https://www.cannondale.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1033502> .

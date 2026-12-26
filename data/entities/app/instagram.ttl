@@ -1,0 +1,5 @@
+</app/instagram#id> a schema:SoftwareApplication ;
+    schema:name "Instagram"@en ;
+    schema:url <https://www.instagram.com/> ;
+    schema:provider </company/meta-platforms#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q209330> .

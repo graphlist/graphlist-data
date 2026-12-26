@@ -1,0 +1,4 @@
+</company/team-vitality#id> a schema:Organization ;
+    schema:name "Team Vitality"@en ;
+    schema:url <https://vitality.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24702794> .

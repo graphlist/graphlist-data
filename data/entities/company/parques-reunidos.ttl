@@ -1,0 +1,4 @@
+</company/parques-reunidos#id> a schema:Organization ;
+    schema:name "Parques Reunidos"@en ;
+    schema:url <https://www.parquesreunidos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1806995> .

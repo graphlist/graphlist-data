@@ -1,0 +1,3 @@
+</book/maus#id> a schema:Book ;
+    schema:name "Maus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q59696> .

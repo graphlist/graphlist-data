@@ -1,0 +1,3 @@
+</book/dracula#id> a schema:Book ;
+    schema:name "Dracula"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q41542> .

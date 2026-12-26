@@ -1,0 +1,4 @@
+</company/cic#id> a schema:Organization ;
+    schema:name "China Investment Corporation"@en ;
+    schema:url <https://www.china-inv.cn/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1824816> .

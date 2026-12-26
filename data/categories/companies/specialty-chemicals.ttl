@@ -1,0 +1,126 @@
+</companies/specialty-chemicals#id> a graphlist:Category ;
+    skos:prefLabel "Specialty Chemical Companies"@en ;
+    schema:description "Companies that make specialty chemicals and advanced materials for industry, from Evonik to Johnson Matthey."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/201> ;
+    skos:related </companies/chemicals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/specialty-chemicals#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/specialty-chemicals#id> ;
+    graphlist:inclusionCriteria "Companies that independent reference sources describe as specialty or speciality chemical companies, or specialty materials companies."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/specialty-chemicals#entry-albemarle> ,
+                 </companies/specialty-chemicals#entry-arkema> ,
+                 </companies/specialty-chemicals#entry-clariant> ,
+                 </companies/specialty-chemicals#entry-croda> ,
+                 </companies/specialty-chemicals#entry-eastman> ,
+                 </companies/specialty-chemicals#entry-evonik> ,
+                 </companies/specialty-chemicals#entry-johnson-matthey> ,
+                 </companies/specialty-chemicals#entry-lanxess> ,
+                 </companies/specialty-chemicals#entry-sika> ,
+                 </companies/specialty-chemicals#entry-wacker> .
+
+</companies/specialty-chemicals#entry-albemarle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/albemarle#id> ;
+    graphlist:rationale "An American specialty chemicals and mining company headquartered in Charlotte, North Carolina, whose principal businesses produce lithium compounds for batteries and bromine-based specialty chemicals including flame retardants."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-albemarle-1> .
+
+</companies/specialty-chemicals#citation-albemarle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Albemarle_Corporation> ;
+    dcterms:title "Albemarle Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-arkema> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arkema#id> ;
+    graphlist:rationale "A publicly listed multinational manufacturer of specialty materials headquartered in La Défense near Paris, created in 2004, with segments in adhesives, advanced materials and coatings."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-arkema-1> .
+
+</companies/specialty-chemicals#citation-arkema-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arkema> ;
+    dcterms:title "Arkema - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-clariant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/clariant#id> ;
+    graphlist:rationale "A Swiss multinational speciality chemical company formed in 1995 as a spin-off from Sandoz, headquartered in Muttenz, with 68 subsidiaries in 36 countries in 2023."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-clariant-1> .
+
+</companies/specialty-chemicals#citation-clariant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Clariant> ;
+    dcterms:title "Clariant - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-croda> a graphlist:SelectionEntry ;
+    graphlist:entity </company/croda#id> ;
+    graphlist:rationale "A British speciality chemicals company based at Snaith, England, and listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-croda-1> .
+
+</companies/specialty-chemicals#citation-croda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Croda_International> ;
+    dcterms:title "Croda International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-eastman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eastman#id> ;
+    graphlist:rationale "An American chemical products manufacturer based in Kingsport, Tennessee, founded in 1920 and a subsidiary of Kodak until 1994, producing a broad range of advanced materials, chemicals and fibers."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-eastman-1> .
+
+</companies/specialty-chemicals#citation-eastman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eastman_Chemical_Company> ;
+    dcterms:title "Eastman Chemical Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-evonik> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evonik#id> ;
+    graphlist:rationale "A publicly listed German chemicals company headquartered in Essen, North Rhine-Westphalia, predominantly owned by the RAG Foundation."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-evonik-1> .
+
+</companies/specialty-chemicals#citation-evonik-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evonik_Industries> ;
+    dcterms:title "Evonik Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-johnson-matthey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/johnson-matthey#id> ;
+    graphlist:rationale "A British multinational speciality chemicals and sustainable technologies company headquartered in London and listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-johnson-matthey-1> .
+
+</companies/specialty-chemicals#citation-johnson-matthey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Johnson_Matthey> ;
+    dcterms:title "Johnson Matthey - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-lanxess> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lanxess#id> ;
+    graphlist:rationale "A German specialty chemicals company based in Cologne, founded in 2004 after Bayer spun off its chemicals division and parts of its polymers business."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-lanxess-1> .
+
+</companies/specialty-chemicals#citation-lanxess-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lanxess> ;
+    dcterms:title "Lanxess - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-sika> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sika#id> ;
+    graphlist:rationale "A Swiss multinational specialty chemical company headquartered in Baar that supplies the building and motor vehicle industries with systems for bonding, sealing, damping, reinforcing and protecting."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-sika-1> .
+
+</companies/specialty-chemicals#citation-sika-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sika_AG> ;
+    dcterms:title "Sika AG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/specialty-chemicals#entry-wacker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wacker#id> ;
+    graphlist:rationale "A German multinational chemical company founded in 1914 by Alexander Wacker, controlled by the Wacker family with more than 50 percent of the shares, operating more than 25 production sites."@en ;
+    graphlist:citation </companies/specialty-chemicals#citation-wacker-1> .
+
+</companies/specialty-chemicals#citation-wacker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wacker_Chemie> ;
+    dcterms:title "Wacker Chemie - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

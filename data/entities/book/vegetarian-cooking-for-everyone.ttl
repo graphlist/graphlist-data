@@ -1,0 +1,3 @@
+</book/vegetarian-cooking-for-everyone#id> a schema:Book ;
+    schema:name "Vegetarian Cooking for Everyone"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28450722> .

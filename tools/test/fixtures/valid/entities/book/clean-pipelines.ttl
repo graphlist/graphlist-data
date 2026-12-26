@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</book/clean-pipelines#id> a schema:Book ;
+    schema:name "Clean Pipelines"@en ;
+    schema:isbn "9780000000011" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900201> .

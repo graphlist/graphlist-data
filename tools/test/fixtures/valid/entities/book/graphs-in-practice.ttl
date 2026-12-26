@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</book/graphs-in-practice#id> a schema:Book ;
+    schema:name "Graphs in Practice"@en ;
+    schema:isbn "9780000000028" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900202> .

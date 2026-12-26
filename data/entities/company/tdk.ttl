@@ -1,0 +1,4 @@
+</company/tdk#id> a schema:Organization ;
+    schema:name "TDK"@en ;
+    schema:url <https://www.tdk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q855479> .

@@ -1,0 +1,3 @@
+</book/the-name-of-the-rose#id> a schema:Book ;
+    schema:name "The Name of the Rose"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q172850> .

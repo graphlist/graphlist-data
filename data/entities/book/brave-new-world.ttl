@@ -1,0 +1,3 @@
+</book/brave-new-world#id> a schema:Book ;
+    schema:name "Brave New World"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191949> .

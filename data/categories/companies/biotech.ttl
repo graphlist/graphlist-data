@@ -1,0 +1,81 @@
+</companies/biotech#id> a graphlist:Category ;
+    skos:prefLabel "Biotech Companies"@en ;
+    schema:description "Companies that research and develop medicines, vaccines and therapies using biotechnology."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Pharma & biotech"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2110> ;
+    graphlist:memberType schema:Organization .
+
+</companies/biotech#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/biotech#id> ;
+    graphlist:inclusionCriteria "Biotechnology and biopharmaceutical companies that research and develop medicines or vaccines, among the best known in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/biotech#entry-amgen> ,
+                 </companies/biotech#entry-biontech> ,
+                 </companies/biotech#entry-gilead> ,
+                 </companies/biotech#entry-moderna> ,
+                 </companies/biotech#entry-regeneron> ,
+                 </companies/biotech#entry-vertex> .
+
+</companies/biotech#entry-amgen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amgen#id> ;
+    graphlist:rationale "An American biopharmaceutical company in Thousand Oaks, California, ranked 18th among the largest biomedical companies by revenue."@en ;
+    graphlist:citation </companies/biotech#citation-amgen-1> .
+
+</companies/biotech#citation-amgen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amgen> ;
+    dcterms:title "Amgen - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/biotech#entry-biontech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/biontech#id> ;
+    graphlist:rationale "A German biotechnology company in Mainz that develops immunotherapies and vaccines, and with Pfizer developed Comirnaty, the first approved mRNA-based vaccine."@en ;
+    graphlist:citation </companies/biotech#citation-biontech-1> .
+
+</companies/biotech#citation-biontech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BioNTech> ;
+    dcterms:title "BioNTech - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/biotech#entry-gilead> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gilead#id> ;
+    graphlist:rationale "An American biopharmaceutical company in Foster City, California, founded in 1987, focused on antiviral drugs for HIV/AIDS, hepatitis B and C, influenza and COVID-19."@en ;
+    graphlist:citation </companies/biotech#citation-gilead-1> .
+
+</companies/biotech#citation-gilead-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gilead_Sciences> ;
+    dcterms:title "Gilead Sciences - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/biotech#entry-moderna> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moderna#id> ;
+    graphlist:rationale "An American company in Cambridge, Massachusetts, focused on RNA therapeutics, mainly mRNA vaccines, and ranked first in Time's World's Most Impactful Companies list in May 2026."@en ;
+    graphlist:citation </companies/biotech#citation-moderna-1> .
+
+</companies/biotech#citation-moderna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moderna> ;
+    dcterms:title "Moderna - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/biotech#entry-regeneron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/regeneron#id> ;
+    graphlist:rationale "An American biotechnology company in Westchester County, New York, founded in 1988 and originally focused on neurotrophic factors."@en ;
+    graphlist:citation </companies/biotech#citation-regeneron-1> .
+
+</companies/biotech#citation-regeneron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Regeneron_Pharmaceuticals> ;
+    dcterms:title "Regeneron Pharmaceuticals - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/biotech#entry-vertex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vertex#id> ;
+    graphlist:rationale "An American biopharmaceutical company in Boston that was one of the first biotech firms to use an explicit strategy of rational drug design."@en ;
+    graphlist:citation </companies/biotech#citation-vertex-1> .
+
+</companies/biotech#citation-vertex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vertex_Pharmaceuticals> ;
+    dcterms:title "Vertex Pharmaceuticals - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

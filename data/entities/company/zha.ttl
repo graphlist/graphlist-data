@@ -1,0 +1,4 @@
+</company/zha#id> a schema:Organization ;
+    schema:name "ZHA Architects"@en ;
+    schema:url <https://www.zha.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8064602> .

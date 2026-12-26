@@ -1,0 +1,4 @@
+</company/wing#id> a schema:Organization ;
+    schema:name "Wing"@en ;
+    schema:url <https://wing.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55513046> .

@@ -1,0 +1,4 @@
+</app/soundcloud#id> a schema:SoftwareApplication ;
+    schema:name "SoundCloud"@en ;
+    schema:url <https://soundcloud.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q568769> .

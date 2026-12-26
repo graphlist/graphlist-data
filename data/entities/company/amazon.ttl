@@ -1,0 +1,4 @@
+</company/amazon#id> a schema:Organization ;
+    schema:name "Amazon"@en ;
+    schema:url <https://www.amazon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3884> .

@@ -1,0 +1,4 @@
+</company/olaplex#id> a schema:Organization ;
+    schema:name "Olaplex"@en ;
+    schema:url <https://olaplex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56366227> .

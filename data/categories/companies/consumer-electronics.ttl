@@ -1,0 +1,70 @@
+</companies/consumer-electronics#id> a graphlist:Category ;
+    skos:prefLabel "Consumer Electronics Companies"@en ;
+    schema:description "Companies that make televisions, audio equipment and other electronics for homes."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware & electronics"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2640> ;
+    graphlist:memberType schema:Organization .
+
+</companies/consumer-electronics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/consumer-electronics#id> ;
+    graphlist:inclusionCriteria "Consumer electronics makers with products sold in many countries, described as consumer electronics manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/consumer-electronics#entry-bose> ,
+                 </companies/consumer-electronics#entry-lg-electronics> ,
+                 </companies/consumer-electronics#entry-panasonic> ,
+                 </companies/consumer-electronics#entry-sonos> ,
+                 </companies/consumer-electronics#entry-sony> .
+
+</companies/consumer-electronics#entry-bose> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bose#id> ;
+    graphlist:rationale "An American maker of audio equipment, established in 1964 by Amar Bose and based in Framingham, Massachusetts."@en ;
+    graphlist:citation </companies/consumer-electronics#citation-bose-1> .
+
+</companies/consumer-electronics#citation-bose-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bose_Corporation> ;
+    dcterms:title "Bose Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/consumer-electronics#entry-lg-electronics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lg-electronics#id> ;
+    graphlist:rationale "A South Korean multinational in Seoul whose products include televisions, audio, home appliances and commercial equipment."@en ;
+    graphlist:citation </companies/consumer-electronics#citation-lg-electronics-1> .
+
+</companies/consumer-electronics#citation-lg-electronics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LG_Electronics> ;
+    dcterms:title "LG Electronics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/consumer-electronics#entry-panasonic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/panasonic#id> ;
+    graphlist:rationale "A Japanese multinational electronics maker in Kadoma, Osaka, founded in 1918 by Kōnosuke Matsushita."@en ;
+    graphlist:citation </companies/consumer-electronics#citation-panasonic-1> .
+
+</companies/consumer-electronics#citation-panasonic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Panasonic> ;
+    dcterms:title "Panasonic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/consumer-electronics#entry-sonos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sonos#id> ;
+    graphlist:rationale "An American audio equipment maker in Santa Barbara, California, founded in 2002, whose products work with more than 100 music services."@en ;
+    graphlist:citation </companies/consumer-electronics#citation-sonos-1> .
+
+</companies/consumer-electronics#citation-sonos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sonos> ;
+    dcterms:title "Sonos - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/consumer-electronics#entry-sony> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sony#id> ;
+    graphlist:rationale "A Japanese multinational conglomerate in Tokyo, founded in 1946, with businesses spanning electronics, video games, music, film and television."@en ;
+    graphlist:citation </companies/consumer-electronics#citation-sony-1> .
+
+</companies/consumer-electronics#citation-sony-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sony> ;
+    dcterms:title "Sony - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

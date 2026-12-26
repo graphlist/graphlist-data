@@ -1,0 +1,4 @@
+</company/knight-swift#id> a schema:Organization ;
+    schema:name "Knight-Swift"@en ;
+    schema:url <https://knight-swift.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6422289> .

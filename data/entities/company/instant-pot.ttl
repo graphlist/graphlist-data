@@ -1,0 +1,4 @@
+</company/instant-pot#id> a schema:Organization ;
+    schema:name "Instant Pot"@en ;
+    schema:url <https://instantpot.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48989064> .

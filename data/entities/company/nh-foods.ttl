@@ -1,0 +1,4 @@
+</company/nh-foods#id> a schema:Organization ;
+    schema:name "NH Foods"@en ;
+    schema:url <https://www.nipponham.co.jp/index.html> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7039626> .

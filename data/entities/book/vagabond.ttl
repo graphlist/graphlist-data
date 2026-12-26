@@ -1,0 +1,3 @@
+</book/vagabond#id> a schema:Book ;
+    schema:name "Vagabond"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1244799> .

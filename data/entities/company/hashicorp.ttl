@@ -1,0 +1,4 @@
+</company/hashicorp#id> a schema:Organization ;
+    schema:name "HashiCorp"@en ;
+    schema:url <https://www.hashicorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21463167> .

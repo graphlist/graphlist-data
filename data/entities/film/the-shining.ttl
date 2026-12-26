@@ -1,0 +1,3 @@
+</film/the-shining#id> a schema:Movie ;
+    schema:name "The Shining"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q186341> .

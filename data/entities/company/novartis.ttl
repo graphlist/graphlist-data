@@ -1,0 +1,4 @@
+</company/novartis#id> a schema:Organization ;
+    schema:name "Novartis"@en ;
+    schema:url <https://www.novartis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q507154> .

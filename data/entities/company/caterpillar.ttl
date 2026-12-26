@@ -1,0 +1,4 @@
+</company/caterpillar#id> a schema:Organization ;
+    schema:name "Caterpillar"@en ;
+    schema:url <https://www.caterpillar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q459965> .

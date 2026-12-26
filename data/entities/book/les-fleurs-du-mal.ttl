@@ -1,0 +1,3 @@
+</book/les-fleurs-du-mal#id> a schema:Book ;
+    schema:name "Les Fleurs du mal"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q216578> .

@@ -1,0 +1,4 @@
+</company/henkel#id> a schema:Organization ;
+    schema:name "Henkel"@en ;
+    schema:url <https://www.henkel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q276507> .

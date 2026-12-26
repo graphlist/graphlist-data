@@ -1,0 +1,4 @@
+</company/amundi#id> a schema:Organization ;
+    schema:name "Amundi"@en ;
+    schema:url <https://www.amundi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2844522> .

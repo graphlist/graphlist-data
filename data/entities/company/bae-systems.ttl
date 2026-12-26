@@ -1,0 +1,4 @@
+</company/bae-systems#id> a schema:Organization ;
+    schema:name "BAE Systems"@en ;
+    schema:url <https://www.baesystems.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q739416> .

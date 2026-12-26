@@ -1,0 +1,81 @@
+</companies/industrial-conglomerates#id> a graphlist:Category ;
+    skos:prefLabel "Industrial Conglomerates"@en ;
+    schema:description "Diversified groups that run many unrelated industrial and technology businesses under one parent."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:related </companies/industrial-automation#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/industrial-conglomerates#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/industrial-conglomerates#id> ;
+    graphlist:inclusionCriteria "Diversified companies described as conglomerates or multi-industry groups in independent reference sources, with businesses across several unrelated industries."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/industrial-conglomerates#entry-3m> ,
+                 </companies/industrial-conglomerates#entry-berkshire-hathaway> ,
+                 </companies/industrial-conglomerates#entry-hitachi> ,
+                 </companies/industrial-conglomerates#entry-jardine-matheson> ,
+                 </companies/industrial-conglomerates#entry-siemens> ,
+                 </companies/industrial-conglomerates#entry-toshiba> .
+
+</companies/industrial-conglomerates#entry-3m> a graphlist:SelectionEntry ;
+    graphlist:entity </company/3m#id> ;
+    graphlist:rationale "An American multinational conglomerate operating in the fields of industry, worker safety and consumer goods, originally the Minnesota Mining and Manufacturing Company."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-3m-1> .
+
+</companies/industrial-conglomerates#citation-3m-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/3M> ;
+    dcterms:title "3M - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-conglomerates#entry-berkshire-hathaway> a graphlist:SelectionEntry ;
+    graphlist:entity </company/berkshire-hathaway#id> ;
+    graphlist:rationale "An American multinational conglomerate holding company headquartered in Omaha, Nebraska, which began as a textile manufacturer and became a conglomerate starting in 1965."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-berkshire-hathaway-1> .
+
+</companies/industrial-conglomerates#citation-berkshire-hathaway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Berkshire_Hathaway> ;
+    dcterms:title "Berkshire Hathaway - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-conglomerates#entry-hitachi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hitachi#id> ;
+    graphlist:rationale "A Japanese multinational conglomerate founded in 1910 and headquartered in Chiyoda, Tokyo, active in industries including digital systems and power and renewable energy."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-hitachi-1> .
+
+</companies/industrial-conglomerates#citation-hitachi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hitachi> ;
+    dcterms:title "Hitachi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-conglomerates#entry-jardine-matheson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jardine-matheson#id> ;
+    graphlist:rationale "A Hong Kong-based, Bermuda-domiciled and British-listed multinational conglomerate with a primary listing on the London Stock Exchange."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-jardine-matheson-1> .
+
+</companies/industrial-conglomerates#citation-jardine-matheson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jardines_(company)> ;
+    dcterms:title "Jardines (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-conglomerates#entry-siemens> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens#id> ;
+    graphlist:rationale "A German multinational company focused on industrial automation, building automation, rail transport and health technology."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-siemens-1> .
+
+</companies/industrial-conglomerates#citation-siemens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens> ;
+    dcterms:title "Siemens - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/industrial-conglomerates#entry-toshiba> a graphlist:SelectionEntry ;
+    graphlist:entity </company/toshiba#id> ;
+    graphlist:rationale "A Japanese multinational electronics company headquartered in Kawasaki, Kanagawa Prefecture, whose diversified products and services include power."@en ;
+    graphlist:citation </companies/industrial-conglomerates#citation-toshiba-1> .
+
+</companies/industrial-conglomerates#citation-toshiba-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Toshiba> ;
+    dcterms:title "Toshiba - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

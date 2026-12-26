@@ -1,0 +1,5 @@
+</app/google-play-books#id> a schema:SoftwareApplication ;
+    schema:name "Google Play Books"@en ;
+    schema:url <https://play.google.com/books> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4817624> .

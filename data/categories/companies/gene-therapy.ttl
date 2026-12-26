@@ -1,0 +1,92 @@
+</companies/gene-therapy#id> a graphlist:Category ;
+    skos:prefLabel "Gene and Cell Therapy Companies"@en ;
+    schema:description "Biotech companies that develop gene editing and gene therapies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Pharma & biotech"@en ;
+    skos:related </companies/biotech#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/gene-therapy#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/gene-therapy#id> ;
+    graphlist:inclusionCriteria "Biotechnology companies that develop gene editing, gene therapy or cell therapy products, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/gene-therapy#entry-beam-therapeutics> ,
+                 </companies/gene-therapy#entry-crispr-therapeutics> ,
+                 </companies/gene-therapy#entry-editas-medicine> ,
+                 </companies/gene-therapy#entry-genetix-biotherapeutics> ,
+                 </companies/gene-therapy#entry-intellia-therapeutics> ,
+                 </companies/gene-therapy#entry-sarepta> ,
+                 </companies/gene-therapy#entry-uniqure> .
+
+</companies/gene-therapy#entry-beam-therapeutics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/beam-therapeutics#id> ;
+    graphlist:rationale "An American biotechnology company in Cambridge, Massachusetts, developing gene and cell therapies."@en ;
+    graphlist:citation </companies/gene-therapy#citation-beam-therapeutics-1> .
+
+</companies/gene-therapy#citation-beam-therapeutics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beam_Therapeutics> ;
+    dcterms:title "Beam Therapeutics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-crispr-therapeutics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crispr-therapeutics#id> ;
+    graphlist:rationale "A Swiss-American biotechnology company headquartered in Zug, Switzerland, doing business as CRISPR Therapeutics, Inc. in the United States."@en ;
+    graphlist:citation </companies/gene-therapy#citation-crispr-therapeutics-1> .
+
+</companies/gene-therapy#citation-crispr-therapeutics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CRISPR_Therapeutics> ;
+    dcterms:title "CRISPR Therapeutics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-editas-medicine> a graphlist:SelectionEntry ;
+    graphlist:entity </company/editas-medicine#id> ;
+    graphlist:rationale "A clinical-stage biotechnology company developing therapies for rare diseases using CRISPR gene editing technology."@en ;
+    graphlist:citation </companies/gene-therapy#citation-editas-medicine-1> .
+
+</companies/gene-therapy#citation-editas-medicine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Editas_Medicine> ;
+    dcterms:title "Editas Medicine - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-genetix-biotherapeutics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/genetix-biotherapeutics#id> ;
+    graphlist:rationale "A commercial-stage biotechnology company in Somerville, Massachusetts, formerly bluebird bio, that develops genetic medicines using an ex vivo lentiviral vector approach."@en ;
+    graphlist:citation </companies/gene-therapy#citation-genetix-biotherapeutics-1> .
+
+</companies/gene-therapy#citation-genetix-biotherapeutics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bluebird_bio> ;
+    dcterms:title "Bluebird bio - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-intellia-therapeutics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intellia-therapeutics#id> ;
+    graphlist:rationale "An American clinical-stage biotechnology company developing therapeutics based on CRISPR technology, with one of its scientific founders being Jennifer Doudna."@en ;
+    graphlist:citation </companies/gene-therapy#citation-intellia-therapeutics-1> .
+
+</companies/gene-therapy#citation-intellia-therapeutics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intellia_Therapeutics> ;
+    dcterms:title "Intellia Therapeutics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-sarepta> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sarepta#id> ;
+    graphlist:rationale "A medical research and drug development company with offices and research facilities in Cambridge, Massachusetts."@en ;
+    graphlist:citation </companies/gene-therapy#citation-sarepta-1> .
+
+</companies/gene-therapy#citation-sarepta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sarepta_Therapeutics> ;
+    dcterms:title "Sarepta Therapeutics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gene-therapy#entry-uniqure> a graphlist:SelectionEntry ;
+    graphlist:entity </company/uniqure#id> ;
+    graphlist:rationale "A Dutch biopharmaceutical company that makes gene therapies and has developed several adeno-associated virus gene therapies."@en ;
+    graphlist:citation </companies/gene-therapy#citation-uniqure-1> .
+
+</companies/gene-therapy#citation-uniqure-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UniQure> ;
+    dcterms:title "UniQure - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

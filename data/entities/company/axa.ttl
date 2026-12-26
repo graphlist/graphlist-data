@@ -1,0 +1,4 @@
+</company/axa#id> a schema:Organization ;
+    schema:name "AXA"@en ;
+    schema:url <https://www.axa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q160054> .

@@ -1,0 +1,4 @@
+</company/colgate-palmolive#id> a schema:Organization ;
+    schema:name "Colgate-Palmolive"@en ;
+    schema:url <http://www.colgatepalmolive.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q609466> .

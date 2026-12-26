@@ -1,0 +1,4 @@
+</company/signify#id> a schema:Organization ;
+    schema:name "Signify"@en ;
+    schema:url <https://www.signify.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2336380> .

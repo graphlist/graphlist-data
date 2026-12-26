@@ -1,0 +1,3 @@
+</book/battle-cry-of-freedom#id> a schema:Book ;
+    schema:name "Battle Cry of Freedom"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4870033> .

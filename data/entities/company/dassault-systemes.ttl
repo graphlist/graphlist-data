@@ -1,0 +1,4 @@
+</company/dassault-systemes#id> a schema:Organization ;
+    schema:name "Dassault Systèmes"@en ;
+    schema:url <https://www.3ds.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1172038> .

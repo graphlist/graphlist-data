@@ -1,0 +1,3 @@
+</book/the-rise-of-theodore-roosevelt#id> a schema:Book ;
+    schema:name "The Rise of Theodore Roosevelt"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2534271> .

@@ -1,0 +1,3 @@
+</book/a-short-walk-in-the-hindu-kush#id> a schema:Book ;
+    schema:name "A Short Walk in the Hindu Kush"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4659484> .

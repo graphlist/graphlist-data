@@ -1,0 +1,4 @@
+</company/rosewood#id> a schema:Organization ;
+    schema:name "Rosewood Hotel Group"@en ;
+    schema:url <https://www.rosewoodhotelgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q58561816> .

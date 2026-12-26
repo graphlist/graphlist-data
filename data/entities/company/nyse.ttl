@@ -1,0 +1,4 @@
+</company/nyse#id> a schema:Organization ;
+    schema:name "New York Stock Exchange"@en ;
+    schema:url <https://www.nyse.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13677> .

@@ -1,0 +1,82 @@
+</companies/energy-storage#id> a graphlist:Category ;
+    skos:prefLabel "Energy Storage Companies"@en ;
+    schema:description "Companies that build batteries and systems that store electricity for the grid, homes and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Power & grid"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3516> ;
+    skos:related </companies/batteries#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/energy-storage#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/energy-storage#id> ;
+    graphlist:inclusionCriteria "Companies that make energy storage batteries or systems for the power grid, homes or businesses, described as energy storage makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/energy-storage#entry-catl> ,
+                 </companies/energy-storage#entry-energy-vault> ,
+                 </companies/energy-storage#entry-eve-energy> ,
+                 </companies/energy-storage#entry-form-energy> ,
+                 </companies/energy-storage#entry-tesla-energy> ,
+                 </companies/energy-storage#entry-wartsila> .
+
+</companies/energy-storage#entry-catl> a graphlist:SelectionEntry ;
+    graphlist:entity </company/catl#id> ;
+    graphlist:rationale "A Chinese battery maker that specializes in lithium-ion batteries for electric vehicles and energy storage systems, and the biggest maker of both in the world."@en ;
+    graphlist:citation </companies/energy-storage#citation-catl-1> .
+
+</companies/energy-storage#citation-catl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CATL> ;
+    dcterms:title "CATL - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/energy-storage#entry-energy-vault> a graphlist:SelectionEntry ;
+    graphlist:entity </company/energy-vault#id> ;
+    graphlist:rationale "A global energy infrastructure company with three businesses: AI and data center infrastructure, utility services, and energy storage."@en ;
+    graphlist:citation </companies/energy-storage#citation-energy-vault-1> .
+
+</companies/energy-storage#citation-energy-vault-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Energy_Vault> ;
+    dcterms:title "Energy Vault - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/energy-storage#entry-eve-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eve-energy#id> ;
+    graphlist:rationale "A Chinese company that makes lithium-ion batteries for energy storage systems and electric vehicles, and was the third-largest energy storage battery cell maker in the world in 2023."@en ;
+    graphlist:citation </companies/energy-storage#citation-eve-energy-1> .
+
+</companies/energy-storage#citation-eve-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EVE_Energy> ;
+    dcterms:title "EVE Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/energy-storage#entry-form-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/form-energy#id> ;
+    graphlist:rationale "An American energy storage company developing systems for a year-round electric grid, whose first product is an iron-air battery that stores electricity for 100 hours at a time."@en ;
+    graphlist:citation </companies/energy-storage#citation-form-energy-1> .
+
+</companies/energy-storage#citation-form-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Form_Energy> ;
+    dcterms:title "Form Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/energy-storage#entry-tesla-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tesla-energy#id> ;
+    graphlist:rationale "The energy division of Tesla, founded in 2015, which makes the Powerwall and Megapack battery storage products and deployed 31.4 gigawatt-hours of battery storage in 2024."@en ;
+    graphlist:citation </companies/energy-storage#citation-tesla-energy-1> .
+
+</companies/energy-storage#citation-tesla-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tesla_Energy> ;
+    dcterms:title "Tesla Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/energy-storage#entry-wartsila> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wartsila#id> ;
+    graphlist:rationale "A Finnish company that makes power sources and equipment for the marine and energy markets, including gas and biofuel power plants and energy storage systems."@en ;
+    graphlist:citation </companies/energy-storage#citation-wartsila-1> .
+
+</companies/energy-storage#citation-wartsila-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4> ;
+    dcterms:title "Wärtsilä - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

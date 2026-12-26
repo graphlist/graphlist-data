@@ -1,0 +1,4 @@
+</company/cartes-bancaires#id> a schema:Organization ;
+    schema:name "Groupement des cartes bancaires (CB)"@en ;
+    schema:url <https://www.cartes-bancaires.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3118043> .

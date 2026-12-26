@@ -1,0 +1,4 @@
+</app/photopea#id> a schema:SoftwareApplication ;
+    schema:name "Photopea"@en ;
+    schema:url <https://www.photopea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q58327261> .

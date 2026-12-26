@@ -1,0 +1,4 @@
+</company/edreams-odigeo#id> a schema:Organization ;
+    schema:name "eDreams ODIGEO"@en ;
+    schema:url <https://www.edreamsodigeo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17072396> .

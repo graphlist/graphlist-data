@@ -1,0 +1,4 @@
+</company/tsmc#id> a schema:Organization ;
+    schema:name "TSMC"@en ;
+    schema:url <https://www.tsmc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q713418> .

@@ -1,0 +1,4 @@
+</company/sheetz#id> a schema:Organization ;
+    schema:name "Sheetz"@en ;
+    schema:url <https://www.sheetz.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7492551> .

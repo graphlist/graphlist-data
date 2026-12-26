@@ -1,0 +1,4 @@
+</app/bolt#id> a schema:Service ;
+    schema:name "Bolt"@en ;
+    schema:url <https://bolt.eu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20529164> .

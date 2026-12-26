@@ -1,0 +1,4 @@
+</company/factset#id> a schema:Organization ;
+    schema:name "FactSet"@en ;
+    schema:url <https://www.factset.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1885491> .

@@ -1,0 +1,4 @@
+</company/idexx#id> a schema:Organization ;
+    schema:name "IDEXX Laboratories"@en ;
+    schema:url <http://www.idexx.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1758392> .

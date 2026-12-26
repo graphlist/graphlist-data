@@ -1,0 +1,82 @@
+</companies/vfx-studios#id> a graphlist:Category ;
+    skos:prefLabel "Visual Effects Studios"@en ;
+    schema:description "Studios that create visual effects and computer animation for films and television."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5912> ;
+    skos:related </companies/animation-studios#id> , </companies/film-studios#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/vfx-studios#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/vfx-studios#id> ;
+    graphlist:inclusionCriteria "Visual effects and computer animation studios that work on films and television, described as visual effects studios in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/vfx-studios#entry-digital-domain> ,
+                 </companies/vfx-studios#entry-dneg> ,
+                 </companies/vfx-studios#entry-framestore> ,
+                 </companies/vfx-studios#entry-ilm> ,
+                 </companies/vfx-studios#entry-sony-pictures-imageworks> ,
+                 </companies/vfx-studios#entry-weta-fx> .
+
+</companies/vfx-studios#entry-digital-domain> a graphlist:SelectionEntry ;
+    graphlist:entity </company/digital-domain#id> ;
+    graphlist:rationale "An American visual effects and digital production company in Culver City, California, that has produced effects and animation for more than 500 films."@en ;
+    graphlist:citation </companies/vfx-studios#citation-digital-domain-1> .
+
+</companies/vfx-studios#citation-digital-domain-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Digital_Domain> ;
+    dcterms:title "Digital Domain - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vfx-studios#entry-dneg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dneg#id> ;
+    graphlist:rationale "A British visual effects and computer animation studio founded in 1998 in London, which has won eight Academy Awards for its work on films including Inception and Dune."@en ;
+    graphlist:citation </companies/vfx-studios#citation-dneg-1> .
+
+</companies/vfx-studios#citation-dneg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DNEG> ;
+    dcterms:title "DNEG - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vfx-studios#entry-framestore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/framestore#id> ;
+    graphlist:rationale "A British visual effects and computer animation studio based in London, founded in 1986."@en ;
+    graphlist:citation </companies/vfx-studios#citation-framestore-1> .
+
+</companies/vfx-studios#citation-framestore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Framestore> ;
+    dcterms:title "Framestore - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vfx-studios#entry-ilm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ilm#id> ;
+    graphlist:rationale "An American visual effects and computer animation studio founded by George Lucas on May 26, 1975."@en ;
+    graphlist:citation </companies/vfx-studios#citation-ilm-1> .
+
+</companies/vfx-studios#citation-ilm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Industrial_Light_%26_Magic> ;
+    dcterms:title "Industrial Light & Magic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vfx-studios#entry-sony-pictures-imageworks> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sony-pictures-imageworks#id> ;
+    graphlist:rationale "A visual effects and computer animation studio headquartered in Vancouver that won the Academy Award for Best Visual Effects for Spider-Man 2."@en ;
+    graphlist:citation </companies/vfx-studios#citation-sony-pictures-imageworks-1> .
+
+</companies/vfx-studios#citation-sony-pictures-imageworks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sony_Pictures_Imageworks> ;
+    dcterms:title "Sony Pictures Imageworks - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vfx-studios#entry-weta-fx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/weta-fx#id> ;
+    graphlist:rationale "A New Zealand digital visual effects and computer animation company in Miramar, Wellington, formerly Weta Digital, founded by Peter Jackson and others."@en ;
+    graphlist:citation </companies/vfx-studios#citation-weta-fx-1> .
+
+</companies/vfx-studios#citation-weta-fx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/W%C4%93t%C4%81_FX> ;
+    dcterms:title "Wētā FX - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

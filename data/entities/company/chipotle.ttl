@@ -1,0 +1,4 @@
+</company/chipotle#id> a schema:Organization ;
+    schema:name "Chipotle Mexican Grill"@en ;
+    schema:url <https://www.chipotle.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q465751> .

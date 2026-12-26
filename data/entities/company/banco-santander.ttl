@@ -1,0 +1,4 @@
+</company/banco-santander#id> a schema:Organization ;
+    schema:name "Banco Santander"@en ;
+    schema:url <https://www.santander.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6496310> .

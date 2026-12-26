@@ -1,0 +1,4 @@
+</company/siemens-healthineers#id> a schema:Organization ;
+    schema:name "Siemens Healthineers"@en ;
+    schema:url <https://www.siemens-healthineers.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q472451> .

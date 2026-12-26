@@ -1,0 +1,3 @@
+</film/wallace-and-gromit-the-curse-of-the-were-rabbit#id> a schema:Movie ;
+    schema:name "Wallace & Gromit: The Curse of the Were-Rabbit"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q318428> .

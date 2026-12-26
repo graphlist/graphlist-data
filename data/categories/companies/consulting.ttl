@@ -1,0 +1,103 @@
+</companies/consulting#id> a graphlist:Category ;
+    skos:prefLabel "Management Consulting Firms"@en ;
+    schema:description "Firms that advise companies, governments and nonprofits on strategy, operations, restructuring and technology."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Consulting"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7020> , <http://data.europa.eu/cpv/cpv/79410000> , <http://data.europa.eu/cpv/cpv/79411000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/consulting#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/consulting#id> ;
+    graphlist:inclusionCriteria "Management and strategy consulting firms that advise large organizations across many industries and countries, with a long, documented history in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/consulting#entry-accenture> ,
+                 </companies/consulting#entry-bain-and-company> ,
+                 </companies/consulting#entry-bcg> ,
+                 </companies/consulting#entry-deloitte> ,
+                 </companies/consulting#entry-kearney> ,
+                 </companies/consulting#entry-mckinsey> ,
+                 </companies/consulting#entry-oliver-wyman> ,
+                 </companies/consulting#entry-roland-berger> .
+
+</companies/consulting#entry-accenture> a graphlist:SelectionEntry ;
+    graphlist:entity </company/accenture#id> ;
+    graphlist:rationale "A technology consulting company that provides information technology and management consulting services across 120 countries."@en ;
+    graphlist:citation </companies/consulting#citation-accenture-1> .
+
+</companies/consulting#citation-accenture-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Accenture> ;
+    dcterms:title "Accenture - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-bain-and-company> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bain-and-company#id> ;
+    graphlist:rationale "One of the Big Three management consultancies, advising public, private and nonprofit organizations, with a large practice working with private equity firms."@en ;
+    graphlist:citation </companies/consulting#citation-bain-and-company-1> .
+
+</companies/consulting#citation-bain-and-company-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bain_&_Company> ;
+    dcterms:title "Bain & Company - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-bcg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bcg#id> ;
+    graphlist:rationale "Founded in Boston in 1963, it is one of the \"Big Three\" management consulting firms by revenue, alongside McKinsey and Bain."@en ;
+    graphlist:citation </companies/consulting#citation-bcg-1> .
+
+</companies/consulting#citation-bcg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boston_Consulting_Group> ;
+    dcterms:title "Boston Consulting Group - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-deloitte> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deloitte#id> ;
+    graphlist:rationale "The largest professional services network in the world by revenue and staff, offering consulting alongside audit, tax, risk and legal services."@en ;
+    graphlist:citation </companies/consulting#citation-deloitte-1> .
+
+</companies/consulting#citation-deloitte-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deloitte> ;
+    dcterms:title "Deloitte - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-kearney> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kearney#id> ;
+    graphlist:rationale "A global management consulting firm with offices in more than 40 countries, whose roots go back to a Chicago firm founded in 1926."@en ;
+    graphlist:citation </companies/consulting#citation-kearney-1> .
+
+</companies/consulting#citation-kearney-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kearney_(consulting_firm)> ;
+    dcterms:title "Kearney (consulting firm) - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-mckinsey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mckinsey#id> ;
+    graphlist:rationale "Founded in 1926, it is the oldest and largest of the \"MBB\" strategy firms and focuses mainly on its clients' finances and operations."@en ;
+    graphlist:citation </companies/consulting#citation-mckinsey-1> .
+
+</companies/consulting#citation-mckinsey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/McKinsey_&_Company> ;
+    dcterms:title "McKinsey & Company - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-oliver-wyman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oliver-wyman#id> ;
+    graphlist:rationale "A management consulting firm founded in New York in 1984, with more than 60 offices and over 5,000 professionals, part of Marsh McLennan."@en ;
+    graphlist:citation </companies/consulting#citation-oliver-wyman-1> .
+
+</companies/consulting#citation-oliver-wyman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oliver_Wyman> ;
+    dcterms:title "Oliver Wyman - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/consulting#entry-roland-berger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/roland-berger#id> ;
+    graphlist:rationale "A strategy consultancy headquartered in Munich and owned by its partners, known for restructuring, transformation and transaction advice."@en ;
+    graphlist:citation </companies/consulting#citation-roland-berger-1> .
+
+</companies/consulting#citation-roland-berger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roland_Berger_(company)> ;
+    dcterms:title "Roland Berger (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/noritake#id> a schema:Organization ;
+    schema:name "Noritake"@en ;
+    schema:url <https://www.noritake.co.jp/eng/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1669309> .

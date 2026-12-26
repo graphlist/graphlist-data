@@ -1,0 +1,4 @@
+</company/hertz#id> a schema:Organization ;
+    schema:name "The Hertz Corporation"@en ;
+    schema:url <https://www.hertz.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1543874> .

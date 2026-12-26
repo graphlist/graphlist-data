@@ -1,0 +1,4 @@
+</app/penpot#id> a schema:SoftwareApplication ;
+    schema:name "Penpot"@en ;
+    schema:url <https://penpot.app> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q111586053> .

@@ -1,0 +1,4 @@
+</company/diageo#id> a schema:Organization ;
+    schema:name "Diageo"@en ;
+    schema:url <http://www.diageo.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q161140> .

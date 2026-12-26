@@ -1,0 +1,3 @@
+</book/prime-obsession#id> a schema:Book ;
+    schema:name "Prime Obsession"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7243329> .

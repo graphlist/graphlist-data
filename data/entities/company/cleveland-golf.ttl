@@ -1,0 +1,4 @@
+</company/cleveland-golf#id> a schema:Organization ;
+    schema:name "Cleveland Golf"@en ;
+    schema:url <https://www.clevelandgolf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1100747> .

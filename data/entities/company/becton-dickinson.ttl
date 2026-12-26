@@ -1,0 +1,4 @@
+</company/becton-dickinson#id> a schema:Organization ;
+    schema:name "Becton Dickinson"@en ;
+    schema:url <https://www.bd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q813780> .

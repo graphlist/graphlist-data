@@ -1,0 +1,126 @@
+</companies/convenience-stores#id> a graphlist:Category ;
+    skos:prefLabel "Convenience Store Chains"@en ;
+    schema:description "Convenience store chains that operate thousands of small stores, from 7-Eleven and Couche-Tard to regional chains."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4711> ;
+    skos:related </companies/supermarkets#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/convenience-stores#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/convenience-stores#id> ;
+    graphlist:inclusionCriteria "Companies that operate or franchise convenience store chains, described as convenience store chains in independent reference sources, with at least one hundred stores."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/convenience-stores#entry-7-eleven> ,
+                 </companies/convenience-stores#entry-caseys> ,
+                 </companies/convenience-stores#entry-couche-tard> ,
+                 </companies/convenience-stores#entry-familymart> ,
+                 </companies/convenience-stores#entry-lawson> ,
+                 </companies/convenience-stores#entry-ministop> ,
+                 </companies/convenience-stores#entry-oxxo> ,
+                 </companies/convenience-stores#entry-seicomart> ,
+                 </companies/convenience-stores#entry-sheetz> ,
+                 </companies/convenience-stores#entry-wawa> .
+
+</companies/convenience-stores#entry-7-eleven> a graphlist:SelectionEntry ;
+    graphlist:entity </company/7-eleven#id> ;
+    graphlist:rationale "An American convenience store chain headquartered in Irving, Texas and owned by Seven-Eleven Japan, which operates, franchises and licenses roughly 85,000 stores in 20 countries and territories as of August 2024."@en ;
+    graphlist:citation </companies/convenience-stores#citation-7-eleven-1> .
+
+</companies/convenience-stores#citation-7-eleven-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/7-Eleven> ;
+    dcterms:title "7-Eleven - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-caseys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/caseys#id> ;
+    graphlist:rationale "A chain of convenience stores in the Midwestern and Southern United States, the largest American-owned chain, with about 2,950 locations and the fifth-largest pizza business in the country by sales."@en ;
+    graphlist:citation </companies/convenience-stores#citation-caseys-1> .
+
+</companies/convenience-stores#citation-caseys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Casey's> ;
+    dcterms:title "Casey's - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-couche-tard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/couche-tard#id> ;
+    graphlist:rationale "A Canadian multinational operator of convenience stores based in Laval, Quebec, with approximately 16,700 stores in Canada, the United States, Europe, Japan and other markets under brands including Circle K."@en ;
+    graphlist:citation </companies/convenience-stores#citation-couche-tard-1> .
+
+</companies/convenience-stores#citation-couche-tard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alimentation_Couche-Tard> ;
+    dcterms:title "Alimentation Couche-Tard - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-familymart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/familymart#id> ;
+    graphlist:rationale "A Japanese convenience store franchise chain, a subsidiary of Itochu and Japan's second largest convenience store chain, with 24,574 franchise stores across Japan and six other Asian markets."@en ;
+    graphlist:citation </companies/convenience-stores#citation-familymart-1> .
+
+</companies/convenience-stores#citation-familymart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FamilyMart> ;
+    dcterms:title "FamilyMart - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-lawson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lawson#id> ;
+    graphlist:rationale "A convenience store franchise chain in the Asia-Pacific region that originated in Cuyahoga Falls, Ohio and today is a Japanese company based in Shinagawa, Tokyo."@en ;
+    graphlist:citation </companies/convenience-stores#citation-lawson-1> .
+
+</companies/convenience-stores#citation-lawson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lawson_(store)> ;
+    dcterms:title "Lawson (store) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-ministop> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ministop#id> ;
+    graphlist:rationale "A Japanese convenience store franchise chain belonging to the AEON Group, whose stores, unlike most in Japan, have a kitchen that prepares sandwiches and bento boxes on demand and a seating area."@en ;
+    graphlist:citation </companies/convenience-stores#citation-ministop-1> .
+
+</companies/convenience-stores#citation-ministop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ministop> ;
+    dcterms:title "Ministop - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-oxxo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oxxo#id> ;
+    graphlist:rationale "A Mexican chain of convenience stores and gas stations owned by the beverage company FEMSA, with over 21,000 stores across the Americas and parts of Europe, the largest convenience chain in Latin America."@en ;
+    graphlist:citation </companies/convenience-stores#citation-oxxo-1> .
+
+</companies/convenience-stores#citation-oxxo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oxxo> ;
+    dcterms:title "Oxxo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-seicomart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/seicomart#id> ;
+    graphlist:rationale "A Japanese convenience store chain headquartered in Sapporo, one of the oldest in the country with its first store opening in 1971, predominant in Hokkaido and known for local produce and hot food prepared in-store."@en ;
+    graphlist:citation </companies/convenience-stores#citation-seicomart-1> .
+
+</companies/convenience-stores#citation-seicomart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Seicomart> ;
+    dcterms:title "Seicomart - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-sheetz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sheetz#id> ;
+    graphlist:rationale "An American chain of convenience stores open 24/7, offering made-to-order fast food, with more than 800 company-owned stores across Pennsylvania and neighboring states as of 2025."@en ;
+    graphlist:citation </companies/convenience-stores#citation-sheetz-1> .
+
+</companies/convenience-stores#citation-sheetz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sheetz> ;
+    dcterms:title "Sheetz - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/convenience-stores#entry-wawa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wawa#id> ;
+    graphlist:rationale "An American chain of convenience stores and gas stations originating in the Philadelphia area and operating along the East Coast of the United States."@en ;
+    graphlist:citation </companies/convenience-stores#citation-wawa-1> .
+
+</companies/convenience-stores#citation-wawa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wawa_(company)> ;
+    dcterms:title "Wawa (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

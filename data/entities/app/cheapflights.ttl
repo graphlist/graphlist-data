@@ -1,0 +1,5 @@
+</app/cheapflights#id> a schema:Service ;
+    schema:name "Cheapflights"@en ;
+    schema:url <https://www.cheapflights.com/> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1068670> .

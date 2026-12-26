@@ -1,0 +1,4 @@
+</company/oliver-wyman#id> a schema:Organization ;
+    schema:name "Oliver Wyman"@en ;
+    schema:url <https://www.oliverwyman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1726060> .

@@ -1,0 +1,4 @@
+</company/krones#id> a schema:Organization ;
+    schema:name "Krones"@en ;
+    schema:url <https://www.krones.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q705337> .

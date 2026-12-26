@@ -1,0 +1,4 @@
+</company/spacex#id> a schema:Organization ;
+    schema:name "SpaceX"@en ;
+    schema:url <https://www.spacex.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193701> .

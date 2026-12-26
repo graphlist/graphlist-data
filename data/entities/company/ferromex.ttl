@@ -1,0 +1,4 @@
+</company/ferromex#id> a schema:Organization ;
+    schema:name "Ferromex"@en ;
+    schema:url <https://ferromex.mx/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q977145> .

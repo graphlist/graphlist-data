@@ -1,0 +1,4 @@
+</company/dneg#id> a schema:Organization ;
+    schema:name "DNEG"@en ;
+    schema:url <http://www.dneg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2742913> .

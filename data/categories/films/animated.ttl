@@ -1,0 +1,147 @@
+</films/animated#id> a graphlist:Category ;
+    skos:prefLabel "Animated Films"@en ;
+    schema:description "Animated feature films, hand-drawn, computer-animated and stop-motion, that won major awards or national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "Animation and family"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q202866> ;
+    skos:related </books/picture-books#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/animated#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/animated#id> ;
+    graphlist:inclusionCriteria "Animated feature films recognized years after release, with major awards (such as the Academy Award for Best Animated Feature or the Golden Bear), a documented first for the form, or selection for the National Film Registry, in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/animated#entry-beauty-and-the-beast> ,
+                 </films/animated#entry-fantasia> ,
+                 </films/animated#entry-inside-out> ,
+                 </films/animated#entry-pinocchio> ,
+                 </films/animated#entry-snow-white-and-the-seven-dwarfs> ,
+                 </films/animated#entry-spider-man-into-the-spider-verse> ,
+                 </films/animated#entry-spirited-away> ,
+                 </films/animated#entry-the-lion-king> ,
+                 </films/animated#entry-toy-story> ,
+                 </films/animated#entry-up> ,
+                 </films/animated#entry-wall-e> ,
+                 </films/animated#entry-wallace-and-gromit-the-curse-of-the-were-rabbit> .
+
+</films/animated#entry-beauty-and-the-beast> a graphlist:SelectionEntry ;
+    graphlist:entity </film/beauty-and-the-beast#id> ;
+    graphlist:rationale "A 1991 animated musical romantic fantasy, the first animated film to gross over $100 million in the United States, selected for the National Film Registry in 2002."@en ;
+    graphlist:citation </films/animated#citation-beauty-and-the-beast-1> .
+
+</films/animated#citation-beauty-and-the-beast-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)> ;
+    dcterms:title "Beauty and the Beast (1991 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-fantasia> a graphlist:SelectionEntry ;
+    graphlist:entity </film/fantasia#id> ;
+    graphlist:rationale "A 1940 animated anthology film produced by Walt Disney Productions, selected for the National Film Registry in 1990."@en ;
+    graphlist:citation </films/animated#citation-fantasia-1> .
+
+</films/animated#citation-fantasia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fantasia_(1940_film)> ;
+    dcterms:title "Fantasia (1940 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-inside-out> a graphlist:SelectionEntry ;
+    graphlist:entity </film/inside-out#id> ;
+    graphlist:rationale "A 2015 animated coming-of-age film directed by Pete Docter that won the Academy Award for Best Animated Feature."@en ;
+    graphlist:citation </films/animated#citation-inside-out-1> .
+
+</films/animated#citation-inside-out-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Inside_Out> ;
+    dcterms:title "Inside Out - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-pinocchio> a graphlist:SelectionEntry ;
+    graphlist:entity </film/pinocchio#id> ;
+    graphlist:rationale "A 1940 animated musical fantasy, the first animated feature to win a competitive Academy Award, selected for the National Film Registry in 1994."@en ;
+    graphlist:citation </films/animated#citation-pinocchio-1> .
+
+</films/animated#citation-pinocchio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pinocchio_(1940_film)> ;
+    dcterms:title "Pinocchio (1940 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-snow-white-and-the-seven-dwarfs> a graphlist:SelectionEntry ;
+    graphlist:entity </film/snow-white-and-the-seven-dwarfs#id> ;
+    graphlist:rationale "A 1937 animated musical fantasy produced by Walt Disney, the first animated feature film produced in the United States and the first cel animated feature film."@en ;
+    graphlist:citation </films/animated#citation-snow-white-and-the-seven-dwarfs-1> .
+
+</films/animated#citation-snow-white-and-the-seven-dwarfs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)> ;
+    dcterms:title "Snow White and the Seven Dwarfs (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-spider-man-into-the-spider-verse> a graphlist:SelectionEntry ;
+    graphlist:entity </film/spider-man-into-the-spider-verse#id> ;
+    graphlist:rationale "A 2018 animated superhero film that won Best Animated Feature at the 91st Academy Awards."@en ;
+    graphlist:citation </films/animated#citation-spider-man-into-the-spider-verse-1> .
+
+</films/animated#citation-spider-man-into-the-spider-verse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse> ;
+    dcterms:title "Spider-Man: Into the Spider-Verse - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-spirited-away> a graphlist:SelectionEntry ;
+    graphlist:entity </film/spirited-away#id> ;
+    graphlist:rationale "A 2001 Japanese animated fantasy written and directed by Hayao Miyazaki, co-recipient of the Golden Bear at the 2002 Berlin International Film Festival."@en ;
+    graphlist:citation </films/animated#citation-spirited-away-1> .
+
+</films/animated#citation-spirited-away-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spirited_Away> ;
+    dcterms:title "Spirited Away - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-the-lion-king> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-lion-king#id> ;
+    graphlist:rationale "A 1994 animated musical drama directed by Roger Allers and Rob Minkoff that won two Academy Awards and was selected for the National Film Registry in 2016."@en ;
+    graphlist:citation </films/animated#citation-the-lion-king-1> .
+
+</films/animated#citation-the-lion-king-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lion_King> ;
+    dcterms:title "The Lion King - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-toy-story> a graphlist:SelectionEntry ;
+    graphlist:entity </film/toy-story#id> ;
+    graphlist:rationale "A 1995 film directed by John Lasseter, the first entirely computer-animated feature film and the first feature from Pixar Animation Studios."@en ;
+    graphlist:citation </films/animated#citation-toy-story-1> .
+
+</films/animated#citation-toy-story-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Toy_Story> ;
+    dcterms:title "Toy Story - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-up> a graphlist:SelectionEntry ;
+    graphlist:entity </film/up#id> ;
+    graphlist:rationale "A 2009 animated adventure directed by Pete Docter, the second of three animated films ever nominated for the Academy Award for Best Picture."@en ;
+    graphlist:citation </films/animated#citation-up-1> .
+
+</films/animated#citation-up-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Up_(2009_film)> ;
+    dcterms:title "Up (2009 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-wall-e> a graphlist:SelectionEntry ;
+    graphlist:entity </film/wall-e#id> ;
+    graphlist:rationale "A 2008 animated science fiction film, Pixar’s first animated film featuring live-action segments, which won the Academy Award for Best Animated Feature."@en ;
+    graphlist:citation </films/animated#citation-wall-e-1> .
+
+</films/animated#citation-wall-e-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WALL-E> ;
+    dcterms:title "WALL-E - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/animated#entry-wallace-and-gromit-the-curse-of-the-were-rabbit> a graphlist:SelectionEntry ;
+    graphlist:entity </film/wallace-and-gromit-the-curse-of-the-were-rabbit#id> ;
+    graphlist:rationale "A 2005 stop-motion animated comedy horror film, the first stop-motion feature to win an Academy Award, for Best Animated Feature."@en ;
+    graphlist:citation </films/animated#citation-wallace-and-gromit-the-curse-of-the-were-rabbit-1> .
+
+</films/animated#citation-wallace-and-gromit-the-curse-of-the-were-rabbit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit> ;
+    dcterms:title "Wallace & Gromit: The Curse of the Were-Rabbit - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

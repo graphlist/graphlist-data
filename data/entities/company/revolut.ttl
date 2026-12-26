@@ -1,0 +1,4 @@
+</company/revolut#id> a schema:Organization ;
+    schema:name "Revolut"@en ;
+    schema:url <https://www.revolut.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22908307> .

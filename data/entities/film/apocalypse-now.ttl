@@ -1,0 +1,3 @@
+</film/apocalypse-now#id> a schema:Movie ;
+    schema:name "Apocalypse Now"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q182692> .

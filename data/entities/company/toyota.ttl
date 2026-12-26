@@ -1,0 +1,4 @@
+</company/toyota#id> a schema:Organization ;
+    schema:name "Toyota"@en ;
+    schema:url <https://global.toyota/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53268> .

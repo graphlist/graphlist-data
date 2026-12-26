@@ -1,0 +1,103 @@
+</companies/geospatial#id> a graphlist:Category ;
+    skos:prefLabel "Geospatial Technology Companies"@en ;
+    schema:description "Companies that make mapping software, location data, survey instruments and Earth imaging."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software companies"@en ;
+    skos:related </companies/enterprise-software#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/geospatial#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/geospatial#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is geographic information systems, mapping, location data, surveying or Earth imaging, described as geospatial or location technology companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/geospatial#entry-esri> ,
+                 </companies/geospatial#entry-garmin> ,
+                 </companies/geospatial#entry-here-technologies> ,
+                 </companies/geospatial#entry-hexagon> ,
+                 </companies/geospatial#entry-planet-labs> ,
+                 </companies/geospatial#entry-tomtom> ,
+                 </companies/geospatial#entry-topcon> ,
+                 </companies/geospatial#entry-trimble> .
+
+</companies/geospatial#entry-esri> a graphlist:SelectionEntry ;
+    graphlist:entity </company/esri#id> ;
+    graphlist:rationale "An American geographic information system software company headquartered in Redlands, California, best known for its ArcGIS products."@en ;
+    graphlist:citation </companies/geospatial#citation-esri-1> .
+
+</companies/geospatial#citation-esri-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Esri> ;
+    dcterms:title "Esri - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-garmin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/garmin#id> ;
+    graphlist:rationale "An American multinational technology company based in Olathe, Kansas, that designs, develops, manufactures and markets GPS-enabled products and other navigation, communication and sensor-based devices."@en ;
+    graphlist:citation </companies/geospatial#citation-garmin-1> .
+
+</companies/geospatial#citation-garmin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Garmin> ;
+    dcterms:title "Garmin - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-here-technologies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/here-technologies#id> ;
+    graphlist:rationale "A multinational group based in the Netherlands specialised in mapping technologies, location data and related automotive services for individuals and companies."@en ;
+    graphlist:citation </companies/geospatial#citation-here-technologies-1> .
+
+</companies/geospatial#citation-here-technologies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Here_Technologies> ;
+    dcterms:title "Here Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-hexagon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hexagon#id> ;
+    graphlist:rationale "A multinational industrial technology company headquartered in Stockholm and publicly traded on Nasdaq Stockholm, with a particular focus since 2000 on measuring technology and geospatial technology."@en ;
+    graphlist:citation </companies/geospatial#citation-hexagon-1> .
+
+</companies/geospatial#citation-hexagon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hexagon_AB> ;
+    dcterms:title "Hexagon AB - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-planet-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/planet-labs#id> ;
+    graphlist:rationale "A publicly traded American Earth imaging company based in San Francisco whose goal is to image the entire Earth daily."@en ;
+    graphlist:citation </companies/geospatial#citation-planet-labs-1> .
+
+</companies/geospatial#citation-planet-labs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planet_Labs> ;
+    dcterms:title "Planet Labs - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-tomtom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tomtom#id> ;
+    graphlist:rationale "A Dutch multinational developer and creator of location technology and consumer electronics, founded in 1991 and headquartered in Amsterdam."@en ;
+    graphlist:citation </companies/geospatial#citation-tomtom-1> .
+
+</companies/geospatial#citation-tomtom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TomTom> ;
+    dcterms:title "TomTom - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-topcon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/topcon#id> ;
+    graphlist:rationale "A Japanese manufacturer of optical equipment for ophthalmology and surveying."@en ;
+    graphlist:citation </companies/geospatial#citation-topcon-1> .
+
+</companies/geospatial#citation-topcon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Topcon> ;
+    dcterms:title "Topcon - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/geospatial#entry-trimble> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trimble#id> ;
+    graphlist:rationale "An American software, hardware and services technology company founded in 1978 and headquartered in Westminster, Colorado, listed on the Nasdaq and in the S&P 500."@en ;
+    graphlist:citation </companies/geospatial#citation-trimble-1> .
+
+</companies/geospatial#citation-trimble-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trimble_Inc.> ;
+    dcterms:title "Trimble Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

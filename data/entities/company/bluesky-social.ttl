@@ -1,0 +1,4 @@
+</company/bluesky-social#id> a schema:Organization ;
+    schema:name "Bluesky Social"@en ;
+    schema:url <https://blueskyweb.xyz/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124304616> .

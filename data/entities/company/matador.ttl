@@ -1,0 +1,4 @@
+</company/matador#id> a schema:Organization ;
+    schema:name "Matador Records"@en ;
+    schema:url <https://www.matadorrecords.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1327994> .

@@ -1,0 +1,69 @@
+</companies/airline-catering#id> a graphlist:Category ;
+    skos:prefLabel "Airline Catering Companies"@en ;
+    schema:description "Companies that prepare and supply meals and onboard products for airlines and other travel operators."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/airline-catering#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/airline-catering#id> ;
+    graphlist:inclusionCriteria "Companies whose main business includes catering and onboard food services for airlines and the travel industry, described as airline or in-flight catering companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/airline-catering#entry-dnata> ,
+                 </companies/airline-catering#entry-gategroup> ,
+                 </companies/airline-catering#entry-lsg-group> ,
+                 </companies/airline-catering#entry-newrest> ,
+                 </companies/airline-catering#entry-sats> .
+
+</companies/airline-catering#entry-dnata> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dnata#id> ;
+    graphlist:rationale "An Emirati airport services provider that offers aircraft ground handling, cargo, travel and flight catering services across five continents."@en ;
+    graphlist:citation </companies/airline-catering#citation-dnata-1> .
+
+</companies/airline-catering#citation-dnata-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dnata> ;
+    dcterms:title "Dnata - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airline-catering#entry-gategroup> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gategroup#id> ;
+    graphlist:rationale "A Swiss company providing catering, onboard retail, food service provisioning and food logistics to the travel industry, with more than 200 facilities in over 60 countries."@en ;
+    graphlist:citation </companies/airline-catering#citation-gategroup-1> .
+
+</companies/airline-catering#citation-gategroup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gategroup> ;
+    dcterms:title "Gategroup - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airline-catering#entry-lsg-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lsg-group#id> ;
+    graphlist:rationale "An aviation services company that manages brands including LSG Sky Chefs and Retail inMotion, headquartered in Neu-Isenburg, Germany, and sold by Lufthansa to the Aurelius Group in 2023."@en ;
+    graphlist:citation </companies/airline-catering#citation-lsg-group-1> .
+
+</companies/airline-catering#citation-lsg-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LSG_Group> ;
+    dcterms:title "LSG Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airline-catering#entry-newrest> a graphlist:SelectionEntry ;
+    graphlist:entity </company/newrest#id> ;
+    graphlist:rationale "A French catering and support services company founded in 2005 by Olivier Sadran and based in Toulouse, serving especially the transport industry."@en ;
+    graphlist:citation </companies/airline-catering#citation-newrest-1> .
+
+</companies/airline-catering#citation-newrest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Newrest_Group> ;
+    dcterms:title "Newrest Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/airline-catering#entry-sats> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sats#id> ;
+    graphlist:rationale "A Singaporean airport services company, established in 1972, that is the main ground handling and in-flight catering provider at Changi Airport."@en ;
+    graphlist:citation </companies/airline-catering#citation-sats-1> .
+
+</companies/airline-catering#citation-sats-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SATS_Ltd> ;
+    dcterms:title "SATS Ltd - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/publicis#id> a schema:Organization ;
+    schema:name "Publicis Groupe"@en ;
+    schema:url <https://www.publicisgroupe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1537378> .

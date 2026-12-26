@@ -1,0 +1,70 @@
+</companies/gyms#id> a graphlist:Category ;
+    skos:prefLabel "Fitness Club Chains"@en ;
+    schema:description "Chains of gyms and health clubs with many locations."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Sports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/9313> ;
+    graphlist:memberType schema:Organization .
+
+</companies/gyms#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/gyms#id> ;
+    graphlist:inclusionCriteria "Fitness club and gym chains with many locations, described as gym or fitness center chains in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/gyms#entry-anytime-fitness> ,
+                 </companies/gyms#entry-equinox> ,
+                 </companies/gyms#entry-golds-gym> ,
+                 </companies/gyms#entry-planet-fitness> ,
+                 </companies/gyms#entry-puregym> .
+
+</companies/gyms#entry-anytime-fitness> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anytime-fitness#id> ;
+    graphlist:rationale "An American franchise of 24-hour health and fitness clubs based in Woodbury, Minnesota, whose parent company merged with Orangetheory Fitness in 2024."@en ;
+    graphlist:citation </companies/gyms#citation-anytime-fitness-1> .
+
+</companies/gyms#citation-anytime-fitness-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anytime_Fitness> ;
+    dcterms:title "Anytime Fitness - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gyms#entry-equinox> a graphlist:SelectionEntry ;
+    graphlist:entity </company/equinox#id> ;
+    graphlist:rationale "An American fitness company and health club in New York City that operates more than 300 club facilities in major cities."@en ;
+    graphlist:citation </companies/gyms#citation-equinox-1> .
+
+</companies/gyms#citation-equinox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Equinox_Group> ;
+    dcterms:title "Equinox Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gyms#entry-golds-gym> a graphlist:SelectionEntry ;
+    graphlist:entity </company/golds-gym#id> ;
+    graphlist:rationale "An American chain of international co-ed fitness centers originally started by Joe Gold in Venice Beach, California."@en ;
+    graphlist:citation </companies/gyms#citation-golds-gym-1> .
+
+</companies/gyms#citation-golds-gym-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gold's_Gym> ;
+    dcterms:title "Gold's Gym - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gyms#entry-planet-fitness> a graphlist:SelectionEntry ;
+    graphlist:entity </company/planet-fitness#id> ;
+    graphlist:rationale "An American franchisor and operator of fitness centers in Hampton, New Hampshire, with around 2,715 clubs."@en ;
+    graphlist:citation </companies/gyms#citation-planet-fitness-1> .
+
+</companies/gyms#citation-planet-fitness-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planet_Fitness> ;
+    dcterms:title "Planet Fitness - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gyms#entry-puregym> a graphlist:SelectionEntry ;
+    graphlist:entity </company/puregym#id> ;
+    graphlist:rationale "A British chain of no-frills health clubs headquartered in Leeds and Britain's largest gym chain by membership, with over 1,900,000 members."@en ;
+    graphlist:citation </companies/gyms#citation-puregym-1> .
+
+</companies/gyms#citation-puregym-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PureGym> ;
+    dcterms:title "PureGym - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

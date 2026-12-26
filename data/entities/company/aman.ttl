@@ -1,0 +1,4 @@
+</company/aman#id> a schema:Organization ;
+    schema:name "Aman Resorts"@en ;
+    schema:url <https://www.aman.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4739486> .

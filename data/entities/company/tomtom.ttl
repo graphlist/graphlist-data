@@ -1,0 +1,4 @@
+</company/tomtom#id> a schema:Organization ;
+    schema:name "TomTom"@en ;
+    schema:url <https://www.tomtom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q682144> .

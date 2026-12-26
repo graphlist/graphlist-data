@@ -1,0 +1,4 @@
+</company/boels#id> a schema:Organization ;
+    schema:name "Boels Rental"@en ;
+    schema:url <https://www.boels.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19901961> .

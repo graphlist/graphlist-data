@@ -1,0 +1,4 @@
+</company/nvidia#id> a schema:Organization ;
+    schema:name "Nvidia"@en ;
+    schema:url <https://www.nvidia.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q182477> .

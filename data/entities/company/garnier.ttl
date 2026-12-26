@@ -1,0 +1,4 @@
+</company/garnier#id> a schema:Organization ;
+    schema:name "Garnier"@en ;
+    schema:url <https://www.garnier.fr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q599755> .

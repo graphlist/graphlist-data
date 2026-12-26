@@ -1,0 +1,5 @@
+</app/media-composer#id> a schema:SoftwareApplication ;
+    schema:name "Media Composer"@en ;
+    schema:url <https://avid.com/media-composer> ;
+    schema:provider </company/avid#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1754714> .

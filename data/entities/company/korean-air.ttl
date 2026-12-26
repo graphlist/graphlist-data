@@ -1,0 +1,4 @@
+</company/korean-air#id> a schema:Organization ;
+    schema:name "Korean Air"@en ;
+    schema:url <https://www.koreanair.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213147> .

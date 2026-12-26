@@ -1,0 +1,92 @@
+</books/magic-realism#id> a graphlist:Category ;
+    skos:prefLabel "Magic Realist Novels"@en ;
+    schema:description "Novels that their Wikipedia article places in magic realism and that won major prizes or are called among the greatest."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026424> ;
+    skos:related </books/literary-fiction#id> , </books/translated-fiction#id> ;
+    graphlist:memberType schema:Book .
+
+</books/magic-realism#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/magic-realism#id> ;
+    graphlist:inclusionCriteria "Novels whose Wikipedia article describes them as magic realist or as using magic realism, and that won a major prize such as the Booker Prize or the James Tait Black Memorial Prize, or that independent sources rank among the greatest novels."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </books/magic-realism#entry-kafka-on-the-shore> ,
+                 </books/magic-realism#entry-midnights-children> ,
+                 </books/magic-realism#entry-nights-at-the-circus> ,
+                 </books/magic-realism#entry-one-hundred-years-of-solitude> ,
+                 </books/magic-realism#entry-pedro-paramo> ,
+                 </books/magic-realism#entry-the-house-of-the-spirits> ,
+                 </books/magic-realism#entry-the-master-and-margarita> .
+
+</books/magic-realism#entry-kafka-on-the-shore> a graphlist:SelectionEntry ;
+    graphlist:entity </book/kafka-on-the-shore#id> ;
+    graphlist:rationale "Haruki Murakami's 2002 novel, which blends magical realism with popular culture and suspense, named one of the ten best books of 2005 by the New York Times and winner of the 2006 World Fantasy Award."@en ;
+    graphlist:citation </books/magic-realism#citation-kafka-on-the-shore-1> .
+
+</books/magic-realism#citation-kafka-on-the-shore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kafka_on_the_Shore> ;
+    dcterms:title "Kafka on the Shore - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-midnights-children> a graphlist:SelectionEntry ;
+    graphlist:entity </book/midnights-children#id> ;
+    graphlist:rationale "Salman Rushdie's 1981 postcolonial, postmodern and magical realist story, which won the Booker Prize and later the Booker of Bookers."@en ;
+    graphlist:citation </books/magic-realism#citation-midnights-children-1> .
+
+</books/magic-realism#citation-midnights-children-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Midnight's_Children> ;
+    dcterms:title "Midnight's Children - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-nights-at-the-circus> a graphlist:SelectionEntry ;
+    graphlist:entity </book/nights-at-the-circus#id> ;
+    graphlist:rationale "Angela Carter's 1984 novel, which incorporates magical realism, postmodernism and postfeminism and won the 1984 James Tait Black Memorial Prize."@en ;
+    graphlist:citation </books/magic-realism#citation-nights-at-the-circus-1> .
+
+</books/magic-realism#citation-nights-at-the-circus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nights_at_the_Circus> ;
+    dcterms:title "Nights at the Circus - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-one-hundred-years-of-solitude> a graphlist:SelectionEntry ;
+    graphlist:entity </book/one-hundred-years-of-solitude#id> ;
+    graphlist:rationale "Gabriel García Márquez's 1967 novel, an example of magic realism translated into 46 languages with more than 50 million copies sold."@en ;
+    graphlist:citation </books/magic-realism#citation-one-hundred-years-of-solitude-1> .
+
+</books/magic-realism#citation-one-hundred-years-of-solitude-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude> ;
+    dcterms:title "One Hundred Years of Solitude - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-pedro-paramo> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pedro-paramo#id> ;
+    graphlist:rationale "Juan Rulfo's 1955 novel, which critics consider either a work of magic realism or a precursor of it, and which Jorge Luis Borges considered one of the greatest texts written in any language."@en ;
+    graphlist:citation </books/magic-realism#citation-pedro-paramo-1> .
+
+</books/magic-realism#citation-pedro-paramo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo> ;
+    dcterms:title "Pedro Páramo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-the-house-of-the-spirits> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-house-of-the-spirits#id> ;
+    graphlist:rationale "Isabel Allende's 1982 debut novel, which incorporates magical realism, named Best Novel of the Year in Chile in 1982 and taught in school curricula around the world."@en ;
+    graphlist:citation </books/magic-realism#citation-the-house-of-the-spirits-1> .
+
+</books/magic-realism#citation-the-house-of-the-spirits-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_House_of_the_Spirits> ;
+    dcterms:title "The House of the Spirits - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/magic-realism#entry-the-master-and-margarita> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-master-and-margarita#id> ;
+    graphlist:rationale "Mikhail Bulgakov's novel, which has strong elements of what was later called magic realism and is widely acknowledged by critics as one of the greatest novels of the 20th century."@en ;
+    graphlist:citation </books/magic-realism#citation-the-master-and-margarita-1> .
+
+</books/magic-realism#citation-the-master-and-margarita-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Master_and_Margarita> ;
+    dcterms:title "The Master and Margarita - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

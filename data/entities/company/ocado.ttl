@@ -1,0 +1,4 @@
+</company/ocado#id> a schema:Organization ;
+    schema:name "Ocado"@en ;
+    schema:url <https://www.ocadogroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7075640> .

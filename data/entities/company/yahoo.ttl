@@ -1,0 +1,4 @@
+</company/yahoo#id> a schema:Organization ;
+    schema:name "Yahoo"@en ;
+    schema:url <https://www.yahoo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q37093> .

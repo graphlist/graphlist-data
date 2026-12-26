@@ -1,0 +1,4 @@
+</company/smith-and-nephew#id> a schema:Organization ;
+    schema:name "Smith & Nephew"@en ;
+    schema:url <http://www.smith-nephew.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q502509> .

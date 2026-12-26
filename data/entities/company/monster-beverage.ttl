@@ -1,0 +1,4 @@
+</company/monster-beverage#id> a schema:Organization ;
+    schema:name "Monster Beverage"@en ;
+    schema:url <http://www.monsterbevcorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1945295> .

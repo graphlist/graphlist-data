@@ -1,0 +1,4 @@
+</company/selfridges#id> a schema:Organization ;
+    schema:name "Selfridges"@en ;
+    schema:url <http://www.selfridges.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1475656> .

@@ -1,0 +1,4 @@
+</company/china-three-gorges#id> a schema:Organization ;
+    schema:name "China Three Gorges Corporation"@en ;
+    schema:url <https://www.ctg.com.cn/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1073522> .

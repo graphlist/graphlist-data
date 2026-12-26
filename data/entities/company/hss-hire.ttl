@@ -1,0 +1,4 @@
+</company/hss-hire#id> a schema:Organization ;
+    schema:name "HSS Hire"@en ;
+    schema:url <https://www.hss.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5636000> .

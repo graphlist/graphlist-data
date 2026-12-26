@@ -1,0 +1,4 @@
+# FIXTURE: fictional test data.
+
+</about#curator-graphlist-assistant> a prov:SoftwareAgent ;
+    schema:name "Graphlist Assistant" .

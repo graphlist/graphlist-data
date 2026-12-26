@@ -1,0 +1,92 @@
+</companies/low-cost-airlines#id> a graphlist:Category ;
+    skos:prefLabel "Low-Cost Airlines"@en ;
+    schema:description "Airlines that sell low base fares and charge extra for optional services, flying short and medium routes."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    skos:related </companies/airlines#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/low-cost-airlines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/low-cost-airlines#id> ;
+    graphlist:inclusionCriteria "Airlines described as low-cost or ultra-low-cost carriers in independent reference sources, among the largest in their home region and flying in several countries."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/low-cost-airlines#entry-airasia> ,
+                 </companies/low-cost-airlines#entry-easyjet> ,
+                 </companies/low-cost-airlines#entry-indigo> ,
+                 </companies/low-cost-airlines#entry-jet2> ,
+                 </companies/low-cost-airlines#entry-ryanair> ,
+                 </companies/low-cost-airlines#entry-southwest-airlines> ,
+                 </companies/low-cost-airlines#entry-wizz-air> .
+
+</companies/low-cost-airlines#entry-airasia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/airasia#id> ;
+    graphlist:rationale "A Malaysian low-cost airline founded in 1993 and the largest in Malaysia by fleet size and destinations, flying to over 166 destinations in 25 countries."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-airasia-1> .
+
+</companies/low-cost-airlines#citation-airasia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AirAsia> ;
+    dcterms:title "AirAsia - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-easyjet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/easyjet#id> ;
+    graphlist:rationale "A British low-cost airline founded in 1995, operating 927 routes in more than 34 countries, and the second-largest budget airline in Europe by passengers in 2022."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-easyjet-1> .
+
+</companies/low-cost-airlines#citation-easyjet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EasyJet> ;
+    dcterms:title "EasyJet - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-indigo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/indigo#id> ;
+    graphlist:rationale "An Indian low-cost airline and the largest in India by passengers carried, with a 64.2% domestic market share as of August 2025."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-indigo-1> .
+
+</companies/low-cost-airlines#citation-indigo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IndiGo> ;
+    dcterms:title "IndiGo - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-jet2> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jet2#id> ;
+    graphlist:rationale "A British low-cost airline near Leeds that has also been the largest tour operator in the United Kingdom since 2023."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-jet2-1> .
+
+</companies/low-cost-airlines#citation-jet2-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jet2> ;
+    dcterms:title "Jet2 - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-ryanair> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ryanair#id> ;
+    graphlist:rationale "An Irish ultra-low-cost airline founded in 1984 and the largest airline in Europe by scheduled passengers carried, serving about 230 airports in 36 countries."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-ryanair-1> .
+
+</companies/low-cost-airlines#citation-ryanair-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ryanair> ;
+    dcterms:title "Ryanair - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-southwest-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/southwest-airlines#id> ;
+    graphlist:rationale "An American low-cost airline established in 1967 and the fourth-largest in North America by passengers carried as of 2024, with an all-Boeing 737 fleet."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-southwest-airlines-1> .
+
+</companies/low-cost-airlines#citation-southwest-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Southwest_Airlines> ;
+    dcterms:title "Southwest Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/low-cost-airlines#entry-wizz-air> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wizz-air#id> ;
+    graphlist:rationale "A Hungarian ultra-low-cost airline group founded in 2003, the world's largest operator of the Airbus A321neo, which carried over 68 million passengers in 2025."@en ;
+    graphlist:citation </companies/low-cost-airlines#citation-wizz-air-1> .
+
+</companies/low-cost-airlines#citation-wizz-air-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wizz_Air> ;
+    dcterms:title "Wizz Air - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

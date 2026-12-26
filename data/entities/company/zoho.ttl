@@ -1,0 +1,4 @@
+</company/zoho#id> a schema:Organization ;
+    schema:name "Zoho Corporation"@en ;
+    schema:url <https://www.zoho.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8063247> .

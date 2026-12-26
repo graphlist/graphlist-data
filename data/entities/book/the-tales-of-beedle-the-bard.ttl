@@ -1,0 +1,3 @@
+</book/the-tales-of-beedle-the-bard#id> a schema:Book ;
+    schema:name "The Tales of Beedle the Bard"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q165068> .

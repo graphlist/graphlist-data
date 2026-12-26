@@ -1,0 +1,4 @@
+</company/ionq#id> a schema:Organization ;
+    schema:name "IonQ"@en ;
+    schema:url <https://ionq.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q47462183> .

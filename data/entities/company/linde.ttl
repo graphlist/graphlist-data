@@ -1,0 +1,4 @@
+</company/linde#id> a schema:Organization ;
+    schema:name "Linde"@en ;
+    schema:url <http://www.linde.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q682759> .

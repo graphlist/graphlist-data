@@ -1,0 +1,4 @@
+</company/fromsoftware#id> a schema:Organization ;
+    schema:name "FromSoftware"@en ;
+    schema:url <https://www.fromsoftware.jp/ww/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2414469> .

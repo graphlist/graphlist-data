@@ -1,0 +1,3 @@
+</book/nights-at-the-circus#id> a schema:Book ;
+    schema:name "Nights at the Circus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3878871> .

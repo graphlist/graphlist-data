@@ -1,0 +1,4 @@
+</company/alcoa#id> a schema:Organization ;
+    schema:name "Alcoa"@en ;
+    schema:url <http://www.alcoa.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q135325> .

@@ -1,0 +1,4 @@
+</company/yara#id> a schema:Organization ;
+    schema:name "Yara International"@en ;
+    schema:url <https://yara.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q901886> .

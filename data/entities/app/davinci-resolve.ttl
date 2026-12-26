@@ -1,0 +1,5 @@
+</app/davinci-resolve#id> a schema:SoftwareApplication ;
+    schema:name "DaVinci Resolve"@en ;
+    schema:url <https://blackmagicdesign.com/products/davinciresolve> ;
+    schema:provider </company/blackmagic-design#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17628502> .

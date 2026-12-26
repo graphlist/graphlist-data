@@ -1,0 +1,125 @@
+</apps/online-travel-agencies#id> a graphlist:Category ;
+    skos:prefLabel "Online Travel Agencies"@en ;
+    schema:description "Websites and apps for booking hotels, flights and other travel in many countries."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Travel and transport"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q118710708> ;
+    skos:related </apps/flight-search#id> , </apps/vacation-rentals#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/online-travel-agencies#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/online-travel-agencies#id> ;
+    graphlist:inclusionCriteria "Online services for booking accommodation, flights or other travel, described as online travel agencies or booking websites in independent reference sources, and operating today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/online-travel-agencies#entry-agoda> ,
+                 </apps/online-travel-agencies#entry-booking-com> ,
+                 </apps/online-travel-agencies#entry-edreams> ,
+                 </apps/online-travel-agencies#entry-expedia> ,
+                 </apps/online-travel-agencies#entry-hotels-com> ,
+                 </apps/online-travel-agencies#entry-kiwi-com> ,
+                 </apps/online-travel-agencies#entry-opodo> ,
+                 </apps/online-travel-agencies#entry-priceline> ,
+                 </apps/online-travel-agencies#entry-traveloka> ,
+                 </apps/online-travel-agencies#entry-trip-com> .
+
+</apps/online-travel-agencies#entry-agoda> a graphlist:SelectionEntry ;
+    graphlist:entity </app/agoda#id> ;
+    graphlist:rationale "A Southeast Asian online travel agency for lodging, flights, ground transportation and activities, and a subsidiary of Booking Holdings."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-agoda-1> .
+
+</apps/online-travel-agencies#citation-agoda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Agoda> ;
+    dcterms:title "Agoda - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-booking-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/booking-com#id> ;
+    graphlist:rationale "A Dutch online travel agency headquartered in Amsterdam and a subsidiary of Booking Holdings, offering lodging reservations in over 220 countries and over 40 languages."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-booking-com-1> .
+
+</apps/online-travel-agencies#citation-booking-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Booking.com> ;
+    dcterms:title "Booking.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-edreams> a graphlist:SelectionEntry ;
+    graphlist:entity </app/edreams#id> ;
+    graphlist:rationale "A global online travel agency founded in 1999 in Silicon Valley, headquartered in Barcelona and part of the eDreams ODIGEO Group."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-edreams-1> .
+
+</apps/online-travel-agencies#citation-edreams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EDreams> ;
+    dcterms:title "EDreams - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-expedia> a graphlist:SelectionEntry ;
+    graphlist:entity </app/expedia#id> ;
+    graphlist:rationale "An American online travel agency owned by Expedia Group, launched by Microsoft in October 1996 for air, car and hotel reservations."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-expedia-1> .
+
+</apps/online-travel-agencies#citation-expedia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Expedia> ;
+    dcterms:title "Expedia - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-hotels-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/hotels-com#id> ;
+    graphlist:rationale "A website for booking hotel rooms owned by Expedia Group, established in 1991 as the Hotel Reservations Network."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-hotels-com-1> .
+
+</apps/online-travel-agencies#citation-hotels-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hotels.com> ;
+    dcterms:title "Hotels.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-kiwi-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/kiwi-com#id> ;
+    graphlist:rationale "An international online travel agency headquartered in the Czech Republic that books airline tickets, with a search that combines airlines in a single itinerary."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-kiwi-com-1> .
+
+</apps/online-travel-agencies#citation-kiwi-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kiwi.com> ;
+    dcterms:title "Kiwi.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-opodo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/opodo#id> ;
+    graphlist:rationale "An online travel brand of eDreams ODIGEO, founded in 2001 by a consortium of European airlines, offering flights, accommodation and package holidays."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-opodo-1> .
+
+</apps/online-travel-agencies#citation-opodo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Opodo> ;
+    dcterms:title "Opodo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-priceline> a graphlist:SelectionEntry ;
+    graphlist:entity </app/priceline#id> ;
+    graphlist:rationale "An online travel agency for discount rates on airline tickets and hotel stays, headquartered in Norwalk, Connecticut, and wholly owned by Booking Holdings."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-priceline-1> .
+
+</apps/online-travel-agencies#citation-priceline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Priceline.com> ;
+    dcterms:title "Priceline.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-traveloka> a graphlist:SelectionEntry ;
+    graphlist:entity </app/traveloka#id> ;
+    graphlist:rationale "An online travel platform established in 2012 in Jakarta and headquartered in Singapore, operating in Thailand, Malaysia, the Philippines, Vietnam, Australia and Japan."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-traveloka-1> .
+
+</apps/online-travel-agencies#citation-traveloka-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Traveloka> ;
+    dcterms:title "Traveloka - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/online-travel-agencies#entry-trip-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/trip-com#id> ;
+    graphlist:rationale "An online travel agency headquartered in Singapore and owned by Trip.com Group, whose website and app book flights, hotels, trains, rental cars and tours."@en ;
+    graphlist:citation </apps/online-travel-agencies#citation-trip-com-1> .
+
+</apps/online-travel-agencies#citation-trip-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trip.com> ;
+    dcterms:title "Trip.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

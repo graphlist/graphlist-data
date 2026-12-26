@@ -1,0 +1,4 @@
+</company/kyocera#id> a schema:Organization ;
+    schema:name "Kyocera"@en ;
+    schema:url <https://global.kyocera.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q745099> .

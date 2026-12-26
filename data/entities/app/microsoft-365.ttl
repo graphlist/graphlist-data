@@ -1,0 +1,5 @@
+</app/microsoft-365#id> a schema:SoftwareApplication ;
+    schema:name "Microsoft 365"@en ;
+    schema:url <https://www.office365.com/> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q775811> .

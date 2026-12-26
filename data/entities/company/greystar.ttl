@@ -1,0 +1,4 @@
+</company/greystar#id> a schema:Organization ;
+    schema:name "Greystar"@en ;
+    schema:url <https://www.greystar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60749135> .

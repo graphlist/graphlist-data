@@ -1,0 +1,4 @@
+</company/kingfisher#id> a schema:Organization ;
+    schema:name "Kingfisher"@en ;
+    schema:url <https://www.kingfisher.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q683098> .

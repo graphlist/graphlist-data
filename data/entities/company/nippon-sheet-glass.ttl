@@ -1,0 +1,4 @@
+</company/nippon-sheet-glass#id> a schema:Organization ;
+    schema:name "Nippon Sheet Glass"@en ;
+    schema:url <https://www.nsg.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q326700> .

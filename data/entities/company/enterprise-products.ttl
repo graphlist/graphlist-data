@@ -1,0 +1,4 @@
+</company/enterprise-products#id> a schema:Organization ;
+    schema:name "Enterprise Products Partners"@en ;
+    schema:url <https://enterpriseproducts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5380346> .

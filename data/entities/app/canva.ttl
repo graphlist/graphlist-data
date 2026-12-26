@@ -1,0 +1,4 @@
+</app/canva#id> a schema:SoftwareApplication ;
+    schema:name "Canva"@en ;
+    schema:url <https://www.canva.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23498528> .

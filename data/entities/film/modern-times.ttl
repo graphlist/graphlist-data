@@ -1,0 +1,3 @@
+</film/modern-times#id> a schema:Movie ;
+    schema:name "Modern Times"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q45602> .

@@ -1,0 +1,3 @@
+</book/sophies-world#id> a schema:Book ;
+    schema:name "Sophie's World"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61324> .

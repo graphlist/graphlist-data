@@ -1,0 +1,5 @@
+</app/opodo#id> a schema:Service ;
+    schema:name "Opodo"@en ;
+    schema:url <https://www.opodo.com/> ;
+    schema:provider </company/edreams-odigeo#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1796643> .

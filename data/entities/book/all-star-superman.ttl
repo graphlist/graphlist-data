@@ -1,0 +1,3 @@
+</book/all-star-superman#id> a schema:Book ;
+    schema:name "All-Star Superman"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q282494> .

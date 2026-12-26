@@ -1,0 +1,4 @@
+</company/gersh#id> a schema:Organization ;
+    schema:name "The Gersh Agency"@en ;
+    schema:url <http://gersh.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7736222> .

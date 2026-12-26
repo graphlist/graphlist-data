@@ -1,0 +1,4 @@
+</company/nordstrom#id> a schema:Organization ;
+    schema:name "Nordstrom"@en ;
+    schema:url <http://www.nordstrom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q174310> .

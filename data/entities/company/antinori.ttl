@@ -1,0 +1,4 @@
+</company/antinori#id> a schema:Organization ;
+    schema:name "Antinori"@en ;
+    schema:url <https://www.antinori.it/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3983126> .

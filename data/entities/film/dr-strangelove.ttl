@@ -1,0 +1,3 @@
+</film/dr-strangelove#id> a schema:Movie ;
+    schema:name "Dr. Strangelove"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105702> .

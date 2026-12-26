@@ -1,0 +1,5 @@
+</companies/finance-and-insurance#id> a graphlist:Sector ;
+    skos:prefLabel "Finance & insurance"@en ;
+    schema:description "Banks, payment providers, insurers, investment firms and financial technology companies."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/L> .

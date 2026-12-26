@@ -1,0 +1,4 @@
+</app/qobuz#id> a schema:SoftwareApplication ;
+    schema:name "Qobuz"@en ;
+    schema:url <https://www.qobuz.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3412507> .

@@ -1,0 +1,4 @@
+</company/insitu#id> a schema:Organization ;
+    schema:name "Insitu"@en ;
+    schema:url <http://www.insitu.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6038180> .

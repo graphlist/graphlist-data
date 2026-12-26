@@ -1,0 +1,4 @@
+</company/mac-cosmetics#id> a schema:Organization ;
+    schema:name "MAC Cosmetics"@en ;
+    schema:url <https://www.maccosmetics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2624442> .

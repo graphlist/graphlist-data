@@ -1,0 +1,5 @@
+</app/webex#id> a schema:SoftwareApplication ;
+    schema:name "Webex"@en ;
+    schema:url <https://www.webex.com> ;
+    schema:provider </company/cisco#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q498944> .

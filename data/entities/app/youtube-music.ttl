@@ -1,0 +1,5 @@
+</app/youtube-music#id> a schema:SoftwareApplication ;
+    schema:name "YouTube Music"@en ;
+    schema:url <https://music.youtube.com> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28404534> .

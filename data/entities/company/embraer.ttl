@@ -1,0 +1,4 @@
+</company/embraer#id> a schema:Organization ;
+    schema:name "Embraer"@en ;
+    schema:url <https://www.embraer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105557> .

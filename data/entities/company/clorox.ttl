@@ -1,0 +1,4 @@
+</company/clorox#id> a schema:Organization ;
+    schema:name "Clorox"@en ;
+    schema:url <http://www.thecloroxcompany.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q910368> .

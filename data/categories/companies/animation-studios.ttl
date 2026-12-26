@@ -1,0 +1,80 @@
+</companies/animation-studios#id> a graphlist:Category ;
+    skos:prefLabel "Animation Studios"@en ;
+    schema:description "Studios that make animated films and series, from computer animation to stop-motion and hand-drawn work."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/animation-studios#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/animation-studios#id> ;
+    graphlist:inclusionCriteria "Studios whose main business is producing animated films or series, with a long record of releases and awards documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/animation-studios#entry-aardman> ,
+                 </companies/animation-studios#entry-dreamworks-animation> ,
+                 </companies/animation-studios#entry-laika> ,
+                 </companies/animation-studios#entry-pixar> ,
+                 </companies/animation-studios#entry-studio-ghibli> ,
+                 </companies/animation-studios#entry-toei-animation> .
+
+</companies/animation-studios#entry-aardman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aardman#id> ;
+    graphlist:rationale "A British animation studio in Bristol known for stop-motion and clay animation, including Wallace & Gromit, Chicken Run and Shaun the Sheep."@en ;
+    graphlist:citation </companies/animation-studios#citation-aardman-1> .
+
+</companies/animation-studios#citation-aardman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aardman_Animations> ;
+    dcterms:title "Aardman Animations - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/animation-studios#entry-dreamworks-animation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dreamworks-animation#id> ;
+    graphlist:rationale "An American animation studio formed in 1994 that has produced 54 feature films, including the Shrek, Madagascar, Kung Fu Panda and How to Train Your Dragon franchises."@en ;
+    graphlist:citation </companies/animation-studios#citation-dreamworks-animation-1> .
+
+</companies/animation-studios#citation-dreamworks-animation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DreamWorks_Animation> ;
+    dcterms:title "DreamWorks Animation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/animation-studios#entry-laika> a graphlist:SelectionEntry ;
+    graphlist:entity </company/laika#id> ;
+    graphlist:rationale "An American independent stop-motion animation studio in Hillsboro, Oregon, best known for Coraline, ParaNorman and Kubo and the Two Strings."@en ;
+    graphlist:citation </companies/animation-studios#citation-laika-1> .
+
+</companies/animation-studios#citation-laika-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laika,_LLC> ;
+    dcterms:title "Laika, LLC - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/animation-studios#entry-pixar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pixar#id> ;
+    graphlist:rationale "An American animation studio, a subsidiary of Walt Disney Studios, that made Toy Story, the first fully computer-animated feature film, and has earned 23 Academy Awards."@en ;
+    graphlist:citation </companies/animation-studios#citation-pixar-1> .
+
+</companies/animation-studios#citation-pixar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pixar> ;
+    dcterms:title "Pixar - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/animation-studios#entry-studio-ghibli> a graphlist:SelectionEntry ;
+    graphlist:entity </company/studio-ghibli#id> ;
+    graphlist:rationale "A Japanese animation studio founded in 1985 by Hayao Miyazaki, Isao Takahata and Toshio Suzuki, with two Academy Awards for Best Animated Feature."@en ;
+    graphlist:citation </companies/animation-studios#citation-studio-ghibli-1> .
+
+</companies/animation-studios#citation-studio-ghibli-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Studio_Ghibli> ;
+    dcterms:title "Studio Ghibli - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/animation-studios#entry-toei-animation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/toei-animation#id> ;
+    graphlist:rationale "A Japanese animation studio founded in 1948, known for series including Dragon Ball, One Piece, Sailor Moon and Pretty Cure."@en ;
+    graphlist:citation </companies/animation-studios#citation-toei-animation-1> .
+
+</companies/animation-studios#citation-toei-animation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Toei_Animation> ;
+    dcterms:title "Toei Animation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

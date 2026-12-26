@@ -1,0 +1,4 @@
+</company/umc#id> a schema:Organization ;
+    schema:name "UMC"@en ;
+    schema:url <https://www.umc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q143616> .

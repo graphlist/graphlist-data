@@ -1,0 +1,4 @@
+</company/lumileds#id> a schema:Organization ;
+    schema:name "Lumileds"@en ;
+    schema:url <http://www.lumileds.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q643393> .

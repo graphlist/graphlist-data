@@ -1,0 +1,4 @@
+</company/marathon-petroleum#id> a schema:Organization ;
+    schema:name "Marathon Petroleum"@en ;
+    schema:url <https://www.marathonpetroleum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q458363> .

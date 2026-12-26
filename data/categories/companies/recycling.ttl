@@ -1,0 +1,92 @@
+</companies/recycling#id> a graphlist:Category ;
+    skos:prefLabel "Recycling Companies"@en ;
+    schema:description "Companies that collect, sort and process scrap metal, electronics and other materials so they can be used again."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Waste & recycling"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3821> , <http://data.europa.eu/cpv/cpv/90514000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/recycling#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/recycling#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is recycling materials or making the machines used for recycling, described as recyclers or recycling leaders in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/recycling#entry-radius-recycling> ,
+                 </companies/recycling#entry-redwood-materials> ,
+                 </companies/recycling#entry-remondis> ,
+                 </companies/recycling#entry-sims-recycling-solutions> ,
+                 </companies/recycling#entry-stena-metall> ,
+                 </companies/recycling#entry-tomra> ,
+                 </companies/recycling#entry-umicore> .
+
+</companies/recycling#entry-radius-recycling> a graphlist:SelectionEntry ;
+    graphlist:entity </company/radius-recycling#id> ;
+    graphlist:rationale "An American scrap recycling and steel manufacturing company in Portland, Oregon, formerly Schnitzer Steel, acquired by Toyota Tsusho in July 2025."@en ;
+    graphlist:citation </companies/recycling#citation-radius-recycling-1> .
+
+</companies/recycling#citation-radius-recycling-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Radius_Recycling> ;
+    dcterms:title "Radius Recycling - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-redwood-materials> a graphlist:SelectionEntry ;
+    graphlist:entity </company/redwood-materials#id> ;
+    graphlist:rationale "An American company in Carson City, Nevada, founded in 2017 by J. B. Straubel, which aims to recycle lithium-ion batteries and produce battery materials."@en ;
+    graphlist:citation </companies/recycling#citation-redwood-materials-1> .
+
+</companies/recycling#citation-redwood-materials-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Redwood_Materials> ;
+    dcterms:title "Redwood Materials - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-remondis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/remondis#id> ;
+    graphlist:rationale "A German company for recycling, water resource management and industrial services, ranked among the biggest recycling firms in the world, with over 800 locations in more than 30 countries."@en ;
+    graphlist:citation </companies/recycling#citation-remondis-1> .
+
+</companies/recycling#citation-remondis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Remondis> ;
+    dcterms:title "Remondis - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-sims-recycling-solutions> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sims-recycling-solutions#id> ;
+    graphlist:rationale "Described as the world's largest electrical and electronics recovery and recycling company, established in 1917 and renamed Sims Lifecycle Services in January 2020."@en ;
+    graphlist:citation </companies/recycling#citation-sims-recycling-solutions-1> .
+
+</companies/recycling#citation-sims-recycling-solutions-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sims_Recycling_Solutions> ;
+    dcterms:title "Sims Recycling Solutions - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-stena-metall> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stena-metall#id> ;
+    graphlist:rationale "A Swedish recycling company, the oldest part of the Stena Group, that also smelts metals including aluminum and operates in nine countries."@en ;
+    graphlist:citation </companies/recycling#citation-stena-metall-1> .
+
+</companies/recycling#citation-stena-metall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stena_Metall> ;
+    dcterms:title "Stena Metall - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-tomra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tomra#id> ;
+    graphlist:rationale "A Norwegian company that makes reverse vending machines for bottle and can recycling, and sorting machines for the food, recycling and mining industries."@en ;
+    graphlist:citation </companies/recycling#citation-tomra-1> .
+
+</companies/recycling#citation-tomra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tomra> ;
+    dcterms:title "Tomra - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/recycling#entry-umicore> a graphlist:SelectionEntry ;
+    graphlist:entity </company/umicore#id> ;
+    graphlist:rationale "A Belgian materials technology company, known as Union Minière before 2001, with businesses in refining and recycling precious metals."@en ;
+    graphlist:citation </companies/recycling#citation-umicore-1> .
+
+</companies/recycling#citation-umicore-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Umicore> ;
+    dcterms:title "Umicore - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

@@ -1,0 +1,137 @@
+</companies/hedge-funds#id> a graphlist:Category ;
+    skos:prefLabel "Hedge Funds"@en ;
+    schema:description "Hedge fund managers that invest on behalf of institutions and wealthy clients, described by independent sources."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/643> ;
+    skos:related </companies/asset-managers#id> , </companies/private-equity#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/hedge-funds#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hedge-funds#id> ;
+    graphlist:inclusionCriteria "Investment firms that independent reference sources describe as hedge funds or hedge fund managers. Entries state facts only and give no financial advice or performance claims."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/hedge-funds#entry-aqr> ,
+                 </companies/hedge-funds#entry-bridgewater> ,
+                 </companies/hedge-funds#entry-citadel> ,
+                 </companies/hedge-funds#entry-elliott> ,
+                 </companies/hedge-funds#entry-man-group> ,
+                 </companies/hedge-funds#entry-marshall-wace> ,
+                 </companies/hedge-funds#entry-millennium> ,
+                 </companies/hedge-funds#entry-pershing-square> ,
+                 </companies/hedge-funds#entry-point72> ,
+                 </companies/hedge-funds#entry-renaissance-technologies> ,
+                 </companies/hedge-funds#entry-two-sigma> .
+
+</companies/hedge-funds#entry-aqr> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aqr#id> ;
+    graphlist:rationale "A global investment management firm based in Greenwich, Connecticut, founded in 1998 by Cliff Asness, David Kabiller, John Liew and Robert Krail, offering quantitatively driven alternative and traditional investment vehicles."@en ;
+    graphlist:citation </companies/hedge-funds#citation-aqr-1> .
+
+</companies/hedge-funds#citation-aqr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AQR_Capital_Management> ;
+    dcterms:title "AQR Capital Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-bridgewater> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bridgewater#id> ;
+    graphlist:rationale "An American investment management firm headquartered in Westport, Connecticut, founded in 1975 by Ray Dalio, which serves institutional clients and pioneered the risk parity investment approach in 1996."@en ;
+    graphlist:citation </companies/hedge-funds#citation-bridgewater-1> .
+
+</companies/hedge-funds#citation-bridgewater-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bridgewater_Associates> ;
+    dcterms:title "Bridgewater Associates - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-citadel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/citadel#id> ;
+    graphlist:rationale "An American multinational hedge fund and financial services company founded in 1990 by Kenneth Griffin and headquartered in Miami, Florida, with over 3,100 employees."@en ;
+    graphlist:citation </companies/hedge-funds#citation-citadel-1> .
+
+</companies/hedge-funds#citation-citadel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Citadel_LLC> ;
+    dcterms:title "Citadel LLC - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-elliott> a graphlist:SelectionEntry ;
+    graphlist:entity </company/elliott#id> ;
+    graphlist:rationale "An American investment management firm and activist investor based in West Palm Beach, Florida, founded by Paul Singer and the management affiliate of the hedge funds Elliott Associates and Elliott International."@en ;
+    graphlist:citation </companies/hedge-funds#citation-elliott-1> .
+
+</companies/hedge-funds#citation-elliott-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Elliott_Investment_Management> ;
+    dcterms:title "Elliott Investment Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-man-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/man-group#id> ;
+    graphlist:rationale "An active investment management business listed on the London Stock Exchange that provides investment funds in liquid and private markets, and was a sponsor of the Man Booker Prize from 2002 to 2019."@en ;
+    graphlist:citation </companies/hedge-funds#citation-man-group-1> .
+
+</companies/hedge-funds#citation-man-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Man_Group> ;
+    dcterms:title "Man Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-marshall-wace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marshall-wace#id> ;
+    graphlist:rationale "A British hedge fund headquartered in London, founded by Paul Marshall and Ian Wace in 1997."@en ;
+    graphlist:citation </companies/hedge-funds#citation-marshall-wace-1> .
+
+</companies/hedge-funds#citation-marshall-wace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marshall_Wace> ;
+    dcterms:title "Marshall Wace - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-millennium> a graphlist:SelectionEntry ;
+    graphlist:entity </company/millennium#id> ;
+    graphlist:rationale "An investment management firm with a multistrategy hedge fund offering, operating in America, Europe and Asia, with a record of hedge fund investing since its inception in 1989."@en ;
+    graphlist:citation </companies/hedge-funds#citation-millennium-1> .
+
+</companies/hedge-funds#citation-millennium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Millennium_Management> ;
+    dcterms:title "Millennium Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-pershing-square> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pershing-square#id> ;
+    graphlist:rationale "An American hedge fund based in New York City that specializes in activist investments, founded on 1 January 2004 by Bill Ackman."@en ;
+    graphlist:citation </companies/hedge-funds#citation-pershing-square-1> .
+
+</companies/hedge-funds#citation-pershing-square-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pershing_Square_Capital_Management> ;
+    dcterms:title "Pershing Square Capital Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-point72> a graphlist:SelectionEntry ;
+    graphlist:entity </company/point72#id> ;
+    graphlist:rationale "An American hedge fund founded in 2014 by Steve Cohen as a family office, which reopened to external investors in 2018, with its office in Stamford, Connecticut."@en ;
+    graphlist:citation </companies/hedge-funds#citation-point72-1> .
+
+</companies/hedge-funds#citation-point72-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Point72_Asset_Management> ;
+    dcterms:title "Point72 Asset Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-renaissance-technologies> a graphlist:SelectionEntry ;
+    graphlist:entity </company/renaissance-technologies#id> ;
+    graphlist:rationale "An American hedge fund based in East Setauket, New York, that specializes in systematic trading using quantitative models and originated as Monemetrics, founded in 1978 by the mathematician Jim Simons."@en ;
+    graphlist:citation </companies/hedge-funds#citation-renaissance-technologies-1> .
+
+</companies/hedge-funds#citation-renaissance-technologies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Renaissance_Technologies> ;
+    dcterms:title "Renaissance Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hedge-funds#entry-two-sigma> a graphlist:SelectionEntry ;
+    graphlist:entity </company/two-sigma#id> ;
+    graphlist:rationale "An American hedge fund headquartered in New York City that uses artificial intelligence, machine learning and distributed computing in its trading strategies."@en ;
+    graphlist:citation </companies/hedge-funds#citation-two-sigma-1> .
+
+</companies/hedge-funds#citation-two-sigma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Two_Sigma> ;
+    dcterms:title "Two Sigma - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

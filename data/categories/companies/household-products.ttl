@@ -1,0 +1,125 @@
+</companies/household-products#id> a graphlist:Category ;
+    skos:prefLabel "Household and Cleaning Product Companies"@en ;
+    schema:description "Companies that make cleaning products, detergents and other household goods."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Home & kitchen"@en ;
+    skos:related </companies/beauty#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/household-products#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/household-products#id> ;
+    graphlist:inclusionCriteria "Companies whose main products include household cleaning supplies, detergents or consumer chemicals, described as household or cleaning product makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/household-products#entry-church-and-dwight> ,
+                 </companies/household-products#entry-clorox> ,
+                 </companies/household-products#entry-colgate-palmolive> ,
+                 </companies/household-products#entry-ecover> ,
+                 </companies/household-products#entry-henkel> ,
+                 </companies/household-products#entry-kao> ,
+                 </companies/household-products#entry-lion> ,
+                 </companies/household-products#entry-procter-and-gamble> ,
+                 </companies/household-products#entry-reckitt> ,
+                 </companies/household-products#entry-sc-johnson> .
+
+</companies/household-products#entry-church-and-dwight> a graphlist:SelectionEntry ;
+    graphlist:entity </company/church-and-dwight#id> ;
+    graphlist:rationale "An American consumer packaged goods company headquartered in Ewing Township, New Jersey, that manufactures and markets household, personal-care and specialty products."@en ;
+    graphlist:citation </companies/household-products#citation-church-and-dwight-1> .
+
+</companies/household-products#citation-church-and-dwight-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Church_%26_Dwight> ;
+    dcterms:title "Church & Dwight - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-clorox> a graphlist:SelectionEntry ;
+    graphlist:entity </company/clorox#id> ;
+    graphlist:rationale "An American multinational manufacturer and marketer of consumer and professional products, formerly the Clorox Chemical Company."@en ;
+    graphlist:citation </companies/household-products#citation-clorox-1> .
+
+</companies/household-products#citation-clorox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Clorox> ;
+    dcterms:title "Clorox - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-colgate-palmolive> a graphlist:SelectionEntry ;
+    graphlist:entity </company/colgate-palmolive#id> ;
+    graphlist:rationale "An American multinational consumer products company headquartered on Park Avenue in Midtown Manhattan, New York City."@en ;
+    graphlist:citation </companies/household-products#citation-colgate-palmolive-1> .
+
+</companies/household-products#citation-colgate-palmolive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Colgate-Palmolive> ;
+    dcterms:title "Colgate-Palmolive - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-ecover> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ecover#id> ;
+    graphlist:rationale "A Belgian company that manufactures ecologically sound cleaning products made from plant-based and mineral ingredients, owned by S. C. Johnson & Son since 2017."@en ;
+    graphlist:citation </companies/household-products#citation-ecover-1> .
+
+</companies/household-products#citation-ecover-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ecover> ;
+    dcterms:title "Ecover - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-henkel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/henkel#id> ;
+    graphlist:rationale "A German multinational chemical and consumer goods company headquartered in Düsseldorf and founded in 1876."@en ;
+    graphlist:citation </companies/household-products#citation-henkel-1> .
+
+</companies/household-products#citation-henkel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Henkel> ;
+    dcterms:title "Henkel - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-kao> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kao#id> ;
+    graphlist:rationale "A Japanese global chemical and cosmetics company headquartered in Tokyo."@en ;
+    graphlist:citation </companies/household-products#citation-kao-1> .
+
+</companies/household-products#citation-kao-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kao_Corporation> ;
+    dcterms:title "Kao Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-lion> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lion#id> ;
+    graphlist:rationale "A Japanese multinational manufacturer of detergent, soap, medications, oral hygiene products and other toiletries."@en ;
+    graphlist:citation </companies/household-products#citation-lion-1> .
+
+</companies/household-products#citation-lion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lion_Corporation> ;
+    dcterms:title "Lion Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-procter-and-gamble> a graphlist:SelectionEntry ;
+    graphlist:entity </company/procter-and-gamble#id> ;
+    graphlist:rationale "An American multinational consumer goods corporation incorporated and headquartered in Cincinnati, Ohio, founded in 1837 by William Procter and James Gamble."@en ;
+    graphlist:citation </companies/household-products#citation-procter-and-gamble-1> .
+
+</companies/household-products#citation-procter-and-gamble-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Procter_%26_Gamble> ;
+    dcterms:title "Procter & Gamble - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-reckitt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/reckitt#id> ;
+    graphlist:rationale "A British multinational consumer goods company headquartered in Slough that manufactures health and hygiene products, with brands including the antiseptic Dettol."@en ;
+    graphlist:citation </companies/household-products#citation-reckitt-1> .
+
+</companies/household-products#citation-reckitt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Reckitt> ;
+    dcterms:title "Reckitt - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/household-products#entry-sc-johnson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sc-johnson#id> ;
+    graphlist:rationale "An American multinational corporation and privately held manufacturer of household cleaning supplies and other consumer chemicals."@en ;
+    graphlist:citation </companies/household-products#citation-sc-johnson-1> .
+
+</companies/household-products#citation-sc-johnson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S._C._Johnson_%26_Son> ;
+    dcterms:title "S. C. Johnson & Son - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/hyundai#id> a schema:Organization ;
+    schema:name "Hyundai Motor Company"@en ;
+    schema:url <https://www.hyundai.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55931> .

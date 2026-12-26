@@ -1,0 +1,4 @@
+</company/stora-enso#id> a schema:Organization ;
+    schema:name "Stora Enso"@en ;
+    schema:url <https://www.storaenso.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q747265> .

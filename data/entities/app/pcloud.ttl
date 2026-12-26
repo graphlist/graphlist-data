@@ -1,0 +1,4 @@
+</app/pcloud#id> a schema:Service ;
+    schema:name "pCloud"@en ;
+    schema:url <https://www.pcloud.com/eu> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25484955> .

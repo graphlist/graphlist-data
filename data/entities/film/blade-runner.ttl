@@ -1,0 +1,3 @@
+</film/blade-runner#id> a schema:Movie ;
+    schema:name "Blade Runner"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q184843> .

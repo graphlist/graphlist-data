@@ -1,0 +1,4 @@
+</company/upm#id> a schema:Organization ;
+    schema:name "UPM"@en ;
+    schema:url <http://www.upm.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1890664> .

@@ -1,0 +1,4 @@
+</company/europa-park#id> a schema:Organization ;
+    schema:name "Europa-Park"@en ;
+    schema:url <https://www.europapark.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q159144> .

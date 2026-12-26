@@ -1,0 +1,4 @@
+</company/tetra-pak#id> a schema:Organization ;
+    schema:name "Tetra Pak"@en ;
+    schema:url <https://www.tetrapak.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q659200> .

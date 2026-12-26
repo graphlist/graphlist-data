@@ -1,0 +1,5 @@
+</app/clipchamp#id> a schema:SoftwareApplication ;
+    schema:name "Microsoft Clipchamp"@en ;
+    schema:url <https://clipchamp.com/en/> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106615404> .

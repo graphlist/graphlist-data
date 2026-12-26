@@ -1,0 +1,103 @@
+</apps/note-taking#id> a graphlist:Category ;
+    skos:prefLabel "Note-Taking Apps"@en ;
+    schema:description "Apps for writing and organizing notes, from synced notebooks to Markdown knowledge bases."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Productivity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q5155929> ;
+    skos:related </apps/office-suites#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/note-taking#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/note-taking#id> ;
+    graphlist:inclusionCriteria "Note-taking applications available on several platforms, described as note-taking software in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/note-taking#entry-evernote> ,
+                 </apps/note-taking#entry-google-keep> ,
+                 </apps/note-taking#entry-joplin> ,
+                 </apps/note-taking#entry-logseq> ,
+                 </apps/note-taking#entry-notion> ,
+                 </apps/note-taking#entry-obsidian> ,
+                 </apps/note-taking#entry-onenote> ,
+                 </apps/note-taking#entry-simplenote> .
+
+</apps/note-taking#entry-evernote> a graphlist:SelectionEntry ;
+    graphlist:entity </app/evernote#id> ;
+    graphlist:rationale "A note-taking and task-management application developed by the Evernote Corporation, founded in 2007 by Stepan Pachikov."@en ;
+    graphlist:citation </apps/note-taking#citation-evernote-1> .
+
+</apps/note-taking#citation-evernote-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evernote> ;
+    dcterms:title "Evernote - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-google-keep> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-keep#id> ;
+    graphlist:rationale "A note-taking service from Google, part of its free, web-based Google Docs Editors suite, available on the web and on Android and iOS."@en ;
+    graphlist:citation </apps/note-taking#citation-google-keep-1> .
+
+</apps/note-taking#citation-google-keep-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Keep> ;
+    dcterms:title "Google Keep - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-joplin> a graphlist:SelectionEntry ;
+    graphlist:entity </app/joplin#id> ;
+    graphlist:rationale "A free and open-source note-taking and to-do list application for desktop, mobile and terminal, written in JavaScript."@en ;
+    graphlist:citation </apps/note-taking#citation-joplin-1> .
+
+</apps/note-taking#citation-joplin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Joplin_(software)> ;
+    dcterms:title "Joplin (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-logseq> a graphlist:SelectionEntry ;
+    graphlist:entity </app/logseq#id> ;
+    graphlist:rationale "A free and open-source personal knowledge base and note-taking application that can store data locally, supporting Markdown and org-mode syntax."@en ;
+    graphlist:citation </apps/note-taking#citation-logseq-1> .
+
+</apps/note-taking#citation-logseq-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Logseq> ;
+    dcterms:title "Logseq - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-notion> a graphlist:SelectionEntry ;
+    graphlist:entity </app/notion#id> ;
+    graphlist:rationale "A productivity and note-taking application developed by Notion Labs, Inc. for notetaking, knowledge management and project and task tracking, first released in 2016."@en ;
+    graphlist:citation </apps/note-taking#citation-notion-1> .
+
+</apps/note-taking#citation-notion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Notion_(productivity_software)> ;
+    dcterms:title "Notion (productivity software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-obsidian> a graphlist:SelectionEntry ;
+    graphlist:entity </app/obsidian#id> ;
+    graphlist:rationale "A personal knowledge base and note-taking application that works on Markdown files, free for personal and commercial use, on desktop and mobile."@en ;
+    graphlist:citation </apps/note-taking#citation-obsidian-1> .
+
+</apps/note-taking#citation-obsidian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Obsidian_(software)> ;
+    dcterms:title "Obsidian (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-onenote> a graphlist:SelectionEntry ;
+    graphlist:entity </app/onenote#id> ;
+    graphlist:rationale "A note-taking program developed by Microsoft, free on all platforms since 2014, for free-form information gathering and multi-user collaboration."@en ;
+    graphlist:citation </apps/note-taking#citation-onenote-1> .
+
+</apps/note-taking#citation-onenote-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_OneNote> ;
+    dcterms:title "Microsoft OneNote - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/note-taking#entry-simplenote> a graphlist:SelectionEntry ;
+    graphlist:entity </app/simplenote#id> ;
+    graphlist:rationale "A note-taking application with Markdown support, accessible in web browsers and with apps for Android, Linux, Windows, iOS and macOS."@en ;
+    graphlist:citation </apps/note-taking#citation-simplenote-1> .
+
+</apps/note-taking#citation-simplenote-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Simplenote> ;
+    dcterms:title "Simplenote - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

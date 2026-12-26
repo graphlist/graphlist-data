@@ -1,0 +1,4 @@
+</company/tti#id> a schema:Organization ;
+    schema:name "Techtronic Industries"@en ;
+    schema:url <https://www.ttigroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2399612> .

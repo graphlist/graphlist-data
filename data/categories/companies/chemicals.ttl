@@ -1,0 +1,81 @@
+</companies/chemicals#id> a graphlist:Category ;
+    skos:prefLabel "Chemical Companies"@en ;
+    schema:description "Multinational producers of basic, specialty and polymer chemicals."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/201> ;
+    graphlist:memberType schema:Organization .
+
+</companies/chemicals#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/chemicals#id> ;
+    graphlist:inclusionCriteria "Multinational chemical manufacturers, described as chemical companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/chemicals#entry-basf> ,
+                 </companies/chemicals#entry-covestro> ,
+                 </companies/chemicals#entry-dow> ,
+                 </companies/chemicals#entry-dupont> ,
+                 </companies/chemicals#entry-evonik> ,
+                 </companies/chemicals#entry-lyondellbasell> .
+
+</companies/chemicals#entry-basf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/basf#id> ;
+    graphlist:rationale "A German multinational chemical company that began as a dye maker in 1865, with subsidiaries and joint ventures in more than 80 countries."@en ;
+    graphlist:citation </companies/chemicals#citation-basf-1> .
+
+</companies/chemicals#citation-basf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BASF> ;
+    dcterms:title "BASF - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chemicals#entry-covestro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/covestro#id> ;
+    graphlist:rationale "A German producer of polyurethane and polycarbonate raw materials, formed in 2015 as a spin-off from Bayer."@en ;
+    graphlist:citation </companies/chemicals#citation-covestro-1> .
+
+</companies/chemicals#citation-covestro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Covestro> ;
+    dcterms:title "Covestro - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chemicals#entry-dow> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dow#id> ;
+    graphlist:rationale "An American multinational chemical corporation in Midland, Michigan, present in approximately 160 countries."@en ;
+    graphlist:citation </companies/chemicals#citation-dow-1> .
+
+</companies/chemicals#citation-dow-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dow_Inc.> ;
+    dcterms:title "Dow Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chemicals#entry-dupont> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dupont#id> ;
+    graphlist:rationale "An American company formed in 1802 that produces products for the healthcare, water, construction and industrial markets."@en ;
+    graphlist:citation </companies/chemicals#citation-dupont-1> .
+
+</companies/chemicals#citation-dupont-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DuPont> ;
+    dcterms:title "DuPont - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chemicals#entry-evonik> a graphlist:SelectionEntry ;
+    graphlist:entity </company/evonik#id> ;
+    graphlist:rationale "A German chemicals company in Essen, founded in 2007, with about 31,000 employees and activities in more than 100 countries."@en ;
+    graphlist:citation </companies/chemicals#citation-evonik-1> .
+
+</companies/chemicals#citation-evonik-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Evonik_Industries> ;
+    dcterms:title "Evonik Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chemicals#entry-lyondellbasell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lyondellbasell#id> ;
+    graphlist:rationale "A chemical company incorporated in the Netherlands and headquartered in Houston, formed in December 2007, and the largest licensor of polyethylene and polypropylene technologies."@en ;
+    graphlist:citation </companies/chemicals#citation-lyondellbasell-1> .
+
+</companies/chemicals#citation-lyondellbasell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LyondellBasell> ;
+    dcterms:title "LyondellBasell - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

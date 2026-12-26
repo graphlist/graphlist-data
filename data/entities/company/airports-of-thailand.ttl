@@ -1,0 +1,4 @@
+</company/airports-of-thailand#id> a schema:Organization ;
+    schema:name "Airports of Thailand"@en ;
+    schema:url <http://www.airportthai.co.th/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q409075> .

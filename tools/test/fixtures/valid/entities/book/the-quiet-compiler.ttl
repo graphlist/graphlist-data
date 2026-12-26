@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</book/the-quiet-compiler#id> a schema:Book ;
+    schema:name "The Quiet Compiler"@en ;
+    schema:isbn "9780000000042" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900204> .

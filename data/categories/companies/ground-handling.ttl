@@ -1,0 +1,69 @@
+</companies/ground-handling#id> a graphlist:Category ;
+    skos:prefLabel "Ground Handling Companies"@en ;
+    schema:description "Companies that handle aircraft, passengers, baggage and cargo for airlines at airports."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/ground-handling#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ground-handling#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is airport ground handling for airlines, including aircraft, baggage and cargo handling, described as ground handling or airport services companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/ground-handling#entry-aviapartner> ,
+                 </companies/ground-handling#entry-dnata> ,
+                 </companies/ground-handling#entry-menzies-aviation> ,
+                 </companies/ground-handling#entry-sats> ,
+                 </companies/ground-handling#entry-swissport> .
+
+</companies/ground-handling#entry-aviapartner> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aviapartner#id> ;
+    graphlist:rationale "A Belgian company with origins dating back to 1949 that provides ground handling services at 72 airports in Belgium, France, Germany, Italy, Spain and the Netherlands."@en ;
+    graphlist:citation </companies/ground-handling#citation-aviapartner-1> .
+
+</companies/ground-handling#citation-aviapartner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aviapartner> ;
+    dcterms:title "Aviapartner - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ground-handling#entry-dnata> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dnata#id> ;
+    graphlist:rationale "An Emirati airport services provider that offers aircraft ground handling, cargo, travel and flight catering services across five continents."@en ;
+    graphlist:citation </companies/ground-handling#citation-dnata-1> .
+
+</companies/ground-handling#citation-dnata-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dnata> ;
+    dcterms:title "Dnata - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ground-handling#entry-menzies-aviation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/menzies-aviation#id> ;
+    graphlist:rationale "A British multinational aviation services company headquartered in London that provides ground handling, cargo handling, fuelling and lounge services at airports worldwide."@en ;
+    graphlist:citation </companies/ground-handling#citation-menzies-aviation-1> .
+
+</companies/ground-handling#citation-menzies-aviation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Menzies_Aviation> ;
+    dcterms:title "Menzies Aviation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ground-handling#entry-sats> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sats#id> ;
+    graphlist:rationale "A Singaporean airport services company, established in 1972, that is the main ground handling and in-flight catering provider at Changi Airport."@en ;
+    graphlist:citation </companies/ground-handling#citation-sats-1> .
+
+</companies/ground-handling#citation-sats-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SATS_Ltd> ;
+    dcterms:title "SATS Ltd - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ground-handling#entry-swissport> a graphlist:SelectionEntry ;
+    graphlist:entity </company/swissport#id> ;
+    graphlist:rationale "A Swiss aviation services company headquartered in Zürich that provides airport ground handling, lounge hospitality and cargo handling services."@en ;
+    graphlist:citation </companies/ground-handling#citation-swissport-1> .
+
+</companies/ground-handling#citation-swissport-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Swissport> ;
+    dcterms:title "Swissport - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

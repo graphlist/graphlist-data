@@ -1,0 +1,4 @@
+</company/jb-hunt#id> a schema:Organization ;
+    schema:name "J.B. Hunt"@en ;
+    schema:url <https://www.jbhunt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4041705> .

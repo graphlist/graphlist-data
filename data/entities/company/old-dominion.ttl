@@ -1,0 +1,4 @@
+</company/old-dominion#id> a schema:Organization ;
+    schema:name "Old Dominion Freight Line"@en ;
+    schema:url <https://www.odfl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7083862> .

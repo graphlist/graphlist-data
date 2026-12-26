@@ -1,0 +1,4 @@
+</company/chime#id> a schema:Organization ;
+    schema:name "Chime"@en ;
+    schema:url <https://www.chime.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q85752013> .

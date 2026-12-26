@@ -1,0 +1,4 @@
+</company/oracle-health#id> a schema:Organization ;
+    schema:name "Oracle Health"@en ;
+    schema:url <https://www.oracle.com/health/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1055390> .

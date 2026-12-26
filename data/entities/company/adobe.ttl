@@ -1,0 +1,4 @@
+</company/adobe#id> a schema:Organization ;
+    schema:name "Adobe"@en ;
+    schema:url <https://www.adobe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11463> .

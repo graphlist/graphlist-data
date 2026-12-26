@@ -1,0 +1,4 @@
+</company/nio#id> a schema:Organization ;
+    schema:name "Nio Inc."@en ;
+    schema:url <https://www.nio.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29921278> .

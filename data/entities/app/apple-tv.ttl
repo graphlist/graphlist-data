@@ -1,0 +1,5 @@
+</app/apple-tv#id> a schema:SoftwareApplication ;
+    schema:name "Apple TV"@en ;
+    schema:url <https://tv.apple.com/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q62446736> .

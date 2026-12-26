@@ -1,0 +1,4 @@
+</company/church-and-dwight#id> a schema:Organization ;
+    schema:name "Church & Dwight"@en ;
+    schema:url <https://www.churchdwight.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5116536> .

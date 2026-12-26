@@ -1,0 +1,4 @@
+</company/vinci-airports#id> a schema:Organization ;
+    schema:name "Vinci Airports"@en ;
+    schema:url <https://www.vinci-airports.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3559968> .

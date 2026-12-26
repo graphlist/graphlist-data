@@ -1,0 +1,4 @@
+</company/burger-king#id> a schema:Organization ;
+    schema:name "Burger King"@en ;
+    schema:url <https://www.bk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q177054> .

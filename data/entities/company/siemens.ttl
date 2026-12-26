@@ -1,0 +1,4 @@
+</company/siemens#id> a schema:Organization ;
+    schema:name "Siemens"@en ;
+    schema:url <https://www.siemens.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q81230> .

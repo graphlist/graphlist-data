@@ -1,0 +1,4 @@
+</company/lego-group#id> a schema:Organization ;
+    schema:name "The Lego Group"@en ;
+    schema:url <https://www.lego.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1063455> .

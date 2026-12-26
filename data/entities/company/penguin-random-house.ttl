@@ -1,0 +1,4 @@
+</company/penguin-random-house#id> a schema:Organization ;
+    schema:name "Penguin Random House"@en ;
+    schema:url <https://global.penguinrandomhouse.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2908540> .

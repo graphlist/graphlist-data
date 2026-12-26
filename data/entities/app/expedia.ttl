@@ -1,0 +1,5 @@
+</app/expedia#id> a schema:Service ;
+    schema:name "Expedia"@en ;
+    schema:url <https://www.expedia.com> ;
+    schema:provider </company/expedia-group#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1418432> .

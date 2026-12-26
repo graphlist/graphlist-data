@@ -1,0 +1,4 @@
+</company/ceva#id> a schema:Organization ;
+    schema:name "Ceva Santé Animale"@en ;
+    schema:url <https://www.ceva.com/fr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56316871> .

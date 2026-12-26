@@ -1,0 +1,4 @@
+</company/zipline#id> a schema:Organization ;
+    schema:name "Zipline"@en ;
+    schema:url <https://www.zipline.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30271968> .

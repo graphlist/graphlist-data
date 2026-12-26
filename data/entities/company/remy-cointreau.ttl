@@ -1,0 +1,4 @@
+</company/remy-cointreau#id> a schema:Organization ;
+    schema:name "Rémy Cointreau"@en ;
+    schema:url <https://www.remy-cointreau.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1345059> .

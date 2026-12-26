@@ -1,0 +1,4 @@
+</company/zoox#id> a schema:Organization ;
+    schema:name "Zoox"@en ;
+    schema:url <https://zoox.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65121026> .

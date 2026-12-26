@@ -1,0 +1,4 @@
+</company/lenzing#id> a schema:Organization ;
+    schema:name "Lenzing"@en ;
+    schema:url <http://www.lenzing.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q873450> .

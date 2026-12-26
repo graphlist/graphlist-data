@@ -1,0 +1,81 @@
+</books/travel-writing#id> a graphlist:Category ;
+    skos:prefLabel "Travel Writing"@en ;
+    schema:description "Travel books called classics of the genre or among the best-selling travel books."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026200> ;
+    skos:related </books/nature-writing#id> ;
+    graphlist:memberType schema:Book .
+
+</books/travel-writing#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/travel-writing#id> ;
+    graphlist:inclusionCriteria "Travel books that independent sources call classics or among the most influential of their genre, or that document sales as one of the best-selling travel books."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/travel-writing#entry-a-short-walk-in-the-hindu-kush> ,
+                 </books/travel-writing#entry-arabian-sands> ,
+                 </books/travel-writing#entry-the-great-railway-bazaar> ,
+                 </books/travel-writing#entry-the-innocents-abroad> ,
+                 </books/travel-writing#entry-the-road-to-oxiana> ,
+                 </books/travel-writing#entry-the-songlines> .
+
+</books/travel-writing#entry-a-short-walk-in-the-hindu-kush> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-short-walk-in-the-hindu-kush#id> ;
+    graphlist:rationale "Eric Newby's 1958 account of an expedition in Afghanistan, which has sold over 500,000 copies in paperback and which critics agree is very funny."@en ;
+    graphlist:citation </books/travel-writing#citation-a-short-walk-in-the-hindu-kush-1> .
+
+</books/travel-writing#citation-a-short-walk-in-the-hindu-kush-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Short_Walk_in_the_Hindu_Kush> ;
+    dcterms:title "A Short Walk in the Hindu Kush - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/travel-writing#entry-arabian-sands> a graphlist:SelectionEntry ;
+    graphlist:entity </book/arabian-sands#id> ;
+    graphlist:rationale "Wilfred Thesiger's 1959 book on his travels in the Arabian Peninsula from 1945 to 1950, including two crossings of the Empty Quarter, considered a classic of travel literature."@en ;
+    graphlist:citation </books/travel-writing#citation-arabian-sands-1> .
+
+</books/travel-writing#citation-arabian-sands-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arabian_Sands> ;
+    dcterms:title "Arabian Sands - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/travel-writing#entry-the-great-railway-bazaar> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-great-railway-bazaar#id> ;
+    graphlist:rationale "Paul Theroux's 1975 account of a train journey through Asia, widely regarded as a classic of travel writing, which sold 1.5 million copies on release."@en ;
+    graphlist:citation </books/travel-writing#citation-the-great-railway-bazaar-1> .
+
+</books/travel-writing#citation-the-great-railway-bazaar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Great_Railway_Bazaar> ;
+    dcterms:title "The Great Railway Bazaar - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/travel-writing#entry-the-innocents-abroad> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-innocents-abroad#id> ;
+    graphlist:rationale "Mark Twain's 1869 humorous account of a steamship excursion through Europe and the Holy Land, his best-selling work in his lifetime and one of the best-selling travel books of all time."@en ;
+    graphlist:citation </books/travel-writing#citation-the-innocents-abroad-1> .
+
+</books/travel-writing#citation-the-innocents-abroad-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Innocents_Abroad> ;
+    dcterms:title "The Innocents Abroad - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/travel-writing#entry-the-road-to-oxiana> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-road-to-oxiana#id> ;
+    graphlist:rationale "Robert Byron's 1937 travelogue of Persia and Afghanistan, considered one of the most influential travel books of the 1930s."@en ;
+    graphlist:citation </books/travel-writing#citation-the-road-to-oxiana-1> .
+
+</books/travel-writing#citation-the-road-to-oxiana-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Road_to_Oxiana> ;
+    dcterms:title "The Road to Oxiana - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/travel-writing#entry-the-songlines> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-songlines#id> ;
+    graphlist:rationale "Bruce Chatwin's 1987 book on the songs of Aboriginal Australians and their link to nomadic travel, his most famous work and a best seller in the United States and United Kingdom."@en ;
+    graphlist:citation </books/travel-writing#citation-the-songlines-1> .
+
+</books/travel-writing#citation-the-songlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Songlines> ;
+    dcterms:title "The Songlines - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/the-warmth-of-other-suns#id> a schema:Book ;
+    schema:name "The Warmth of Other Suns"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7773566> .

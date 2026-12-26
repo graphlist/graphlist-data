@@ -1,0 +1,4 @@
+</company/vitamix#id> a schema:Organization ;
+    schema:name "Vitamix"@en ;
+    schema:url <https://www.vitamix.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17091082> .

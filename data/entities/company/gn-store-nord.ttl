@@ -1,0 +1,4 @@
+</company/gn-store-nord#id> a schema:Organization ;
+    schema:name "GN Store Nord"@en ;
+    schema:url <https://www.gn.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1544339> .

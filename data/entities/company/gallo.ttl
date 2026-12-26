@@ -1,0 +1,4 @@
+</company/gallo#id> a schema:Organization ;
+    schema:name "Gallo"@en ;
+    schema:url <https://www.gallo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5324773> .

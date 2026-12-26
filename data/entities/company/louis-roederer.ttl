@@ -1,0 +1,4 @@
+</company/louis-roederer#id> a schema:Organization ;
+    schema:name "Louis Roederer"@en ;
+    schema:url <https://www.louis-roederer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2370018> .

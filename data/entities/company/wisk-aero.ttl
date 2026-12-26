@@ -1,0 +1,4 @@
+</company/wisk-aero#id> a schema:Organization ;
+    schema:name "Wisk Aero"@en ;
+    schema:url <https://wisk.aero/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q111950315> .

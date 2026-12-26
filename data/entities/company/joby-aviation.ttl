@@ -1,0 +1,4 @@
+</company/joby-aviation#id> a schema:Organization ;
+    schema:name "Joby Aviation"@en ;
+    schema:url <https://www.jobyaviation.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54933259> .

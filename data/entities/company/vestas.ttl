@@ -1,0 +1,4 @@
+</company/vestas#id> a schema:Organization ;
+    schema:name "Vestas"@en ;
+    schema:url <https://www.vestas.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q868259> .

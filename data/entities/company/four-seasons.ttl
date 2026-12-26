@@ -1,0 +1,4 @@
+</company/four-seasons#id> a schema:Organization ;
+    schema:name "Four Seasons Hotels and Resorts"@en ;
+    schema:url <https://www.fourseasons.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1424786> .

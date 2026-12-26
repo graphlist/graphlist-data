@@ -1,0 +1,81 @@
+</companies/neobanks#id> a graphlist:Category ;
+    skos:prefLabel "Digital Banks (Neobanks)"@en ;
+    schema:description "Banks and financial technology companies that offer banking mainly through a mobile app, not branches."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/66112000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/neobanks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/neobanks#id> ;
+    graphlist:inclusionCriteria "Digital banks and neobanks that offer accounts mainly through a mobile app, are regulated in the countries they serve, and are documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/neobanks#entry-chime> ,
+                 </companies/neobanks#entry-monzo> ,
+                 </companies/neobanks#entry-n26> ,
+                 </companies/neobanks#entry-nubank> ,
+                 </companies/neobanks#entry-revolut> ,
+                 </companies/neobanks#entry-starling-bank> .
+
+</companies/neobanks#entry-chime> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chime#id> ;
+    graphlist:rationale "An American financial technology company that offers fee-free mobile banking through partner banks, and has been publicly traded on the Nasdaq since June 2025."@en ;
+    graphlist:citation </companies/neobanks#citation-chime-1> .
+
+</companies/neobanks#citation-chime-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chime_(company)> ;
+    dcterms:title "Chime (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/neobanks#entry-monzo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/monzo#id> ;
+    graphlist:rationale "A British online bank based in London that began with a mobile app and a prepaid debit card, and reported more than 15.2 million customers as of May 2026."@en ;
+    graphlist:citation </companies/neobanks#citation-monzo-1> .
+
+</companies/neobanks#citation-monzo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monzo> ;
+    dcterms:title "Monzo - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/neobanks#entry-n26> a graphlist:SelectionEntry ;
+    graphlist:entity </company/n26#id> ;
+    graphlist:rationale "A German neobank based in Berlin, founded in 2013, operating in several European Union countries that are part of the Single Euro Payments Area."@en ;
+    graphlist:citation </companies/neobanks#citation-n26-1> .
+
+</companies/neobanks#citation-n26-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/N26> ;
+    dcterms:title "N26 - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/neobanks#entry-nubank> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nubank#id> ;
+    graphlist:rationale "A Brazilian neobank in São Paulo, regulated by the Central Bank of Brazil, and the largest fintech bank in Latin America with 143 million customers as of September 2026."@en ;
+    graphlist:citation </companies/neobanks#citation-nubank-1> .
+
+</companies/neobanks#citation-nubank-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nubank> ;
+    dcterms:title "Nubank - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/neobanks#entry-revolut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/revolut#id> ;
+    graphlist:rationale "A British neobank and financial technology company founded in 2015, offering free and subscription-based digital banking mainly through a mobile app."@en ;
+    graphlist:citation </companies/neobanks#citation-revolut-1> .
+
+</companies/neobanks#citation-revolut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Revolut> ;
+    dcterms:title "Revolut - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/neobanks#entry-starling-bank> a graphlist:SelectionEntry ;
+    graphlist:entity </company/starling-bank#id> ;
+    graphlist:rationale "A licensed and regulated British digital bank founded in 2014 by Anne Boden, offering personal and business accounts through a mobile app."@en ;
+    graphlist:citation </companies/neobanks#citation-starling-bank-1> .
+
+</companies/neobanks#citation-starling-bank-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Starling_Bank> ;
+    dcterms:title "Starling Bank - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

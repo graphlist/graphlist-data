@@ -1,0 +1,4 @@
+</company/panasonic#id> a schema:Organization ;
+    schema:name "Panasonic"@en ;
+    schema:url <https://www.panasonic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53247> .

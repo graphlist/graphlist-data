@@ -1,0 +1,4 @@
+</company/herc#id> a schema:Organization ;
+    schema:name "Herc Rentals"@en ;
+    schema:url <https://hercrentals.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q114487859> .

@@ -1,0 +1,4 @@
+</company/philips#id> a schema:Organization ;
+    schema:name "Philips"@en ;
+    schema:url <https://www.philips.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q170416> .

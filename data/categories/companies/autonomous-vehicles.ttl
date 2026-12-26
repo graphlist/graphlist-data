@@ -1,0 +1,70 @@
+</companies/autonomous-vehicles#id> a graphlist:Category ;
+    skos:prefLabel "Autonomous Driving Companies"@en ;
+    schema:description "Companies developing self-driving cars, robotaxis and driverless trucks."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Emerging technology"@en ;
+    skos:related </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/autonomous-vehicles#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/autonomous-vehicles#id> ;
+    graphlist:inclusionCriteria "Companies that develop autonomous driving technology or driverless vehicles, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/autonomous-vehicles#entry-aurora> ,
+                 </companies/autonomous-vehicles#entry-pony-ai> ,
+                 </companies/autonomous-vehicles#entry-waymo> ,
+                 </companies/autonomous-vehicles#entry-weride> ,
+                 </companies/autonomous-vehicles#entry-zoox> .
+
+</companies/autonomous-vehicles#entry-aurora> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aurora#id> ;
+    graphlist:rationale "A self-driving vehicle technology company in Pittsburgh that has developed the Aurora Driver."@en ;
+    graphlist:citation </companies/autonomous-vehicles#citation-aurora-1> .
+
+</companies/autonomous-vehicles#citation-aurora-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aurora_Innovation> ;
+    dcterms:title "Aurora Innovation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/autonomous-vehicles#entry-pony-ai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pony-ai#id> ;
+    graphlist:rationale "A Chinese autonomous vehicle technology company co-located in Silicon Valley, Beijing and Guangzhou."@en ;
+    graphlist:citation </companies/autonomous-vehicles#citation-pony-ai-1> .
+
+</companies/autonomous-vehicles#citation-pony-ai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pony.ai> ;
+    dcterms:title "Pony.ai - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/autonomous-vehicles#entry-waymo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/waymo#id> ;
+    graphlist:rationale "An American autonomous driving technology company in Mountain View, California, a subsidiary of Alphabet, with origins in the Stanford team that won the 2005 DARPA Grand Challenge."@en ;
+    graphlist:citation </companies/autonomous-vehicles#citation-waymo-1> .
+
+</companies/autonomous-vehicles#citation-waymo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waymo> ;
+    dcterms:title "Waymo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/autonomous-vehicles#entry-weride> a graphlist:SelectionEntry ;
+    graphlist:entity </company/weride#id> ;
+    graphlist:rationale "An autonomous driving technology company that holds driverless permits in 9 countries, including China, the United States and the UAE."@en ;
+    graphlist:citation </companies/autonomous-vehicles#citation-weride-1> .
+
+</companies/autonomous-vehicles#citation-weride-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WeRide> ;
+    dcterms:title "WeRide - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/autonomous-vehicles#entry-zoox> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zoox#id> ;
+    graphlist:rationale "An American technology company and Amazon subsidiary in Foster City, California, developing driverless vehicles for mobility as a service."@en ;
+    graphlist:citation </companies/autonomous-vehicles#citation-zoox-1> .
+
+</companies/autonomous-vehicles#citation-zoox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zoox_(company)> ;
+    dcterms:title "Zoox (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

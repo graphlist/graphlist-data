@@ -1,0 +1,4 @@
+</company/cmb-tech#id> a schema:Organization ;
+    schema:name "CMB.TECH"@en ;
+    schema:url <https://www.euronav.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2188613> .

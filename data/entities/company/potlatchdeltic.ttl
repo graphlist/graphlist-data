@@ -1,0 +1,4 @@
+</company/potlatchdeltic#id> a schema:Organization ;
+    schema:name "PotlatchDeltic"@en ;
+    schema:url <http://www.potlatchcorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7234972> .

@@ -1,0 +1,81 @@
+</companies/jewelry#id> a graphlist:Category ;
+    skos:prefLabel "Jewelry Brands"@en ;
+    schema:description "Jewelry makers and sellers, from luxury houses to large retail groups."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3212> ;
+    graphlist:memberType schema:Organization .
+
+</companies/jewelry#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/jewelry#id> ;
+    graphlist:inclusionCriteria "Companies that design, make or sell jewelry at international scale, described as jewelry brands or retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/jewelry#entry-bulgari> ,
+                 </companies/jewelry#entry-chow-tai-fook> ,
+                 </companies/jewelry#entry-richemont> ,
+                 </companies/jewelry#entry-signet> ,
+                 </companies/jewelry#entry-swarovski> ,
+                 </companies/jewelry#entry-tiffany> .
+
+</companies/jewelry#entry-bulgari> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bulgari#id> ;
+    graphlist:rationale "An Italian luxury fashion house founded in 1884 and known for jewellery, watches and fragrances, acquired by LVMH in 2011."@en ;
+    graphlist:citation </companies/jewelry#citation-bulgari-1> .
+
+</companies/jewelry#citation-bulgari-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bulgari> ;
+    dcterms:title "Bulgari - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/jewelry#entry-chow-tai-fook> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chow-tai-fook#id> ;
+    graphlist:rationale "A Hong Kong-based, privately owned conglomerate with holdings in jewellery, property development, hotels and other businesses."@en ;
+    graphlist:citation </companies/jewelry#citation-chow-tai-fook-1> .
+
+</companies/jewelry#citation-chow-tai-fook-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chow_Tai_Fook> ;
+    dcterms:title "Chow Tai Fook - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/jewelry#entry-richemont> a graphlist:SelectionEntry ;
+    graphlist:entity </company/richemont#id> ;
+    graphlist:rationale "A Switzerland-based luxury goods holding company founded in 1988 whose brands include Cartier, Van Cleef & Arpels, Piaget and Buccellati."@en ;
+    graphlist:citation </companies/jewelry#citation-richemont-1> .
+
+</companies/jewelry#citation-richemont-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Richemont> ;
+    dcterms:title "Richemont - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/jewelry#entry-signet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/signet#id> ;
+    graphlist:rationale "A jewelry retailer domiciled in Bermuda and headquartered in Akron, Ohio, listed on the New York Stock Exchange."@en ;
+    graphlist:citation </companies/jewelry#citation-signet-1> .
+
+</companies/jewelry#citation-signet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Signet_Jewelers> ;
+    dcterms:title "Signet Jewelers - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/jewelry#entry-swarovski> a graphlist:SelectionEntry ;
+    graphlist:entity </company/swarovski#id> ;
+    graphlist:rationale "An Austrian luxury goods group founded in 1895 by Daniel Swarovski that designs and sells jewellery, watches and glass, based in Wattens, Tyrol."@en ;
+    graphlist:citation </companies/jewelry#citation-swarovski-1> .
+
+</companies/jewelry#citation-swarovski-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Swarovski> ;
+    dcterms:title "Swarovski - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/jewelry#entry-tiffany> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tiffany#id> ;
+    graphlist:rationale "An American luxury jewelry and specialty design house founded in 1837, owned by LVMH since January 2021 and based in Manhattan."@en ;
+    graphlist:citation </companies/jewelry#citation-tiffany-1> .
+
+</companies/jewelry#citation-tiffany-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tiffany_%26_Co.> ;
+    dcterms:title "Tiffany & Co. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

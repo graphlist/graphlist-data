@@ -1,0 +1,4 @@
+</company/agc#id> a schema:Organization ;
+    schema:name "AGC"@en ;
+    schema:url <https://www.agc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q720484> .

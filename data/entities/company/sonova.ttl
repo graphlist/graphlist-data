@@ -1,0 +1,4 @@
+</company/sonova#id> a schema:Organization ;
+    schema:name "Sonova"@en ;
+    schema:url <https://www.sonova.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q689816> .

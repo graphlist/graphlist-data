@@ -1,0 +1,82 @@
+</companies/cinema-chains#id> a graphlist:Category ;
+    skos:prefLabel "Cinema Chains"@en ;
+    schema:description "Companies that run movie theaters in many cities and countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5914> ;
+    skos:related </companies/film-studios#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cinema-chains#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cinema-chains#id> ;
+    graphlist:inclusionCriteria "Movie theater chains operating many cinemas, described as cinema chains in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/cinema-chains#entry-amc> ,
+                 </companies/cinema-chains#entry-cinemark> ,
+                 </companies/cinema-chains#entry-cinepolis> ,
+                 </companies/cinema-chains#entry-cineworld> ,
+                 </companies/cinema-chains#entry-pathe> ,
+                 </companies/cinema-chains#entry-vue> .
+
+</companies/cinema-chains#entry-amc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amc#id> ;
+    graphlist:rationale "An American movie theater chain, originally American Multi-Cinema, listed on the New York Stock Exchange."@en ;
+    graphlist:citation </companies/cinema-chains#citation-amc-1> .
+
+</companies/cinema-chains#citation-amc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AMC_Theatres> ;
+    dcterms:title "AMC Theatres - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cinema-chains#entry-cinemark> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cinemark#id> ;
+    graphlist:rationale "An American movie theater chain that started operations in 1977, with brands including Century Theatres, Tinseltown USA and CinéArts."@en ;
+    graphlist:citation </companies/cinema-chains#citation-cinemark-1> .
+
+</companies/cinema-chains#citation-cinemark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cinemark_Theatres> ;
+    dcterms:title "Cinemark Theatres - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cinema-chains#entry-cinepolis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cinepolis#id> ;
+    graphlist:rationale "A Mexico-based international movie theater chain whose name means \"City of Cinema\"."@en ;
+    graphlist:citation </companies/cinema-chains#citation-cinepolis-1> .
+
+</companies/cinema-chains#citation-cinepolis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cin%C3%A9polis> ;
+    dcterms:title "Cinépolis - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cinema-chains#entry-cineworld> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cineworld#id> ;
+    graphlist:rationale "A British cinema chain and operator headquartered in London, which in March 2018 was the leading cinema operator in the UK by box office share."@en ;
+    graphlist:citation </companies/cinema-chains#citation-cineworld-1> .
+
+</companies/cinema-chains#citation-cineworld-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cineworld> ;
+    dcterms:title "Cineworld - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cinema-chains#entry-pathe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pathe#id> ;
+    graphlist:rationale "A French film production and distribution company that owns cinema chains through Pathé Cinémas, the oldest cinema circuit in the world still active."@en ;
+    graphlist:citation </companies/cinema-chains#citation-pathe-1> .
+
+</companies/cinema-chains#citation-pathe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Path%C3%A9> ;
+    dcterms:title "Pathé - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cinema-chains#entry-vue> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vue#id> ;
+    graphlist:rationale "A multinational cinema holding company headquartered in London and registered in St Helier, Jersey."@en ;
+    graphlist:citation </companies/cinema-chains#citation-vue-1> .
+
+</companies/cinema-chains#citation-vue-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vue_International> ;
+    dcterms:title "Vue International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

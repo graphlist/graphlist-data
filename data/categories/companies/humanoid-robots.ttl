@@ -1,0 +1,70 @@
+</companies/humanoid-robots#id> a graphlist:Category ;
+    skos:prefLabel "Humanoid Robot Companies"@en ;
+    schema:description "Companies that develop humanoid and legged robots."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:related </companies/robotics#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/humanoid-robots#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/humanoid-robots#id> ;
+    graphlist:inclusionCriteria "Companies that develop humanoid or legged robots, described as humanoid robot developers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/humanoid-robots#entry-1x> ,
+                 </companies/humanoid-robots#entry-agility-robotics> ,
+                 </companies/humanoid-robots#entry-boston-dynamics> ,
+                 </companies/humanoid-robots#entry-figure-ai> ,
+                 </companies/humanoid-robots#entry-unitree> .
+
+</companies/humanoid-robots#entry-1x> a graphlist:SelectionEntry ;
+    graphlist:entity </company/1x#id> ;
+    graphlist:rationale "A Norwegian-American robotics and AI company in San Carlos, California, developing general-purpose humanoid robots for home environments."@en ;
+    graphlist:citation </companies/humanoid-robots#citation-1x-1> .
+
+</companies/humanoid-robots#citation-1x-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/1X_Technologies> ;
+    dcterms:title "1X Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/humanoid-robots#entry-agility-robotics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agility-robotics#id> ;
+    graphlist:rationale "An American robotics company established in 2015 as a spin-off from Oregon State University that develops humanoid robots for industrial automation."@en ;
+    graphlist:citation </companies/humanoid-robots#citation-agility-robotics-1> .
+
+</companies/humanoid-robots#citation-agility-robotics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Agility_Robotics> ;
+    dcterms:title "Agility Robotics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/humanoid-robots#entry-boston-dynamics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boston-dynamics#id> ;
+    graphlist:rationale "An American robotics design company in Waltham, Massachusetts, founded in 1992 as an MIT spin-off, that develops the robots Spot and Atlas."@en ;
+    graphlist:citation </companies/humanoid-robots#citation-boston-dynamics-1> .
+
+</companies/humanoid-robots#citation-boston-dynamics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boston_Dynamics> ;
+    dcterms:title "Boston Dynamics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/humanoid-robots#entry-figure-ai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/figure-ai#id> ;
+    graphlist:rationale "An American robotics company founded in 2022 by Brett Adcock that develops humanoid robots operating via artificial intelligence."@en ;
+    graphlist:citation </companies/humanoid-robots#citation-figure-ai-1> .
+
+</companies/humanoid-robots#citation-figure-ai-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Figure_AI> ;
+    dcterms:title "Figure AI - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/humanoid-robots#entry-unitree> a graphlist:SelectionEntry ;
+    graphlist:entity </company/unitree#id> ;
+    graphlist:rationale "A robotics company in Hangzhou, China, founded in August 2016, that began producing humanoid robots in 2024."@en ;
+    graphlist:citation </companies/humanoid-robots#citation-unitree-1> .
+
+</companies/humanoid-robots#citation-unitree-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Unitree_Robotics> ;
+    dcterms:title "Unitree Robotics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,82 @@
+</companies/home-improvement#id> a graphlist:Category ;
+    skos:prefLabel "Home Improvement Retailers"@en ;
+    schema:description "Retail chains that sell tools, building materials and garden supplies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4752> ;
+    skos:related </companies/retailers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/home-improvement#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/home-improvement#id> ;
+    graphlist:inclusionCriteria "Home improvement and DIY retail chains with many stores, described as home improvement retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/home-improvement#entry-bunnings> ,
+                 </companies/home-improvement#entry-home-depot> ,
+                 </companies/home-improvement#entry-kingfisher> ,
+                 </companies/home-improvement#entry-leroy-merlin> ,
+                 </companies/home-improvement#entry-lowes> ,
+                 </companies/home-improvement#entry-obi> .
+
+</companies/home-improvement#entry-bunnings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bunnings#id> ;
+    graphlist:rationale "An Australian hardware and garden centre chain founded in 1886, owned by Wesfarmers since 1994, with 382 stores in 2025."@en ;
+    graphlist:citation </companies/home-improvement#citation-bunnings-1> .
+
+</companies/home-improvement#citation-bunnings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bunnings> ;
+    dcterms:title "Bunnings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-improvement#entry-home-depot> a graphlist:SelectionEntry ;
+    graphlist:entity </company/home-depot#id> ;
+    graphlist:rationale "An American home improvement retailer that sells tools, construction products and building materials in the United States, Canada and Mexico."@en ;
+    graphlist:citation </companies/home-improvement#citation-home-depot-1> .
+
+</companies/home-improvement#citation-home-depot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Home_Depot> ;
+    dcterms:title "Home Depot - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-improvement#entry-kingfisher> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kingfisher#id> ;
+    graphlist:rationale "A British multinational retailer in London with over 1,800 stores in seven countries, including B&Q, Castorama, Brico Dépôt and Screwfix."@en ;
+    graphlist:citation </companies/home-improvement#citation-kingfisher-1> .
+
+</companies/home-improvement#citation-kingfisher-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kingfisher_plc> ;
+    dcterms:title "Kingfisher plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-improvement#entry-leroy-merlin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/leroy-merlin#id> ;
+    graphlist:rationale "A French-headquartered home improvement and gardening retailer in several countries in Europe, Asia, South America and Africa."@en ;
+    graphlist:citation </companies/home-improvement#citation-leroy-merlin-1> .
+
+</companies/home-improvement#citation-leroy-merlin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leroy_Merlin> ;
+    dcterms:title "Leroy Merlin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-improvement#entry-lowes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lowes#id> ;
+    graphlist:rationale "An American home improvement retailer in Mooresville, North Carolina, that operated 2,181 stores as of October 2022."@en ;
+    graphlist:citation </companies/home-improvement#citation-lowes-1> .
+
+</companies/home-improvement#citation-lowes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lowe's> ;
+    dcterms:title "Lowe's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-improvement#entry-obi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/obi#id> ;
+    graphlist:rationale "A German home improvement retail chain in Wermelskirchen that operates more than 660 stores in ten European countries as of 2026."@en ;
+    graphlist:citation </companies/home-improvement#citation-obi-1> .
+
+</companies/home-improvement#citation-obi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OBI_(store)> ;
+    dcterms:title "OBI (store) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

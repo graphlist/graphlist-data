@@ -1,0 +1,4 @@
+</company/avis-budget-group#id> a schema:Organization ;
+    schema:name "Avis Budget Group"@en ;
+    schema:url <https://avisbudgetgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2874395> .

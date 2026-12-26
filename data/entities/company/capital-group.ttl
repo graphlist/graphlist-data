@@ -1,0 +1,4 @@
+</company/capital-group#id> a schema:Organization ;
+    schema:name "Capital Group Companies"@en ;
+    schema:url <https://www.capitalgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q505275> .

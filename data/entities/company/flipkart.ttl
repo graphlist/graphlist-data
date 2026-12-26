@@ -1,0 +1,4 @@
+</company/flipkart#id> a schema:Organization ;
+    schema:name "Flipkart"@en ;
+    schema:url <https://www.flipkart.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1381966> .

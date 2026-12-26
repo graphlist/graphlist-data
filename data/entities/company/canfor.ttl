@@ -1,0 +1,4 @@
+</company/canfor#id> a schema:Organization ;
+    schema:name "Canfor"@en ;
+    schema:url <http://www.canfor.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1033165> .

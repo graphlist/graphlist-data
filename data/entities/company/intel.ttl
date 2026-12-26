@@ -1,0 +1,4 @@
+</company/intel#id> a schema:Organization ;
+    schema:name "Intel"@en ;
+    schema:url <https://www.intel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q248> .

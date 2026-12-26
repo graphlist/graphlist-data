@@ -1,0 +1,4 @@
+</company/hershey#id> a schema:Organization ;
+    schema:name "The Hershey Company"@en ;
+    schema:url <https://www.thehersheycompany.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1056637> .

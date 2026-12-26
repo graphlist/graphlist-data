@@ -1,0 +1,80 @@
+</companies/hydropower#id> a graphlist:Category ;
+    skos:prefLabel "Hydropower Companies"@en ;
+    schema:description "Utilities and power companies that generate much of their electricity from hydroelectric plants."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Renewable energy"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/hydropower#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hydropower#id> ;
+    graphlist:inclusionCriteria "Companies that generate a main share of their electricity from hydroelectric power stations or built major hydroelectric projects, described as hydropower or hydroelectric producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/hydropower#entry-china-three-gorges> ,
+                 </companies/hydropower#entry-hydro-quebec> ,
+                 </companies/hydropower#entry-hydro-tasmania> ,
+                 </companies/hydropower#entry-snowy-hydro> ,
+                 </companies/hydropower#entry-statkraft> ,
+                 </companies/hydropower#entry-verbund> .
+
+</companies/hydropower#entry-china-three-gorges> a graphlist:SelectionEntry ;
+    graphlist:entity </company/china-three-gorges#id> ;
+    graphlist:rationale "A Chinese state-owned power company established in 1993 that was responsible for building the Three Gorges Dam hydroelectric project."@en ;
+    graphlist:citation </companies/hydropower#citation-china-three-gorges-1> .
+
+</companies/hydropower#citation-china-three-gorges-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Three_Gorges_Corporation> ;
+    dcterms:title "China Three Gorges Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hydropower#entry-hydro-quebec> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hydro-quebec#id> ;
+    graphlist:rationale "A Canadian Crown corporation public utility owned by the government of Quebec, with 63 hydroelectric power stations and a combined output capacity of 37,370 megawatts."@en ;
+    graphlist:citation </companies/hydropower#citation-hydro-quebec-1> .
+
+</companies/hydropower#citation-hydro-quebec-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hydro-Qu%C3%A9bec> ;
+    dcterms:title "Hydro-Québec - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hydropower#entry-hydro-tasmania> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hydro-tasmania#id> ;
+    graphlist:rationale "A Tasmanian Government business enterprise and the main electricity generator in Tasmania, operating 30 hydro-electric power stations and one gas power station."@en ;
+    graphlist:citation </companies/hydropower#citation-hydro-tasmania-1> .
+
+</companies/hydropower#citation-hydro-tasmania-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hydro_Tasmania> ;
+    dcterms:title "Hydro Tasmania - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hydropower#entry-snowy-hydro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/snowy-hydro#id> ;
+    graphlist:rationale "An Australian government-owned electricity generation and retailing company that owns and maintains the Snowy Mountains Hydro-electric Scheme of nine power stations and sixteen large dams."@en ;
+    graphlist:citation </companies/hydropower#citation-snowy-hydro-1> .
+
+</companies/hydropower#citation-snowy-hydro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Snowy_Hydro> ;
+    dcterms:title "Snowy Hydro - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hydropower#entry-statkraft> a graphlist:SelectionEntry ;
+    graphlist:entity </company/statkraft#id> ;
+    graphlist:rationale "A hydropower company fully owned by the Norwegian state, headquartered in Oslo, that also generates wind, gas and solar power and district heating."@en ;
+    graphlist:citation </companies/hydropower#citation-statkraft-1> .
+
+</companies/hydropower#citation-statkraft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Statkraft> ;
+    dcterms:title "Statkraft - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hydropower#entry-verbund> a graphlist:SelectionEntry ;
+    graphlist:entity </company/verbund#id> ;
+    graphlist:rationale "An Austrian electricity company that generates 90 percent of its electricity from hydro power and operates the national power grid through its subsidiary APG."@en ;
+    graphlist:citation </companies/hydropower#citation-verbund-1> .
+
+</companies/hydropower#citation-verbund-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Verbund> ;
+    dcterms:title "Verbund - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

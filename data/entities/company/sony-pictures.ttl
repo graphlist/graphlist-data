@@ -1,0 +1,4 @@
+</company/sony-pictures#id> a schema:Organization ;
+    schema:name "Sony Pictures"@en ;
+    schema:url <https://www.sonypictures.net/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q822314> .

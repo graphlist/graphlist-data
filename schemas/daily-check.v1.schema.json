@@ -1,0 +1,55 @@
+{
+  "title": "Graphlist daily check report, version 1",
+  "description": "JSON Schema (draft-07). Result of the daily check of every list (DAILY-CHECK-PLAN.md): per list, whether all its sources, Wikidata items and reasons passed, and the date it last passed. The site shows lastPassed as 'Sources verified'. A breaking change means a new v2 file; v1 stays.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "report", "dataCommit", "runDate", "summary", "lists"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "report": { "const": "daily-check" },
+    "dataCommit": { "type": "string" },
+    "runDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lists", "passed", "failed", "problems", "byKind"],
+      "properties": {
+        "lists": { "type": "integer", "minimum": 0 },
+        "passed": { "type": "integer", "minimum": 0 },
+        "failed": { "type": "integer", "minimum": 0 },
+        "problems": { "type": "integer", "minimum": 0 },
+        "byKind": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } }
+      }
+    },
+    "lists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "status", "lastPassed", "problems"],
+        "properties": {
+          "path": { "type": "string" },
+          "status": { "enum": ["pass", "fail"] },
+          "lastPassed": { "anyOf": [{ "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }, { "type": "null" }] },
+          "problems": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "message", "fixable"],
+              "properties": {
+                "kind": { "enum": ["source-broken", "source-moved", "source-unreachable", "source-manual-check", "wikidata-missing", "wikidata-redirected", "reason-fact-missing", "status-changed", "lead-missing"] },
+                "entry": { "type": "string" },
+                "entity": { "type": "string" },
+                "source": { "type": "string" },
+                "target": { "type": "string" },
+                "message": { "type": "string" },
+                "fixable": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# title: Picks with their Wikidata IDs, for joining with Wikidata
+PREFIX schema: <https://schema.org/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT ?pick ?name ?wikidata
+WHERE {
+  ?pick schema:name ?name ;
+        owl:sameAs ?wikidata .
+  FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/entity/"))
+}
+ORDER BY ?name

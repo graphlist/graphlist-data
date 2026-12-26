@@ -1,0 +1,5 @@
+</app/wechat#id> a schema:SoftwareApplication ;
+    schema:name "WeChat"@en ;
+    schema:url <https://www.wechat.com> ;
+    schema:provider </company/tencent#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q283233> .

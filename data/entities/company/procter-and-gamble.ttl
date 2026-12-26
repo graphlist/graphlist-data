@@ -1,0 +1,4 @@
+</company/procter-and-gamble#id> a schema:Organization ;
+    schema:name "Procter & Gamble"@en ;
+    schema:url <http://www.pg.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q212405> .

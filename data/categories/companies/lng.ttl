@@ -1,0 +1,82 @@
+</companies/lng#id> a graphlist:Category ;
+    skos:prefLabel "Natural Gas and LNG Companies"@en ;
+    schema:description "Companies that produce, liquefy, export or ship liquefied natural gas (LNG)."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/062> ;
+    skos:related </companies/oil-and-gas#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/lng#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/lng#id> ;
+    graphlist:inclusionCriteria "Companies that produce, liquefy or export liquefied natural gas, or that build LNG infrastructure, described as LNG or natural gas companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/lng#entry-cheniere> ,
+                 </companies/lng#entry-golar-lng> ,
+                 </companies/lng#entry-nigeria-lng> ,
+                 </companies/lng#entry-oman-lng> ,
+                 </companies/lng#entry-qatarenergy-lng> ,
+                 </companies/lng#entry-santos> .
+
+</companies/lng#entry-cheniere> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cheniere#id> ;
+    graphlist:rationale "An American liquefied natural gas (LNG) company headquartered in Houston, Texas, which in February 2016 became the first American company to export LNG."@en ;
+    graphlist:citation </companies/lng#citation-cheniere-1> .
+
+</companies/lng#citation-cheniere-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cheniere_Energy> ;
+    dcterms:title "Cheniere Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lng#entry-golar-lng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/golar-lng#id> ;
+    graphlist:rationale "A company that owns and operates marine LNG infrastructure, having developed floating LNG liquefaction terminal and floating storage and regasification unit projects based on the conversion of existing LNG carriers."@en ;
+    graphlist:citation </companies/lng#citation-golar-lng-1> .
+
+</companies/lng#citation-golar-lng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Golar_LNG> ;
+    dcterms:title "Golar LNG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lng#entry-nigeria-lng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nigeria-lng#id> ;
+    graphlist:rationale "A liquefied natural gas-producing company and LNG plant on Bonny Island, Nigeria."@en ;
+    graphlist:citation </companies/lng#citation-nigeria-lng-1> .
+
+</companies/lng#citation-nigeria-lng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nigeria_LNG> ;
+    dcterms:title "Nigeria LNG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lng#entry-oman-lng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oman-lng#id> ;
+    graphlist:rationale "An LNG company with a plant at Qalhat near Sur, Oman, established by royal decree in 1994 and commissioned in September 2000, operating three LNG trains with a total capacity of 10.4 million tonnes per year."@en ;
+    graphlist:citation </companies/lng#citation-oman-lng-1> .
+
+</companies/lng#citation-oman-lng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oman_LNG> ;
+    dcterms:title "Oman LNG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lng#entry-qatarenergy-lng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/qatarenergy-lng#id> ;
+    graphlist:rationale "A state-owned LNG company, formerly Qatargas and a subsidiary of QatarEnergy, which produces and supplies 77 million metric tonnes of LNG annually from seven ventures."@en ;
+    graphlist:citation </companies/lng#citation-qatarenergy-lng-1> .
+
+</companies/lng#citation-qatarenergy-lng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qatargas> ;
+    dcterms:title "Qatargas - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lng#entry-santos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/santos#id> ;
+    graphlist:rationale "An Australian oil and gas exploration and production company headquartered in Adelaide that owns LNG, pipeline gas and oil assets and is the biggest supplier of natural gas in Australia."@en ;
+    graphlist:citation </companies/lng#citation-santos-1> .
+
+</companies/lng#citation-santos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Santos_Limited> ;
+    dcterms:title "Santos Limited - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

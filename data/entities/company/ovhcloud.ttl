@@ -1,0 +1,4 @@
+</company/ovhcloud#id> a schema:Organization ;
+    schema:name "OVHcloud"@en ;
+    schema:url <https://www.ovhcloud.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q568183> .

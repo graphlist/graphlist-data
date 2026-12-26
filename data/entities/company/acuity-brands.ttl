@@ -1,0 +1,4 @@
+</company/acuity-brands#id> a schema:Organization ;
+    schema:name "Acuity Brands"@en ;
+    schema:url <http://www.acuitybrands.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4677870> .

@@ -1,0 +1,4 @@
+</company/harrods#id> a schema:Organization ;
+    schema:name "Harrods"@en ;
+    schema:url <https://www.harrods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q332474> .

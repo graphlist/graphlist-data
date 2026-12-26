@@ -1,0 +1,81 @@
+</companies/semiconductor-equipment#id> a graphlist:Category ;
+    skos:prefLabel "Semiconductor Equipment Companies"@en ;
+    schema:description "Companies that make the machines and tools used to manufacture and test semiconductor chips."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Semiconductors"@en ;
+    skos:related </companies/semiconductors#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/semiconductor-equipment#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/semiconductor-equipment#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is equipment for making or testing semiconductors, among the largest suppliers in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/semiconductor-equipment#entry-advantest> ,
+                 </companies/semiconductor-equipment#entry-applied-materials> ,
+                 </companies/semiconductor-equipment#entry-asml> ,
+                 </companies/semiconductor-equipment#entry-kla> ,
+                 </companies/semiconductor-equipment#entry-lam-research> ,
+                 </companies/semiconductor-equipment#entry-tokyo-electron> .
+
+</companies/semiconductor-equipment#entry-advantest> a graphlist:SelectionEntry ;
+    graphlist:entity </company/advantest#id> ;
+    graphlist:rationale "A Japanese maker of automatic test equipment for the semiconductor industry, based in Tokyo, producing memory, SoC and RF test systems."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-advantest-1> .
+
+</companies/semiconductor-equipment#citation-advantest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Advantest> ;
+    dcterms:title "Advantest - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/semiconductor-equipment#entry-applied-materials> a graphlist:SelectionEntry ;
+    graphlist:entity </company/applied-materials#id> ;
+    graphlist:rationale "An American company in Santa Clara that supplies equipment, services and software for making chips and flat panel displays, and the second-largest supplier of semiconductor equipment in the world by revenue."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-applied-materials-1> .
+
+</companies/semiconductor-equipment#citation-applied-materials-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Applied_Materials> ;
+    dcterms:title "Applied Materials - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/semiconductor-equipment#entry-asml> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asml#id> ;
+    graphlist:rationale "A Dutch company founded in 1984 that makes photolithography machines for chip manufacturing, and as of 2026 the world's only commercial maker of extreme ultraviolet lithography machines."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-asml-1> .
+
+</companies/semiconductor-equipment#citation-asml-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ASML_Holding> ;
+    dcterms:title "ASML Holding - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/semiconductor-equipment#entry-kla> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kla#id> ;
+    graphlist:rationale "An American company in Milpitas, California, that makes wafer fab equipment, supplying process control and yield management systems to the semiconductor industry."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-kla-1> .
+
+</companies/semiconductor-equipment#citation-kla-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KLA_Corporation> ;
+    dcterms:title "KLA Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/semiconductor-equipment#entry-lam-research> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lam-research#id> ;
+    graphlist:rationale "An American supplier of wafer-fabrication equipment and services to the semiconductor industry, founded in 1980 by David K. Lam."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-lam-research-1> .
+
+</companies/semiconductor-equipment#citation-lam-research-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lam_Research> ;
+    dcterms:title "Lam Research - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/semiconductor-equipment#entry-tokyo-electron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tokyo-electron#id> ;
+    graphlist:rationale "A Japanese company founded in 1963 and best known as a supplier of equipment for making integrated circuits, flat panel displays and photovoltaic cells."@en ;
+    graphlist:citation </companies/semiconductor-equipment#citation-tokyo-electron-1> .
+
+</companies/semiconductor-equipment#citation-tokyo-electron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tokyo_Electron> ;
+    dcterms:title "Tokyo Electron - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

@@ -1,0 +1,71 @@
+</companies/insurance-brokers#id> a graphlist:Category ;
+    skos:prefLabel "Insurance Brokers"@en ;
+    schema:description "Brokerage firms that place insurance and manage risk for businesses and individuals."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Insurance services"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6622> ;
+    skos:related </companies/insurers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/insurance-brokers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/insurance-brokers#id> ;
+    graphlist:inclusionCriteria "Insurance brokerage and risk management firms operating at national or international scale, described as insurance brokers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/insurance-brokers#entry-brown-and-brown> ,
+                 </companies/insurance-brokers#entry-gallagher> ,
+                 </companies/insurance-brokers#entry-lockton> ,
+                 </companies/insurance-brokers#entry-marsh-mclennan> ,
+                 </companies/insurance-brokers#entry-wtw> .
+
+</companies/insurance-brokers#entry-brown-and-brown> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brown-and-brown#id> ;
+    graphlist:rationale "An American insurance brokerage firm in Daytona Beach, Florida, providing risk management solutions and insurance products to businesses."@en ;
+    graphlist:citation </companies/insurance-brokers#citation-brown-and-brown-1> .
+
+</companies/insurance-brokers#citation-brown-and-brown-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brown_%26_Brown> ;
+    dcterms:title "Brown & Brown - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurance-brokers#entry-gallagher> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gallagher#id> ;
+    graphlist:rationale "An American insurance brokerage and risk management services company in Rolling Meadows, Illinois, founded in 1927."@en ;
+    graphlist:citation </companies/insurance-brokers#citation-gallagher-1> .
+
+</companies/insurance-brokers#citation-gallagher-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arthur_J._Gallagher_%26_Co.> ;
+    dcterms:title "Arthur J. Gallagher & Co. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurance-brokers#entry-lockton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lockton#id> ;
+    graphlist:rationale "An American company in Kansas City, Missouri, founded in 1966, that provides insurance, risk management and employee benefits services in more than 160 countries."@en ;
+    graphlist:citation </companies/insurance-brokers#citation-lockton-1> .
+
+</companies/insurance-brokers#citation-lockton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lockton_Companies> ;
+    dcterms:title "Lockton Companies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurance-brokers#entry-marsh-mclennan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marsh-mclennan#id> ;
+    graphlist:rationale "An American professional services firm in New York City with businesses in insurance brokerage, risk management, reinsurance, talent management and consulting."@en ;
+    graphlist:citation </companies/insurance-brokers#citation-marsh-mclennan-1> .
+
+</companies/insurance-brokers#citation-marsh-mclennan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marsh_McLennan> ;
+    dcterms:title "Marsh McLennan - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/insurance-brokers#entry-wtw> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wtw#id> ;
+    graphlist:rationale "A British-American multinational that provides commercial insurance brokerage and strategic risk management services."@en ;
+    graphlist:citation </companies/insurance-brokers#citation-wtw-1> .
+
+</companies/insurance-brokers#citation-wtw-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Willis_Towers_Watson> ;
+    dcterms:title "Willis Towers Watson - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

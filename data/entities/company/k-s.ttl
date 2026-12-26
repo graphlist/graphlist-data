@@ -1,0 +1,4 @@
+</company/k-s#id> a schema:Organization ;
+    schema:name "K+S"@en ;
+    schema:url <https://www.kpluss.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q658173> .

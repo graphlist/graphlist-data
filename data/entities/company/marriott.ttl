@@ -1,0 +1,4 @@
+</company/marriott#id> a schema:Organization ;
+    schema:name "Marriott International"@en ;
+    schema:url <https://www.marriott.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1141173> .

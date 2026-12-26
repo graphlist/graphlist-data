@@ -1,0 +1,4 @@
+</app/nextcloud#id> a schema:Service ;
+    schema:name "Nextcloud"@en ;
+    schema:url <https://nextcloud.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25874683> .

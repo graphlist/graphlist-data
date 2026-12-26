@@ -1,0 +1,4 @@
+</company/wilo#id> a schema:Organization ;
+    schema:name "Wilo"@en ;
+    schema:url <http://www.wilo.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q875633> .

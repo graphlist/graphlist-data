@@ -1,0 +1,4 @@
+</company/siemens-digital-industries-software#id> a schema:Organization ;
+    schema:name "Siemens Digital Industries Software"@en ;
+    schema:url <https://www.sw.siemens.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15898201> .

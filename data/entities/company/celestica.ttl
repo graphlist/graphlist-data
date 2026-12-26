@@ -1,0 +1,4 @@
+</company/celestica#id> a schema:Organization ;
+    schema:name "Celestica"@en ;
+    schema:url <https://www.celestica.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q225440> .

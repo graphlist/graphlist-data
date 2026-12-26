@@ -1,0 +1,4 @@
+</company/edx#id> a schema:Organization ;
+    schema:name "edX"@en ;
+    schema:url <https://www.edx.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2106448> .

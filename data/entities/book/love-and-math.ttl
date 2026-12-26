@@ -1,0 +1,3 @@
+</book/love-and-math#id> a schema:Book ;
+    schema:name "Love and Math"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q63122409> .

@@ -1,0 +1,4 @@
+</company/moderna#id> a schema:Organization ;
+    schema:name "Moderna"@en ;
+    schema:url <https://www.modernatx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17081612> .

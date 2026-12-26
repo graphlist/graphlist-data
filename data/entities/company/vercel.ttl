@@ -1,0 +1,4 @@
+</company/vercel#id> a schema:Organization ;
+    schema:name "Vercel"@en ;
+    schema:url <https://vercel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56069184> .

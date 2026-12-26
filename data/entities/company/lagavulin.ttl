@@ -1,0 +1,4 @@
+</company/lagavulin#id> a schema:Organization ;
+    schema:name "Lagavulin"@en ;
+    schema:url <https://www.malts.com/en-row/distilleries/lagavulin> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q280> .

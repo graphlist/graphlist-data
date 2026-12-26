@@ -1,0 +1,4 @@
+</company/aston-martin#id> a schema:Organization ;
+    schema:name "Aston Martin"@en ;
+    schema:url <https://www.astonmartinlagonda.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27074> .

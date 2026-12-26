@@ -1,0 +1,4 @@
+</company/nordex#id> a schema:Organization ;
+    schema:name "Nordex"@en ;
+    schema:url <https://www.nordex-online.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q571700> .

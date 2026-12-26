@@ -1,0 +1,4 @@
+</company/kioxia#id> a schema:Organization ;
+    schema:name "Kioxia"@en ;
+    schema:url <https://www.kioxia.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28840043> .

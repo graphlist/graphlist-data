@@ -1,0 +1,124 @@
+</books/classic-novels#id> a graphlist:Category ;
+    skos:prefLabel "Classic Novels"@en ;
+    schema:description "Novels first published before 1950 that independent sources still call among the greatest."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2015026020> ;
+    graphlist:memberType schema:Book .
+
+</books/classic-novels#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/classic-novels#id> ;
+    graphlist:inclusionCriteria "Novels first published before 1950 that independent sources describe as among the greatest novels of their language or period, or that rank high in public polls such as the BBC Big Read."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/classic-novels#entry-anna-karenina> ,
+                 </books/classic-novels#entry-crime-and-punishment> ,
+                 </books/classic-novels#entry-don-quixote> ,
+                 </books/classic-novels#entry-great-expectations> ,
+                 </books/classic-novels#entry-jane-eyre> ,
+                 </books/classic-novels#entry-les-miserables> ,
+                 </books/classic-novels#entry-madame-bovary> ,
+                 </books/classic-novels#entry-moby-dick> ,
+                 </books/classic-novels#entry-pride-and-prejudice> ,
+                 </books/classic-novels#entry-wuthering-heights> .
+
+</books/classic-novels#entry-anna-karenina> a graphlist:SelectionEntry ;
+    graphlist:entity </book/anna-karenina#id> ;
+    graphlist:rationale "Leo Tolstoy's 1878 novel of an extramarital affair in imperial Russia, sometimes considered the greatest work of world literature."@en ;
+    graphlist:citation </books/classic-novels#citation-anna-karenina-1> .
+
+</books/classic-novels#citation-anna-karenina-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anna_Karenina> ;
+    dcterms:title "Anna Karenina - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-crime-and-punishment> a graphlist:SelectionEntry ;
+    graphlist:entity </book/crime-and-punishment#id> ;
+    graphlist:rationale "Fyodor Dostoevsky's 1866 novel of a student who commits murder, often cited as one of the greatest works of world literature."@en ;
+    graphlist:citation </books/classic-novels#citation-crime-and-punishment-1> .
+
+</books/classic-novels#citation-crime-and-punishment-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crime_and_Punishment> ;
+    dcterms:title "Crime and Punishment - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-don-quixote> a graphlist:SelectionEntry ;
+    graphlist:entity </book/don-quixote#id> ;
+    graphlist:rationale "Miguel de Cervantes's novel of 1605 and 1615, considered the first modern novel and one of the best-selling books in history."@en ;
+    graphlist:citation </books/classic-novels#citation-don-quixote-1> .
+
+</books/classic-novels#citation-don-quixote-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Don_Quixote> ;
+    dcterms:title "Don Quixote - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-great-expectations> a graphlist:SelectionEntry ;
+    graphlist:entity </book/great-expectations#id> ;
+    graphlist:rationale "Charles Dickens's novel of an orphan's rise, ranked 17th in the BBC's 2003 Big Read poll."@en ;
+    graphlist:citation </books/classic-novels#citation-great-expectations-1> .
+
+</books/classic-novels#citation-great-expectations-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Great_Expectations> ;
+    dcterms:title "Great Expectations - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-jane-eyre> a graphlist:SelectionEntry ;
+    graphlist:entity </book/jane-eyre#id> ;
+    graphlist:rationale "Charlotte Brontë's 1847 novel, ranked tenth best-loved book in Britain in the BBC's 2003 Big Read poll."@en ;
+    graphlist:citation </books/classic-novels#citation-jane-eyre-1> .
+
+</books/classic-novels#citation-jane-eyre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jane_Eyre> ;
+    dcterms:title "Jane Eyre - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-les-miserables> a graphlist:SelectionEntry ;
+    graphlist:entity </book/les-miserables#id> ;
+    graphlist:rationale "Victor Hugo's 1862 novel of the ex-convict Jean Valjean, considered one of the greatest novels of the 19th century."@en ;
+    graphlist:citation </books/classic-novels#citation-les-miserables-1> .
+
+</books/classic-novels#citation-les-miserables-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables> ;
+    dcterms:title "Les Misérables - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-madame-bovary> a graphlist:SelectionEntry ;
+    graphlist:entity </book/madame-bovary#id> ;
+    graphlist:rationale "Gustave Flaubert's debut novel of 1856–1857, ranked among his masterpieces and among the most influential literary works in history."@en ;
+    graphlist:citation </books/classic-novels#citation-madame-bovary-1> .
+
+</books/classic-novels#citation-madame-bovary-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Madame_Bovary> ;
+    dcterms:title "Madame Bovary - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-moby-dick> a graphlist:SelectionEntry ;
+    graphlist:entity </book/moby-dick#id> ;
+    graphlist:rationale "Herman Melville's 1851 novel of the hunt for a white whale, a commercial failure in his lifetime whose reputation as a Great American Novel was established in the 20th century."@en ;
+    graphlist:citation </books/classic-novels#citation-moby-dick-1> .
+
+</books/classic-novels#citation-moby-dick-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moby-Dick> ;
+    dcterms:title "Moby-Dick - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-pride-and-prejudice> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pride-and-prejudice#id> ;
+    graphlist:rationale "Jane Austen's 1813 novel, which has sold over 20 million copies and consistently appears near the top of lists of most-loved books."@en ;
+    graphlist:citation </books/classic-novels#citation-pride-and-prejudice-1> .
+
+</books/classic-novels#citation-pride-and-prejudice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pride_and_Prejudice> ;
+    dcterms:title "Pride and Prejudice - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/classic-novels#entry-wuthering-heights> a graphlist:SelectionEntry ;
+    graphlist:entity </book/wuthering-heights#id> ;
+    graphlist:rationale "Emily Brontë's only novel, published in 1847 and now considered one of the greatest novels written in English."@en ;
+    graphlist:citation </books/classic-novels#citation-wuthering-heights-1> .
+
+</books/classic-novels#citation-wuthering-heights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wuthering_Heights> ;
+    dcterms:title "Wuthering Heights - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

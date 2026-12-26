@@ -1,0 +1,4 @@
+</company/image-comics#id> a schema:Organization ;
+    schema:name "Image Comics"@en ;
+    schema:url <https://imagecomics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q913301> .

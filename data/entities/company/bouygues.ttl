@@ -1,0 +1,4 @@
+</company/bouygues#id> a schema:Organization ;
+    schema:name "Bouygues"@en ;
+    schema:url <https://www.bouygues.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q895325> .

@@ -1,0 +1,99 @@
+# FIXTURE: fictional test data, not real recommendations.
+
+</companies/ai#id> a graphlist:Category ;
+    skos:prefLabel "AI Companies"@en ;
+    schema:description "Companies building frontier AI models and the infrastructure behind them."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Emerging technology"@en ;
+    graphlist:memberType schema:Organization ;
+    skos:related </books/programming#id> .
+
+</companies/ai#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ai#id> ;
+    graphlist:inclusionCriteria "Companies that develop frontier AI models or core AI infrastructure and appear in at least one independent industry list."@en ;
+    prov:wasAttributedTo </about#curator-editor> ;
+    dcterms:created "2026-09-01"^^xsd:date ;
+    schema:lastReviewed "2026-10-15"^^xsd:date ;
+    graphlist:citation </companies/ai#source-1> , </companies/ai#source-2> ;
+    graphlist:hasEntry </companies/ai#entry-acme-robotics> ,
+                 </companies/ai#entry-angstrom-labs> ,
+                 </companies/ai#entry-bluefin-ai> ,
+                 </companies/ai#entry-cobalt-cloud> ,
+                 </companies/ai#entry-delta-dynamics> ,
+                 </companies/ai#entry-zeta-systems> .
+
+</companies/ai#source-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/ai-50> ;
+    dcterms:title "Example AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#source-2> a graphlist:Citation ;
+    graphlist:source <https://example.org/awards/innovators> ;
+    dcterms:title "Example Innovator Awards (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#entry-acme-robotics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/acme-robotics#id> ;
+    graphlist:rationale "Builds general-purpose robot foundation models used across warehouse fleets."@en ;
+    graphlist:citation </companies/ai#citation-acme-robotics-1> .
+
+</companies/ai#citation-acme-robotics-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/ai-50> ;
+    dcterms:title "Example AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#entry-angstrom-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/angstrom-labs#id> ;
+    graphlist:rationale "Publishes widely used open-weight models with detailed safety evaluations."@en ;
+    graphlist:citation </companies/ai#citation-angstrom-labs-1> , </companies/ai#citation-angstrom-labs-2> .
+
+</companies/ai#citation-angstrom-labs-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/ai-50> ;
+    dcterms:title "Example AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#citation-angstrom-labs-2> a graphlist:Citation ;
+    graphlist:source <https://example.org/news/angstrom-open-weights> ;
+    dcterms:title "Example News: Ångström Labs releases open weights" ;
+    graphlist:accessed "2026-10-12"^^xsd:date .
+
+</companies/ai#entry-bluefin-ai> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bluefin-ai#id> ;
+    graphlist:rationale "Leads in speech models for low-resource languages, with published benchmarks."@en ;
+    graphlist:citation </companies/ai#citation-bluefin-ai-1> .
+
+</companies/ai#citation-bluefin-ai-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/awards/innovators> ;
+    dcterms:title "Example Innovator Awards (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#entry-cobalt-cloud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cobalt-cloud#id> ;
+    graphlist:rationale "Operates one of the largest GPU clouds dedicated to model training."@en ;
+    graphlist:citation </companies/ai#citation-cobalt-cloud-1> .
+
+</companies/ai#citation-cobalt-cloud-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/ai-50> ;
+    dcterms:title "Example AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#entry-delta-dynamics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/delta-dynamics#id> ;
+    graphlist:rationale "Designs inference chips that cut the energy cost of serving large models."@en ;
+    graphlist:citation </companies/ai#citation-delta-dynamics-1> .
+
+</companies/ai#citation-delta-dynamics-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/awards/innovators> ;
+    dcterms:title "Example Innovator Awards (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .
+
+</companies/ai#entry-zeta-systems> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zeta-systems#id> ;
+    graphlist:rationale "Provides the most widely adopted open-source toolkit for evaluating AI models."@en ;
+    graphlist:citation </companies/ai#citation-zeta-systems-1> .
+
+</companies/ai#citation-zeta-systems-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/ai-50> ;
+    dcterms:title "Example AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .

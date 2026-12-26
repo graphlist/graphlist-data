@@ -1,0 +1,4 @@
+</app/signal#id> a schema:SoftwareApplication ;
+    schema:name "Signal"@en ;
+    schema:url <https://signal.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19718090> .

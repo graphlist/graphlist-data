@@ -1,0 +1,81 @@
+</companies/fintech#id> a graphlist:Category ;
+    skos:prefLabel "Fintech Companies"@en ;
+    schema:description "Technology companies that offer payments, digital banking and other financial services online."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Payments & fintech"@en ;
+    skos:related </companies/neobanks#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/fintech#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/fintech#id> ;
+    graphlist:inclusionCriteria "Technology companies that provide payments, digital banking or financial data services, described as fintech or financial technology companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/fintech#entry-adyen> ,
+                 </companies/fintech#entry-klarna> ,
+                 </companies/fintech#entry-nubank> ,
+                 </companies/fintech#entry-plaid> ,
+                 </companies/fintech#entry-revolut> ,
+                 </companies/fintech#entry-stripe> .
+
+</companies/fintech#entry-adyen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/adyen#id> ;
+    graphlist:rationale "A Dutch payment company with acquiring bank status that lets businesses accept e-commerce, mobile and point-of-sale payments."@en ;
+    graphlist:citation </companies/fintech#citation-adyen-1> .
+
+</companies/fintech#citation-adyen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adyen> ;
+    dcterms:title "Adyen - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fintech#entry-klarna> a graphlist:SelectionEntry ;
+    graphlist:entity </company/klarna#id> ;
+    graphlist:rationale "A Swedish financial technology company and digital bank founded in 2005 in Stockholm, with more than 119 million active consumers as of 2026."@en ;
+    graphlist:citation </companies/fintech#citation-klarna-1> .
+
+</companies/fintech#citation-klarna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Klarna> ;
+    dcterms:title "Klarna - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fintech#entry-nubank> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nubank#id> ;
+    graphlist:rationale "A Brazilian neobank in São Paulo with 143 million customers across Brazil, Mexico and Colombia as of September 2026."@en ;
+    graphlist:citation </companies/fintech#citation-nubank-1> .
+
+</companies/fintech#citation-nubank-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nubank> ;
+    dcterms:title "Nubank - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fintech#entry-plaid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/plaid#id> ;
+    graphlist:rationale "An American financial services company in San Francisco that builds a data transfer network connecting apps to users' bank accounts."@en ;
+    graphlist:citation </companies/fintech#citation-plaid-1> .
+
+</companies/fintech#citation-plaid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Plaid_Inc.> ;
+    dcterms:title "Plaid Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fintech#entry-revolut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/revolut#id> ;
+    graphlist:rationale "A British neobank and financial technology company in London, founded in 2015, that offers digital banking mainly through a mobile app."@en ;
+    graphlist:citation </companies/fintech#citation-revolut-1> .
+
+</companies/fintech#citation-revolut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Revolut> ;
+    dcterms:title "Revolut - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/fintech#entry-stripe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stripe#id> ;
+    graphlist:rationale "An Irish-American financial services and software company that offers payment-processing software and APIs for e-commerce, serving 5 million businesses in 2025."@en ;
+    graphlist:citation </companies/fintech#citation-stripe-1> .
+
+</companies/fintech#citation-stripe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stripe,_Inc.> ;
+    dcterms:title "Stripe, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

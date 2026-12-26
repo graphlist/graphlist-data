@@ -1,0 +1,4 @@
+</company/deutsche-telekom#id> a schema:Organization ;
+    schema:name "Deutsche Telekom"@en ;
+    schema:url <https://www.telekom.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9396> .

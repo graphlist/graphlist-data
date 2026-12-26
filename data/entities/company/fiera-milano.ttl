@@ -1,0 +1,4 @@
+</company/fiera-milano#id> a schema:Organization ;
+    schema:name "Fiera Milano"@en ;
+    schema:url <http://www.fieramilano.it/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2524205> .

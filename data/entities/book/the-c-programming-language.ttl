@@ -1,0 +1,3 @@
+</book/the-c-programming-language#id> a schema:Book ;
+    schema:name "The C Programming Language"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1137974> .

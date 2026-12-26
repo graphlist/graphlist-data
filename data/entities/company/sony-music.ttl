@@ -1,0 +1,4 @@
+</company/sony-music#id> a schema:Organization ;
+    schema:name "Sony Music"@en ;
+    schema:url <https://www.sonymusic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56760250> .

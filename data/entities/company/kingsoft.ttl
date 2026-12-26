@@ -1,0 +1,4 @@
+</company/kingsoft#id> a schema:Organization ;
+    schema:name "Kingsoft"@en ;
+    schema:url <https://www.kingsoft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1439934> .

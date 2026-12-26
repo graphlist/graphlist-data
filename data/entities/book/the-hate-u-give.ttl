@@ -1,0 +1,3 @@
+</book/the-hate-u-give#id> a schema:Book ;
+    schema:name "The Hate U Give"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29831398> .

@@ -1,0 +1,4 @@
+</app/spotify#id> a schema:SoftwareApplication ;
+    schema:name "Spotify"@en ;
+    schema:url <https://www.spotify.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q689141> .

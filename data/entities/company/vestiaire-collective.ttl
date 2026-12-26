@@ -1,0 +1,4 @@
+</company/vestiaire-collective#id> a schema:Organization ;
+    schema:name "Vestiaire Collective"@en ;
+    schema:url <http://vestiairecollective.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16682468> .

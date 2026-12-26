@@ -1,0 +1,5 @@
+</app/collabora-online#id> a schema:SoftwareApplication ;
+    schema:name "Collabora Online"@en ;
+    schema:url <https://www.collaboraoffice.com/collabora-online/> ;
+    schema:provider </company/collabora#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30585118> .

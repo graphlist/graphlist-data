@@ -1,0 +1,4 @@
+</company/home-depot#id> a schema:Organization ;
+    schema:name "The Home Depot"@en ;
+    schema:url <https://www.homedepot.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q864407> .

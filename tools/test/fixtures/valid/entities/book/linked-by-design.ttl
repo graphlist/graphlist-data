@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</book/linked-by-design#id> a schema:Book ;
+    schema:name "Linked by Design"@en ;
+    schema:isbn "9780000000035" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900203> .

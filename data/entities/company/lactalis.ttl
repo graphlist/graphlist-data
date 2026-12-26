@@ -1,0 +1,4 @@
+</company/lactalis#id> a schema:Organization ;
+    schema:name "Lactalis"@en ;
+    schema:url <https://www.lactalis.fr> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1799825> .

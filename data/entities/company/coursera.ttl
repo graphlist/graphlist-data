@@ -1,0 +1,4 @@
+</company/coursera#id> a schema:Organization ;
+    schema:name "Coursera"@en ;
+    schema:url <https://www.coursera.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q499962> .

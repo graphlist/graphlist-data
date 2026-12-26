@@ -1,0 +1,3 @@
+</book/what-we-talk-about-when-we-talk-about-anne-frank#id> a schema:Book ;
+    schema:name "What We Talk About When We Talk About Anne Frank"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17144242> .

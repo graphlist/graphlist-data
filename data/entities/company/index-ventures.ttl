@@ -1,0 +1,4 @@
+</company/index-ventures#id> a schema:Organization ;
+    schema:name "Index Ventures"@en ;
+    schema:url <http://www.indexventures.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3809397> .

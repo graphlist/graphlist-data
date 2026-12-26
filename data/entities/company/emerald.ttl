@@ -1,0 +1,4 @@
+</company/emerald#id> a schema:Organization ;
+    schema:name "Emerald Publishing"@en ;
+    schema:url <https://www.emeraldgrouppublishing.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1335379> .

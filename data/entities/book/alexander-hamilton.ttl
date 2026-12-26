@@ -1,0 +1,3 @@
+</book/alexander-hamilton#id> a schema:Book ;
+    schema:name "Alexander Hamilton"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54016147> .

@@ -1,0 +1,4 @@
+</company/searchlight-pictures#id> a schema:Organization ;
+    schema:name "Searchlight Pictures"@en ;
+    schema:url <https://www.searchlightpictures.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q953040> .

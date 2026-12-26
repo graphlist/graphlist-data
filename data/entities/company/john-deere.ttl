@@ -1,0 +1,4 @@
+</company/john-deere#id> a schema:Organization ;
+    schema:name "Deere & Company"@en ;
+    schema:url <https://www.deere.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q496302> .

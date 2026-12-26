@@ -1,0 +1,4 @@
+</company/hindalco#id> a schema:Organization ;
+    schema:name "Hindalco Industries"@en ;
+    schema:url <https://www.hindalco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1619261> .

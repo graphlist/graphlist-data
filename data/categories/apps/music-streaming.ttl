@@ -1,0 +1,147 @@
+</apps/music-streaming#id> a graphlist:Category ;
+    skos:prefLabel "Music Streaming Services"@en ;
+    schema:description "Services for streaming music, podcasts and audio, from global catalogs to regional and hi-fi services."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Entertainment"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q15590336> ;
+    skos:related </apps/streaming#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/music-streaming#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/music-streaming#id> ;
+    graphlist:inclusionCriteria "Music streaming services used in one or more large markets, described as music streaming services in independent reference sources, and actively offered today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/music-streaming#entry-amazon-music> ,
+                 </apps/music-streaming#entry-anghami> ,
+                 </apps/music-streaming#entry-apple-music> ,
+                 </apps/music-streaming#entry-boomplay> ,
+                 </apps/music-streaming#entry-deezer> ,
+                 </apps/music-streaming#entry-jiosaavn> ,
+                 </apps/music-streaming#entry-netease-cloud-music> ,
+                 </apps/music-streaming#entry-qobuz> ,
+                 </apps/music-streaming#entry-soundcloud> ,
+                 </apps/music-streaming#entry-spotify> ,
+                 </apps/music-streaming#entry-tidal> ,
+                 </apps/music-streaming#entry-youtube-music> .
+
+</apps/music-streaming#entry-amazon-music> a graphlist:SelectionEntry ;
+    graphlist:entity </app/amazon-music#id> ;
+    graphlist:rationale "A music streaming platform and digital music store operated by Amazon, previously known as Amazon MP3."@en ;
+    graphlist:citation </apps/music-streaming#citation-amazon-music-1> .
+
+</apps/music-streaming#citation-amazon-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amazon_Music> ;
+    dcterms:title "Amazon Music - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-anghami> a graphlist:SelectionEntry ;
+    graphlist:entity </app/anghami#id> ;
+    graphlist:rationale "A music streaming platform and digital distribution company launched in November 2012 in Lebanon and designed for the Middle East and North Africa."@en ;
+    graphlist:citation </apps/music-streaming#citation-anghami-1> .
+
+</apps/music-streaming#citation-anghami-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anghami> ;
+    dcterms:title "Anghami - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-apple-music> a graphlist:SelectionEntry ;
+    graphlist:entity </app/apple-music#id> ;
+    graphlist:rationale "A music streaming service launched by Apple on June 30, 2015, available in 172 countries with over 100 million songs."@en ;
+    graphlist:citation </apps/music-streaming#citation-apple-music-1> .
+
+</apps/music-streaming#citation-apple-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_Music> ;
+    dcterms:title "Apple Music - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-boomplay> a graphlist:SelectionEntry ;
+    graphlist:entity </app/boomplay#id> ;
+    graphlist:rationale "An Africa-focused media streaming and download service, first launched in Nigeria in 2015, with free and subscription tiers."@en ;
+    graphlist:citation </apps/music-streaming#citation-boomplay-1> .
+
+</apps/music-streaming#citation-boomplay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boomplay> ;
+    dcterms:title "Boomplay - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-deezer> a graphlist:SelectionEntry ;
+    graphlist:entity </app/deezer#id> ;
+    graphlist:rationale "A French music streaming service founded in 2007 that streams music, podcasts and internet radio, available in over 180 countries."@en ;
+    graphlist:citation </apps/music-streaming#citation-deezer-1> .
+
+</apps/music-streaming#citation-deezer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deezer> ;
+    dcterms:title "Deezer - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-jiosaavn> a graphlist:SelectionEntry ;
+    graphlist:entity </app/jiosaavn#id> ;
+    graphlist:rationale "An Indian freemium music streaming service and digital distributor of music in Hindi, English, Tamil, Telugu and other regional languages, founded in 2007 as Saavn."@en ;
+    graphlist:citation </apps/music-streaming#citation-jiosaavn-1> .
+
+</apps/music-streaming#citation-jiosaavn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JioSaavn> ;
+    dcterms:title "JioSaavn - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-netease-cloud-music> a graphlist:SelectionEntry ;
+    graphlist:entity </app/netease-cloud-music#id> ;
+    graphlist:rationale "A Chinese freemium music streaming service developed and owned by NetEase, launched on 23 April 2013, with playlists, live streaming and online karaoke."@en ;
+    graphlist:citation </apps/music-streaming#citation-netease-cloud-music-1> .
+
+</apps/music-streaming#citation-netease-cloud-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NetEase_Cloud_Music> ;
+    dcterms:title "NetEase Cloud Music - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-qobuz> a graphlist:SelectionEntry ;
+    graphlist:entity </app/qobuz#id> ;
+    graphlist:rationale "A digital music store and music streaming service launched in France in 2007, owned and operated by Xandrie SA."@en ;
+    graphlist:citation </apps/music-streaming#citation-qobuz-1> .
+
+</apps/music-streaming#citation-qobuz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qobuz> ;
+    dcterms:title "Qobuz - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-soundcloud> a graphlist:SelectionEntry ;
+    graphlist:entity </app/soundcloud#id> ;
+    graphlist:rationale "A streaming service founded in Stockholm in 2007 and headquartered in Berlin that lets its users upload, promote and share audio."@en ;
+    graphlist:citation </apps/music-streaming#citation-soundcloud-1> .
+
+</apps/music-streaming#citation-soundcloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SoundCloud> ;
+    dcterms:title "SoundCloud - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-spotify> a graphlist:SelectionEntry ;
+    graphlist:entity </app/spotify#id> ;
+    graphlist:rationale "A Swedish freemium music streaming service founded in April 2006 by Daniel Ek and Martin Lorentzon, offering songs, podcasts and audiobooks."@en ;
+    graphlist:citation </apps/music-streaming#citation-spotify-1> .
+
+</apps/music-streaming#citation-spotify-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spotify> ;
+    dcterms:title "Spotify - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-tidal> a graphlist:SelectionEntry ;
+    graphlist:entity </app/tidal#id> ;
+    graphlist:rationale "A Norwegian-American music streaming service launched in 2014 by Aspiro and majority-owned by Block, Inc., known for its lossless audio."@en ;
+    graphlist:citation </apps/music-streaming#citation-tidal-1> .
+
+</apps/music-streaming#citation-tidal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tidal_(service)> ;
+    dcterms:title "Tidal (service) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/music-streaming#entry-youtube-music> a graphlist:SelectionEntry ;
+    graphlist:entity </app/youtube-music#id> ;
+    graphlist:rationale "A music streaming service developed by YouTube, a subsidiary of Google, that lets users explore music audio and music videos together."@en ;
+    graphlist:citation </apps/music-streaming#citation-youtube-music-1> .
+
+</apps/music-streaming#citation-youtube-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/YouTube_Music> ;
+    dcterms:title "YouTube Music - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/smithfield#id> a schema:Organization ;
+    schema:name "Smithfield Foods"@en ;
+    schema:url <https://www.smithfieldfoods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1477575> .

@@ -1,0 +1,4 @@
+</company/omnicom#id> a schema:Organization ;
+    schema:name "Omnicom"@en ;
+    schema:url <https://www.omnicomgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1519267> .

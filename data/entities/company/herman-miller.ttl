@@ -1,0 +1,4 @@
+</company/herman-miller#id> a schema:Organization ;
+    schema:name "Herman Miller"@en ;
+    schema:url <https://www.hermanmiller.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q489469> .

@@ -1,0 +1,3 @@
+</book/the-last-unicorn#id> a schema:Book ;
+    schema:name "The Last Unicorn"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q967268> .

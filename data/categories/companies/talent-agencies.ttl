@@ -1,0 +1,92 @@
+</companies/talent-agencies#id> a graphlist:Category ;
+    skos:prefLabel "Talent Agencies"@en ;
+    schema:description "Agencies that represent actors, musicians, writers and athletes in the entertainment industry."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    skos:related </companies/advertising-agencies#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/talent-agencies#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/talent-agencies#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is representing artists, performers, writers or athletes, described as talent or entertainment agencies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/talent-agencies#entry-creative-artists-agency> ,
+                 </companies/talent-agencies#entry-curtis-brown> ,
+                 </companies/talent-agencies#entry-gersh> ,
+                 </companies/talent-agencies#entry-paradigm-talent-agency> ,
+                 </companies/talent-agencies#entry-united-talent-agency> ,
+                 </companies/talent-agencies#entry-wasserman> ,
+                 </companies/talent-agencies#entry-wme-group> .
+
+</companies/talent-agencies#entry-creative-artists-agency> a graphlist:SelectionEntry ;
+    graphlist:entity </company/creative-artists-agency#id> ;
+    graphlist:rationale "An American talent and sports agency based in Los Angeles, in which François-Henri Pinault completed the acquisition of a majority stake in September 2023."@en ;
+    graphlist:citation </companies/talent-agencies#citation-creative-artists-agency-1> .
+
+</companies/talent-agencies#citation-creative-artists-agency-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Creative_Artists_Agency> ;
+    dcterms:title "Creative Artists Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-curtis-brown> a graphlist:SelectionEntry ;
+    graphlist:entity </company/curtis-brown#id> ;
+    graphlist:rationale "A literary and talent agency based in London, founded by Albert Curtis Brown in 1899 and one of the oldest literary agencies in Europe."@en ;
+    graphlist:citation </companies/talent-agencies#citation-curtis-brown-1> .
+
+</companies/talent-agencies#citation-curtis-brown-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Curtis_Brown_(agency)> ;
+    dcterms:title "Curtis Brown (agency) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-gersh> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gersh#id> ;
+    graphlist:rationale "An American entertainment and sports agency established in 1949 by Phil Gersh, with offices and representatives in 16 countries."@en ;
+    graphlist:citation </companies/talent-agencies#citation-gersh-1> .
+
+</companies/talent-agencies#citation-gersh-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Gersh_Agency> ;
+    dcterms:title "The Gersh Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-paradigm-talent-agency> a graphlist:SelectionEntry ;
+    graphlist:entity </company/paradigm-talent-agency#id> ;
+    graphlist:rationale "An American full-service entertainment agency with offices in Los Angeles, New York, London and other cities, with more than 200 agents."@en ;
+    graphlist:citation </companies/talent-agencies#citation-paradigm-talent-agency-1> .
+
+</companies/talent-agencies#citation-paradigm-talent-agency-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Paradigm_Talent_Agency> ;
+    dcterms:title "Paradigm Talent Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-united-talent-agency> a graphlist:SelectionEntry ;
+    graphlist:entity </company/united-talent-agency#id> ;
+    graphlist:rationale "A talent agency based in Beverly Hills, California, established in 1991, representing artists and other professionals across the entertainment industry."@en ;
+    graphlist:citation </companies/talent-agencies#citation-united-talent-agency-1> .
+
+</companies/talent-agencies#citation-united-talent-agency-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Talent_Agency> ;
+    dcterms:title "United Talent Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-wasserman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wasserman#id> ;
+    graphlist:rationale "A marketing and talent management company based in Los Angeles, founded in 2002 by sports and entertainment agent Casey Wasserman."@en ;
+    graphlist:citation </companies/talent-agencies#citation-wasserman-1> .
+
+</companies/talent-agencies#citation-wasserman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wasserman_(company)> ;
+    dcterms:title "Wasserman (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/talent-agencies#entry-wme-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wme-group#id> ;
+    graphlist:rationale "An American holding company for talent and media agencies, formed in 2009 by the merger of the William Morris Agency and Endeavor Talent Agency."@en ;
+    graphlist:citation </companies/talent-agencies#citation-wme-group-1> .
+
+</companies/talent-agencies#citation-wme-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WME_Group> ;
+    dcterms:title "WME Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

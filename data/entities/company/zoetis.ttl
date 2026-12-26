@@ -1,0 +1,4 @@
+</company/zoetis#id> a schema:Organization ;
+    schema:name "Zoetis"@en ;
+    schema:url <http://www.zoetis.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8073337> .

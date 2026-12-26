@@ -1,0 +1,92 @@
+</companies/building-products#id> a graphlist:Category ;
+    skos:prefLabel "Building Products Companies"@en ;
+    schema:description "Companies that make materials, insulation, doors and systems used to construct buildings."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Building products & materials"@en ;
+    skos:related </companies/construction#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/building-products#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/building-products#id> ;
+    graphlist:inclusionCriteria "Building products and construction materials manufacturers operating in many countries, described as building materials companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/building-products#entry-assa-abloy> ,
+                 </companies/building-products#entry-crh> ,
+                 </companies/building-products#entry-holcim> ,
+                 </companies/building-products#entry-kingspan> ,
+                 </companies/building-products#entry-owens-corning> ,
+                 </companies/building-products#entry-saint-gobain> ,
+                 </companies/building-products#entry-sika> .
+
+</companies/building-products#entry-assa-abloy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/assa-abloy#id> ;
+    graphlist:rationale "A Swedish company that sells locks, doors, gates and entrance automation, formed in 1994 when Assa AB separated from Securitas and merged with Abloy."@en ;
+    graphlist:citation </companies/building-products#citation-assa-abloy-1> .
+
+</companies/building-products#citation-assa-abloy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Assa_Abloy> ;
+    dcterms:title "Assa Abloy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-crh> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crh#id> ;
+    graphlist:rationale "An American-Irish building materials provider in Dublin and New York that produces aggregates and cement and makes ready-mixed concrete and asphalt."@en ;
+    graphlist:citation </companies/building-products#citation-crh-1> .
+
+</companies/building-products#citation-crh-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CRH_plc> ;
+    dcterms:title "CRH plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-holcim> a graphlist:SelectionEntry ;
+    graphlist:entity </company/holcim#id> ;
+    graphlist:rationale "A Swiss-based global building materials and aggregates company founded in 1912."@en ;
+    graphlist:citation </companies/building-products#citation-holcim-1> .
+
+</companies/building-products#citation-holcim-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Holcim> ;
+    dcterms:title "Holcim - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-kingspan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kingspan#id> ;
+    graphlist:rationale "An Irish building materials company trading in over 80 countries, with more than 278 sites and 27,450 people as of December 2025."@en ;
+    graphlist:citation </companies/building-products#citation-kingspan-1> .
+
+</companies/building-products#citation-kingspan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kingspan_Group> ;
+    dcterms:title "Kingspan Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-owens-corning> a graphlist:SelectionEntry ;
+    graphlist:entity </company/owens-corning#id> ;
+    graphlist:rationale "An American company that develops and produces insulation, roofing and fiberglass composites, formed in 1935."@en ;
+    graphlist:citation </companies/building-products#citation-owens-corning-1> .
+
+</companies/building-products#citation-owens-corning-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Owens_Corning> ;
+    dcterms:title "Owens Corning - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-saint-gobain> a graphlist:SelectionEntry ;
+    graphlist:entity </company/saint-gobain#id> ;
+    graphlist:rationale "A French multinational founded in 1665 in Paris as the Manufacture royale de glaces de miroirs, now based at La Défense and Courbevoie."@en ;
+    graphlist:citation </companies/building-products#citation-saint-gobain-1> .
+
+</companies/building-products#citation-saint-gobain-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saint-Gobain> ;
+    dcterms:title "Saint-Gobain - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/building-products#entry-sika> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sika#id> ;
+    graphlist:rationale "A Swiss multinational specialty chemical company in Baar that supplies the building and motor vehicle industries with bonding, sealing and protecting systems."@en ;
+    graphlist:citation </companies/building-products#citation-sika-1> .
+
+</companies/building-products#citation-sika-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sika_AG> ;
+    dcterms:title "Sika AG - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

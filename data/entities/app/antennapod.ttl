@@ -1,0 +1,4 @@
+</app/antennapod#id> a schema:SoftwareApplication ;
+    schema:name "AntennaPod"@en ;
+    schema:url <https://antennapod.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16927599> .

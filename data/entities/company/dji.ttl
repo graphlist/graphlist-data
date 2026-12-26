@@ -1,0 +1,4 @@
+</company/dji#id> a schema:Organization ;
+    schema:name "DJI"@en ;
+    schema:url <https://www.dji.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16924332> .

@@ -1,0 +1,114 @@
+</apps/design#id> a graphlist:Category ;
+    skos:prefLabel "Design and Illustration Apps"@en ;
+    schema:description "Apps for graphic design, interface design, illustration, digital painting and 3D."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Creativity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1155404> ;
+    skos:related </apps/photo-editing#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/design#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/design#id> ;
+    graphlist:inclusionCriteria "Design, illustration and 3D graphics software, described as graphic design, vector graphics, interface design or 3D graphics software in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/design#entry-adobe-express> ,
+                 </apps/design#entry-blender> ,
+                 </apps/design#entry-canva> ,
+                 </apps/design#entry-figma> ,
+                 </apps/design#entry-illustrator> ,
+                 </apps/design#entry-inkscape> ,
+                 </apps/design#entry-krita> ,
+                 </apps/design#entry-penpot> ,
+                 </apps/design#entry-sketch> .
+
+</apps/design#entry-adobe-express> a graphlist:SelectionEntry ;
+    graphlist:entity </app/adobe-express#id> ;
+    graphlist:rationale "A cloud-based content creation tool developed by Adobe for videos, PDF documents, web pages and graphics, aimed at mainstream users."@en ;
+    graphlist:citation </apps/design#citation-adobe-express-1> .
+
+</apps/design#citation-adobe-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adobe_Express> ;
+    dcterms:title "Adobe Express - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-blender> a graphlist:SelectionEntry ;
+    graphlist:entity </app/blender#id> ;
+    graphlist:rationale "A free and open-source 3D computer graphics suite for 3D modeling, animation, sculpting, visual effects, rendering and video editing."@en ;
+    graphlist:citation </apps/design#citation-blender-1> .
+
+</apps/design#citation-blender-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blender_(software)> ;
+    dcterms:title "Blender (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-canva> a graphlist:SelectionEntry ;
+    graphlist:entity </app/canva#id> ;
+    graphlist:rationale "A graphic design platform from the Australian software company Canva, launched in 2013, with templates for presentations, posters and social media content."@en ;
+    graphlist:citation </apps/design#citation-canva-1> .
+
+</apps/design#citation-canva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canva> ;
+    dcterms:title "Canva - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-figma> a graphlist:SelectionEntry ;
+    graphlist:entity </app/figma#id> ;
+    graphlist:rationale "A collaborative web-based application for user interface design from Figma, Inc., founded in 2012 by Dylan Field and Evan Wallace."@en ;
+    graphlist:citation </apps/design#citation-figma-1> .
+
+</apps/design#citation-figma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Figma> ;
+    dcterms:title "Figma - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-illustrator> a graphlist:SelectionEntry ;
+    graphlist:entity </app/illustrator#id> ;
+    graphlist:rationale "A vector graphics editor and design software developed and marketed by Adobe, whose development began in 1985."@en ;
+    graphlist:citation </apps/design#citation-illustrator-1> .
+
+</apps/design#citation-illustrator-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adobe_Illustrator> ;
+    dcterms:title "Adobe Illustrator - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-inkscape> a graphlist:SelectionEntry ;
+    graphlist:entity </app/inkscape#id> ;
+    graphlist:rationale "A free and open-source vector graphics editor used for artistic and technical illustrations such as clip art, logos, diagrams and flowcharts."@en ;
+    graphlist:citation </apps/design#citation-inkscape-1> .
+
+</apps/design#citation-inkscape-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Inkscape> ;
+    dcterms:title "Inkscape - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-krita> a graphlist:SelectionEntry ;
+    graphlist:entity </app/krita#id> ;
+    graphlist:rationale "A free and open-source raster graphics editor designed for digital art and 2D animation, running on Linux, Windows, macOS and Android."@en ;
+    graphlist:citation </apps/design#citation-krita-1> .
+
+</apps/design#citation-krita-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Krita> ;
+    dcterms:title "Krita - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-penpot> a graphlist:SelectionEntry ;
+    graphlist:entity </app/penpot#id> ;
+    graphlist:rationale "An open-source, collaborative web application for interface design developed by Kaleidos, a Spanish company based in Madrid."@en ;
+    graphlist:citation </apps/design#citation-penpot-1> .
+
+</apps/design#citation-penpot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Penpot> ;
+    dcterms:title "Penpot - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/design#entry-sketch> a graphlist:SelectionEntry ;
+    graphlist:entity </app/sketch#id> ;
+    graphlist:rationale "A vector graphics editor for macOS developed by the Dutch company Sketch B.V., first released on 7 September 2010, used for interface and user experience design."@en ;
+    graphlist:citation </apps/design#citation-sketch-1> .
+
+</apps/design#citation-sketch-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sketch_(software)> ;
+    dcterms:title "Sketch (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

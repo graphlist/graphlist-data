@@ -1,0 +1,4 @@
+</company/wsp#id> a schema:Organization ;
+    schema:name "WSP Global"@en ;
+    schema:url <https://www.wsp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1333162> .

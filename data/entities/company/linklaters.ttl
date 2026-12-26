@@ -1,0 +1,4 @@
+</company/linklaters#id> a schema:Organization ;
+    schema:name "Linklaters"@en ;
+    schema:url <https://www.linklaters.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1317942> .

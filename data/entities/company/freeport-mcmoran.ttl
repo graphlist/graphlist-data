@@ -1,0 +1,4 @@
+</company/freeport-mcmoran#id> a schema:Organization ;
+    schema:name "Freeport-McMoRan"@en ;
+    schema:url <http://www.fcx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1453620> .

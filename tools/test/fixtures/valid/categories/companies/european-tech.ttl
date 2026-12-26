@@ -1,0 +1,70 @@
+# FIXTURE: fictional test data, not real recommendations.
+# Shares two entities (angstrom-labs, cobalt-cloud) with ai-companies.
+
+</companies/european-tech#id> a graphlist:Category ;
+    skos:prefLabel "European Tech Companies"@en ;
+    schema:description "Technology companies founded and headquartered in Europe."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/european-tech#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/european-tech#id> ;
+    graphlist:inclusionCriteria "Technology companies headquartered in Europe that are recognized by at least one independent European technology ranking or award."@en ;
+    prov:wasAttributedTo </about#curator-editor> ;
+    dcterms:created "2026-09-10"^^xsd:date ;
+    schema:lastReviewed "2026-09-10"^^xsd:date ;
+    graphlist:hasEntry </companies/european-tech#entry-angstrom-labs> ,
+                 </companies/european-tech#entry-cobalt-cloud> ,
+                 </companies/european-tech#entry-eiffel-compute> ,
+                 </companies/european-tech#entry-nordlys-data> ,
+                 </companies/european-tech#entry-vltava-labs> .
+
+</companies/european-tech#entry-angstrom-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/angstrom-labs#id> ;
+    graphlist:rationale "Europe's most cited developer of open-weight language models."@en ;
+    graphlist:citation </companies/european-tech#citation-angstrom-labs-1> .
+
+</companies/european-tech#citation-angstrom-labs-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/eu-tech-100> ;
+    dcterms:title "Example EU Tech 100 (2026)" ;
+    graphlist:accessed "2026-09-10"^^xsd:date .
+
+</companies/european-tech#entry-cobalt-cloud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cobalt-cloud#id> ;
+    graphlist:rationale "Runs the largest independent European cloud for compute-heavy workloads."@en ;
+    graphlist:citation </companies/european-tech#citation-cobalt-cloud-1> .
+
+</companies/european-tech#citation-cobalt-cloud-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/eu-tech-100> ;
+    dcterms:title "Example EU Tech 100 (2026)" ;
+    graphlist:accessed "2026-09-10"^^xsd:date .
+
+</companies/european-tech#entry-eiffel-compute> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eiffel-compute#id> ;
+    graphlist:rationale "Builds energy-efficient data centres powered entirely by renewable energy."@en ;
+    graphlist:citation </companies/european-tech#citation-eiffel-compute-1> .
+
+</companies/european-tech#citation-eiffel-compute-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/eu-tech-100> ;
+    dcterms:title "Example EU Tech 100 (2026)" ;
+    graphlist:accessed "2026-09-10"^^xsd:date .
+
+</companies/european-tech#entry-nordlys-data> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nordlys-data#id> ;
+    graphlist:rationale "Makes the leading open-source database for time-series sensor data."@en ;
+    graphlist:citation </companies/european-tech#citation-nordlys-data-1> .
+
+</companies/european-tech#citation-nordlys-data-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/news/nordlys-funding> ;
+    dcterms:title "Example News: Nordlys Data raises Series B" ;
+    graphlist:accessed "2026-09-08"^^xsd:date .
+
+</companies/european-tech#entry-vltava-labs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vltava-labs#id> ;
+    graphlist:rationale "Produces privacy-first analytics software used by public institutions."@en ;
+    graphlist:citation </companies/european-tech#citation-vltava-labs-1> .
+
+</companies/european-tech#citation-vltava-labs-1> a graphlist:Citation ;
+    graphlist:source <https://example.org/lists/eu-tech-100> ;
+    dcterms:title "Example EU Tech 100 (2026)" ;
+    graphlist:accessed "2026-09-10"^^xsd:date .

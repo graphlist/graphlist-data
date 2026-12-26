@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</book/types-and-tea#id> a schema:Book ;
+    schema:name "Types and Tea"@en ;
+    schema:isbn "9780000000059" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900205> .

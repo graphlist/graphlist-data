@@ -1,0 +1,5 @@
+</app/pinterest#id> a schema:SoftwareApplication ;
+    schema:name "Pinterest"@en ;
+    schema:url <https://www.pinterest.com/> ;
+    schema:provider </company/pinterest-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q255381> .

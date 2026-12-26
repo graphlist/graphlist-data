@@ -1,0 +1,4 @@
+</company/hugging-face#id> a schema:Organization ;
+    schema:name "Hugging Face"@en ;
+    schema:url <https://huggingface.co/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q108943604> .

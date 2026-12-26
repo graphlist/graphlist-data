@@ -1,0 +1,4 @@
+</company/suntory#id> a schema:Organization ;
+    schema:name "Suntory"@en ;
+    schema:url <https://www.suntory.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1345267> .

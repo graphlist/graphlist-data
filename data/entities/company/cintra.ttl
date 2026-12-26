@@ -1,0 +1,4 @@
+</company/cintra#id> a schema:Organization ;
+    schema:name "Cintra"@en ;
+    schema:url <http://www.cintra.es/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q543688> .

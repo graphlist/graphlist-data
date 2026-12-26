@@ -1,0 +1,4 @@
+</company/khazanah#id> a schema:Organization ;
+    schema:name "Khazanah Nasional"@en ;
+    schema:url <http://www.khazanah.com.my/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4382207> .

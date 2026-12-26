@@ -1,0 +1,4 @@
+</company/cd-projekt#id> a schema:Organization ;
+    schema:name "CD Projekt"@en ;
+    schema:url <https://www.cdprojekt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7098994> .

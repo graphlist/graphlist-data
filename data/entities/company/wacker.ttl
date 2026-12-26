@@ -1,0 +1,4 @@
+</company/wacker#id> a schema:Organization ;
+    schema:name "Wacker Chemie"@en ;
+    schema:url <http://www.wacker.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q535517> .

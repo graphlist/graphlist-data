@@ -1,0 +1,3 @@
+</book/our-town#id> a schema:Book ;
+    schema:name "Our Town"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1755219> .

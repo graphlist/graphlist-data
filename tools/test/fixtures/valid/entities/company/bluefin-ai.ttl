@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/bluefin-ai#id> a schema:Organization ;
+    schema:name "bluefin AI"@en ;
+    schema:url <https://bluefin-ai.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900103> .

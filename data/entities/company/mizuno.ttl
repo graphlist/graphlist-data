@@ -1,0 +1,4 @@
+</company/mizuno#id> a schema:Organization ;
+    schema:name "Mizuno"@en ;
+    schema:url <https://corp.mizuno.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1156731> .

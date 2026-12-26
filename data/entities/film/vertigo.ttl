@@ -1,0 +1,3 @@
+</film/vertigo#id> a schema:Movie ;
+    schema:name "Vertigo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q202548> .

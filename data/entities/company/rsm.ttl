@@ -1,0 +1,4 @@
+</company/rsm#id> a schema:Organization ;
+    schema:name "RSM"@en ;
+    schema:url <https://www.rsm.global/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7277730> .

@@ -1,0 +1,5 @@
+</app/goto-meeting#id> a schema:SoftwareApplication ;
+    schema:name "GoTo Meeting"@en ;
+    schema:url <https://www.goto.com/meeting> ;
+    schema:provider </company/goto#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3772657> .

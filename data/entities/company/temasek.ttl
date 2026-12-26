@@ -1,0 +1,4 @@
+</company/temasek#id> a schema:Organization ;
+    schema:name "Temasek Holdings"@en ;
+    schema:url <http://www.temasek.com.sg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q762479> .

@@ -1,0 +1,71 @@
+</companies/port-operators#id> a graphlist:Category ;
+    skos:prefLabel "Port Operators"@en ;
+    schema:description "Companies that run container terminals and ports around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Shipping & ports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5222> ;
+    skos:related </companies/container-shipping#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/port-operators#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/port-operators#id> ;
+    graphlist:inclusionCriteria "Companies that operate port terminals in several countries, described as port operators in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/port-operators#entry-apm-terminals> ,
+                 </companies/port-operators#entry-china-merchants-port> ,
+                 </companies/port-operators#entry-dp-world> ,
+                 </companies/port-operators#entry-hutchison-ports> ,
+                 </companies/port-operators#entry-psa-international> .
+
+</companies/port-operators#entry-apm-terminals> a graphlist:SelectionEntry ;
+    graphlist:entity </company/apm-terminals#id> ;
+    graphlist:rationale "A port operating company headquartered in The Hague, a unit of Maersk's Transport and Logistics division."@en ;
+    graphlist:citation </companies/port-operators#citation-apm-terminals-1> .
+
+</companies/port-operators#citation-apm-terminals-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/APM_Terminals> ;
+    dcterms:title "APM Terminals - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/port-operators#entry-china-merchants-port> a graphlist:SelectionEntry ;
+    graphlist:entity </company/china-merchants-port#id> ;
+    graphlist:rationale "A Hong Kong-based company whose businesses include port operations, listed on the Hong Kong Stock Exchange."@en ;
+    graphlist:citation </companies/port-operators#citation-china-merchants-port-1> .
+
+</companies/port-operators#citation-china-merchants-port-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Merchants_Port> ;
+    dcterms:title "China Merchants Port - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/port-operators#entry-dp-world> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dp-world#id> ;
+    graphlist:rationale "An Emirati multinational logistics company in Dubai that specialises in cargo logistics, port terminal operations and maritime services."@en ;
+    graphlist:citation </companies/port-operators#citation-dp-world-1> .
+
+</companies/port-operators#citation-dp-world-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DP_World> ;
+    dcterms:title "DP World - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/port-operators#entry-hutchison-ports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hutchison-ports#id> ;
+    graphlist:rationale "A private holding company whose network comprised 48 port operations across Asia, the Middle East, Africa, Europe, the Americas and Australasia in 2016."@en ;
+    graphlist:citation </companies/port-operators#citation-hutchison-ports-1> .
+
+</companies/port-operators#citation-hutchison-ports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hutchison_Ports> ;
+    dcterms:title "Hutchison Ports - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/port-operators#entry-psa-international> a graphlist:SelectionEntry ;
+    graphlist:entity </company/psa-international#id> ;
+    graphlist:rationale "A global port operator and supply chain company, formerly the Port of Singapore Authority."@en ;
+    graphlist:citation </companies/port-operators#citation-psa-international-1> .
+
+</companies/port-operators#citation-psa-international-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PSA_International> ;
+    dcterms:title "PSA International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

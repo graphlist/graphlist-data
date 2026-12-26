@@ -1,0 +1,4 @@
+</company/roland#id> a schema:Organization ;
+    schema:name "Roland"@en ;
+    schema:url <http://www.roland.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q848490> .

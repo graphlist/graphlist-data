@@ -1,0 +1,4 @@
+</company/evercore#id> a schema:Organization ;
+    schema:name "Evercore"@en ;
+    schema:url <https://www.evercore.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5416929> .

@@ -1,0 +1,4 @@
+</company/realty-income#id> a schema:Organization ;
+    schema:name "Realty Income"@en ;
+    schema:url <https://www.realtyincome.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7301386> .

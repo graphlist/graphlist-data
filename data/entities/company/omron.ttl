@@ -1,0 +1,4 @@
+</company/omron#id> a schema:Organization ;
+    schema:name "Omron"@en ;
+    schema:url <https://www.omron.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q501376> .

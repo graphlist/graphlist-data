@@ -1,0 +1,4 @@
+</company/american-express#id> a schema:Organization ;
+    schema:name "American Express"@en ;
+    schema:url <https://www.americanexpress.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q194360> .

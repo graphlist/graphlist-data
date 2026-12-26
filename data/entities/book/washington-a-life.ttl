@@ -1,0 +1,3 @@
+</book/washington-a-life#id> a schema:Book ;
+    schema:name "Washington: A Life"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7971636> .

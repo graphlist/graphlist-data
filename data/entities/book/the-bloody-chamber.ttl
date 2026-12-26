@@ -1,0 +1,3 @@
+</book/the-bloody-chamber#id> a schema:Book ;
+    schema:name "The Bloody Chamber"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q882388> .

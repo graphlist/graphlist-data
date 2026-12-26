@@ -1,0 +1,3 @@
+</book/good-omens#id> a schema:Book ;
+    schema:name "Good Omens"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1052459> .

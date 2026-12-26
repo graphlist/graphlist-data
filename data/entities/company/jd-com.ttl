@@ -1,0 +1,4 @@
+</company/jd-com#id> a schema:Organization ;
+    schema:name "JD.com"@en ;
+    schema:url <https://www.jd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3598926> .

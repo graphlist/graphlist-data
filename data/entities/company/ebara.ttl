@@ -1,0 +1,4 @@
+</company/ebara#id> a schema:Organization ;
+    schema:name "Ebara Corporation"@en ;
+    schema:url <http://www.ebara.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5331498> .

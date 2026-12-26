@@ -1,0 +1,4 @@
+</company/trek#id> a schema:Organization ;
+    schema:name "Trek Bicycle"@en ;
+    schema:url <https://www.trekbikes.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1067617> .

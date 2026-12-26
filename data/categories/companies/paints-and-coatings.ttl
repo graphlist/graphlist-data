@@ -1,0 +1,82 @@
+</companies/paints-and-coatings#id> a graphlist:Category ;
+    skos:prefLabel "Paint and Coatings Companies"@en ;
+    schema:description "Companies that make paints and protective coatings for buildings, vehicles and industry."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/203> ;
+    skos:related </companies/chemicals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/paints-and-coatings#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/paints-and-coatings#id> ;
+    graphlist:inclusionCriteria "Paint and coatings manufacturers operating in many countries, described as paint or coatings companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/paints-and-coatings#entry-akzonobel> ,
+                 </companies/paints-and-coatings#entry-axalta> ,
+                 </companies/paints-and-coatings#entry-nippon-paint> ,
+                 </companies/paints-and-coatings#entry-ppg> ,
+                 </companies/paints-and-coatings#entry-rpm> ,
+                 </companies/paints-and-coatings#entry-sherwin-williams> .
+
+</companies/paints-and-coatings#entry-akzonobel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/akzonobel#id> ;
+    graphlist:rationale "A Dutch multinational in Amsterdam that creates paints and performance coatings for industry and consumers worldwide."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-akzonobel-1> .
+
+</companies/paints-and-coatings#citation-akzonobel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AkzoNobel> ;
+    dcterms:title "AkzoNobel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/paints-and-coatings#entry-axalta> a graphlist:SelectionEntry ;
+    graphlist:entity </company/axalta#id> ;
+    graphlist:rationale "An American coatings company whose origins trace to the German firm Herberts, which began in 1866 coating carriages."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-axalta-1> .
+
+</companies/paints-and-coatings#citation-axalta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Axalta> ;
+    dcterms:title "Axalta - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/paints-and-coatings#entry-nippon-paint> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nippon-paint#id> ;
+    graphlist:rationale "A Japanese paint and paint products manufacturer, Nippon Paint Holdings."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-nippon-paint-1> .
+
+</companies/paints-and-coatings#citation-nippon-paint-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Paint> ;
+    dcterms:title "Nippon Paint - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/paints-and-coatings#entry-ppg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ppg#id> ;
+    graphlist:rationale "An American supplier of paints, coatings and specialty materials in Pittsburgh that operates in more than 70 countries."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-ppg-1> .
+
+</companies/paints-and-coatings#citation-ppg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PPG_Industries> ;
+    dcterms:title "PPG Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/paints-and-coatings#entry-rpm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rpm#id> ;
+    graphlist:rationale "An American multinational in Medina, Ohio, that makes specialty coatings, sealants and building materials, with products sold in 159 countries."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-rpm-1> .
+
+</companies/paints-and-coatings#citation-rpm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/RPM_International> ;
+    dcterms:title "RPM International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/paints-and-coatings#entry-sherwin-williams> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sherwin-williams#id> ;
+    graphlist:rationale "An American paints and coatings company in Cleveland, Ohio, with operations in over 120 countries."@en ;
+    graphlist:citation </companies/paints-and-coatings#citation-sherwin-williams-1> .
+
+</companies/paints-and-coatings#citation-sherwin-williams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sherwin-Williams> ;
+    dcterms:title "Sherwin-Williams - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

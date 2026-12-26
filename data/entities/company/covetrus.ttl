@@ -1,0 +1,4 @@
+</company/covetrus#id> a schema:Organization ;
+    schema:name "Covetrus"@en ;
+    schema:url <https://www.covetrus.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q109285785> .

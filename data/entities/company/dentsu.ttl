@@ -1,0 +1,4 @@
+</company/dentsu#id> a schema:Organization ;
+    schema:name "Dentsu"@en ;
+    schema:url <https://www.dentsu.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1189945> .

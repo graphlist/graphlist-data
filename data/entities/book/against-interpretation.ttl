@@ -1,0 +1,3 @@
+</book/against-interpretation#id> a schema:Book ;
+    schema:name "Against Interpretation"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4691035> .

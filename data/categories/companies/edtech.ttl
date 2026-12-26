@@ -1,0 +1,91 @@
+</companies/edtech#id> a graphlist:Category ;
+    skos:prefLabel "Edtech Companies"@en ;
+    schema:description "Companies that offer online learning platforms, courses and education software."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/education#id> ;
+    graphlist:group "Online learning & edtech"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/edtech#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/edtech#id> ;
+    graphlist:inclusionCriteria "Companies that provide online learning platforms or education software, described as education technology companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/edtech#entry-chegg> ,
+                 </companies/edtech#entry-coursera> ,
+                 </companies/edtech#entry-duolingo> ,
+                 </companies/edtech#entry-edx> ,
+                 </companies/edtech#entry-instructure> ,
+                 </companies/edtech#entry-skillshare> ,
+                 </companies/edtech#entry-udemy> .
+
+</companies/edtech#entry-chegg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chegg#id> ;
+    graphlist:rationale "An American educational technology company in Santa Clara, California, that provides homework help, textbook rentals and online tutoring."@en ;
+    graphlist:citation </companies/edtech#citation-chegg-1> .
+
+</companies/edtech#citation-chegg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chegg> ;
+    dcterms:title "Chegg - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-coursera> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coursera#id> ;
+    graphlist:rationale "An American online learning platform founded in 2012 by Stanford professors Andrew Ng and Daphne Koller, originally known for massive open online courses."@en ;
+    graphlist:citation </companies/edtech#citation-coursera-1> .
+
+</companies/edtech#citation-coursera-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coursera> ;
+    dcterms:title "Coursera - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-duolingo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/duolingo#id> ;
+    graphlist:rationale "An American educational technology company that produces learning apps and provides language certification, with courses in 42 languages."@en ;
+    graphlist:citation </companies/edtech#citation-duolingo-1> .
+
+</companies/edtech#citation-duolingo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Duolingo> ;
+    dcterms:title "Duolingo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-edx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/edx#id> ;
+    graphlist:rationale "An American for-profit massive open online course provider, founded by MIT and Harvard."@en ;
+    graphlist:citation </companies/edtech#citation-edx-1> .
+
+</companies/edtech#citation-edx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EdX> ;
+    dcterms:title "EdX - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-instructure> a graphlist:SelectionEntry ;
+    graphlist:entity </company/instructure#id> ;
+    graphlist:rationale "An educational technology company in Utah that develops and publishes Canvas, a web-based learning management system."@en ;
+    graphlist:citation </companies/edtech#citation-instructure-1> .
+
+</companies/edtech#citation-instructure-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Instructure> ;
+    dcterms:title "Instructure - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-skillshare> a graphlist:SelectionEntry ;
+    graphlist:entity </company/skillshare#id> ;
+    graphlist:rationale "An online learning community in the United States that provides educational videos through a paid subscription."@en ;
+    graphlist:citation </companies/edtech#citation-skillshare-1> .
+
+</companies/edtech#citation-skillshare-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skillshare> ;
+    dcterms:title "Skillshare - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/edtech#entry-udemy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/udemy#id> ;
+    graphlist:rationale "A US-based education technology company in San Francisco, founded in 2010 as a massive open online course provider."@en ;
+    graphlist:citation </companies/edtech#citation-udemy-1> .
+
+</companies/edtech#citation-udemy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Udemy> ;
+    dcterms:title "Udemy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

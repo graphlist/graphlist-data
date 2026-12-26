@@ -1,0 +1,4 @@
+</company/bharti-airtel#id> a schema:Organization ;
+    schema:name "Bharti Airtel"@en ;
+    schema:url <https://www.airtel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q854867> .

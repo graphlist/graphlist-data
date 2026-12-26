@@ -1,0 +1,3 @@
+</book/nineteen-eighty-four#id> a schema:Book ;
+    schema:name "Nineteen Eighty-Four"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208460> .

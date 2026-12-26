@@ -1,0 +1,4 @@
+# FIXTURE: fictional test data.
+
+</about#curator-editor> a prov:Person ;
+    schema:name "Example Editor" .

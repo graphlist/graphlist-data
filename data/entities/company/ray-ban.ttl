@@ -1,0 +1,4 @@
+</company/ray-ban#id> a schema:Organization ;
+    schema:name "Ray-Ban"@en ;
+    schema:url <https://www.ray-ban.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q653941> .

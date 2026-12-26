@@ -1,0 +1,4 @@
+</company/korn-ferry#id> a schema:Organization ;
+    schema:name "Korn Ferry"@en ;
+    schema:url <https://www.kornferry.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1728446> .

@@ -1,0 +1,4 @@
+</company/intuitive-surgical#id> a schema:Organization ;
+    schema:name "Intuitive Surgical"@en ;
+    schema:url <https://www.intuitive.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2743863> .

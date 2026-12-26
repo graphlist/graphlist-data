@@ -1,0 +1,126 @@
+</companies/pipelines#id> a graphlist:Category ;
+    skos:prefLabel "Pipeline Companies"@en ;
+    schema:description "Companies that own and operate oil and natural gas pipelines and related storage."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/495> ;
+    skos:related </companies/oil-and-gas#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/pipelines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pipelines#id> ;
+    graphlist:inclusionCriteria "Companies that own or operate pipelines for crude oil, natural gas or refined products, described as pipeline or midstream companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/pipelines#entry-colonial-pipeline> ,
+                 </companies/pipelines#entry-enbridge> ,
+                 </companies/pipelines#entry-energy-transfer> ,
+                 </companies/pipelines#entry-enterprise-products> ,
+                 </companies/pipelines#entry-kinder-morgan> ,
+                 </companies/pipelines#entry-oneok> ,
+                 </companies/pipelines#entry-plains> ,
+                 </companies/pipelines#entry-snam> ,
+                 </companies/pipelines#entry-tc-energy> ,
+                 </companies/pipelines#entry-williams> .
+
+</companies/pipelines#entry-colonial-pipeline> a graphlist:SelectionEntry ;
+    graphlist:entity </company/colonial-pipeline#id> ;
+    graphlist:rationale "A pipeline operating company headquartered in Alpharetta, Georgia, founded in 1961, whose 5,500-mile pipeline for refined oil products can carry 3 million barrels of fuel per day between Texas and New York."@en ;
+    graphlist:citation </companies/pipelines#citation-colonial-pipeline-1> .
+
+</companies/pipelines#citation-colonial-pipeline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Colonial_Pipeline> ;
+    dcterms:title "Colonial Pipeline - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-enbridge> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enbridge#id> ;
+    graphlist:rationale "A Canadian pipeline and energy company headquartered in Calgary that owns and operates pipelines throughout Canada and the United States, transporting crude oil, natural gas and natural gas liquids, and also generates renewable energy."@en ;
+    graphlist:citation </companies/pipelines#citation-enbridge-1> .
+
+</companies/pipelines#citation-enbridge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enbridge> ;
+    dcterms:title "Enbridge - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-energy-transfer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/energy-transfer#id> ;
+    graphlist:rationale "An American publicly traded limited partnership headquartered in Dallas, engaged in pipeline transportation, storage and terminaling of natural gas, crude oil, natural gas liquids and refined products, founded in 1996 by Ray Davis and Kelcy Warren."@en ;
+    graphlist:citation </companies/pipelines#citation-energy-transfer-1> .
+
+</companies/pipelines#citation-energy-transfer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Energy_Transfer_LP> ;
+    dcterms:title "Energy Transfer LP - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-enterprise-products> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enterprise-products#id> ;
+    graphlist:rationale "An American midstream natural gas and crude oil pipeline company headquartered in Houston, Texas, which acquired GulfTerra in September 2004."@en ;
+    graphlist:citation </companies/pipelines#citation-enterprise-products-1> .
+
+</companies/pipelines#citation-enterprise-products-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enterprise_Products_Partners> ;
+    dcterms:title "Enterprise Products Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-kinder-morgan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kinder-morgan#id> ;
+    graphlist:rationale "An American energy infrastructure company that owns or controls oil and gas pipelines and terminals, with an interest in or operation of approximately 79,000 miles of pipelines and 139 terminals as of 2024."@en ;
+    graphlist:citation </companies/pipelines#citation-kinder-morgan-1> .
+
+</companies/pipelines#citation-kinder-morgan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kinder_Morgan> ;
+    dcterms:title "Kinder Morgan - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-oneok> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oneok#id> ;
+    graphlist:rationale "An American oil and gas midstream operator headquartered in Tulsa, Oklahoma, providing gathering, processing, fractionation, transportation and storage services, founded in 1906 as Oklahoma Natural Gas Company."@en ;
+    graphlist:citation </companies/pipelines#citation-oneok-1> .
+
+</companies/pipelines#citation-oneok-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ONEOK> ;
+    dcterms:title "ONEOK - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-plains> a graphlist:SelectionEntry ;
+    graphlist:entity </company/plains#id> ;
+    graphlist:rationale "A master limited partnership engaged in pipeline transport, marketing and storage of liquefied petroleum gas and petroleum in the United States and Canada, with interests in 18,370 miles of pipelines."@en ;
+    graphlist:citation </companies/pipelines#citation-plains-1> .
+
+</companies/pipelines#citation-plains-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Plains_All_American_Pipeline> ;
+    dcterms:title "Plains All American Pipeline - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-snam> a graphlist:SelectionEntry ;
+    graphlist:entity </company/snam#id> ;
+    graphlist:rationale "Italy's natural gas transmission system operator, responsible for the country's main high-pressure pipeline network and also active in storage, LNG and hydrogen, originally a subsidiary of Eni."@en ;
+    graphlist:citation </companies/pipelines#citation-snam-1> .
+
+</companies/pipelines#citation-snam-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Snam> ;
+    dcterms:title "Snam - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-tc-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tc-energy#id> ;
+    graphlist:rationale "A Canadian energy company headquartered in Calgary, formerly TransCanada, focused on fossil fuel pipelines and building and operating energy infrastructure across Canada, the United States and Mexico."@en ;
+    graphlist:citation </companies/pipelines#citation-tc-energy-1> .
+
+</companies/pipelines#citation-tc-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TC_Energy> ;
+    dcterms:title "TC Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pipelines#entry-williams> a graphlist:SelectionEntry ;
+    graphlist:entity </company/williams#id> ;
+    graphlist:rationale "An American energy company based in Tulsa, Oklahoma, whose core business is natural gas processing and transportation, with additional petroleum and electricity generation assets."@en ;
+    graphlist:citation </companies/pipelines#citation-williams-1> .
+
+</companies/pipelines#citation-williams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Williams_Companies> ;
+    dcterms:title "Williams Companies - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

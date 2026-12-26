@@ -1,0 +1,3 @@
+</film/rear-window#id> a schema:Movie ;
+    schema:name "Rear Window"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34414> .

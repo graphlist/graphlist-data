@@ -1,0 +1,4 @@
+</company/nielsen#id> a schema:Organization ;
+    schema:name "Nielsen"@en ;
+    schema:url <http://www.nielsen.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q540891> .

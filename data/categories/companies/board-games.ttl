@@ -1,0 +1,93 @@
+</companies/board-games#id> a graphlist:Category ;
+    skos:prefLabel "Board Game Publishers"@en ;
+    schema:description "Publishers of board games, card games and tabletop miniature games."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3240> ;
+    skos:related </companies/toys#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/board-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/board-games#id> ;
+    graphlist:inclusionCriteria "Publishers of board games and tabletop games sold internationally, described as board game publishing companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/board-games#entry-asmodee> ,
+                 </companies/board-games#entry-days-of-wonder> ,
+                 </companies/board-games#entry-fantasy-flight-games> ,
+                 </companies/board-games#entry-games-workshop> ,
+                 </companies/board-games#entry-ravensburger> ,
+                 </companies/board-games#entry-stonemaier-games> ,
+                 </companies/board-games#entry-z-man-games> .
+
+</companies/board-games#entry-asmodee> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asmodee#id> ;
+    graphlist:rationale "A French publisher of board games, card games and role-playing games, founded in 1995, that has acquired numerous other board game publishers."@en ;
+    graphlist:citation </companies/board-games#citation-asmodee-1> .
+
+</companies/board-games#citation-asmodee-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Asmodee> ;
+    dcterms:title "Asmodee - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-days-of-wonder> a graphlist:SelectionEntry ;
+    graphlist:entity </company/days-of-wonder#id> ;
+    graphlist:rationale "A board game publisher founded in 2002 and owned by Asmodee Group since 2014, specializing in German-style board games."@en ;
+    graphlist:citation </companies/board-games#citation-days-of-wonder-1> .
+
+</companies/board-games#citation-days-of-wonder-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Days_of_Wonder> ;
+    dcterms:title "Days of Wonder - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-fantasy-flight-games> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fantasy-flight-games#id> ;
+    graphlist:rationale "A game developer in Roseville, Minnesota, that creates and publishes role-playing, board, card and dice games."@en ;
+    graphlist:citation </companies/board-games#citation-fantasy-flight-games-1> .
+
+</companies/board-games#citation-fantasy-flight-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fantasy_Flight_Games> ;
+    dcterms:title "Fantasy Flight Games - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-games-workshop> a graphlist:SelectionEntry ;
+    graphlist:entity </company/games-workshop#id> ;
+    graphlist:rationale "A British manufacturer of miniature wargames in Nottingham, best known for Warhammer and Warhammer 40,000, founded in 1975."@en ;
+    graphlist:citation </companies/board-games#citation-games-workshop-1> .
+
+</companies/board-games#citation-games-workshop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Games_Workshop> ;
+    dcterms:title "Games Workshop - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-ravensburger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ravensburger#id> ;
+    graphlist:rationale "A German game, puzzle and toy company and publishing house established in 1883 in Ravensburg."@en ;
+    graphlist:citation </companies/board-games#citation-ravensburger-1> .
+
+</companies/board-games#citation-ravensburger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ravensburger> ;
+    dcterms:title "Ravensburger - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-stonemaier-games> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stonemaier-games#id> ;
+    graphlist:rationale "An American board game publishing company founded in 2012, known for Viticulture, Wingspan and Scythe."@en ;
+    graphlist:citation </companies/board-games#citation-stonemaier-games-1> .
+
+</companies/board-games#citation-stonemaier-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stonemaier_Games> ;
+    dcterms:title "Stonemaier Games - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/board-games#entry-z-man-games> a graphlist:SelectionEntry ;
+    graphlist:entity </company/z-man-games#id> ;
+    graphlist:rationale "An American board game company incorporated in 1999, known for the Pandemic series of board games."@en ;
+    graphlist:citation </companies/board-games#citation-z-man-games-1> .
+
+</companies/board-games#citation-z-man-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Z-Man_Games> ;
+    dcterms:title "Z-Man Games - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

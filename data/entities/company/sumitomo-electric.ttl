@@ -1,0 +1,4 @@
+</company/sumitomo-electric#id> a schema:Organization ;
+    schema:name "Sumitomo Electric Industries"@en ;
+    schema:url <https://sumitomoelectric.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1814247> .

@@ -1,0 +1,5 @@
+</app/skyscanner#id> a schema:Service ;
+    schema:name "Skyscanner"@en ;
+    schema:url <https://www.skyscanner.net> ;
+    schema:provider </company/trip-com-group#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1319169> .

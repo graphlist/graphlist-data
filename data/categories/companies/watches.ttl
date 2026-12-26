@@ -1,0 +1,103 @@
+</companies/watches#id> a graphlist:Category ;
+    skos:prefLabel "Watchmakers"@en ;
+    schema:description "Watch companies known for mechanical watchmaking, from Swiss and German luxury houses to Japan's Seiko."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2652> , <http://data.europa.eu/cpv/cpv/18520000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/watches#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/watches#id> ;
+    graphlist:inclusionCriteria "Watch manufacturers with a long history of designing and making their own watches, recognized as leading makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/watches#entry-a-lange-and-sohne> ,
+                 </companies/watches#entry-audemars-piguet> ,
+                 </companies/watches#entry-jaeger-lecoultre> ,
+                 </companies/watches#entry-omega> ,
+                 </companies/watches#entry-patek-philippe> ,
+                 </companies/watches#entry-rolex> ,
+                 </companies/watches#entry-seiko> ,
+                 </companies/watches#entry-vacheron-constantin> .
+
+</companies/watches#entry-a-lange-and-sohne> a graphlist:SelectionEntry ;
+    graphlist:entity </company/a-lange-and-sohne#id> ;
+    graphlist:rationale "A German maker founded in Glashütte in 1845 and refounded in 1990, known for watches in a distinct Glashütte style."@en ;
+    graphlist:citation </companies/watches#citation-a-lange-and-sohne-1> .
+
+</companies/watches#citation-a-lange-and-sohne-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A._Lange_&_S%C3%B6hne> ;
+    dcterms:title "A. Lange & Söhne - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-audemars-piguet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/audemars-piguet#id> ;
+    graphlist:rationale "Family-owned since 1875 and part of the \"Holy Trinity of Watchmaking\", it introduced the Royal Oak in 1972."@en ;
+    graphlist:citation </companies/watches#citation-audemars-piguet-1> .
+
+</companies/watches#citation-audemars-piguet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Audemars_Piguet> ;
+    dcterms:title "Audemars Piguet - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-jaeger-lecoultre> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jaeger-lecoultre#id> ;
+    graphlist:rationale "Founded in 1833, it has created more than a thousand movements, including the world's smallest, and is called the \"watchmaker's watchmaker\"."@en ;
+    graphlist:citation </companies/watches#citation-jaeger-lecoultre-1> .
+
+</companies/watches#citation-jaeger-lecoultre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jaeger-LeCoultre> ;
+    dcterms:title "Jaeger-LeCoultre - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-omega> a graphlist:SelectionEntry ;
+    graphlist:entity </company/omega#id> ;
+    graphlist:rationale "Its Speedmaster is marketed as the first watch worn on the Moon, and it has been the official timekeeper of the Olympics since 1932."@en ;
+    graphlist:citation </companies/watches#citation-omega-1> .
+
+</companies/watches#citation-omega-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Omega_SA> ;
+    dcterms:title "Omega SA - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-patek-philippe> a graphlist:SelectionEntry ;
+    graphlist:entity </company/patek-philippe#id> ;
+    graphlist:rationale "Founded in 1839 and still family-owned, its watches include the most expensive wristwatch ever sold at auction."@en ;
+    graphlist:citation </companies/watches#citation-patek-philippe-1> .
+
+</companies/watches#citation-patek-philippe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Patek_Philippe> ;
+    dcterms:title "Patek Philippe - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-rolex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rolex#id> ;
+    graphlist:rationale "A Geneva watchmaker founded in 1905 that designs, makes and services the wristwatches sold under the Rolex and Tudor brands."@en ;
+    graphlist:citation </companies/watches#citation-rolex-1> .
+
+</companies/watches#citation-rolex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rolex> ;
+    dcterms:title "Rolex - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-seiko> a graphlist:SelectionEntry ;
+    graphlist:entity </company/seiko#id> ;
+    graphlist:rationale "Introduced the world's first commercial quartz wristwatch in 1969 and, like Rolex, makes every part of its watches in-house."@en ;
+    graphlist:citation </companies/watches#citation-seiko-1> .
+
+</companies/watches#citation-seiko-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Seiko> ;
+    dcterms:title "Seiko - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/watches#entry-vacheron-constantin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vacheron-constantin#id> ;
+    graphlist:rationale "The oldest continuously operating watch manufacturer, founded in 1755, and maker of the most complicated mechanical watch ever made."@en ;
+    graphlist:citation </companies/watches#citation-vacheron-constantin-1> .
+
+</companies/watches#citation-vacheron-constantin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vacheron_Constantin> ;
+    dcterms:title "Vacheron Constantin - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

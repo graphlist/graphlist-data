@@ -1,0 +1,4 @@
+</company/future-electronics#id> a schema:Organization ;
+    schema:name "Future Electronics"@en ;
+    schema:url <http://www.futureelectronics.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5510647> .

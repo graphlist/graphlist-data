@@ -1,0 +1,3 @@
+</book/war-and-peace#id> a schema:Book ;
+    schema:name "War and Peace"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q161531> .

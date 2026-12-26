@@ -1,0 +1,3 @@
+</book/spqr#id> a schema:Book ;
+    schema:name "SPQR: A History of Ancient Rome"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22075203> .

@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+reports/
+coverage/
+
+# Daily check outputs (they live on the "checks" branch, not on main)
+/checks/
+/out/
+/previous/

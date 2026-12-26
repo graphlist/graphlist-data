@@ -1,0 +1,3 @@
+</film/man-on-wire#id> a schema:Movie ;
+    schema:name "Man on Wire"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1417721> .

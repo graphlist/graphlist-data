@@ -1,0 +1,3 @@
+</book/the-maltese-falcon#id> a schema:Book ;
+    schema:name "The Maltese Falcon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q870551> .

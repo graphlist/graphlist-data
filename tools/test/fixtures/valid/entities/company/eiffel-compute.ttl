@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/eiffel-compute#id> a schema:Organization ;
+    schema:name "Éiffel Compute"@en ;
+    schema:url <https://eiffel-compute.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900107> .

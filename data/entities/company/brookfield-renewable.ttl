@@ -1,0 +1,4 @@
+</company/brookfield-renewable#id> a schema:Organization ;
+    schema:name "Brookfield Renewable"@en ;
+    schema:url <https://brookfieldrenewable.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4974587> .

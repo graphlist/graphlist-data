@@ -1,0 +1,81 @@
+</companies/furniture#id> a graphlist:Category ;
+    skos:prefLabel "Furniture Brands"@en ;
+    schema:description "Companies that design and make furniture for homes and offices."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Home & kitchen"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/31> ;
+    graphlist:memberType schema:Organization .
+
+</companies/furniture#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/furniture#id> ;
+    graphlist:inclusionCriteria "Furniture makers and sellers operating in many countries, described as furniture companies or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/furniture#entry-ashley-furniture> ,
+                 </companies/furniture#entry-haworth> ,
+                 </companies/furniture#entry-herman-miller> ,
+                 </companies/furniture#entry-ikea> ,
+                 </companies/furniture#entry-steelcase> ,
+                 </companies/furniture#entry-vitra> .
+
+</companies/furniture#entry-ashley-furniture> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ashley-furniture#id> ;
+    graphlist:rationale "An American home furnishings manufacturer and retailer in Arcadia, Wisconsin, with more than 1,000 licensed Ashley HomeStore stores."@en ;
+    graphlist:citation </companies/furniture#citation-ashley-furniture-1> .
+
+</companies/furniture#citation-ashley-furniture-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ashley_Furniture> ;
+    dcterms:title "Ashley Furniture - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/furniture#entry-haworth> a graphlist:SelectionEntry ;
+    graphlist:entity </company/haworth#id> ;
+    graphlist:rationale "A privately held, family-owned office furniture manufacturer in Holland, Michigan, founded in 1948 by G. W. Haworth."@en ;
+    graphlist:citation </companies/furniture#citation-haworth-1> .
+
+</companies/furniture#citation-haworth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Haworth_(company)> ;
+    dcterms:title "Haworth (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/furniture#entry-herman-miller> a graphlist:SelectionEntry ;
+    graphlist:entity </company/herman-miller#id> ;
+    graphlist:rationale "An American furniture and design brand in Zeeland, Michigan, known for collaborations with designers including Charles and Ray Eames and George Nelson."@en ;
+    graphlist:citation </companies/furniture#citation-herman-miller-1> .
+
+</companies/furniture#citation-herman-miller-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MillerKnoll> ;
+    dcterms:title "MillerKnoll - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/furniture#entry-ikea> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ikea#id> ;
+    graphlist:rationale "A conglomerate founded in Sweden in 1943 by Ingvar Kamprad that designs and sells ready-to-assemble furniture, with more than 500 stores in 60 countries."@en ;
+    graphlist:citation </companies/furniture#citation-ikea-1> .
+
+</companies/furniture#citation-ikea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IKEA> ;
+    dcterms:title "IKEA - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/furniture#entry-steelcase> a graphlist:SelectionEntry ;
+    graphlist:entity </company/steelcase#id> ;
+    graphlist:rationale "A company that designs, makes and sells office and residential furniture and researches workplace design."@en ;
+    graphlist:citation </companies/furniture#citation-steelcase-1> .
+
+</companies/furniture#citation-steelcase-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Steelcase> ;
+    dcterms:title "Steelcase - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/furniture#entry-vitra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vitra#id> ;
+    graphlist:rationale "A Swiss family-owned furniture company in Birsfelden that manufactures the works of many furniture designers."@en ;
+    graphlist:citation </companies/furniture#citation-vitra-1> .
+
+</companies/furniture#citation-vitra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vitra_(furniture)> ;
+    dcterms:title "Vitra (furniture) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

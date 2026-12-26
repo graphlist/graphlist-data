@@ -1,0 +1,4 @@
+</company/cfm-international#id> a schema:Organization ;
+    schema:name "CFM International"@en ;
+    schema:url <http://www.cfmaeroengines.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q938437> .

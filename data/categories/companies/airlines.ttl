@@ -1,0 +1,131 @@
+</companies/airlines#id> a graphlist:Category ;
+    skos:prefLabel "Airlines"@en ;
+    schema:description "Airlines rated by travelers as the best in the world for service, comfort and their flying experience."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Airlines & aviation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5110> , <http://data.europa.eu/cpv/cpv/60410000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/airlines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/airlines#id> ;
+    graphlist:inclusionCriteria "The ten airlines named the world's top 10 in the 2026 Skytrax World Airline Awards, which are based on surveys of travelers, shown A–Z rather than in Skytrax's order."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:citation </companies/airlines#source-1> ;
+    graphlist:hasEntry </companies/airlines#entry-air-france> ,
+                 </companies/airlines#entry-ana> ,
+                 </companies/airlines#entry-cathay-pacific> ,
+                 </companies/airlines#entry-emirates> ,
+                 </companies/airlines#entry-hainan-airlines> ,
+                 </companies/airlines#entry-japan-airlines> ,
+                 </companies/airlines#entry-korean-air> ,
+                 </companies/airlines#entry-qatar-airways> ,
+                 </companies/airlines#entry-singapore-airlines> ,
+                 </companies/airlines#entry-turkish-airlines> .
+
+</companies/airlines#source-1> a graphlist:Citation ;
+    graphlist:source <https://www.worldairlineawards.com/worlds-top-10-airlines-2026/> ;
+    dcterms:title "World’s Top 10 Airlines of 2026 - World Airline Awards" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-air-france> a graphlist:SelectionEntry ;
+    graphlist:entity </company/air-france#id> ;
+    graphlist:rationale "France's flag carrier, formed in 1933 by merging five French airlines, and one of the founding members of the SkyTeam alliance."@en ;
+    graphlist:citation </companies/airlines#citation-air-france-1> .
+
+</companies/airlines#citation-air-france-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Air_France> ;
+    dcterms:title "Air France - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-ana> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ana#id> ;
+    graphlist:rationale "Japan's largest airline, flying from its two Tokyo hubs, Haneda and Narita, and a member of Star Alliance since 1999."@en ;
+    graphlist:citation </companies/airlines#citation-ana-1> .
+
+</companies/airlines#citation-ana-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/All_Nippon_Airways> ;
+    dcterms:title "All Nippon Airways - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-cathay-pacific> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cathay-pacific#id> ;
+    graphlist:rationale "The flag carrier of Hong Kong and a founding member of Oneworld, rated a 5-star airline by Skytrax."@en ;
+    graphlist:citation </companies/airlines#citation-cathay-pacific-1> .
+
+</companies/airlines#citation-cathay-pacific-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cathay_Pacific> ;
+    dcterms:title "Cathay Pacific - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-emirates> a graphlist:SelectionEntry ;
+    graphlist:entity </company/emirates#id> ;
+    graphlist:rationale "Based in Dubai, it is the world's largest long-haul airline and the largest operator of both the Airbus A380 and the Boeing 777."@en ;
+    graphlist:citation </companies/airlines#citation-emirates-1> .
+
+</companies/airlines#citation-emirates-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emirates_(airline)> ;
+    dcterms:title "Emirates (airline) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-hainan-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hainan-airlines#id> ;
+    graphlist:rationale "The largest civilian-run air transport company in China, flying scheduled services on about 500 routes from its base in Haikou."@en ;
+    graphlist:citation </companies/airlines#citation-hainan-airlines-1> .
+
+</companies/airlines#citation-hainan-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hainan_Airlines> ;
+    dcterms:title "Hainan Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-japan-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/japan-airlines#id> ;
+    graphlist:rationale "Japan's national airline since 1953; with its group airlines and codeshares, it serves 220 destinations in 35 countries."@en ;
+    graphlist:citation </companies/airlines#citation-japan-airlines-1> .
+
+</companies/airlines#citation-japan-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Japan_Airlines> ;
+    dcterms:title "Japan Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-korean-air> a graphlist:SelectionEntry ;
+    graphlist:entity </company/korean-air#id> ;
+    graphlist:rationale "South Korea's flag carrier and largest airline, a founding member of SkyTeam, and rated a 5-star airline by Skytrax."@en ;
+    graphlist:citation </companies/airlines#citation-korean-air-1> .
+
+</companies/airlines#citation-korean-air-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Korean_Air> ;
+    dcterms:title "Korean Air - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-qatar-airways> a graphlist:SelectionEntry ;
+    graphlist:entity </company/qatar-airways#id> ;
+    graphlist:rationale "Qatar's state-owned flag carrier, founded in 1993, flying 170 international routes from its hub at Hamad International Airport in Doha."@en ;
+    graphlist:citation </companies/airlines#citation-qatar-airways-1> .
+
+</companies/airlines#citation-qatar-airways-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qatar_Airways> ;
+    dcterms:title "Qatar Airways - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-singapore-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/singapore-airlines#id> ;
+    graphlist:rationale "Widely recognized for its service, it is rated a 5-star airline and has been named the world's best airline by Skytrax six times."@en ;
+    graphlist:citation </companies/airlines#citation-singapore-airlines-1> .
+
+</companies/airlines#citation-singapore-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Singapore_Airlines> ;
+    dcterms:title "Singapore Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/airlines#entry-turkish-airlines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/turkish-airlines#id> ;
+    graphlist:rationale "Turkey's flag carrier flies to 131 countries, more than any other airline, and to more destinations non-stop from one airport than any other."@en ;
+    graphlist:citation </companies/airlines#citation-turkish-airlines-1> .
+
+</companies/airlines#citation-turkish-airlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Turkish_Airlines> ;
+    dcterms:title "Turkish Airlines - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

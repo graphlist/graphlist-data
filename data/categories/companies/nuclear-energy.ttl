@@ -1,0 +1,82 @@
+</companies/nuclear-energy#id> a graphlist:Category ;
+    skos:prefLabel "Nuclear Energy Companies"@en ;
+    schema:description "Companies that operate nuclear power plants or design, build and service nuclear reactors."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Nuclear"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/09340000> ;
+    skos:related </companies/utilities#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/nuclear-energy#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/nuclear-energy#id> ;
+    graphlist:inclusionCriteria "Companies that operate nuclear power plants or design, build or service nuclear reactors, described as nuclear power companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/nuclear-energy#entry-cgn> ,
+                 </companies/nuclear-energy#entry-edf> ,
+                 </companies/nuclear-energy#entry-framatome> ,
+                 </companies/nuclear-energy#entry-khnp> ,
+                 </companies/nuclear-energy#entry-rosatom> ,
+                 </companies/nuclear-energy#entry-westinghouse> .
+
+</companies/nuclear-energy#entry-cgn> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cgn#id> ;
+    graphlist:rationale "A Chinese state-owned energy corporation that operates nuclear plants including Daya Bay, Ling Ao, Hongyanhe and Ningde, with five new stations under construction as of 2024."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-cgn-1> .
+
+</companies/nuclear-energy#citation-cgn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_General_Nuclear_Power_Group> ;
+    dcterms:title "China General Nuclear Power Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/nuclear-energy#entry-edf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/edf#id> ;
+    graphlist:rationale "A French state-owned electric utility whose 56 active nuclear reactors are spread over 18 sites in France."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-edf-1> .
+
+</companies/nuclear-energy#citation-edf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France> ;
+    dcterms:title "Électricité de France - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/nuclear-energy#entry-framatome> a graphlist:SelectionEntry ;
+    graphlist:entity </company/framatome#id> ;
+    graphlist:rationale "A French nuclear reactor business owned by EDF and Mitsubishi Heavy Industries that supplies the whole reactor life-cycle, including the European Pressurized Reactor design."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-framatome-1> .
+
+</companies/nuclear-energy#citation-framatome-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Framatome> ;
+    dcterms:title "Framatome - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/nuclear-energy#entry-khnp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/khnp#id> ;
+    graphlist:rationale "A subsidiary of the Korea Electric Power Corporation that operated 24 nuclear power plants in December 2020 and supplies about 31.56 percent of South Korea's electric power."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-khnp-1> .
+
+</companies/nuclear-energy#citation-khnp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Korea_Hydro_%26_Nuclear_Power> ;
+    dcterms:title "Korea Hydro & Nuclear Power - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/nuclear-energy#entry-rosatom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rosatom#id> ;
+    graphlist:rationale "A Russian state corporation in Moscow, established in 2007, that specializes in nuclear energy and comprises more than 350 enterprises."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-rosatom-1> .
+
+</companies/nuclear-energy#citation-rosatom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rosatom> ;
+    dcterms:title "Rosatom - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/nuclear-energy#entry-westinghouse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/westinghouse#id> ;
+    graphlist:rationale "An American nuclear power company formed in 1999 whose main product is the AP1000 pressurized water reactor, with twelve in operation."@en ;
+    graphlist:citation </companies/nuclear-energy#citation-westinghouse-1> .
+
+</companies/nuclear-energy#citation-westinghouse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Westinghouse_Electric_Company> ;
+    dcterms:title "Westinghouse Electric Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

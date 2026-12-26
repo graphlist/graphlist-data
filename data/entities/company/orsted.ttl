@@ -1,0 +1,4 @@
+</company/orsted#id> a schema:Organization ;
+    schema:name "Ørsted"@en ;
+    schema:url <https://orsted.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1241260> .

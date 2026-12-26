@@ -1,0 +1,4 @@
+</company/esri#id> a schema:Organization ;
+    schema:name "Esri"@en ;
+    schema:url <https://www.esri.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1045778> .

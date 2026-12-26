@@ -1,0 +1,4 @@
+</company/merck#id> a schema:Organization ;
+    schema:name "Merck & Co."@en ;
+    schema:url <https://www.merck.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q247489> .

@@ -1,0 +1,116 @@
+</books/machine-learning#id> a graphlist:Category ;
+    skos:prefLabel "Machine Learning and AI Books"@en ;
+    schema:description "Machine learning and AI textbooks that leading universities assign or list as course readings."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:related </books/programming#id> , </books/mathematics#id> ;
+    graphlist:memberType schema:Book .
+
+</books/machine-learning#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/machine-learning#id> ;
+    graphlist:inclusionCriteria "Textbooks on machine learning or artificial intelligence that the course pages of leading universities name as a textbook, recommended text or reading, or that independent sources call the standard text of the field."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/machine-learning#entry-an-introduction-to-statistical-learning> ,
+                 </books/machine-learning#entry-artificial-intelligence-a-modern-approach> ,
+                 </books/machine-learning#entry-deep-learning> ,
+                 </books/machine-learning#entry-machine-learning-a-probabilistic-perspective> ,
+                 </books/machine-learning#entry-reinforcement-learning-an-introduction> ,
+                 </books/machine-learning#entry-speech-and-language-processing> ,
+                 </books/machine-learning#entry-the-elements-of-statistical-learning> .
+
+</books/machine-learning#entry-an-introduction-to-statistical-learning> a graphlist:SelectionEntry ;
+    graphlist:entity </book/an-introduction-to-statistical-learning#id> ;
+    graphlist:rationale "Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani's textbook (second edition, Springer, 2021), one of the two textbooks of UC Berkeley's CS 189 Introduction to Machine Learning."@en ;
+    graphlist:citation </books/machine-learning#citation-an-introduction-to-statistical-learning-1> .
+
+</books/machine-learning#citation-an-introduction-to-statistical-learning-1> a graphlist:Citation ;
+    graphlist:source <https://people.eecs.berkeley.edu/~jrs/189/> ;
+    dcterms:title "CS 189/289A: Introduction to Machine Learning - UC Berkeley" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-artificial-intelligence-a-modern-approach> a graphlist:SelectionEntry ;
+    graphlist:entity </book/artificial-intelligence-a-modern-approach#id> ;
+    graphlist:rationale "Stuart Russell and Peter Norvig's university textbook, first published in 1995, called the most popular AI textbook in the world and used at over 1,500 universities as of 2023."@en ;
+    graphlist:citation </books/machine-learning#citation-artificial-intelligence-a-modern-approach-1> .
+
+</books/machine-learning#citation-artificial-intelligence-a-modern-approach-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Artificial_Intelligence:_A_Modern_Approach> ;
+    dcterms:title "Artificial Intelligence: A Modern Approach - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-deep-learning> a graphlist:SelectionEntry ;
+    graphlist:entity </book/deep-learning#id> ;
+    graphlist:rationale "Ian Goodfellow, Yoshua Bengio and Aaron Courville's 2016 MIT Press textbook, on the reading list of Oxford's Machine Learning course and a reference text for Stanford's CS 224N."@en ;
+    graphlist:citation </books/machine-learning#citation-deep-learning-1> , </books/machine-learning#citation-deep-learning-2> , </books/machine-learning#citation-deep-learning-3> .
+
+</books/machine-learning#citation-deep-learning-1> a graphlist:Citation ;
+    graphlist:source <https://www.deeplearningbook.org/> ;
+    dcterms:title "Deep Learning - an MIT Press book" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#citation-deep-learning-2> a graphlist:Citation ;
+    graphlist:source <https://www.cs.ox.ac.uk/teaching/courses/2023-2024/ml/> ;
+    dcterms:title "Machine Learning (2023–2024) - Department of Computer Science, University of Oxford" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#citation-deep-learning-3> a graphlist:Citation ;
+    graphlist:source <https://web.stanford.edu/class/cs224n/> ;
+    dcterms:title "Stanford CS 224N | Natural Language Processing with Deep Learning" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-machine-learning-a-probabilistic-perspective> a graphlist:SelectionEntry ;
+    graphlist:entity </book/machine-learning-a-probabilistic-perspective#id> ;
+    graphlist:rationale "Kevin P. Murphy's 2012 MIT Press textbook, a recommended text for Carnegie Mellon's 10-601 and on the reading lists of Oxford's and Cambridge's machine learning courses."@en ;
+    graphlist:citation </books/machine-learning#citation-machine-learning-a-probabilistic-perspective-1> , </books/machine-learning#citation-machine-learning-a-probabilistic-perspective-2> , </books/machine-learning#citation-machine-learning-a-probabilistic-perspective-3> .
+
+</books/machine-learning#citation-machine-learning-a-probabilistic-perspective-1> a graphlist:Citation ;
+    graphlist:source <https://www.cs.cmu.edu/~mgormley/courses/10601/> ;
+    dcterms:title "Introduction to Machine Learning | 10-301 + 10-601 - Carnegie Mellon University" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#citation-machine-learning-a-probabilistic-perspective-2> a graphlist:Citation ;
+    graphlist:source <https://www.cs.ox.ac.uk/teaching/courses/2023-2024/ml/> ;
+    dcterms:title "Machine Learning (2023–2024) - Department of Computer Science, University of Oxford" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#citation-machine-learning-a-probabilistic-perspective-3> a graphlist:Citation ;
+    graphlist:source <https://mlg.eng.cam.ac.uk/teaching/4f13/2324/> ;
+    dcterms:title "Probabilistic Machine Learning 4F13 - University of Cambridge" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-reinforcement-learning-an-introduction> a graphlist:SelectionEntry ;
+    graphlist:entity </book/reinforcement-learning-an-introduction#id> ;
+    graphlist:rationale "Richard Sutton and Andrew Barto's textbook, second edition, from which Stanford's CS234 Reinforcement Learning draws a number of its supporting readings."@en ;
+    graphlist:citation </books/machine-learning#citation-reinforcement-learning-an-introduction-1> .
+
+</books/machine-learning#citation-reinforcement-learning-an-introduction-1> a graphlist:Citation ;
+    graphlist:source <https://web.stanford.edu/class/cs234/> ;
+    dcterms:title "CS234: Reinforcement Learning - Stanford University" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-speech-and-language-processing> a graphlist:SelectionEntry ;
+    graphlist:entity </book/speech-and-language-processing#id> ;
+    graphlist:rationale "Dan Jurafsky and James H. Martin's textbook on language processing, a reference text for Stanford's CS 224N Natural Language Processing with Deep Learning."@en ;
+    graphlist:citation </books/machine-learning#citation-speech-and-language-processing-1> .
+
+</books/machine-learning#citation-speech-and-language-processing-1> a graphlist:Citation ;
+    graphlist:source <https://web.stanford.edu/class/cs224n/> ;
+    dcterms:title "Stanford CS 224N | Natural Language Processing with Deep Learning" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#entry-the-elements-of-statistical-learning> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-elements-of-statistical-learning#id> ;
+    graphlist:rationale "Trevor Hastie, Robert Tibshirani and Jerome Friedman's Springer textbook (second edition, 2008), a textbook of UC Berkeley's CS 189 and a listed text for MIT's 6.867 Machine Learning."@en ;
+    graphlist:citation </books/machine-learning#citation-the-elements-of-statistical-learning-1> , </books/machine-learning#citation-the-elements-of-statistical-learning-2> .
+
+</books/machine-learning#citation-the-elements-of-statistical-learning-1> a graphlist:Citation ;
+    graphlist:source <https://people.eecs.berkeley.edu/~jrs/189/> ;
+    dcterms:title "CS 189/289A: Introduction to Machine Learning - UC Berkeley" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/machine-learning#citation-the-elements-of-statistical-learning-2> a graphlist:Citation ;
+    graphlist:source <https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/pages/syllabus/> ;
+    dcterms:title "Syllabus | Machine Learning (6.867) - MIT OpenCourseWare" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

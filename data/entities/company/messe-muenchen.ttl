@@ -1,0 +1,4 @@
+</company/messe-muenchen#id> a schema:Organization ;
+    schema:name "Messe München"@en ;
+    schema:url <http://www.messe-muenchen.de> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4119712> .

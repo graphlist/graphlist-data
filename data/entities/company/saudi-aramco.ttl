@@ -1,0 +1,4 @@
+</company/saudi-aramco#id> a schema:Organization ;
+    schema:name "Saudi Aramco"@en ;
+    schema:url <https://www.aramco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q679322> .

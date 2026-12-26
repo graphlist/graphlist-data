@@ -1,0 +1,70 @@
+</companies/musical-instruments#id> a graphlist:Category ;
+    skos:prefLabel "Musical Instrument Makers"@en ;
+    schema:description "Companies that make guitars, pianos, synthesizers and other musical instruments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3220> ;
+    graphlist:memberType schema:Organization .
+
+</companies/musical-instruments#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/musical-instruments#id> ;
+    graphlist:inclusionCriteria "Musical instrument manufacturers with international distribution, described as musical instrument makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/musical-instruments#entry-fender> ,
+                 </companies/musical-instruments#entry-gibson> ,
+                 </companies/musical-instruments#entry-roland> ,
+                 </companies/musical-instruments#entry-steinway> ,
+                 </companies/musical-instruments#entry-yamaha> .
+
+</companies/musical-instruments#entry-fender> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fender#id> ;
+    graphlist:rationale "An American manufacturer founded by Leo Fender in Fullerton, California, in 1946, best known for popularizing solid-body electric guitars and basses."@en ;
+    graphlist:citation </companies/musical-instruments#citation-fender-1> .
+
+</companies/musical-instruments#citation-fender-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fender_(company)> ;
+    dcterms:title "Fender (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/musical-instruments#entry-gibson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gibson#id> ;
+    graphlist:rationale "An American guitar maker now based in Nashville, founded in 1902 in Kalamazoo, Michigan, that invented the archtop guitar."@en ;
+    graphlist:citation </companies/musical-instruments#citation-gibson-1> .
+
+</companies/musical-instruments#citation-gibson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gibson_Brands> ;
+    dcterms:title "Gibson Brands - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/musical-instruments#entry-roland> a graphlist:SelectionEntry ;
+    graphlist:entity </company/roland#id> ;
+    graphlist:rationale "A Japanese manufacturer of electronic musical instruments founded in Osaka in 1972, whose products include the TR-808 drum machine and Juno-106 synthesizer."@en ;
+    graphlist:citation </companies/musical-instruments#citation-roland-1> .
+
+</companies/musical-instruments#citation-roland-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roland_Corporation> ;
+    dcterms:title "Roland Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/musical-instruments#entry-steinway> a graphlist:SelectionEntry ;
+    graphlist:entity </company/steinway#id> ;
+    graphlist:rationale "A German-American piano company founded in 1853 in New York City, with 139 patents in piano making."@en ;
+    graphlist:citation </companies/musical-instruments#citation-steinway-1> .
+
+</companies/musical-instruments#citation-steinway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Steinway_%26_Sons> ;
+    dcterms:title "Steinway & Sons - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/musical-instruments#entry-yamaha> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yamaha#id> ;
+    graphlist:rationale "A Japanese musical instrument and audio equipment manufacturer, and a constituent of the Nikkei 225 index."@en ;
+    graphlist:citation </companies/musical-instruments#citation-yamaha-1> .
+
+</companies/musical-instruments#citation-yamaha-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yamaha_Corporation> ;
+    dcterms:title "Yamaha Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

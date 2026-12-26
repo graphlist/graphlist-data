@@ -1,0 +1,4 @@
+</company/brompton#id> a schema:Organization ;
+    schema:name "Brompton"@en ;
+    schema:url <https://www.brompton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q926943> .

@@ -1,0 +1,4 @@
+</company/brakes#id> a schema:Organization ;
+    schema:name "Brakes"@en ;
+    schema:url <https://www.brake.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4557174> .

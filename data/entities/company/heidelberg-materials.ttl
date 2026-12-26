@@ -1,0 +1,4 @@
+</company/heidelberg-materials#id> a schema:Organization ;
+    schema:name "Heidelberg Materials"@en ;
+    schema:url <https://www.heidelbergmaterials.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q632233> .

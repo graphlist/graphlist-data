@@ -1,0 +1,4 @@
+</company/mclaren#id> a schema:Organization ;
+    schema:name "McLaren Automotive"@en ;
+    schema:url <https://cars.mclaren.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1351854> .

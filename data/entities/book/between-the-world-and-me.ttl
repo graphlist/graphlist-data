@@ -1,0 +1,3 @@
+</book/between-the-world-and-me#id> a schema:Book ;
+    schema:name "Between the World and Me"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20669329> .

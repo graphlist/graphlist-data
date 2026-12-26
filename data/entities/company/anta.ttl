@@ -1,0 +1,4 @@
+</company/anta#id> a schema:Organization ;
+    schema:name "Anta Sports"@en ;
+    schema:url <https://www.anta.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4653060> .

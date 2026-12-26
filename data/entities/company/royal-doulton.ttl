@@ -1,0 +1,4 @@
+</company/royal-doulton#id> a schema:Organization ;
+    schema:name "Royal Doulton"@en ;
+    schema:url <https://www.royaldoulton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2057955> .

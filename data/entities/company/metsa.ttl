@@ -1,0 +1,4 @@
+</company/metsa#id> a schema:Organization ;
+    schema:name "Metsä Group"@en ;
+    schema:url <https://www.metsagroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1925962> .

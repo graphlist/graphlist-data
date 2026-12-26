@@ -1,0 +1,4 @@
+</company/infosys#id> a schema:Organization ;
+    schema:name "Infosys Limited"@en ;
+    schema:url <https://www.infosys.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26989> .

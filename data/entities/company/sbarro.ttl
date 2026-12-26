@@ -1,0 +1,4 @@
+</company/sbarro#id> a schema:Organization ;
+    schema:name "Sbarro"@en ;
+    schema:url <https://sbarro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2589409> .

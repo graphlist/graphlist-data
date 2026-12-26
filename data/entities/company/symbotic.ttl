@@ -1,0 +1,4 @@
+</company/symbotic#id> a schema:Organization ;
+    schema:name "Symbotic"@en ;
+    schema:url <https://symbotic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q112892574> .

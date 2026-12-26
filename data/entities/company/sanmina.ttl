@@ -1,0 +1,4 @@
+</company/sanmina#id> a schema:Organization ;
+    schema:name "Sanmina"@en ;
+    schema:url <http://www.sanmina.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q426583> .

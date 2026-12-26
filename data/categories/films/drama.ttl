@@ -1,0 +1,146 @@
+</films/drama#id> a graphlist:Category ;
+    skos:prefLabel "Drama Films"@en ;
+    schema:description "Dramas that won major awards or were chosen for national film preservation, from classic Hollywood to recent winners."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q130232> ;
+    graphlist:memberType schema:Movie .
+
+</films/drama#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/drama#id> ;
+    graphlist:inclusionCriteria "Feature-length drama films recognized years after release, with major awards (such as the Academy Award for Best Picture or the Golden Lion) or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/drama#entry-12-angry-men> ,
+                 </films/drama#entry-casablanca> ,
+                 </films/drama#entry-citizen-kane> ,
+                 </films/drama#entry-its-a-wonderful-life> ,
+                 </films/drama#entry-kramer-vs-kramer> ,
+                 </films/drama#entry-lawrence-of-arabia> ,
+                 </films/drama#entry-moonlight> ,
+                 </films/drama#entry-nomadland> ,
+                 </films/drama#entry-on-the-waterfront> ,
+                 </films/drama#entry-schindlers-list> ,
+                 </films/drama#entry-the-best-years-of-our-lives> ,
+                 </films/drama#entry-the-shawshank-redemption> .
+
+</films/drama#entry-12-angry-men> a graphlist:SelectionEntry ;
+    graphlist:entity </film/12-angry-men#id> ;
+    graphlist:rationale "A 1957 legal drama directed by Sidney Lumet in his feature directorial debut, nominated for Best Picture at the 30th Academy Awards and selected for the National Film Registry in 2007."@en ;
+    graphlist:citation </films/drama#citation-12-angry-men-1> .
+
+</films/drama#citation-12-angry-men-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/12_Angry_Men> ;
+    dcterms:title "12 Angry Men - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-casablanca> a graphlist:SelectionEntry ;
+    graphlist:entity </film/casablanca#id> ;
+    graphlist:rationale "A 1942 American romantic drama directed by Michael Curtiz that won the Academy Award for Best Picture and was among the first films selected for the National Film Registry in 1989."@en ;
+    graphlist:citation </films/drama#citation-casablanca-1> .
+
+</films/drama#citation-casablanca-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Casablanca_(film)> ;
+    dcterms:title "Casablanca (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-citizen-kane> a graphlist:SelectionEntry ;
+    graphlist:entity </film/citizen-kane#id> ;
+    graphlist:rationale "A 1941 American drama directed by and starring Orson Welles, which won the Academy Award for Best Writing (Original Screenplay) and was in the inaugural 1989 group of the National Film Registry."@en ;
+    graphlist:citation </films/drama#citation-citizen-kane-1> .
+
+</films/drama#citation-citizen-kane-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Citizen_Kane> ;
+    dcterms:title "Citizen Kane - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-its-a-wonderful-life> a graphlist:SelectionEntry ;
+    graphlist:entity </film/its-a-wonderful-life#id> ;
+    graphlist:rationale "A 1946 Christmas fantasy drama directed by Frank Capra, nominated for five Academy Awards including Best Picture and selected for the National Film Registry in 1990."@en ;
+    graphlist:citation </films/drama#citation-its-a-wonderful-life-1> .
+
+</films/drama#citation-its-a-wonderful-life-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/It's_a_Wonderful_Life> ;
+    dcterms:title "It's a Wonderful Life - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-kramer-vs-kramer> a graphlist:SelectionEntry ;
+    graphlist:entity </film/kramer-vs-kramer#id> ;
+    graphlist:rationale "A 1979 legal drama written and directed by Robert Benton that won five Academy Awards, including Best Picture."@en ;
+    graphlist:citation </films/drama#citation-kramer-vs-kramer-1> .
+
+</films/drama#citation-kramer-vs-kramer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kramer_vs._Kramer> ;
+    dcterms:title "Kramer vs. Kramer - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-lawrence-of-arabia> a graphlist:SelectionEntry ;
+    graphlist:entity </film/lawrence-of-arabia#id> ;
+    graphlist:rationale "A 1962 epic directed by David Lean about the life of T. E. Lawrence, which won seven Oscars including Best Picture and Best Director, and was selected for the National Film Registry in 1991."@en ;
+    graphlist:citation </films/drama#citation-lawrence-of-arabia-1> .
+
+</films/drama#citation-lawrence-of-arabia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)> ;
+    dcterms:title "Lawrence of Arabia (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-moonlight> a graphlist:SelectionEntry ;
+    graphlist:entity </film/moonlight#id> ;
+    graphlist:rationale "A 2016 drama written and directed by Barry Jenkins that won the Academy Award for Best Picture at the 89th Academy Awards."@en ;
+    graphlist:citation </films/drama#citation-moonlight-1> .
+
+</films/drama#citation-moonlight-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moonlight_(2016_film)> ;
+    dcterms:title "Moonlight (2016 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-nomadland> a graphlist:SelectionEntry ;
+    graphlist:entity </film/nomadland#id> ;
+    graphlist:rationale "A 2020 drama written and directed by Chloé Zhao that won the Golden Lion at the Venice Film Festival and the Academy Award for Best Picture."@en ;
+    graphlist:citation </films/drama#citation-nomadland-1> .
+
+</films/drama#citation-nomadland-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nomadland> ;
+    dcterms:title "Nomadland - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-on-the-waterfront> a graphlist:SelectionEntry ;
+    graphlist:entity </film/on-the-waterfront#id> ;
+    graphlist:rationale "A 1954 crime drama directed by Elia Kazan and starring Marlon Brando, which received twelve Academy Award nominations, won eight including Best Picture, and was among the first 25 films in the National Film Registry."@en ;
+    graphlist:citation </films/drama#citation-on-the-waterfront-1> .
+
+</films/drama#citation-on-the-waterfront-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/On_the_Waterfront> ;
+    dcterms:title "On the Waterfront - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-schindlers-list> a graphlist:SelectionEntry ;
+    graphlist:entity </film/schindlers-list#id> ;
+    graphlist:rationale "A 1993 historical drama directed by Steven Spielberg that won seven Academy Awards including Best Picture, and was selected for the National Film Registry in 2004."@en ;
+    graphlist:citation </films/drama#citation-schindlers-list-1> .
+
+</films/drama#citation-schindlers-list-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schindler's_List> ;
+    dcterms:title "Schindler's List - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-the-best-years-of-our-lives> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-best-years-of-our-lives#id> ;
+    graphlist:rationale "A 1946 drama directed by William Wyler about three servicemen returning from World War II, which won seven Academy Awards including Best Picture."@en ;
+    graphlist:citation </films/drama#citation-the-best-years-of-our-lives-1> .
+
+</films/drama#citation-the-best-years-of-our-lives-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives> ;
+    dcterms:title "The Best Years of Our Lives - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/drama#entry-the-shawshank-redemption> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-shawshank-redemption#id> ;
+    graphlist:rationale "A 1994 drama written and directed by Frank Darabont from a Stephen King novella, nominated for seven Academy Awards and selected for the National Film Registry in 2015."@en ;
+    graphlist:citation </films/drama#citation-the-shawshank-redemption-1> .
+
+</films/drama#citation-the-shawshank-redemption-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Shawshank_Redemption> ;
+    dcterms:title "The Shawshank Redemption - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

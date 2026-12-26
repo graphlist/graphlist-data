@@ -1,0 +1,71 @@
+</companies/lithium#id> a graphlist:Category ;
+    skos:prefLabel "Lithium Companies"@en ;
+    schema:description "Companies that mine and process lithium, the metal used in electric-vehicle and storage batteries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Mining"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/0729> ;
+    skos:related </companies/mining#id> , </companies/batteries#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/lithium#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/lithium#id> ;
+    graphlist:inclusionCriteria "Companies that mine or produce lithium or lithium compounds, described as lithium producers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/lithium#entry-albemarle> ,
+                 </companies/lithium#entry-ganfeng> ,
+                 </companies/lithium#entry-pls> ,
+                 </companies/lithium#entry-sqm> ,
+                 </companies/lithium#entry-tianqi> .
+
+</companies/lithium#entry-albemarle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/albemarle#id> ;
+    graphlist:rationale "An American specialty chemicals and mining company in Charlotte, North Carolina, whose lithium compounds go into electric-vehicle batteries and energy storage."@en ;
+    graphlist:citation </companies/lithium#citation-albemarle-1> .
+
+</companies/lithium#citation-albemarle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Albemarle_Corporation> ;
+    dcterms:title "Albemarle Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/lithium#entry-ganfeng> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ganfeng#id> ;
+    graphlist:rationale "A Chinese company founded in 2000 and based in Xinyu, Jiangxi, that produces lithium, lithium products and batteries, listed in Shenzhen and Hong Kong."@en ;
+    graphlist:citation </companies/lithium#citation-ganfeng-1> .
+
+</companies/lithium#citation-ganfeng-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ganfeng_Lithium> ;
+    dcterms:title "Ganfeng Lithium - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/lithium#entry-pls> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pls#id> ;
+    graphlist:rationale "A Perth-based company listed in Australia that owns the Pilgangoora operation in Western Australia, which produces spodumene and tantalite concentrates."@en ;
+    graphlist:citation </companies/lithium#citation-pls-1> .
+
+</companies/lithium#citation-pls-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PLS_(company)> ;
+    dcterms:title "PLS (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/lithium#entry-sqm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sqm#id> ;
+    graphlist:rationale "A Chilean chemical company in the Atacama Desert that supplies plant nutrients, iodine, lithium and industrial chemicals, with 8,344 employees in December 2024."@en ;
+    graphlist:citation </companies/lithium#citation-sqm-1> .
+
+</companies/lithium#citation-sqm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sociedad_Qu%C3%ADmica_y_Minera> ;
+    dcterms:title "Sociedad Química y Minera - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/lithium#entry-tianqi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tianqi#id> ;
+    graphlist:rationale "A Chinese mining and manufacturing company based in Sichuan, previously Sichuan Tianqi Lithium Industries."@en ;
+    graphlist:citation </companies/lithium#citation-tianqi-1> .
+
+</companies/lithium#citation-tianqi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tianqi_Lithium> ;
+    dcterms:title "Tianqi Lithium - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

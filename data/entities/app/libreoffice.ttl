@@ -1,0 +1,4 @@
+</app/libreoffice#id> a schema:SoftwareApplication ;
+    schema:name "LibreOffice"@en ;
+    schema:url <https://libreoffice.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10135> .

@@ -1,0 +1,4 @@
+</company/kobalt#id> a schema:Organization ;
+    schema:name "Kobalt Music Group"@en ;
+    schema:url <https://www.kobaltmusic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15823971> .

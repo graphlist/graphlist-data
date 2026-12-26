@@ -1,0 +1,4 @@
+</company/kodansha#id> a schema:Organization ;
+    schema:name "Kodansha"@en ;
+    schema:url <https://www.kodansha.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q726081> .

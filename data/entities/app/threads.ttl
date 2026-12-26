@@ -1,0 +1,5 @@
+</app/threads#id> a schema:SoftwareApplication ;
+    schema:name "Threads"@en ;
+    schema:url <https://www.threads.com/> ;
+    schema:provider </company/meta-platforms#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q120281745> .

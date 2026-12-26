@@ -1,0 +1,4 @@
+</company/zalando#id> a schema:Organization ;
+    schema:name "Zalando"@en ;
+    schema:url <https://corporate.zalando.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q136570> .

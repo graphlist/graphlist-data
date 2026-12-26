@@ -1,0 +1,3 @@
+</book/the-day-of-the-jackal#id> a schema:Book ;
+    schema:name "The Day of the Jackal"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26085> .

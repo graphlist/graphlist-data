@@ -1,0 +1,91 @@
+</books/spy-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Spy Novels"@en ;
+    schema:description "Spy novels that won the CWA Gold Dagger or the Edgar Award, or are called among the best and most influential of the genre."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026555> ;
+    skos:related </books/thrillers#id> ;
+    graphlist:memberType schema:Book .
+
+</books/spy-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/spy-fiction#id> ;
+    graphlist:inclusionCriteria "Novels that their Wikipedia article describes as spy or espionage novels and that won a major crime-writing prize such as the CWA Gold Dagger or the Edgar Award, or that independent sources rank among the best or most influential spy novels."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/spy-fiction#entry-eye-of-the-needle> ,
+                 </books/spy-fiction#entry-the-bourne-identity> ,
+                 </books/spy-fiction#entry-the-honourable-schoolboy> ,
+                 </books/spy-fiction#entry-the-riddle-of-the-sands> ,
+                 </books/spy-fiction#entry-the-spy-who-came-in-from-the-cold> ,
+                 </books/spy-fiction#entry-tinker-tailor-soldier-spy> .
+
+</books/spy-fiction#entry-eye-of-the-needle> a graphlist:SelectionEntry ;
+    graphlist:entity </book/eye-of-the-needle#id> ;
+    graphlist:rationale "Ken Follett's spy thriller of 1978, his first best-selling novel, which won the 1979 Edgar Award for Best Novel."@en ;
+    graphlist:citation </books/spy-fiction#citation-eye-of-the-needle-1> .
+
+</books/spy-fiction#citation-eye-of-the-needle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eye_of_the_Needle_(novel)> ;
+    dcterms:title "Eye of the Needle (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#entry-the-bourne-identity> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-bourne-identity#id> ;
+    graphlist:rationale "Robert Ludlum's 1980 spy thriller about the amnesiac Jason Bourne, which Peter Cannon of Publishers Weekly named among the best spy novels of all time."@en ;
+    graphlist:citation </books/spy-fiction#citation-the-bourne-identity-1> .
+
+</books/spy-fiction#citation-the-bourne-identity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Bourne_Identity_(novel)> ;
+    dcterms:title "The Bourne Identity (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#entry-the-honourable-schoolboy> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-honourable-schoolboy#id> ;
+    graphlist:rationale "John le Carré's 1977 spy novel, the middle novel of his Karla Trilogy with George Smiley, which won the 1977 CWA Gold Dagger."@en ;
+    graphlist:citation </books/spy-fiction#citation-the-honourable-schoolboy-1> , </books/spy-fiction#citation-the-honourable-schoolboy-2> .
+
+</books/spy-fiction#citation-the-honourable-schoolboy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Honourable_Schoolboy> ;
+    dcterms:title "The Honourable Schoolboy - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#citation-the-honourable-schoolboy-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gold_Dagger> ;
+    dcterms:title "Gold Dagger - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#entry-the-riddle-of-the-sands> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-riddle-of-the-sands#id> ;
+    graphlist:rationale "Erskine Childers's 1903 novel, an early example of the espionage novel that was extremely influential in the genre of spy fiction."@en ;
+    graphlist:citation </books/spy-fiction#citation-the-riddle-of-the-sands-1> .
+
+</books/spy-fiction#citation-the-riddle-of-the-sands-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Riddle_of_the_Sands> ;
+    dcterms:title "The Riddle of the Sands - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#entry-the-spy-who-came-in-from-the-cold> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-spy-who-came-in-from-the-cold#id> ;
+    graphlist:rationale "John le Carré's 1963 Cold War spy novel, an international best-seller selected by Time in 2005 as one of the 100 best novels, which won the 1963 CWA Gold Dagger."@en ;
+    graphlist:citation </books/spy-fiction#citation-the-spy-who-came-in-from-the-cold-1> , </books/spy-fiction#citation-the-spy-who-came-in-from-the-cold-2> .
+
+</books/spy-fiction#citation-the-spy-who-came-in-from-the-cold-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Spy_Who_Came_in_from_the_Cold> ;
+    dcterms:title "The Spy Who Came in from the Cold - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#citation-the-spy-who-came-in-from-the-cold-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gold_Dagger> ;
+    dcterms:title "Gold Dagger - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/spy-fiction#entry-tinker-tailor-soldier-spy> a graphlist:SelectionEntry ;
+    graphlist:entity </book/tinker-tailor-soldier-spy#id> ;
+    graphlist:rationale "John le Carré's 1974 spy novel in which George Smiley hunts a Soviet mole in British intelligence, included in 2022 on the Big Jubilee Read list of 70 books by Commonwealth authors."@en ;
+    graphlist:citation </books/spy-fiction#citation-tinker-tailor-soldier-spy-1> .
+
+</books/spy-fiction#citation-tinker-tailor-soldier-spy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy> ;
+    dcterms:title "Tinker Tailor Soldier Spy - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

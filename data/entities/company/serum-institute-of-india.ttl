@@ -1,0 +1,4 @@
+</company/serum-institute-of-india#id> a schema:Organization ;
+    schema:name "Serum Institute of India"@en ;
+    schema:url <https://www.seruminstitute.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3480001> .

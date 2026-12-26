@@ -1,0 +1,4 @@
+</company/nippon-paper#id> a schema:Organization ;
+    schema:name "Nippon Paper Industries"@en ;
+    schema:url <http://www.nipponpapergroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10834647> .

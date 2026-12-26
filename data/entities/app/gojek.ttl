@@ -1,0 +1,4 @@
+</app/gojek#id> a schema:Service ;
+    schema:name "Gojek"@en ;
+    schema:url <http://www.gojek.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20426955> .

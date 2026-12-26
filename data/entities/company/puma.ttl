@@ -1,0 +1,4 @@
+</company/puma#id> a schema:Organization ;
+    schema:name "Puma"@en ;
+    schema:url <https://www.puma.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157064> .

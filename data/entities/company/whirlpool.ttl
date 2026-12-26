@@ -1,0 +1,4 @@
+</company/whirlpool#id> a schema:Organization ;
+    schema:name "Whirlpool"@en ;
+    schema:url <https://www.whirlpoolcorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1471346> .

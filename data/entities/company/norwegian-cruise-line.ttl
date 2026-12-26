@@ -1,0 +1,4 @@
+</company/norwegian-cruise-line#id> a schema:Organization ;
+    schema:name "Norwegian Cruise Line Holdings"@en ;
+    schema:url <https://www.nclhltd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60767471> .

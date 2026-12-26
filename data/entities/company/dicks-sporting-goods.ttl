@@ -1,0 +1,4 @@
+</company/dicks-sporting-goods#id> a schema:Organization ;
+    schema:name "Dick's Sporting Goods"@en ;
+    schema:url <https://www.dickssportinggoods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5272601> .

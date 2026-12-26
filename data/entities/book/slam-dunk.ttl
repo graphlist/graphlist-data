@@ -1,0 +1,3 @@
+</book/slam-dunk#id> a schema:Book ;
+    schema:name "Slam Dunk"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q714760> .

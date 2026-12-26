@@ -1,0 +1,4 @@
+</company/molson-coors#id> a schema:Organization ;
+    schema:name "Molson Coors"@en ;
+    schema:url <http://www.molsoncoors.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3319685> .

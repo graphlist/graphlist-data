@@ -1,0 +1,4 @@
+</company/midea#id> a schema:Organization ;
+    schema:name "Midea"@en ;
+    schema:url <https://www.midea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2609533> .

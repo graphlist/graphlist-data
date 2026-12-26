@@ -1,0 +1,70 @@
+</apps/vacation-rentals#id> a graphlist:Category ;
+    skos:prefLabel "Vacation Rental Sites"@en ;
+    schema:description "Online marketplaces and specialists for renting vacation homes, apartments and campsites."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Travel and transport"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q3390477> ;
+    skos:related </apps/online-travel-agencies#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/vacation-rentals#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/vacation-rentals#id> ;
+    graphlist:inclusionCriteria "Online services for booking vacation homes, apartments or campsites, described as vacation rental or holiday home marketplaces or specialists in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/vacation-rentals#entry-airbnb> ,
+                 </apps/vacation-rentals#entry-hipcamp> ,
+                 </apps/vacation-rentals#entry-hometogo> ,
+                 </apps/vacation-rentals#entry-interhome> ,
+                 </apps/vacation-rentals#entry-vrbo> .
+
+</apps/vacation-rentals#entry-airbnb> a graphlist:SelectionEntry ;
+    graphlist:entity </app/airbnb#id> ;
+    graphlist:rationale "An American company operating an online marketplace for short- and long-term homestays, experiences and services, founded in 2008 by Brian Chesky, Nathan Blecharczyk and Joe Gebbia."@en ;
+    graphlist:citation </apps/vacation-rentals#citation-airbnb-1> .
+
+</apps/vacation-rentals#citation-airbnb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airbnb> ;
+    dcterms:title "Airbnb - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/vacation-rentals#entry-hipcamp> a graphlist:SelectionEntry ;
+    graphlist:entity </app/hipcamp#id> ;
+    graphlist:rationale "An American company operating an online marketplace for booking campsites, RV parks, glamping stays and private land camping through a mobile app and website."@en ;
+    graphlist:citation </apps/vacation-rentals#citation-hipcamp-1> .
+
+</apps/vacation-rentals#citation-hipcamp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hipcamp> ;
+    dcterms:title "Hipcamp - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/vacation-rentals#entry-hometogo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/hometogo#id> ;
+    graphlist:rationale "A Berlin-based company with a marketplace operating in 30 countries across Europe, North America, South America, Australia and the Asia-Pacific region."@en ;
+    graphlist:citation </apps/vacation-rentals#citation-hometogo-1> .
+
+</apps/vacation-rentals#citation-hometogo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HomeToGo> ;
+    dcterms:title "HomeToGo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/vacation-rentals#entry-interhome> a graphlist:SelectionEntry ;
+    graphlist:entity </app/interhome#id> ;
+    graphlist:rationale "A holiday home specialist founded in 1965 and headquartered in Glattbrugg, Switzerland, renting and managing holiday houses, apartments, chalets and villas in more than 20 countries."@en ;
+    graphlist:citation </apps/vacation-rentals#citation-interhome-1> .
+
+</apps/vacation-rentals#citation-interhome-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Interhome> ;
+    dcterms:title "Interhome - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/vacation-rentals#entry-vrbo> a graphlist:SelectionEntry ;
+    graphlist:entity </app/vrbo#id> ;
+    graphlist:rationale "An American online marketplace for vacation rentals owned by Expedia Group and based in Austin, Texas, originally named Vacation Rentals by Owner."@en ;
+    graphlist:citation </apps/vacation-rentals#citation-vrbo-1> .
+
+</apps/vacation-rentals#citation-vrbo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vrbo> ;
+    dcterms:title "Vrbo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

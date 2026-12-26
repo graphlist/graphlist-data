@@ -1,0 +1,5 @@
+</app/photoshop#id> a schema:SoftwareApplication ;
+    schema:name "Adobe Photoshop"@en ;
+    schema:url <https://www.adobe.com/products/photoshop.html> ;
+    schema:provider </company/adobe#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q129793> .

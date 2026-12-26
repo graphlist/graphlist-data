@@ -1,0 +1,4 @@
+</app/obsidian#id> a schema:SoftwareApplication ;
+    schema:name "Obsidian"@en ;
+    schema:url <https://obsidian.md> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q103994532> .

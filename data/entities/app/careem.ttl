@@ -1,0 +1,4 @@
+</app/careem#id> a schema:Service ;
+    schema:name "Careem"@en ;
+    schema:url <https://www.careem.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25112257> .

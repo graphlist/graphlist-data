@@ -1,0 +1,4 @@
+</app/mapy-com#id> a schema:SoftwareApplication ;
+    schema:name "Mapy.com"@en ;
+    schema:url <https://mapy.cz/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12035233> .

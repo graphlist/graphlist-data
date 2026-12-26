@@ -1,0 +1,71 @@
+</companies/trucking#id> a graphlist:Category ;
+    skos:prefLabel "Trucking Companies"@en ;
+    schema:description "Companies that move freight by truck, from full truckloads to smaller shipments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Logistics & delivery"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4941> ;
+    skos:related </companies/logistics#id> , </companies/truck-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/trucking#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/trucking#id> ;
+    graphlist:inclusionCriteria "Road freight carriers operating large truck fleets, described as trucking or transportation companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/trucking#entry-jb-hunt> ,
+                 </companies/trucking#entry-knight-swift> ,
+                 </companies/trucking#entry-old-dominion> ,
+                 </companies/trucking#entry-schneider-national> ,
+                 </companies/trucking#entry-werner> .
+
+</companies/trucking#entry-jb-hunt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jb-hunt#id> ;
+    graphlist:rationale "An American transportation and logistics company in Lowell, Arkansas, founded by Johnnie Bryan Hunt."@en ;
+    graphlist:citation </companies/trucking#citation-jb-hunt-1> .
+
+</companies/trucking#citation-jb-hunt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/J.B._Hunt> ;
+    dcterms:title "J.B. Hunt - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/trucking#entry-knight-swift> a graphlist:SelectionEntry ;
+    graphlist:entity </company/knight-swift#id> ;
+    graphlist:rationale "A publicly traded American motor carrier holding company based in Phoenix, Arizona."@en ;
+    graphlist:citation </companies/trucking#citation-knight-swift-1> .
+
+</companies/trucking#citation-knight-swift-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Knight-Swift_Transportation> ;
+    dcterms:title "Knight-Swift Transportation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/trucking#entry-old-dominion> a graphlist:SelectionEntry ;
+    graphlist:entity </company/old-dominion#id> ;
+    graphlist:rationale "An American regional, inter-regional and national less-than-truckload shipping company."@en ;
+    graphlist:citation </companies/trucking#citation-old-dominion-1> .
+
+</companies/trucking#citation-old-dominion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Old_Dominion_Freight_Line> ;
+    dcterms:title "Old Dominion Freight Line - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/trucking#entry-schneider-national> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schneider-national#id> ;
+    graphlist:rationale "An American transportation company that provides truckload, intermodal and logistics services."@en ;
+    graphlist:citation </companies/trucking#citation-schneider-national-1> .
+
+</companies/trucking#citation-schneider-national-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schneider_National> ;
+    dcterms:title "Schneider National - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/trucking#entry-werner> a graphlist:SelectionEntry ;
+    graphlist:entity </company/werner#id> ;
+    graphlist:rationale "An American transportation and logistics company serving the United States, Mexico and Canada."@en ;
+    graphlist:citation </companies/trucking#citation-werner-1> .
+
+</companies/trucking#citation-werner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Werner_Enterprises> ;
+    dcterms:title "Werner Enterprises - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

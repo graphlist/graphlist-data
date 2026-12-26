@@ -1,0 +1,4 @@
+</company/kearney#id> a schema:Organization ;
+    schema:name "Kearney"@en ;
+    schema:url <https://www.kearney.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q178907> .

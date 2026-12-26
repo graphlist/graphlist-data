@@ -1,0 +1,4 @@
+</company/udemy#id> a schema:Organization ;
+    schema:name "Udemy"@en ;
+    schema:url <https://www.udemy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7877165> .

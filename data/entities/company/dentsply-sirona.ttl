@@ -1,0 +1,4 @@
+</company/dentsply-sirona#id> a schema:Organization ;
+    schema:name "Dentsply Sirona"@en ;
+    schema:url <https://www.dentsplysirona.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23781052> .

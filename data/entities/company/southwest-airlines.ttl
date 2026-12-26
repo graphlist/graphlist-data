@@ -1,0 +1,4 @@
+</company/southwest-airlines#id> a schema:Organization ;
+    schema:name "Southwest Airlines"@en ;
+    schema:url <https://www.southwest.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q503308> .

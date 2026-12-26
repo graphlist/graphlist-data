@@ -1,0 +1,5 @@
+</companies/energy-and-utilities#id> a graphlist:Sector ;
+    skos:prefLabel "Energy & utilities"@en ;
+    schema:description "Companies that produce energy and raw materials, run utilities, or handle water and waste."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/B> , <http://data.europa.eu/ux2/nace2.1/D> , <http://data.europa.eu/ux2/nace2.1/E> .

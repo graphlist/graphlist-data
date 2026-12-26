@@ -1,0 +1,80 @@
+</companies/power-tools#id> a graphlist:Category ;
+    skos:prefLabel "Power Tool Brands"@en ;
+    schema:description "Companies that make power tools and construction equipment for trades and homes."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/power-tools#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/power-tools#id> ;
+    graphlist:inclusionCriteria "Power tool makers and brands sold in many countries, described as power tool manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/power-tools#entry-bosch> ,
+                 </companies/power-tools#entry-dewalt> ,
+                 </companies/power-tools#entry-hilti> ,
+                 </companies/power-tools#entry-makita> ,
+                 </companies/power-tools#entry-stanley-black-and-decker> ,
+                 </companies/power-tools#entry-tti> .
+
+</companies/power-tools#entry-bosch> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bosch#id> ;
+    graphlist:rationale "A German multinational engineering and technology company in Gerlingen, founded in 1886, whose consumer goods sector includes household appliances and power tools."@en ;
+    graphlist:citation </companies/power-tools#citation-bosch-1> .
+
+</companies/power-tools#citation-bosch-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bosch_(company)> ;
+    dcterms:title "Bosch (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/power-tools#entry-dewalt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dewalt#id> ;
+    graphlist:rationale "An American worldwide maker of power tools, hand tools, outdoor equipment and storage systems for construction and woodworking."@en ;
+    graphlist:citation </companies/power-tools#citation-dewalt-1> .
+
+</companies/power-tools#citation-dewalt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DeWalt> ;
+    dcterms:title "DeWalt - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/power-tools#entry-hilti> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hilti#id> ;
+    graphlist:rationale "A Liechtenstein multinational that develops, makes and markets products for the construction industry."@en ;
+    graphlist:citation </companies/power-tools#citation-hilti-1> .
+
+</companies/power-tools#citation-hilti-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hilti> ;
+    dcterms:title "Hilti - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/power-tools#entry-makita> a graphlist:SelectionEntry ;
+    graphlist:entity </company/makita#id> ;
+    graphlist:rationale "A Japanese manufacturer of power tools founded on March 21, 1915, and based in Anjō."@en ;
+    graphlist:citation </companies/power-tools#citation-makita-1> .
+
+</companies/power-tools#citation-makita-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Makita> ;
+    dcterms:title "Makita - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/power-tools#entry-stanley-black-and-decker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stanley-black-and-decker#id> ;
+    graphlist:rationale "An American maker of industrial tools and household hardware and a provider of security products."@en ;
+    graphlist:citation </companies/power-tools#citation-stanley-black-and-decker-1> .
+
+</companies/power-tools#citation-stanley-black-and-decker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stanley_Black_%26_Decker> ;
+    dcterms:title "Stanley Black & Decker - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/power-tools#entry-tti> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tti#id> ;
+    graphlist:rationale "A Hong Kong-based multinational that designs and makes cordless power tools, outdoor power equipment and hand tools, with annual sales of US$15.3 billion in 2025."@en ;
+    graphlist:citation </companies/power-tools#citation-tti-1> .
+
+</companies/power-tools#citation-tti-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Techtronic_Industries> ;
+    dcterms:title "Techtronic Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

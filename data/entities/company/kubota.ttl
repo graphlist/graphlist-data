@@ -1,0 +1,4 @@
+</company/kubota#id> a schema:Organization ;
+    schema:name "Kubota"@en ;
+    schema:url <https://www.kubota.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1514221> .

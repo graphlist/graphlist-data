@@ -1,0 +1,4 @@
+</company/gallagher#id> a schema:Organization ;
+    schema:name "Arthur J. Gallagher & Co."@en ;
+    schema:url <http://www.ajg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4799191> .

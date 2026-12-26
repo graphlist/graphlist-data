@@ -1,0 +1,5 @@
+</companies/transport-and-logistics#id> a graphlist:Sector ;
+    skos:prefLabel "Transport & logistics"@en ;
+    schema:description "Airlines, shipping, rail, delivery and logistics companies."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/H> .

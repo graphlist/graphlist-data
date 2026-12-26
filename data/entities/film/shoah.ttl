@@ -1,0 +1,3 @@
+</film/shoah#id> a schema:Movie ;
+    schema:name "Shoah"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1720765> .

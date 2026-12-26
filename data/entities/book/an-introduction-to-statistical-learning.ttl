@@ -1,0 +1,3 @@
+</book/an-introduction-to-statistical-learning#id> a schema:Book ;
+    schema:name "An Introduction to Statistical Learning"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q134702644> .

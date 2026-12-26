@@ -1,0 +1,4 @@
+</company/china-mobile#id> a schema:Organization ;
+    schema:name "China Mobile"@en ;
+    schema:url <https://www.chinamobileltd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q741618> .

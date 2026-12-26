@@ -1,0 +1,5 @@
+</app/iqiyi#id> a schema:SoftwareApplication ;
+    schema:name "iQIYI"@en ;
+    schema:url <https://www.iqiyi.com> ;
+    schema:provider </company/baidu#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15913890> .

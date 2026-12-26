@@ -1,0 +1,4 @@
+</company/everpure#id> a schema:Organization ;
+    schema:name "Everpure (formerly Pure Storage)"@en ;
+    schema:url <https://www.purestorage.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7261135> .

@@ -1,0 +1,5 @@
+</app/google-drive#id> a schema:Service ;
+    schema:name "Google Drive"@en ;
+    schema:url <https://drive.google.com/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9340> .

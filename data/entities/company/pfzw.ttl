@@ -1,0 +1,4 @@
+</company/pfzw#id> a schema:Organization ;
+    schema:name "Pensioenfonds Zorg en Welzijn (PFZW)"@en ;
+    schema:url <https://www.pfzw.nl/particulieren.html> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2359078> .

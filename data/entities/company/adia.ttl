@@ -1,0 +1,4 @@
+</company/adia#id> a schema:Organization ;
+    schema:name "Abu Dhabi Investment Authority"@en ;
+    schema:url <http://www.adia.ae> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q334956> .

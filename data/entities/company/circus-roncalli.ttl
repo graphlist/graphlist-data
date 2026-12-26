@@ -1,0 +1,4 @@
+</company/circus-roncalli#id> a schema:Organization ;
+    schema:name "Circus Roncalli"@en ;
+    schema:url <http://www.roncalli.de> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q378482> .

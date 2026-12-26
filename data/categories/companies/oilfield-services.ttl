@@ -1,0 +1,126 @@
+</companies/oilfield-services#id> a graphlist:Category ;
+    skos:prefLabel "Oilfield Services Companies"@en ;
+    schema:description "Companies that supply drilling, subsea, well and equipment services to the oil and gas industry."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Oil & gas"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/091> ;
+    skos:related </companies/oil-and-gas#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/oilfield-services#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/oilfield-services#id> ;
+    graphlist:inclusionCriteria "Companies that provide drilling, well, subsea or equipment services and products to the oil and gas industry, described as oilfield service companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/oilfield-services#entry-baker-hughes> ,
+                 </companies/oilfield-services#entry-core-laboratories> ,
+                 </companies/oilfield-services#entry-halliburton> ,
+                 </companies/oilfield-services#entry-nabors> ,
+                 </companies/oilfield-services#entry-nov> ,
+                 </companies/oilfield-services#entry-saipem> ,
+                 </companies/oilfield-services#entry-slb> ,
+                 </companies/oilfield-services#entry-subsea-7> ,
+                 </companies/oilfield-services#entry-technipfmc> ,
+                 </companies/oilfield-services#entry-weatherford> .
+
+</companies/oilfield-services#entry-baker-hughes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/baker-hughes#id> ;
+    graphlist:rationale "An American global energy technology company co-headquartered in Houston and London that provides products and services to the oil and gas industry for exploration and production, as well as other energy and industrial applications."@en ;
+    graphlist:citation </companies/oilfield-services#citation-baker-hughes-1> .
+
+</companies/oilfield-services#citation-baker-hughes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baker_Hughes> ;
+    dcterms:title "Baker Hughes - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-core-laboratories> a graphlist:SelectionEntry ;
+    graphlist:entity </company/core-laboratories#id> ;
+    graphlist:rationale "An American service provider of core and fluid analysis in the petroleum industry, established in 1936 and offering reservoir description and production enhancement services and products."@en ;
+    graphlist:citation </companies/oilfield-services#citation-core-laboratories-1> .
+
+</companies/oilfield-services#citation-core-laboratories-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Core_Laboratories> ;
+    dcterms:title "Core Laboratories - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-halliburton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/halliburton#id> ;
+    graphlist:rationale "An American multinational oil service corporation incorporated in the United States, with dual headquarters in Houston and Dubai."@en ;
+    graphlist:citation </companies/oilfield-services#citation-halliburton-1> .
+
+</companies/oilfield-services#citation-halliburton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Halliburton> ;
+    dcterms:title "Halliburton - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-nabors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nabors#id> ;
+    graphlist:rationale "An American global oil and gas drilling contractor based in Houston, Texas, with over 250 land rigs operating in 20 countries."@en ;
+    graphlist:citation </companies/oilfield-services#citation-nabors-1> .
+
+</companies/oilfield-services#citation-nabors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nabors_Industries> ;
+    dcterms:title "Nabors Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-nov> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nov#id> ;
+    graphlist:rationale "An American multinational corporation based in Houston, formerly National Oilwell Varco, providing equipment and components for oil and gas drilling and production, oilfield services and supply chain integration."@en ;
+    graphlist:citation </companies/oilfield-services#citation-nov-1> .
+
+</companies/oilfield-services#citation-nov-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NOV_Inc.> ;
+    dcterms:title "NOV Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-saipem> a graphlist:SelectionEntry ;
+    graphlist:entity </company/saipem#id> ;
+    graphlist:rationale "An Italian multinational oilfield services company, a subsidiary of the oil and gas company Eni until 2016, with Eni retaining approximately 30%."@en ;
+    graphlist:citation </companies/oilfield-services#citation-saipem-1> .
+
+</companies/oilfield-services#citation-saipem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saipem> ;
+    dcterms:title "Saipem - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-slb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/slb#id> ;
+    graphlist:rationale "A multinational oilfield services company founded in France in 1926 as Schlumberger, now incorporated in Curaçao with principal executive offices in Paris, Houston, London and The Hague."@en ;
+    graphlist:citation </companies/oilfield-services#citation-slb-1> .
+
+</companies/oilfield-services#citation-slb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SLB> ;
+    dcterms:title "SLB - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-subsea-7> a graphlist:SelectionEntry ;
+    graphlist:entity </company/subsea-7#id> ;
+    graphlist:rationale "A Luxembourgish multinational services company in subsea engineering and construction for the offshore energy industry, registered in Luxembourg with its headquarters in London."@en ;
+    graphlist:citation </companies/oilfield-services#citation-subsea-7-1> .
+
+</companies/oilfield-services#citation-subsea-7-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Subsea_7> ;
+    dcterms:title "Subsea 7 - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-technipfmc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/technipfmc#id> ;
+    graphlist:rationale "A UK-domiciled global oil and gas services company formed by the merger of FMC Technologies and Technip, announced in 2016 and completed in 2017, operating in subsea, offshore and surface segments."@en ;
+    graphlist:citation </companies/oilfield-services#citation-technipfmc-1> .
+
+</companies/oilfield-services#citation-technipfmc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TechnipFMC> ;
+    dcterms:title "TechnipFMC - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/oilfield-services#entry-weatherford> a graphlist:SelectionEntry ;
+    graphlist:entity </company/weatherford#id> ;
+    graphlist:rationale "An American multinational oilfield service company operating in 75 countries, providing technical equipment and services for drilling, evaluation, completion, production and intervention of oil and gas wells."@en ;
+    graphlist:citation </companies/oilfield-services#citation-weatherford-1> .
+
+</companies/oilfield-services#citation-weatherford-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Weatherford_International> ;
+    dcterms:title "Weatherford International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

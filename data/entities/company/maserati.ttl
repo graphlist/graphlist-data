@@ -1,0 +1,4 @@
+</company/maserati#id> a schema:Organization ;
+    schema:name "Maserati"@en ;
+    schema:url <https://www.maserati.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35962> .

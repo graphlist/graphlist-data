@@ -1,0 +1,4 @@
+</company/haas#id> a schema:Organization ;
+    schema:name "Haas Automation"@en ;
+    schema:url <https://www.haascnc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4040329> .

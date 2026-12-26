@@ -1,0 +1,4 @@
+</company/foxconn#id> a schema:Organization ;
+    schema:name "Foxconn"@en ;
+    schema:url <https://www.foxconn.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q463094> .

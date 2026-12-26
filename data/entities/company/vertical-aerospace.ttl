@@ -1,0 +1,4 @@
+</company/vertical-aerospace#id> a schema:Organization ;
+    schema:name "Vertical Aerospace"@en ;
+    schema:url <https://www.vertical-aerospace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60754620> .

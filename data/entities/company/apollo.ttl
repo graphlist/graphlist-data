@@ -1,0 +1,4 @@
+</company/apollo#id> a schema:Organization ;
+    schema:name "Apollo Global Management"@en ;
+    schema:url <https://www.apollo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q619121> .

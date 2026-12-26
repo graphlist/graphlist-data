@@ -1,0 +1,4 @@
+</company/oxxo#id> a schema:Organization ;
+    schema:name "OXXO"@en ;
+    schema:url <https://www.oxxo.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1342538> .

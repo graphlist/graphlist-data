@@ -1,0 +1,4 @@
+</company/gategroup#id> a schema:Organization ;
+    schema:name "gategroup"@en ;
+    schema:url <http://www.gategroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q686907> .

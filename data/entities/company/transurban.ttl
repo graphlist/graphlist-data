@@ -1,0 +1,4 @@
+</company/transurban#id> a schema:Organization ;
+    schema:name "Transurban"@en ;
+    schema:url <http://www.transurban.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3538015> .

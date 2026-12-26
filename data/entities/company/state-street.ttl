@@ -1,0 +1,4 @@
+</company/state-street#id> a schema:Organization ;
+    schema:name "State Street Corporation"@en ;
+    schema:url <https://www.statestreet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2037125> .

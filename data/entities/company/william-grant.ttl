@@ -1,0 +1,4 @@
+</company/william-grant#id> a schema:Organization ;
+    schema:name "William Grant & Sons"@en ;
+    schema:url <http://www.williamgrant.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2490031> .

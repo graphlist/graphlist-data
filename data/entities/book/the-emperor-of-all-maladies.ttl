@@ -1,0 +1,3 @@
+</book/the-emperor-of-all-maladies#id> a schema:Book ;
+    schema:name "The Emperor of All Maladies"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4202130> .

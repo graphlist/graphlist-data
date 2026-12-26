@@ -1,0 +1,4 @@
+</company/century-aluminum#id> a schema:Organization ;
+    schema:name "Century Aluminum"@en ;
+    schema:url <http://www.centuryaluminum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18619982> .

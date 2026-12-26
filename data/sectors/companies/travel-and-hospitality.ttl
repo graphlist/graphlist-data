@@ -1,0 +1,5 @@
+</companies/travel-and-hospitality#id> a graphlist:Sector ;
+    skos:prefLabel "Travel & hospitality"@en ;
+    schema:description "Hotel groups, travel booking services, restaurant groups and other hospitality companies."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/I> .

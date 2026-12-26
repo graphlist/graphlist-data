@@ -1,0 +1,4 @@
+</company/nobel-biocare#id> a schema:Organization ;
+    schema:name "Nobel Biocare"@en ;
+    schema:url <http://www.nobelbiocare.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q672725> .

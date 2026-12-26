@@ -1,0 +1,93 @@
+</companies/electrical-equipment#id> a graphlist:Category ;
+    skos:prefLabel "Electrical Equipment Companies"@en ;
+    schema:description "Companies that make electrical, power management and automation equipment for industry and buildings."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Electrical equipment"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/27> ;
+    skos:related </companies/industrial-automation#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/electrical-equipment#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/electrical-equipment#id> ;
+    graphlist:inclusionCriteria "Manufacturers of electrical equipment, power management and automation systems operating in many countries, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/electrical-equipment#entry-abb> ,
+                 </companies/electrical-equipment#entry-eaton> ,
+                 </companies/electrical-equipment#entry-legrand> ,
+                 </companies/electrical-equipment#entry-mitsubishi-electric> ,
+                 </companies/electrical-equipment#entry-rockwell-automation> ,
+                 </companies/electrical-equipment#entry-schneider-electric> ,
+                 </companies/electrical-equipment#entry-siemens> .
+
+</companies/electrical-equipment#entry-abb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abb#id> ;
+    graphlist:rationale "A Swedish-Swiss technology company in electrification and automation, formed in 1988 from the merger of ASEA and Brown, Boveri & Cie."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-abb-1> .
+
+</companies/electrical-equipment#citation-abb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ABB> ;
+    dcterms:title "ABB - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-eaton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eaton#id> ;
+    graphlist:rationale "An American-Irish multinational power management company with more than 85,000 employees and customers in more than 175 countries."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-eaton-1> .
+
+</companies/electrical-equipment#citation-eaton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eaton_Corporation> ;
+    dcterms:title "Eaton Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-legrand> a graphlist:SelectionEntry ;
+    graphlist:entity </company/legrand#id> ;
+    graphlist:rationale "A French industrial group historically based in Limoges, established in 90 countries, with products sold in nearly 180 countries."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-legrand-1> .
+
+</companies/electrical-equipment#citation-legrand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Legrand_(company)> ;
+    dcterms:title "Legrand (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-mitsubishi-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mitsubishi-electric#id> ;
+    graphlist:rationale "A Japanese multinational in Tokyo, established in 1921, that makes elevators, air conditioning, factory automation systems, electric motors and satellites."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-mitsubishi-electric-1> .
+
+</companies/electrical-equipment#citation-mitsubishi-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mitsubishi_Electric> ;
+    dcterms:title "Mitsubishi Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-rockwell-automation> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rockwell-automation#id> ;
+    graphlist:rationale "An American provider of industrial automation and digital transformation technologies in Milwaukee, with brands including Allen-Bradley and FactoryTalk."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-rockwell-automation-1> .
+
+</companies/electrical-equipment#citation-rockwell-automation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rockwell_Automation> ;
+    dcterms:title "Rockwell Automation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-schneider-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schneider-electric#id> ;
+    graphlist:rationale "A French multinational that specializes in energy technology, covering electrification, automation and digitalization, with revenues of €38.15 billion in fiscal 2024."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-schneider-electric-1> .
+
+</companies/electrical-equipment#citation-schneider-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schneider_Electric> ;
+    dcterms:title "Schneider Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/electrical-equipment#entry-siemens> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens#id> ;
+    graphlist:rationale "A German multinational focused on industrial automation, building automation, rail transport and health technology, with origins in 1847."@en ;
+    graphlist:citation </companies/electrical-equipment#citation-siemens-1> .
+
+</companies/electrical-equipment#citation-siemens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens> ;
+    dcterms:title "Siemens - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

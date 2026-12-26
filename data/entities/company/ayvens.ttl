@@ -1,0 +1,4 @@
+</company/ayvens#id> a schema:Organization ;
+    schema:name "Ayvens"@en ;
+    schema:url <https://www.ayvens.com/en-cp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2819236> .

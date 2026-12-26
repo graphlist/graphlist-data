@@ -1,0 +1,82 @@
+</companies/packaged-food#id> a graphlist:Category ;
+    skos:prefLabel "Packaged Food Companies"@en ;
+    schema:description "Food groups that make and sell packaged and branded food products in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/10> ;
+    skos:related </companies/chocolate#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/packaged-food#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/packaged-food#id> ;
+    graphlist:inclusionCriteria "Multinational packaged food and beverage manufacturers, described as food companies or consumer packaged goods companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/packaged-food#entry-conagra> ,
+                 </companies/packaged-food#entry-danone> ,
+                 </companies/packaged-food#entry-general-mills> ,
+                 </companies/packaged-food#entry-kraft-heinz> ,
+                 </companies/packaged-food#entry-mondelez> ,
+                 </companies/packaged-food#entry-nestle> .
+
+</companies/packaged-food#entry-conagra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/conagra#id> ;
+    graphlist:rationale "An American consumer packaged goods holding company whose products are sold in supermarkets, restaurants and food service establishments."@en ;
+    graphlist:citation </companies/packaged-food#citation-conagra-1> .
+
+</companies/packaged-food#citation-conagra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Conagra_Brands> ;
+    dcterms:title "Conagra Brands - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaged-food#entry-danone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/danone#id> ;
+    graphlist:rationale "A French multinational food-products corporation in Paris, founded in 1919 in Barcelona, present in more than 120 markets in 2025."@en ;
+    graphlist:citation </companies/packaged-food#citation-danone-1> .
+
+</companies/packaged-food#citation-danone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Danone> ;
+    dcterms:title "Danone - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaged-food#entry-general-mills> a graphlist:SelectionEntry ;
+    graphlist:entity </company/general-mills#id> ;
+    graphlist:rationale "An American multinational manufacturer and marketer of branded consumer foods sold through retail stores, founded in Minneapolis."@en ;
+    graphlist:citation </companies/packaged-food#citation-general-mills-1> .
+
+</companies/packaged-food#citation-general-mills-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/General_Mills> ;
+    dcterms:title "General Mills - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaged-food#entry-kraft-heinz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kraft-heinz#id> ;
+    graphlist:rationale "An American multinational food company formed on July 2, 2015, through the merger of Kraft Foods Group and the H.J. Heinz Company."@en ;
+    graphlist:citation </companies/packaged-food#citation-kraft-heinz-1> .
+
+</companies/packaged-food#citation-kraft-heinz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kraft_Heinz> ;
+    dcterms:title "Kraft Heinz - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaged-food#entry-mondelez> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mondelez#id> ;
+    graphlist:rationale "An American confectionery, food and snack company in Chicago that operates in approximately 160 countries and in its present form since 2012."@en ;
+    graphlist:citation </companies/packaged-food#citation-mondelez-1> .
+
+</companies/packaged-food#citation-mondelez-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mondelez_International> ;
+    dcterms:title "Mondelez International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/packaged-food#entry-nestle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nestle#id> ;
+    graphlist:rationale "A Swiss multinational food and drink processing company in Vevey, formed in 1905 by the merger of the Anglo-Swiss Condensed Milk Company and Farine Lactée Henri Nestlé."@en ;
+    graphlist:citation </companies/packaged-food#citation-nestle-1> .
+
+</companies/packaged-food#citation-nestle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nestl%C3%A9> ;
+    dcterms:title "Nestlé - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

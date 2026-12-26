@@ -1,0 +1,4 @@
+</company/chegg#id> a schema:Organization ;
+    schema:name "Chegg"@en ;
+    schema:url <http://www.chegg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5089544> .

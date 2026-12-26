@@ -1,0 +1,4 @@
+</company/opera-company#id> a schema:Organization ;
+    schema:name "Opera"@en ;
+    schema:url <https://www.opera.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215639> .

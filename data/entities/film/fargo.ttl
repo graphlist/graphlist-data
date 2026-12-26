@@ -1,0 +1,3 @@
+</film/fargo#id> a schema:Movie ;
+    schema:name "Fargo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q222720> .

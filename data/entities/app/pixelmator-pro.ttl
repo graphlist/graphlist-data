@@ -1,0 +1,5 @@
+</app/pixelmator-pro#id> a schema:SoftwareApplication ;
+    schema:name "Pixelmator Pro"@en ;
+    schema:url <https://www.pixelmator.com/pro/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q121610245> .

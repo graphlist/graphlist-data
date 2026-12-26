@@ -1,0 +1,4 @@
+</company/arcteryx#id> a schema:Organization ;
+    schema:name "Arc'teryx"@en ;
+    schema:url <https://www.arcteryx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3271455> .

@@ -1,0 +1,4 @@
+</company/mattel#id> a schema:Organization ;
+    schema:name "Mattel"@en ;
+    schema:url <https://corporate.mattel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q596139> .

@@ -1,0 +1,4 @@
+</company/murata#id> a schema:Organization ;
+    schema:name "Murata Manufacturing"@en ;
+    schema:url <https://www.murata.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q613325> .

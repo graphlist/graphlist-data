@@ -1,0 +1,4 @@
+</company/foot-locker#id> a schema:Organization ;
+    schema:name "Foot Locker"@en ;
+    schema:url <https://www.footlocker.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q63335> .

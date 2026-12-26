@@ -1,0 +1,4 @@
+</app/overcast#id> a schema:SoftwareApplication ;
+    schema:name "Overcast"@en ;
+    schema:url <https://overcast.fm> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20707973> .

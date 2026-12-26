@@ -1,0 +1,4 @@
+</company/att#id> a schema:Organization ;
+    schema:name "AT&T"@en ;
+    schema:url <https://www.att.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35476> .

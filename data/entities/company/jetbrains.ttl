@@ -1,0 +1,4 @@
+</company/jetbrains#id> a schema:Organization ;
+    schema:name "JetBrains"@en ;
+    schema:url <https://www.jetbrains.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1688472> .

@@ -1,0 +1,124 @@
+</books/plays#id> a graphlist:Category ;
+    skos:prefLabel "Plays"@en ;
+    schema:description "Stage plays that won the Pulitzer Prize for Drama, the Tony Award for Best Play or are named among the greatest."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026297> ;
+    graphlist:memberType schema:Book .
+
+</books/plays#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/plays#id> ;
+    graphlist:inclusionCriteria "Stage plays that won the Pulitzer Prize for Drama or the Tony Award for Best Play, or that independent sources and polls name among the greatest plays, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/plays#entry-a-raisin-in-the-sun> ,
+                 </books/plays#entry-angels-in-america> ,
+                 </books/plays#entry-august-osage-county> ,
+                 </books/plays#entry-death-of-a-salesman> ,
+                 </books/plays#entry-doubt> ,
+                 </books/plays#entry-fences> ,
+                 </books/plays#entry-long-days-journey-into-night> ,
+                 </books/plays#entry-our-town> ,
+                 </books/plays#entry-waiting-for-godot> ,
+                 </books/plays#entry-whos-afraid-of-virginia-woolf> .
+
+</books/plays#entry-a-raisin-in-the-sun> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-raisin-in-the-sun#id> ;
+    graphlist:rationale "Lorraine Hansberry's play that debuted on Broadway in 1959 and was named best play of 1959 by the New York Drama Critics' Circle."@en ;
+    graphlist:citation </books/plays#citation-a-raisin-in-the-sun-1> .
+
+</books/plays#citation-a-raisin-in-the-sun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun> ;
+    dcterms:title "A Raisin in the Sun - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-angels-in-america> a graphlist:SelectionEntry ;
+    graphlist:entity </book/angels-in-america#id> ;
+    graphlist:rationale "Tony Kushner's 1991 two-part play, winner of the Pulitzer Prize for Drama and the Tony Award for Best Play, widely regarded as one of the greatest plays of the 20th century."@en ;
+    graphlist:citation </books/plays#citation-angels-in-america-1> .
+
+</books/plays#citation-angels-in-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Angels_in_America> ;
+    dcterms:title "Angels in America - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-august-osage-county> a graphlist:SelectionEntry ;
+    graphlist:entity </book/august-osage-county#id> ;
+    graphlist:rationale "Tracy Letts's tragicomedy, which premiered in Chicago in 2007 and received the 2008 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </books/plays#citation-august-osage-county-1> .
+
+</books/plays#citation-august-osage-county-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/August:_Osage_County> ;
+    dcterms:title "August: Osage County - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-death-of-a-salesman> a graphlist:SelectionEntry ;
+    graphlist:entity </book/death-of-a-salesman#id> ;
+    graphlist:rationale "Arthur Miller's 1949 play, winner of the 1949 Pulitzer Prize for Drama and the Tony Award for Best Play, with 11 million copies sold by 1999."@en ;
+    graphlist:citation </books/plays#citation-death-of-a-salesman-1> .
+
+</books/plays#citation-death-of-a-salesman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Death_of_a_Salesman> ;
+    dcterms:title "Death of a Salesman - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-doubt> a graphlist:SelectionEntry ;
+    graphlist:entity </book/doubt#id> ;
+    graphlist:rationale "John Patrick Shanley's play, which won the 2005 Pulitzer Prize for Drama and the 2005 Tony Award for Best Play."@en ;
+    graphlist:citation </books/plays#citation-doubt-1> .
+
+</books/plays#citation-doubt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Doubt:_A_Parable> ;
+    dcterms:title "Doubt: A Parable - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-fences> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fences#id> ;
+    graphlist:rationale "August Wilson's 1985 play from his Pittsburgh Cycle, which won the 1987 Pulitzer Prize for Drama and the 1987 Tony Award for Best Play."@en ;
+    graphlist:citation </books/plays#citation-fences-1> .
+
+</books/plays#citation-fences-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fences_(play)> ;
+    dcterms:title "Fences (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-long-days-journey-into-night> a graphlist:SelectionEntry ;
+    graphlist:entity </book/long-days-journey-into-night#id> ;
+    graphlist:rationale "Eugene O'Neill's play of 1939–1941, published after his death, which won the Tony Award for Best Play in 1956 and the 1957 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </books/plays#citation-long-days-journey-into-night-1> .
+
+</books/plays#citation-long-days-journey-into-night-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Long_Day's_Journey_into_Night> ;
+    dcterms:title "Long Day's Journey into Night - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-our-town> a graphlist:SelectionEntry ;
+    graphlist:entity </book/our-town#id> ;
+    graphlist:rationale "Thornton Wilder's 1938 play, described by Edward Albee as the greatest American play ever written, which received the Pulitzer Prize for Drama."@en ;
+    graphlist:citation </books/plays#citation-our-town-1> .
+
+</books/plays#citation-our-town-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Our_Town> ;
+    dcterms:title "Our Town - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-waiting-for-godot> a graphlist:SelectionEntry ;
+    graphlist:entity </book/waiting-for-godot#id> ;
+    graphlist:rationale "Samuel Beckett's play, voted the most significant English-language play of the 20th century in a 1998 Royal National Theatre poll."@en ;
+    graphlist:citation </books/plays#citation-waiting-for-godot-1> .
+
+</books/plays#citation-waiting-for-godot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waiting_for_Godot> ;
+    dcterms:title "Waiting for Godot - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/plays#entry-whos-afraid-of-virginia-woolf> a graphlist:SelectionEntry ;
+    graphlist:entity </book/whos-afraid-of-virginia-woolf#id> ;
+    graphlist:rationale "Edward Albee's play first staged in 1962, which won the 1963 Tony Award for Best Play and the New York Drama Critics' Circle Award for Best Play."@en ;
+    graphlist:citation </books/plays#citation-whos-afraid-of-virginia-woolf-1> .
+
+</books/plays#citation-whos-afraid-of-virginia-woolf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Who's_Afraid_of_Virginia_Woolf?> ;
+    dcterms:title "Who's Afraid of Virginia Woolf? - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

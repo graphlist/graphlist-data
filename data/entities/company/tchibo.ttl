@@ -1,0 +1,4 @@
+</company/tchibo#id> a schema:Organization ;
+    schema:name "Tchibo"@en ;
+    schema:url <https://www.tchibo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q564213> .

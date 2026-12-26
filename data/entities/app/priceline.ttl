@@ -1,0 +1,5 @@
+</app/priceline#id> a schema:Service ;
+    schema:name "Priceline"@en ;
+    schema:url <https://www.priceline.com/> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7242653> .

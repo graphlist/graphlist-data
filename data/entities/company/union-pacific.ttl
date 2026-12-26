@@ -1,0 +1,4 @@
+</company/union-pacific#id> a schema:Organization ;
+    schema:name "Union Pacific Railroad"@en ;
+    schema:url <https://www.up.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q725793> .

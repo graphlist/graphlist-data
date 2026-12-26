@@ -1,0 +1,5 @@
+</app/google-meet#id> a schema:SoftwareApplication ;
+    schema:name "Google Meet"@en ;
+    schema:url <https://meet.google.com/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56669074> .

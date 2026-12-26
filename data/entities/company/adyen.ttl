@@ -1,0 +1,4 @@
+</company/adyen#id> a schema:Organization ;
+    schema:name "Adyen"@en ;
+    schema:url <https://www.adyen.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4686934> .

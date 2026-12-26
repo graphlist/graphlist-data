@@ -1,0 +1,4 @@
+</company/edf#id> a schema:Organization ;
+    schema:name "EDF"@en ;
+    schema:url <https://www.edf.fr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q274591> .

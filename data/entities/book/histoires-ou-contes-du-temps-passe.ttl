@@ -1,0 +1,3 @@
+</book/histoires-ou-contes-du-temps-passe#id> a schema:Book ;
+    schema:name "Histoires ou contes du temps passé"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5104112> .

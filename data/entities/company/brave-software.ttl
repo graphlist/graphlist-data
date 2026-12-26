@@ -1,0 +1,4 @@
+</company/brave-software#id> a schema:Organization ;
+    schema:name "Brave Software"@en ;
+    schema:url <https://brave.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q50391972> .

@@ -1,0 +1,4 @@
+</company/colonial-pipeline#id> a schema:Organization ;
+    schema:name "Colonial Pipeline"@en ;
+    schema:url <https://www.colpipe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2984234> .

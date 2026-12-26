@@ -1,0 +1,4 @@
+</company/pershing-square#id> a schema:Organization ;
+    schema:name "Pershing Square Capital Management"@en ;
+    schema:url <https://www.pershingsquareholdings.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7170181> .

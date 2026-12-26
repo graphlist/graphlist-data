@@ -1,0 +1,3 @@
+</book/anna-karenina#id> a schema:Book ;
+    schema:name "Anna Karenina"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q147787> .

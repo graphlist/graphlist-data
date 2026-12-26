@@ -1,0 +1,3 @@
+</book/phenomenology-of-spirit#id> a schema:Book ;
+    schema:name "The Phenomenology of Spirit"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q877510> .

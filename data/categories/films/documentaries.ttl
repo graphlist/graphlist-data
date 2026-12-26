@@ -1,0 +1,146 @@
+</films/documentaries#id> a graphlist:Category ;
+    skos:prefLabel "Documentary Films"@en ;
+    schema:description "Documentary films that won major awards such as the Academy Award or Sundance, or national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "Documentary and nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q93204> ;
+    graphlist:memberType schema:Movie .
+
+</films/documentaries#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/documentaries#id> ;
+    graphlist:inclusionCriteria "Feature-length documentary films recognized years after release, with major awards (such as the Academy Award for Best Documentary Feature, a BAFTA or a Sundance prize) or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/documentaries#entry-free-solo> ,
+                 </films/documentaries#entry-grey-gardens> ,
+                 </films/documentaries#entry-harlan-county-usa> ,
+                 </films/documentaries#entry-hoop-dreams> ,
+                 </films/documentaries#entry-koyaanisqatsi> ,
+                 </films/documentaries#entry-man-on-wire> ,
+                 </films/documentaries#entry-march-of-the-penguins> ,
+                 </films/documentaries#entry-nanook-of-the-north> ,
+                 </films/documentaries#entry-searching-for-sugar-man> ,
+                 </films/documentaries#entry-senna> ,
+                 </films/documentaries#entry-shoah> ,
+                 </films/documentaries#entry-the-thin-blue-line> .
+
+</films/documentaries#entry-free-solo> a graphlist:SelectionEntry ;
+    graphlist:entity </film/free-solo#id> ;
+    graphlist:rationale "A 2018 documentary directed by Elizabeth Chai Vasarhelyi and Jimmy Chin that won Best Documentary Feature at the 91st Academy Awards."@en ;
+    graphlist:citation </films/documentaries#citation-free-solo-1> .
+
+</films/documentaries#citation-free-solo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Free_Solo> ;
+    dcterms:title "Free Solo - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-grey-gardens> a graphlist:SelectionEntry ;
+    graphlist:entity </film/grey-gardens#id> ;
+    graphlist:rationale "A 1975 documentary by Albert and David Maysles, selected for the National Film Registry in 2010."@en ;
+    graphlist:citation </films/documentaries#citation-grey-gardens-1> .
+
+</films/documentaries#citation-grey-gardens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grey_Gardens> ;
+    dcterms:title "Grey Gardens - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-harlan-county-usa> a graphlist:SelectionEntry ;
+    graphlist:entity </film/harlan-county-usa#id> ;
+    graphlist:rationale "A 1976 documentary that won the Academy Award for Best Documentary at the 49th Academy Awards."@en ;
+    graphlist:citation </films/documentaries#citation-harlan-county-usa-1> .
+
+</films/documentaries#citation-harlan-county-usa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harlan_County,_USA> ;
+    dcterms:title "Harlan County, USA - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-hoop-dreams> a graphlist:SelectionEntry ;
+    graphlist:entity </film/hoop-dreams#id> ;
+    graphlist:rationale "A 1994 documentary directed by Steve James that won the Audience Award for Best Documentary at the 1994 Sundance Film Festival."@en ;
+    graphlist:citation </films/documentaries#citation-hoop-dreams-1> .
+
+</films/documentaries#citation-hoop-dreams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hoop_Dreams> ;
+    dcterms:title "Hoop Dreams - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-koyaanisqatsi> a graphlist:SelectionEntry ;
+    graphlist:entity </film/koyaanisqatsi#id> ;
+    graphlist:rationale "A 1982 non-narrative documentary directed and produced by Godfrey Reggio, selected for the National Film Registry in 2000."@en ;
+    graphlist:citation </films/documentaries#citation-koyaanisqatsi-1> .
+
+</films/documentaries#citation-koyaanisqatsi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Koyaanisqatsi> ;
+    dcterms:title "Koyaanisqatsi - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-man-on-wire> a graphlist:SelectionEntry ;
+    graphlist:entity </film/man-on-wire#id> ;
+    graphlist:rationale "A 2008 documentary directed by James Marsh that won the Grand Jury Prize at the Sundance Film Festival and the BAFTA for Outstanding British Film."@en ;
+    graphlist:citation </films/documentaries#citation-man-on-wire-1> .
+
+</films/documentaries#citation-man-on-wire-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Man_on_Wire> ;
+    dcterms:title "Man on Wire - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-march-of-the-penguins> a graphlist:SelectionEntry ;
+    graphlist:entity </film/march-of-the-penguins#id> ;
+    graphlist:rationale "A 2005 documentary that won the 2006 Academy Award for Best Documentary Feature."@en ;
+    graphlist:citation </films/documentaries#citation-march-of-the-penguins-1> .
+
+</films/documentaries#citation-march-of-the-penguins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/March_of_the_Penguins> ;
+    dcterms:title "March of the Penguins - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-nanook-of-the-north> a graphlist:SelectionEntry ;
+    graphlist:entity </film/nanook-of-the-north#id> ;
+    graphlist:rationale "A 1922 silent film combining documentary and docudrama, among the first group of 25 films selected for the National Film Registry in 1989."@en ;
+    graphlist:citation </films/documentaries#citation-nanook-of-the-north-1> .
+
+</films/documentaries#citation-nanook-of-the-north-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nanook_of_the_North> ;
+    dcterms:title "Nanook of the North - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-searching-for-sugar-man> a graphlist:SelectionEntry ;
+    graphlist:entity </film/searching-for-sugar-man#id> ;
+    graphlist:rationale "A 2012 documentary written and directed by Malik Bendjelloul that won the BAFTA Award for Best Documentary and the Academy Award for Best Documentary Feature."@en ;
+    graphlist:citation </films/documentaries#citation-searching-for-sugar-man-1> .
+
+</films/documentaries#citation-searching-for-sugar-man-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Searching_for_Sugar_Man> ;
+    dcterms:title "Searching for Sugar Man - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-senna> a graphlist:SelectionEntry ;
+    graphlist:entity </film/senna#id> ;
+    graphlist:rationale "A 2010 documentary about the Brazilian motor-racing champion, which won BAFTAs for Best Documentary and Best Editing."@en ;
+    graphlist:citation </films/documentaries#citation-senna-1> .
+
+</films/documentaries#citation-senna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Senna_(film)> ;
+    dcterms:title "Senna (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-shoah> a graphlist:SelectionEntry ;
+    graphlist:entity </film/shoah#id> ;
+    graphlist:rationale "A 1985 French documentary about the Holocaust that won the BAFTA Award for Best Documentary."@en ;
+    graphlist:citation </films/documentaries#citation-shoah-1> .
+
+</films/documentaries#citation-shoah-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shoah_(film)> ;
+    dcterms:title "Shoah (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/documentaries#entry-the-thin-blue-line> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-thin-blue-line#id> ;
+    graphlist:rationale "A 1988 documentary by Errol Morris, selected for the National Film Registry in 2001."@en ;
+    graphlist:citation </films/documentaries#citation-the-thin-blue-line-1> .
+
+</films/documentaries#citation-the-thin-blue-line-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Thin_Blue_Line_(1988_film)> ;
+    dcterms:title "The Thin Blue Line (1988 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

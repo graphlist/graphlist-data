@@ -1,0 +1,124 @@
+</books/mystery#id> a graphlist:Category ;
+    skos:prefLabel "Mystery and Crime Novels"@en ;
+    schema:description "Detective and crime novels that crime writers, readers and critics rank among the best of the genre."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026280> ;
+    graphlist:memberType schema:Book .
+
+</books/mystery#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/mystery#id> ;
+    graphlist:inclusionCriteria "Detective, mystery and crime novels that won a major award such as the Edgar, or that crime writers' associations, polls or critics rank among the best of the genre in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/mystery#entry-and-then-there-were-none> ,
+                 </books/mystery#entry-gaudy-night> ,
+                 </books/mystery#entry-the-big-sleep> ,
+                 </books/mystery#entry-the-daughter-of-time> ,
+                 </books/mystery#entry-the-hound-of-the-baskervilles> ,
+                 </books/mystery#entry-the-long-goodbye> ,
+                 </books/mystery#entry-the-maltese-falcon> ,
+                 </books/mystery#entry-the-moonstone> ,
+                 </books/mystery#entry-the-murder-of-roger-ackroyd> ,
+                 </books/mystery#entry-the-name-of-the-rose> .
+
+</books/mystery#entry-and-then-there-were-none> a graphlist:SelectionEntry ;
+    graphlist:entity </book/and-then-there-were-none#id> ;
+    graphlist:rationale "Agatha Christie's 1939 mystery set on an island off Devon, the world's best-selling mystery novel, with more than 100 million copies sold by 2007."@en ;
+    graphlist:citation </books/mystery#citation-and-then-there-were-none-1> .
+
+</books/mystery#citation-and-then-there-were-none-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/And_Then_There_Were_None> ;
+    dcterms:title "And Then There Were None - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-gaudy-night> a graphlist:SelectionEntry ;
+    graphlist:entity </book/gaudy-night#id> ;
+    graphlist:rationale "Dorothy L. Sayers's 1935 Lord Peter Wimsey mystery set at an Oxford women's college, fourth in the Crime Writers' Association's 1990 Top 100 Crime Novels of All Time."@en ;
+    graphlist:citation </books/mystery#citation-gaudy-night-1> .
+
+</books/mystery#citation-gaudy-night-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gaudy_Night> ;
+    dcterms:title "Gaudy Night - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-big-sleep> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-big-sleep#id> ;
+    graphlist:rationale "Raymond Chandler's 1939 hardboiled crime novel, the first to feature Philip Marlowe, included in Time's list of the 100 best novels in 2005."@en ;
+    graphlist:citation </books/mystery#citation-the-big-sleep-1> .
+
+</books/mystery#citation-the-big-sleep-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Big_Sleep> ;
+    dcterms:title "The Big Sleep - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-daughter-of-time> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-daughter-of-time#id> ;
+    graphlist:rationale "Josephine Tey's 1951 detective novel about the alleged crimes of Richard III, voted number one in the Crime Writers' Association's Top 100 Crime Novels of All Time in 1990."@en ;
+    graphlist:citation </books/mystery#citation-the-daughter-of-time-1> .
+
+</books/mystery#citation-the-daughter-of-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Daughter_of_Time> ;
+    dcterms:title "The Daughter of Time - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-hound-of-the-baskervilles> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-hound-of-the-baskervilles#id> ;
+    graphlist:rationale "Arthur Conan Doyle's third Sherlock Holmes novel, serialised in 1901–02, ranked the best of the four Holmes novels in a 1999 poll of Sherlockians."@en ;
+    graphlist:citation </books/mystery#citation-the-hound-of-the-baskervilles-1> .
+
+</books/mystery#citation-the-hound-of-the-baskervilles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles> ;
+    dcterms:title "The Hound of the Baskervilles - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-long-goodbye> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-long-goodbye#id> ;
+    graphlist:rationale "Raymond Chandler's 1953 Philip Marlowe novel, which received the Edgar Award for Best Novel in 1955."@en ;
+    graphlist:citation </books/mystery#citation-the-long-goodbye-1> .
+
+</books/mystery#citation-the-long-goodbye-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Long_Goodbye_(novel)> ;
+    dcterms:title "The Long Goodbye (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-maltese-falcon> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-maltese-falcon#id> ;
+    graphlist:rationale "Dashiell Hammett's 1930 detective novel featuring Sam Spade, part of the hardboiled genre that Hammett helped popularize."@en ;
+    graphlist:citation </books/mystery#citation-the-maltese-falcon-1> .
+
+</books/mystery#citation-the-maltese-falcon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)> ;
+    dcterms:title "The Maltese Falcon (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-moonstone> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-moonstone#id> ;
+    graphlist:rationale "Wilkie Collins's 1868 novel, an early example of the modern detective novel that established many of the genre's ground rules."@en ;
+    graphlist:citation </books/mystery#citation-the-moonstone-1> .
+
+</books/mystery#citation-the-moonstone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Moonstone> ;
+    dcterms:title "The Moonstone - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-murder-of-roger-ackroyd> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-murder-of-roger-ackroyd#id> ;
+    graphlist:rationale "Agatha Christie's 1926 Hercule Poirot mystery, voted the best crime novel ever by the British Crime Writers' Association in 2013."@en ;
+    graphlist:citation </books/mystery#citation-the-murder-of-roger-ackroyd-1> .
+
+</books/mystery#citation-the-murder-of-roger-ackroyd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Murder_of_Roger_Ackroyd> ;
+    dcterms:title "The Murder of Roger Ackroyd - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/mystery#entry-the-name-of-the-rose> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-name-of-the-rose#id> ;
+    graphlist:rationale "Umberto Eco's 1980 historical murder mystery set in an Italian monastery in 1327, which won the Strega Prize in 1981."@en ;
+    graphlist:citation </books/mystery#citation-the-name-of-the-rose-1> .
+
+</books/mystery#citation-the-name-of-the-rose-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Name_of_the_Rose> ;
+    dcterms:title "The Name of the Rose - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

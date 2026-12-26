@@ -1,0 +1,4 @@
+</company/universal-robots#id> a schema:Organization ;
+    schema:name "Universal Robots"@en ;
+    schema:url <https://www.universal-robots.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7894055> .

@@ -1,0 +1,4 @@
+</company/munich-re#id> a schema:Organization ;
+    schema:name "Munich Re"@en ;
+    schema:url <https://www.munichre.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q166637> .

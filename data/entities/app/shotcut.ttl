@@ -1,0 +1,4 @@
+</app/shotcut#id> a schema:SoftwareApplication ;
+    schema:name "Shotcut"@en ;
+    schema:url <https://shotcut.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21977736> .

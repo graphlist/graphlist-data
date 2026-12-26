@@ -1,0 +1,4 @@
+</company/accenture#id> a schema:Organization ;
+    schema:name "Accenture"@en ;
+    schema:url <https://www.accenture.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q338825> .

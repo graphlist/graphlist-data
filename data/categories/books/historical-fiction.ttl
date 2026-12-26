@@ -1,0 +1,113 @@
+</books/historical-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Historical Novels"@en ;
+    schema:description "Novels set in a real past that won major prizes or became lasting bestsellers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026370> ;
+    graphlist:memberType schema:Book .
+
+</books/historical-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/historical-fiction#id> ;
+    graphlist:inclusionCriteria "Novels set in a documented historical period that won a major prize such as the Pulitzer Prize for Fiction or the Booker Prize, or that appear on independent lists of the best novels."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/historical-fiction#entry-all-the-light-we-cannot-see> ,
+                 </books/historical-fiction#entry-bring-up-the-bodies> ,
+                 </books/historical-fiction#entry-gone-with-the-wind> ,
+                 </books/historical-fiction#entry-i-claudius> ,
+                 </books/historical-fiction#entry-memoirs-of-hadrian> ,
+                 </books/historical-fiction#entry-pachinko> ,
+                 </books/historical-fiction#entry-the-book-thief> ,
+                 </books/historical-fiction#entry-the-name-of-the-rose> ,
+                 </books/historical-fiction#entry-the-pillars-of-the-earth> .
+
+</books/historical-fiction#entry-all-the-light-we-cannot-see> a graphlist:SelectionEntry ;
+    graphlist:entity </book/all-the-light-we-cannot-see#id> ;
+    graphlist:rationale "Anthony Doerr's 2014 novel, which won the Pulitzer Prize for Fiction and the Andrew Carnegie Medal for Excellence in Fiction."@en ;
+    graphlist:citation </books/historical-fiction#citation-all-the-light-we-cannot-see-1> .
+
+</books/historical-fiction#citation-all-the-light-we-cannot-see-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/All_the_Light_We_Cannot_See> ;
+    dcterms:title "All the Light We Cannot See - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-bring-up-the-bodies> a graphlist:SelectionEntry ;
+    graphlist:entity </book/bring-up-the-bodies#id> ;
+    graphlist:rationale "Hilary Mantel's 2012 sequel to Wolf Hall about Thomas Cromwell, which won the 2012 Man Booker Prize and the 2012 Costa Book of the Year."@en ;
+    graphlist:citation </books/historical-fiction#citation-bring-up-the-bodies-1> .
+
+</books/historical-fiction#citation-bring-up-the-bodies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bring_Up_the_Bodies> ;
+    dcterms:title "Bring Up the Bodies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-gone-with-the-wind> a graphlist:SelectionEntry ;
+    graphlist:entity </book/gone-with-the-wind#id> ;
+    graphlist:rationale "Margaret Mitchell's 1936 novel of the American South, which won the 1937 Pulitzer Prize for Fiction and has more than 30 million copies printed."@en ;
+    graphlist:citation </books/historical-fiction#citation-gone-with-the-wind-1> .
+
+</books/historical-fiction#citation-gone-with-the-wind-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gone_with_the_Wind_(novel)> ;
+    dcterms:title "Gone with the Wind (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-i-claudius> a graphlist:SelectionEntry ;
+    graphlist:entity </book/i-claudius#id> ;
+    graphlist:rationale "Robert Graves's 1934 novel of the Roman emperor Claudius, ranked 14th on the Modern Library's list of the 100 best English-language novels of the 20th century and included in Time's list of the 100 best."@en ;
+    graphlist:citation </books/historical-fiction#citation-i-claudius-1> .
+
+</books/historical-fiction#citation-i-claudius-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I,_Claudius> ;
+    dcterms:title "I, Claudius - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-memoirs-of-hadrian> a graphlist:SelectionEntry ;
+    graphlist:entity </book/memoirs-of-hadrian#id> ;
+    graphlist:rationale "Marguerite Yourcenar's novel in the voice of the Roman emperor, voted the sixth best book written in French in the 20th and 21st centuries by a jury of 50 for Le Temps in 2019."@en ;
+    graphlist:citation </books/historical-fiction#citation-memoirs-of-hadrian-1> .
+
+</books/historical-fiction#citation-memoirs-of-hadrian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Memoirs_of_Hadrian> ;
+    dcterms:title "Memoirs of Hadrian - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-pachinko> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pachinko#id> ;
+    graphlist:rationale "Min Jin Lee's second novel, a finalist for the 2017 National Book Award for Fiction."@en ;
+    graphlist:citation </books/historical-fiction#citation-pachinko-1> .
+
+</books/historical-fiction#citation-pachinko-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pachinko_(novel)> ;
+    dcterms:title "Pachinko (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-the-book-thief> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-book-thief#id> ;
+    graphlist:rationale "Markus Zusak's 2005 novel, translated into 63 languages and sold over 17 million copies worldwide."@en ;
+    graphlist:citation </books/historical-fiction#citation-the-book-thief-1> .
+
+</books/historical-fiction#citation-the-book-thief-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Book_Thief> ;
+    dcterms:title "The Book Thief - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-the-name-of-the-rose> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-name-of-the-rose#id> ;
+    graphlist:rationale "Umberto Eco's novel, which has sold over 50 million copies and won the Strega Prize in 1981 and the Prix Médicis Étranger in 1982."@en ;
+    graphlist:citation </books/historical-fiction#citation-the-name-of-the-rose-1> .
+
+</books/historical-fiction#citation-the-name-of-the-rose-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Name_of_the_Rose> ;
+    dcterms:title "The Name of the Rose - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/historical-fiction#entry-the-pillars-of-the-earth> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-pillars-of-the-earth#id> ;
+    graphlist:rationale "Ken Follett's 1989 novel, his best-selling work, listed at number 33 in the BBC's 2003 Big Read survey."@en ;
+    graphlist:citation </books/historical-fiction#citation-the-pillars-of-the-earth-1> .
+
+</books/historical-fiction#citation-the-pillars-of-the-earth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Pillars_of_the_Earth> ;
+    dcterms:title "The Pillars of the Earth - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

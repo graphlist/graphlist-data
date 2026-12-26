@@ -1,0 +1,4 @@
+</company/shueisha#id> a schema:Organization ;
+    schema:name "Shueisha"@en ;
+    schema:url <https://www.shueisha.co.jp/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q844822> .

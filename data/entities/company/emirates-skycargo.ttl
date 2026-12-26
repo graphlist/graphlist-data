@@ -1,0 +1,4 @@
+</company/emirates-skycargo#id> a schema:Organization ;
+    schema:name "Emirates SkyCargo"@en ;
+    schema:url <https://www.skycargo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1317487> .

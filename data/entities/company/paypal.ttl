@@ -1,0 +1,4 @@
+</company/paypal#id> a schema:Organization ;
+    schema:name "PayPal"@en ;
+    schema:url <https://www.paypal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483959> .

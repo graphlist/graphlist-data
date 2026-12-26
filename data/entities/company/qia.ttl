@@ -1,0 +1,4 @@
+</company/qia#id> a schema:Organization ;
+    schema:name "Qatar Investment Authority"@en ;
+    schema:url <https://www.qia.qa> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1571175> .

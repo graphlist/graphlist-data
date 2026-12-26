@@ -1,0 +1,4 @@
+</company/wistron#id> a schema:Organization ;
+    schema:name "Wistron"@en ;
+    schema:url <http://www.wistron.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q441821> .

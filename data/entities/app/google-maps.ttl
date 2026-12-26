@@ -1,0 +1,5 @@
+</app/google-maps#id> a schema:SoftwareApplication ;
+    schema:name "Google Maps"@en ;
+    schema:url <https://www.google.com/maps> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12013> .

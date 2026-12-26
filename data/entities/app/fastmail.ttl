@@ -1,0 +1,4 @@
+</app/fastmail#id> a schema:Service ;
+    schema:name "Fastmail"@en ;
+    schema:url <https://www.fastmail.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1006504> .

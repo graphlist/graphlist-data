@@ -1,0 +1,5 @@
+</app/illustrator#id> a schema:SoftwareApplication ;
+    schema:name "Adobe Illustrator"@en ;
+    schema:url <https://www.adobe.com/products/illustrator.html> ;
+    schema:provider </company/adobe#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215016> .

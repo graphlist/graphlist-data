@@ -1,0 +1,3 @@
+</book/angelas-ashes#id> a schema:Book ;
+    schema:name "Angela's Ashes"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q892456> .

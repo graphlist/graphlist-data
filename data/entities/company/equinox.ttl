@@ -1,0 +1,4 @@
+</company/equinox#id> a schema:Organization ;
+    schema:name "Equinox"@en ;
+    schema:url <https://www.equinox.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5384535> .

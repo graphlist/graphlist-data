@@ -1,0 +1,4 @@
+</company/hilti#id> a schema:Organization ;
+    schema:name "Hilti"@en ;
+    schema:url <https://www.hilti.group/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1361530> .

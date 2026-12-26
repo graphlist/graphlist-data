@@ -1,0 +1,4 @@
+</company/square-enix#id> a schema:Organization ;
+    schema:name "Square Enix"@en ;
+    schema:url <https://www.square-enix.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q207784> .

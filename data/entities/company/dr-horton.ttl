@@ -1,0 +1,4 @@
+</company/dr-horton#id> a schema:Organization ;
+    schema:name "D.R. Horton"@en ;
+    schema:url <http://www.drhorton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5203782> .

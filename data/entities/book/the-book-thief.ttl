@@ -1,0 +1,3 @@
+</book/the-book-thief#id> a schema:Book ;
+    schema:name "The Book Thief"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q819101> .

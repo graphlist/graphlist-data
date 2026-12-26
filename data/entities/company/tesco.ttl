@@ -1,0 +1,4 @@
+</company/tesco#id> a schema:Organization ;
+    schema:name "Tesco"@en ;
+    schema:url <https://www.tescoplc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q487494> .

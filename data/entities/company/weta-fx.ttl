@@ -1,0 +1,4 @@
+</company/weta-fx#id> a schema:Organization ;
+    schema:name "Wētā FX"@en ;
+    schema:url <http://www.wetafx.co.nz/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q842482> .

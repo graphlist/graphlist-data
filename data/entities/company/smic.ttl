@@ -1,0 +1,4 @@
+</company/smic#id> a schema:Organization ;
+    schema:name "SMIC"@en ;
+    schema:url <https://www.smics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q648533> .

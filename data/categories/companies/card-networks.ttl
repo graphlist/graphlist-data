@@ -1,0 +1,125 @@
+</companies/card-networks#id> a graphlist:Category ;
+    skos:prefLabel "Payment Card Networks"@en ;
+    schema:description "The networks and schemes that connect card issuers, merchants and banks, from Visa and Mastercard to national schemes."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Payments & fintech"@en ;
+    skos:related </companies/payments#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/card-networks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/card-networks#id> ;
+    graphlist:inclusionCriteria "Payment card networks and card schemes, global or national, described as card networks, card associations or interbank networks in independent reference sources. Entries state facts only and give no financial advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/card-networks#entry-american-express> ,
+                 </companies/card-networks#entry-cartes-bancaires> ,
+                 </companies/card-networks#entry-diners-club> ,
+                 </companies/card-networks#entry-girocard> ,
+                 </companies/card-networks#entry-interac> ,
+                 </companies/card-networks#entry-jcb> ,
+                 </companies/card-networks#entry-mastercard> ,
+                 </companies/card-networks#entry-rupay> ,
+                 </companies/card-networks#entry-unionpay> ,
+                 </companies/card-networks#entry-visa> .
+
+</companies/card-networks#entry-american-express> a graphlist:SelectionEntry ;
+    graphlist:entity </company/american-express#id> ;
+    graphlist:rationale "An American bank holding company and multinational financial services corporation that specializes in payment cards, headquartered at 200 Vesey Street in Lower Manhattan."@en ;
+    graphlist:citation </companies/card-networks#citation-american-express-1> .
+
+</companies/card-networks#citation-american-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Express> ;
+    dcterms:title "American Express - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-cartes-bancaires> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cartes-bancaires#id> ;
+    graphlist:rationale "France's national interbank network, jointly owned by Orange Group, Banque de France and member banks, with over 46,000 ATMs and over 1 million EFTPOS acceptance points."@en ;
+    graphlist:citation </companies/card-networks#citation-cartes-bancaires-1> .
+
+</companies/card-networks#citation-cartes-bancaires-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CB_Bank_Card_Group> ;
+    dcterms:title "CB Bank Card Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-diners-club> a graphlist:SelectionEntry ;
+    graphlist:entity </company/diners-club#id> ;
+    graphlist:rationale "A payment network owned by Capital One, founded as Diners Club and accepted in over 200 countries and territories, with card issuers in approximately 45 countries holding exclusive licenses."@en ;
+    graphlist:citation </companies/card-networks#citation-diners-club-1> .
+
+</companies/card-networks#citation-diners-club-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Diners_Club_International> ;
+    dcterms:title "Diners Club International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-girocard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/girocard#id> ;
+    graphlist:rationale "An interbank network and debit card service in Germany connecting virtually all ATMs and banks, based on standards from the German Banking Industry Committee and commonly co-branded with Mastercard's Maestro or Visa's V Pay."@en ;
+    graphlist:citation </companies/card-networks#citation-girocard-1> .
+
+</companies/card-networks#citation-girocard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Girocard> ;
+    dcterms:title "Girocard - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-interac> a graphlist:SelectionEntry ;
+    graphlist:entity </company/interac#id> ;
+    graphlist:rationale "A Canadian interbank network that links financial institutions to exchange electronic financial transactions, serving as the Canadian debit card system and the predominant funds transfer network through its e-Transfer service."@en ;
+    graphlist:citation </companies/card-networks#citation-interac-1> .
+
+</companies/card-networks#citation-interac-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Interac> ;
+    dcterms:title "Interac - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-jcb> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jcb#id> ;
+    graphlist:rationale "A credit card company based in Tokyo, Japan, formerly Japan Credit Bureau."@en ;
+    graphlist:citation </companies/card-networks#citation-jcb-1> .
+
+</companies/card-networks#citation-jcb-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JCB_(credit_card_company)> ;
+    dcterms:title "JCB (credit card company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-mastercard> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mastercard#id> ;
+    graphlist:rationale "An American multinational payment card services corporation headquartered in Purchase, New York, that provides payment transaction processing and related services, including travel-related payments and bookings."@en ;
+    graphlist:citation </companies/card-networks#citation-mastercard-1> .
+
+</companies/card-networks#citation-mastercard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mastercard> ;
+    dcterms:title "Mastercard - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-rupay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rupay#id> ;
+    graphlist:rationale "An Indian payment system conceived and owned by the National Payments Corporation of India and launched in 2012 to fulfil the Reserve Bank of India's vision of a domestic, open and multilateral system of payments."@en ;
+    graphlist:citation </companies/card-networks#citation-rupay-1> .
+
+</companies/card-networks#citation-rupay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/RuPay> ;
+    dcterms:title "RuPay - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-unionpay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/unionpay#id> ;
+    graphlist:rationale "A Chinese state-owned financial services corporation headquartered in Shanghai and founded on 26 March 2002, which provides bank card services and a major card scheme in mainland China."@en ;
+    graphlist:citation </companies/card-networks#citation-unionpay-1> .
+
+</companies/card-networks#citation-unionpay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UnionPay> ;
+    dcterms:title "UnionPay - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/card-networks#entry-visa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/visa#id> ;
+    graphlist:rationale "An American multinational payment card services corporation headquartered in San Francisco that facilitates electronic funds transfers worldwide, most commonly through Visa-branded credit, debit and prepaid cards, without issuing cards or extending credit itself."@en ;
+    graphlist:citation </companies/card-networks#citation-visa-1> .
+
+</companies/card-networks#citation-visa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Visa_Inc.> ;
+    dcterms:title "Visa Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/hp#id> a schema:Organization ;
+    schema:name "HP"@en ;
+    schema:url <https://www.hp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21404084> .

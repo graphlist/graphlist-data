@@ -1,0 +1,3 @@
+</film/some-like-it-hot#id> a schema:Movie ;
+    schema:name "Some Like It Hot"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q190086> .

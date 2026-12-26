@@ -1,0 +1,5 @@
+</app/apple-podcasts#id> a schema:SoftwareApplication ;
+    schema:name "Apple Podcasts"@en ;
+    schema:url <https://podcasts.apple.com/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q70058728> .

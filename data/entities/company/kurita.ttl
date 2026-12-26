@@ -1,0 +1,4 @@
+</company/kurita#id> a schema:Organization ;
+    schema:name "Kurita Water Industries"@en ;
+    schema:url <https://www.kurita.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6446085> .

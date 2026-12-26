@@ -1,0 +1,4 @@
+</company/familymart#id> a schema:Organization ;
+    schema:name "FamilyMart"@en ;
+    schema:url <https://www.family.co.jp/english/company.html> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1191685> .

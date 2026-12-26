@@ -1,0 +1,4 @@
+</company/vertex#id> a schema:Organization ;
+    schema:name "Vertex Pharmaceuticals"@en ;
+    schema:url <https://www.vrtx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2744099> .

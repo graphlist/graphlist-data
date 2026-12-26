@@ -1,0 +1,4 @@
+</app/organic-maps#id> a schema:SoftwareApplication ;
+    schema:name "Organic Maps"@en ;
+    schema:url <https://organicmaps.app/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q107078602> .

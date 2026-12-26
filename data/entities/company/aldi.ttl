@@ -1,0 +1,4 @@
+</company/aldi#id> a schema:Organization ;
+    schema:name "Aldi"@en ;
+    schema:url <https://www.aldi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q125054> .

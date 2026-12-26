@@ -1,0 +1,4 @@
+</company/planmeca#id> a schema:Organization ;
+    schema:name "Planmeca"@en ;
+    schema:url <https://www.planmeca.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7201329> .

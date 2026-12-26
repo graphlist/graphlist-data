@@ -1,0 +1,81 @@
+</companies/home-appliances#id> a graphlist:Category ;
+    skos:prefLabel "Home Appliance Brands"@en ;
+    schema:description "Manufacturers of refrigerators, washing machines, ovens and other household appliances."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Home & kitchen"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2751> ;
+    graphlist:memberType schema:Organization .
+
+</companies/home-appliances#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/home-appliances#id> ;
+    graphlist:inclusionCriteria "Manufacturers of household appliances sold in many countries, described as home appliance makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/home-appliances#entry-bsh> ,
+                 </companies/home-appliances#entry-electrolux> ,
+                 </companies/home-appliances#entry-haier> ,
+                 </companies/home-appliances#entry-midea> ,
+                 </companies/home-appliances#entry-miele> ,
+                 </companies/home-appliances#entry-whirlpool> .
+
+</companies/home-appliances#entry-bsh> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bsh#id> ;
+    graphlist:rationale "A European home appliance manufacturer that grew from a 1967 joint venture of Robert Bosch and Siemens, with 37 factories and about 56,000 people as of 2026."@en ;
+    graphlist:citation </companies/home-appliances#citation-bsh-1> .
+
+</companies/home-appliances#citation-bsh-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BSH_Hausger%C3%A4te> ;
+    dcterms:title "BSH Hausgeräte - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-appliances#entry-electrolux> a graphlist:SelectionEntry ;
+    graphlist:entity </company/electrolux#id> ;
+    graphlist:rationale "A Swedish multinational home appliance manufacturer in Stockholm, founded in 1910, selling mainly major appliances and vacuum cleaners."@en ;
+    graphlist:citation </companies/home-appliances#citation-electrolux-1> .
+
+</companies/home-appliances#citation-electrolux-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Electrolux> ;
+    dcterms:title "Electrolux - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-appliances#entry-haier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/haier#id> ;
+    graphlist:rationale "A Chinese multinational home appliances and consumer electronics company in Qingdao, Shandong."@en ;
+    graphlist:citation </companies/home-appliances#citation-haier-1> .
+
+</companies/home-appliances#citation-haier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Haier> ;
+    dcterms:title "Haier - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-appliances#entry-midea> a graphlist:SelectionEntry ;
+    graphlist:entity </company/midea#id> ;
+    graphlist:rationale "A Chinese electrical appliance manufacturer in Foshan, Guangdong, listed on the Shenzhen Stock Exchange since 2013, with about 150,000 employees as of 2021."@en ;
+    graphlist:citation </companies/home-appliances#citation-midea-1> .
+
+</companies/home-appliances#citation-midea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Midea_Group> ;
+    dcterms:title "Midea Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-appliances#entry-miele> a graphlist:SelectionEntry ;
+    graphlist:entity </company/miele#id> ;
+    graphlist:rationale "A German maker of high-end domestic appliances and commercial equipment in Gütersloh, founded in 1899 and family-owned."@en ;
+    graphlist:citation </companies/home-appliances#citation-miele-1> .
+
+</companies/home-appliances#citation-miele-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Miele> ;
+    dcterms:title "Miele - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/home-appliances#entry-whirlpool> a graphlist:SelectionEntry ;
+    graphlist:entity </company/whirlpool#id> ;
+    graphlist:rationale "An American multinational home appliance maker in Michigan whose brands include Maytag, KitchenAid, JennAir and Amana."@en ;
+    graphlist:citation </companies/home-appliances#citation-whirlpool-1> .
+
+</companies/home-appliances#citation-whirlpool-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Whirlpool_Corporation> ;
+    dcterms:title "Whirlpool Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

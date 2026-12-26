@@ -1,0 +1,147 @@
+</companies/music-publishers#id> a graphlist:Category ;
+    skos:prefLabel "Music Publishers"@en ;
+    schema:description "Companies that manage songwriters' copyrights, license compositions and collect royalties."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Music & audio"@en ;
+    skos:related </companies/book-publishers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/music-publishers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/music-publishers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is music publishing: owning, administering or licensing musical compositions, described as music publishers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/music-publishers#entry-bmg> ,
+                 </companies/music-publishers#entry-boosey-and-hawkes> ,
+                 </companies/music-publishers#entry-kobalt> ,
+                 </companies/music-publishers#entry-peermusic> ,
+                 </companies/music-publishers#entry-reservoir-media> ,
+                 </companies/music-publishers#entry-round-hill-music> ,
+                 </companies/music-publishers#entry-schott-music> ,
+                 </companies/music-publishers#entry-sony-music-publishing> ,
+                 </companies/music-publishers#entry-universal-edition> ,
+                 </companies/music-publishers#entry-universal-music-publishing-group> ,
+                 </companies/music-publishers#entry-warner-chappell-music> ,
+                 </companies/music-publishers#entry-wise-music-group> .
+
+</companies/music-publishers#entry-bmg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bmg#id> ;
+    graphlist:rationale "A German–American music company that combines the activities of a music publisher and a record label, founded in Germany in 1985 and relaunched in October 2008."@en ;
+    graphlist:citation </companies/music-publishers#citation-bmg-1> .
+
+</companies/music-publishers#citation-bmg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BMG_Rights_Management> ;
+    dcterms:title "BMG Rights Management - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-boosey-and-hawkes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boosey-and-hawkes#id> ;
+    graphlist:rationale "A British music publisher that controls the copyright to much major 20th-century music, including works by Bernstein, Britten, Copland and Stravinsky."@en ;
+    graphlist:citation </companies/music-publishers#citation-boosey-and-hawkes-1> .
+
+</companies/music-publishers#citation-boosey-and-hawkes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boosey_%26_Hawkes> ;
+    dcterms:title "Boosey & Hawkes - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-kobalt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kobalt#id> ;
+    graphlist:rationale "A rights management and music publishing company founded in 2000 by Willard Ahdritz, acting primarily as an administrative publisher that does not own copyrights."@en ;
+    graphlist:citation </companies/music-publishers#citation-kobalt-1> .
+
+</companies/music-publishers#citation-kobalt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kobalt_Music_Group> ;
+    dcterms:title "Kobalt Music Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-peermusic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/peermusic#id> ;
+    graphlist:rationale "A United States-based independent music publisher."@en ;
+    graphlist:citation </companies/music-publishers#citation-peermusic-1> .
+
+</companies/music-publishers#citation-peermusic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Peermusic> ;
+    dcterms:title "Peermusic - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-reservoir-media> a graphlist:SelectionEntry ;
+    graphlist:entity </company/reservoir-media#id> ;
+    graphlist:rationale "An independent music company based in New York City with additional offices in Los Angeles, Nashville, Toronto, London and Abu Dhabi."@en ;
+    graphlist:citation </companies/music-publishers#citation-reservoir-media-1> .
+
+</companies/music-publishers#citation-reservoir-media-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Reservoir_Media> ;
+    dcterms:title "Reservoir Media - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-round-hill-music> a graphlist:SelectionEntry ;
+    graphlist:entity </company/round-hill-music#id> ;
+    graphlist:rationale "An American music publishing company founded in 2010 by Josh Gruss, Richard Rowe and Neil Gillis, with offices in New York, Los Angeles, Nashville and London."@en ;
+    graphlist:citation </companies/music-publishers#citation-round-hill-music-1> .
+
+</companies/music-publishers#citation-round-hill-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Round_Hill_Music> ;
+    dcterms:title "Round Hill Music - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-schott-music> a graphlist:SelectionEntry ;
+    graphlist:entity </company/schott-music#id> ;
+    graphlist:rationale "One of the oldest German music publishers, founded by Bernhard Schott in Mainz in 1770, with a catalogue of some 31,000 titles on sale and over 10,000 on hire."@en ;
+    graphlist:citation </companies/music-publishers#citation-schott-music-1> .
+
+</companies/music-publishers#citation-schott-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schott_Music> ;
+    dcterms:title "Schott Music - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-sony-music-publishing> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sony-music-publishing#id> ;
+    graphlist:rationale "An American music publisher, formerly Sony/ATV Music Publishing, with over six million songs owned or administered as of end March 2025, part of Sony Music Group."@en ;
+    graphlist:citation </companies/music-publishers#citation-sony-music-publishing-1> .
+
+</companies/music-publishers#citation-sony-music-publishing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sony_Music_Publishing> ;
+    dcterms:title "Sony Music Publishing - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-universal-edition> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-edition#id> ;
+    graphlist:rationale "An Austrian classical music publishing firm founded in 1901 in Vienna that became a publisher of modernist and contemporary classical music."@en ;
+    graphlist:citation </companies/music-publishers#citation-universal-edition-1> .
+
+</companies/music-publishers#citation-universal-edition-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Edition> ;
+    dcterms:title "Universal Edition - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-universal-music-publishing-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/universal-music-publishing-group#id> ;
+    graphlist:rationale "A global music publishing company that is part of the Universal Music Group, with a catalogue of over four million songs."@en ;
+    graphlist:citation </companies/music-publishers#citation-universal-music-publishing-group-1> .
+
+</companies/music-publishers#citation-universal-music-publishing-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Universal_Music_Publishing_Group> ;
+    dcterms:title "Universal Music Publishing Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-warner-chappell-music> a graphlist:SelectionEntry ;
+    graphlist:entity </company/warner-chappell-music#id> ;
+    graphlist:rationale "An American music publishing company and subsidiary of Warner Music Group, with a catalogue of over two million compositions and offices in over 40 countries."@en ;
+    graphlist:citation </companies/music-publishers#citation-warner-chappell-music-1> .
+
+</companies/music-publishers#citation-warner-chappell-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Warner_Chappell_Music> ;
+    dcterms:title "Warner Chappell Music - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/music-publishers#entry-wise-music-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wise-music-group#id> ;
+    graphlist:rationale "A global music publisher headquartered in Berners Street, London, founded by Bob Wise in the early 1970s as The Music Sales Group and renamed in February 2020."@en ;
+    graphlist:citation </companies/music-publishers#citation-wise-music-group-1> .
+
+</companies/music-publishers#citation-wise-music-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wise_Music_Group> ;
+    dcterms:title "Wise Music Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

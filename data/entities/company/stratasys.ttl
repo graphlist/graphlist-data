@@ -1,0 +1,4 @@
+</company/stratasys#id> a schema:Organization ;
+    schema:name "Stratasys"@en ;
+    schema:url <http://www.stratasys.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3975878> .

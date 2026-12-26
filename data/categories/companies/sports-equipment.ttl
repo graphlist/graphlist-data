@@ -1,0 +1,82 @@
+</companies/sports-equipment#id> a graphlist:Category ;
+    skos:prefLabel "Sports Equipment Brands"@en ;
+    schema:description "Brands that make rackets, balls, golf clubs, skis and other sports equipment."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3230> ;
+    skos:related </companies/sportswear#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/sports-equipment#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/sports-equipment#id> ;
+    graphlist:inclusionCriteria "Sports equipment manufacturers and brands sold in many countries, described as sports equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/sports-equipment#entry-amer-sports> ,
+                 </companies/sports-equipment#entry-callaway> ,
+                 </companies/sports-equipment#entry-head> ,
+                 </companies/sports-equipment#entry-titleist> ,
+                 </companies/sports-equipment#entry-wilson> ,
+                 </companies/sports-equipment#entry-yonex> .
+
+</companies/sports-equipment#entry-amer-sports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amer-sports#id> ;
+    graphlist:rationale "A Finnish sporting equipment group in Helsinki, established in 1950, whose companies include Atomic, Arc'teryx, Salomon and Wilson."@en ;
+    graphlist:citation </companies/sports-equipment#citation-amer-sports-1> .
+
+</companies/sports-equipment#citation-amer-sports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amer_Sports> ;
+    dcterms:title "Amer Sports - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-equipment#entry-callaway> a graphlist:SelectionEntry ;
+    graphlist:entity </company/callaway#id> ;
+    graphlist:rationale "An American sports equipment company that designs, makes and sells golf equipment, mainly clubs and balls."@en ;
+    graphlist:citation </companies/sports-equipment#citation-callaway-1> .
+
+</companies/sports-equipment#citation-callaway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Callaway_Golf_Company> ;
+    dcterms:title "Callaway Golf Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-equipment#entry-head> a graphlist:SelectionEntry ;
+    graphlist:entity </company/head#id> ;
+    graphlist:rationale "An American-Austrian company in Kennelbach that makes products for skiing, snowboarding, swimming, tennis and other racket sports."@en ;
+    graphlist:citation </companies/sports-equipment#citation-head-1> .
+
+</companies/sports-equipment#citation-head-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Head_(company)> ;
+    dcterms:title "Head (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-equipment#entry-titleist> a graphlist:SelectionEntry ;
+    graphlist:entity </company/titleist#id> ;
+    graphlist:rationale "An American brand of golf equipment produced by the Acushnet Company in Fairhaven, Massachusetts."@en ;
+    graphlist:citation </companies/sports-equipment#citation-titleist-1> .
+
+</companies/sports-equipment#citation-titleist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Titleist> ;
+    dcterms:title "Titleist - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-equipment#entry-wilson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wilson#id> ;
+    graphlist:rationale "An American sports equipment maker in Chicago that makes equipment for many sports, including baseball and basketball."@en ;
+    graphlist:citation </companies/sports-equipment#citation-wilson-1> .
+
+</companies/sports-equipment#citation-wilson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wilson_Sporting_Goods> ;
+    dcterms:title "Wilson Sporting Goods - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/sports-equipment#entry-yonex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yonex#id> ;
+    graphlist:rationale "A Japanese sports equipment maker that produces rackets, shuttlecocks and balls for badminton and tennis, and golf clubs."@en ;
+    graphlist:citation </companies/sports-equipment#citation-yonex-1> .
+
+</companies/sports-equipment#citation-yonex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yonex> ;
+    dcterms:title "Yonex - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

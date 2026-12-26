@@ -1,0 +1,4 @@
+</company/fanuc#id> a schema:Organization ;
+    schema:name "FANUC"@en ;
+    schema:url <https://www.fanuc.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q212116> .

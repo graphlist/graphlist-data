@@ -1,0 +1,70 @@
+</companies/money-transfer#id> a graphlist:Category ;
+    skos:prefLabel "Money Transfer Services"@en ;
+    schema:description "Companies that send money across borders for individuals and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Payments & fintech"@en ;
+    skos:related </companies/payments#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/money-transfer#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/money-transfer#id> ;
+    graphlist:inclusionCriteria "Companies that provide international money transfer or remittance services, described as money transfer or remittance companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/money-transfer#entry-moneygram> ,
+                 </companies/money-transfer#entry-remitly> ,
+                 </companies/money-transfer#entry-western-union> ,
+                 </companies/money-transfer#entry-wise> ,
+                 </companies/money-transfer#entry-worldremit> .
+
+</companies/money-transfer#entry-moneygram> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moneygram#id> ;
+    graphlist:rationale "An American international peer-to-peer payments and money transfer company in Dallas, Texas, acquired by Madison Dearborn Partners on June 1, 2023."@en ;
+    graphlist:citation </companies/money-transfer#citation-moneygram-1> .
+
+</companies/money-transfer#citation-moneygram-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MoneyGram> ;
+    dcterms:title "MoneyGram - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/money-transfer#entry-remitly> a graphlist:SelectionEntry ;
+    graphlist:entity </company/remitly#id> ;
+    graphlist:rationale "An American online remittance service in Seattle that offers international money transfers to over 170 countries."@en ;
+    graphlist:citation </companies/money-transfer#citation-remitly-1> .
+
+</companies/money-transfer#citation-remitly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Remitly> ;
+    dcterms:title "Remitly - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/money-transfer#entry-western-union> a graphlist:SelectionEntry ;
+    graphlist:entity </company/western-union#id> ;
+    graphlist:rationale "An American multinational financial services corporation in Denver, Colorado, founded in 1851, that increasingly focused on money-transfer services from the 1980s."@en ;
+    graphlist:citation </companies/money-transfer#citation-western-union-1> .
+
+</companies/money-transfer#citation-western-union-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Western_Union> ;
+    dcterms:title "Western Union - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/money-transfer#entry-wise> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wise#id> ;
+    graphlist:rationale "A British financial technology company in London, formerly TransferWise, founded in January 2011 and focused on global money transfers and business finance."@en ;
+    graphlist:citation </companies/money-transfer#citation-wise-1> .
+
+</companies/money-transfer#citation-wise-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wise_(company)> ;
+    dcterms:title "Wise (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/money-transfer#entry-worldremit> a graphlist:SelectionEntry ;
+    graphlist:entity </company/worldremit#id> ;
+    graphlist:rationale "A digital cross-border remittance business that provides international money transfer services in more than 130 countries and over 70 currencies."@en ;
+    graphlist:citation </companies/money-transfer#citation-worldremit-1> .
+
+</companies/money-transfer#citation-worldremit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WorldRemit> ;
+    dcterms:title "WorldRemit - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

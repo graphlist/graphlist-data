@@ -1,0 +1,4 @@
+</company/epic#id> a schema:Organization ;
+    schema:name "Epic Systems"@en ;
+    schema:url <https://www.epic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5382468> .

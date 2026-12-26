@@ -1,0 +1,4 @@
+</company/kantar#id> a schema:Organization ;
+    schema:name "Kantar"@en ;
+    schema:url <https://www.kantar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1140929> .

@@ -1,0 +1,4 @@
+</company/carrefour#id> a schema:Organization ;
+    schema:name "Carrefour"@en ;
+    schema:url <https://www.carrefour.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217599> .

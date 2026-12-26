@@ -1,0 +1,82 @@
+</companies/gold-mining#id> a graphlist:Category ;
+    skos:prefLabel "Gold Mining Companies"@en ;
+    schema:description "Mining companies that produce gold at mines on several continents."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Mining"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/0729> ;
+    skos:related </companies/mining#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/gold-mining#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/gold-mining#id> ;
+    graphlist:inclusionCriteria "Mining companies whose main product is gold, with operations in several countries, described as gold mining companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/gold-mining#entry-agnico-eagle> ,
+                 </companies/gold-mining#entry-anglogold> ,
+                 </companies/gold-mining#entry-barrick> ,
+                 </companies/gold-mining#entry-gold-fields> ,
+                 </companies/gold-mining#entry-kinross> ,
+                 </companies/gold-mining#entry-newmont> .
+
+</companies/gold-mining#entry-agnico-eagle> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agnico-eagle#id> ;
+    graphlist:rationale "A Canadian gold producer with operations in Canada, Finland, Australia and Mexico."@en ;
+    graphlist:citation </companies/gold-mining#citation-agnico-eagle-1> .
+
+</companies/gold-mining#citation-agnico-eagle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Agnico_Eagle_Mines> ;
+    dcterms:title "Agnico Eagle Mines - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gold-mining#entry-anglogold> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anglogold#id> ;
+    graphlist:rationale "A South African gold mining company with global operations, owning 21 mining operations across four continents."@en ;
+    graphlist:citation </companies/gold-mining#citation-anglogold-1> .
+
+</companies/gold-mining#citation-anglogold-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AngloGold_Ashanti> ;
+    dcterms:title "AngloGold Ashanti - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gold-mining#entry-barrick> a graphlist:SelectionEntry ;
+    graphlist:entity </company/barrick#id> ;
+    graphlist:rationale "A mining company that produces gold and copper, which in 2025 produced 3.26 million ounces of gold and 220,000 tonnes of copper."@en ;
+    graphlist:citation </companies/gold-mining#citation-barrick-1> .
+
+</companies/gold-mining#citation-barrick-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Barrick_Mining_Corporation> ;
+    dcterms:title "Barrick Mining Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gold-mining#entry-gold-fields> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gold-fields#id> ;
+    graphlist:rationale "A gold mining company in Johannesburg that owns and operates mines in Australia, Chile, Ghana, Peru and South Africa."@en ;
+    graphlist:citation </companies/gold-mining#citation-gold-fields-1> .
+
+</companies/gold-mining#citation-gold-fields-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gold_Fields> ;
+    dcterms:title "Gold Fields - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gold-mining#entry-kinross> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kinross#id> ;
+    graphlist:rationale "A Canadian gold and silver mining company founded in 1993 and headquartered in Toronto."@en ;
+    graphlist:citation </companies/gold-mining#citation-kinross-1> .
+
+</companies/gold-mining#citation-kinross-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kinross_Gold> ;
+    dcterms:title "Kinross Gold - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/gold-mining#entry-newmont> a graphlist:SelectionEntry ;
+    graphlist:entity </company/newmont#id> ;
+    graphlist:rationale "An American gold mining company in Denver, incorporated in 1921, which bought Goldcorp in 2019 and Newcrest Mining in 2023."@en ;
+    graphlist:citation </companies/gold-mining#citation-newmont-1> .
+
+</companies/gold-mining#citation-newmont-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Newmont> ;
+    dcterms:title "Newmont - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/samsung-electro-mechanics#id> a schema:Organization ;
+    schema:name "Samsung Electro-Mechanics"@en ;
+    schema:url <http://www.samsungsem.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q627018> .

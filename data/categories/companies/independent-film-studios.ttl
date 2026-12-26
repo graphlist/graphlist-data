@@ -1,0 +1,69 @@
+</companies/independent-film-studios#id> a graphlist:Category ;
+    skos:prefLabel "Independent Film Studios"@en ;
+    schema:description "Companies that produce and distribute independent, specialty and arthouse films and have won major awards."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Film & TV"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/independent-film-studios#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/independent-film-studios#id> ;
+    graphlist:inclusionCriteria "Film companies described in independent reference sources as independent or specialty producers and distributors, with films that have been nominated for or won major awards."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/independent-film-studios#entry-a24> ,
+                 </companies/independent-film-studios#entry-blumhouse> ,
+                 </companies/independent-film-studios#entry-focus-features> ,
+                 </companies/independent-film-studios#entry-neon> ,
+                 </companies/independent-film-studios#entry-searchlight-pictures> .
+
+</companies/independent-film-studios#entry-a24> a graphlist:SelectionEntry ;
+    graphlist:entity </company/a24#id> ;
+    graphlist:rationale "An American independent entertainment company founded in 2012 that distributes and produces arthouse films, and also produces television programs."@en ;
+    graphlist:citation </companies/independent-film-studios#citation-a24-1> .
+
+</companies/independent-film-studios#citation-a24-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A24> ;
+    dcterms:title "A24 - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/independent-film-studios#entry-blumhouse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/blumhouse#id> ;
+    graphlist:rationale "An American independent film and television production company founded in 2000 by Jason Blum and Amy Israel, known mainly for horror films such as the Paranormal Activity and Insidious franchises."@en ;
+    graphlist:citation </companies/independent-film-studios#citation-blumhouse-1> .
+
+</companies/independent-film-studios#citation-blumhouse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blumhouse_Productions> ;
+    dcterms:title "Blumhouse Productions - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/independent-film-studios#entry-focus-features> a graphlist:SelectionEntry ;
+    graphlist:entity </company/focus-features#id> ;
+    graphlist:rationale "An American independent film production and distribution company founded in 2002, owned by Comcast through Universal Pictures, that distributes independent and foreign films."@en ;
+    graphlist:citation </companies/independent-film-studios#citation-focus-features-1> .
+
+</companies/independent-film-studios#citation-focus-features-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Focus_Features> ;
+    dcterms:title "Focus Features - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/independent-film-studios#entry-neon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/neon#id> ;
+    graphlist:rationale "An American independent film production and distribution company founded in 2017, which distributed Parasite, the first non-English-language film to win the Academy Award for Best Picture."@en ;
+    graphlist:citation </companies/independent-film-studios#citation-neon-1> .
+
+</companies/independent-film-studios#citation-neon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Neon_(company)> ;
+    dcterms:title "Neon (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/independent-film-studios#entry-searchlight-pictures> a graphlist:SelectionEntry ;
+    graphlist:entity </company/searchlight-pictures#id> ;
+    graphlist:rationale "An American film company founded in 1994, owned by Walt Disney Studios, that focuses on independent and specialty films, including Slumdog Millionaire and Nomadland."@en ;
+    graphlist:citation </companies/independent-film-studios#citation-searchlight-pictures-1> .
+
+</companies/independent-film-studios#citation-searchlight-pictures-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Searchlight_Pictures> ;
+    dcterms:title "Searchlight Pictures - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

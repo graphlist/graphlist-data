@@ -1,0 +1,4 @@
+</company/benchmark-electronics#id> a schema:Organization ;
+    schema:name "Benchmark Electronics"@en ;
+    schema:url <http://www.bench.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4886950> .

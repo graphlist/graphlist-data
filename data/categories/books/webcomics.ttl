@@ -1,0 +1,114 @@
+</books/webcomics#id> a graphlist:Category ;
+    skos:prefLabel "Webcomics"@en ;
+    schema:description "Webcomics that won Hugo, Eisner, Harvey or Web Cartoonists' Choice awards."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Comics and graphic novels"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2022026011> ;
+    skos:related </books/graphic-novels#id> ;
+    graphlist:memberType schema:Book .
+
+</books/webcomics#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/webcomics#id> ;
+    graphlist:inclusionCriteria "Comics first published on the web that won or were nominated for a major comics or science fiction award such as the Hugo, Eisner or Harvey Award, or the Web Cartoonists' Choice Awards, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </books/webcomics#entry-girl-genius> ,
+                 </books/webcomics#entry-gunnerkrigg-court> ,
+                 </books/webcomics#entry-lackadaisy> ,
+                 </books/webcomics#entry-lore-olympus> ,
+                 </books/webcomics#entry-questionable-content> ,
+                 </books/webcomics#entry-schlock-mercenary> ,
+                 </books/webcomics#entry-the-oatmeal> ,
+                 </books/webcomics#entry-the-order-of-the-stick> ,
+                 </books/webcomics#entry-xkcd> .
+
+</books/webcomics#entry-girl-genius> a graphlist:SelectionEntry ;
+    graphlist:entity </book/girl-genius#id> ;
+    graphlist:rationale "Phil and Kaja Foglio's science fiction comic, turned webcomic, which won the Hugo Award for Best Graphic Story three times and was nominated for two Eisner Awards."@en ;
+    graphlist:citation </books/webcomics#citation-girl-genius-1> .
+
+</books/webcomics#citation-girl-genius-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Girl_Genius> ;
+    dcterms:title "Girl Genius - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-gunnerkrigg-court> a graphlist:SelectionEntry ;
+    graphlist:entity </book/gunnerkrigg-court#id> ;
+    graphlist:rationale "Tom Siddell's science-fantasy webcomic launched in April 2005, which has won numerous Web Cartoonists' Choice Awards."@en ;
+    graphlist:citation </books/webcomics#citation-gunnerkrigg-court-1> .
+
+</books/webcomics#citation-gunnerkrigg-court-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gunnerkrigg_Court> ;
+    dcterms:title "Gunnerkrigg Court - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-lackadaisy> a graphlist:SelectionEntry ;
+    graphlist:entity </book/lackadaisy#id> ;
+    graphlist:rationale "Tracy J. Butler's webcomic about anthropomorphic cats in Prohibition-era St. Louis, which won multiple Web Cartoonists' Choice Awards and was nominated for the 2011 Eisner Award for Best Digital Comic."@en ;
+    graphlist:citation </books/webcomics#citation-lackadaisy-1> .
+
+</books/webcomics#citation-lackadaisy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lackadaisy> ;
+    dcterms:title "Lackadaisy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-lore-olympus> a graphlist:SelectionEntry ;
+    graphlist:entity </book/lore-olympus#id> ;
+    graphlist:rationale "Rachel Smythe's romance webcomic retelling the story of Persephone and Hades, which has won two Eisner Awards, two Harvey Awards and two Ringo Awards."@en ;
+    graphlist:citation </books/webcomics#citation-lore-olympus-1> .
+
+</books/webcomics#citation-lore-olympus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lore_Olympus> ;
+    dcterms:title "Lore Olympus - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-questionable-content> a graphlist:SelectionEntry ;
+    graphlist:entity </book/questionable-content#id> ;
+    graphlist:rationale "Jeph Jacques's slice-of-life webcomic launched in 2003, which won six Web Cartoonists' Choice Awards and was a 2023 finalist for the Aurora Award for Best Graphic Novel."@en ;
+    graphlist:citation </books/webcomics#citation-questionable-content-1> .
+
+</books/webcomics#citation-questionable-content-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Questionable_Content> ;
+    dcterms:title "Questionable Content - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-schlock-mercenary> a graphlist:SelectionEntry ;
+    graphlist:entity </book/schlock-mercenary#id> ;
+    graphlist:rationale "Howard Tayler's comedic space-opera webcomic, updated daily from 2000 to 2020, which received five Hugo Award nominations."@en ;
+    graphlist:citation </books/webcomics#citation-schlock-mercenary-1> .
+
+</books/webcomics#citation-schlock-mercenary-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Schlock_Mercenary> ;
+    dcterms:title "Schlock Mercenary - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-the-oatmeal> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-oatmeal#id> ;
+    graphlist:rationale "Matthew Inman's webcomic and humor website, created in 2009, which won the Eisner Award for Best Digital/Webcomic in 2014."@en ;
+    graphlist:citation </books/webcomics#citation-the-oatmeal-1> .
+
+</books/webcomics#citation-the-oatmeal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Oatmeal> ;
+    dcterms:title "The Oatmeal - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-the-order-of-the-stick> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-order-of-the-stick#id> ;
+    graphlist:rationale "Rich Burlew's stick-figure comedy webcomic satirizing tabletop role-playing games, which won the 2008 Eagle Award for Favourite Web-Based Comic."@en ;
+    graphlist:citation </books/webcomics#citation-the-order-of-the-stick-1> .
+
+</books/webcomics#citation-the-order-of-the-stick-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Order_of_the_Stick> ;
+    dcterms:title "The Order of the Stick - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/webcomics#entry-xkcd> a graphlist:SelectionEntry ;
+    graphlist:entity </book/xkcd#id> ;
+    graphlist:rationale "Randall Munroe's serial webcomic of \"romance, sarcasm, math, and language\", created in 2005, whose animated strip \"Time\" won the 2014 Hugo Award for Best Graphic Story."@en ;
+    graphlist:citation </books/webcomics#citation-xkcd-1> .
+
+</books/webcomics#citation-xkcd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Xkcd> ;
+    dcterms:title "Xkcd - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/anglo-american#id> a schema:Organization ;
+    schema:name "Anglo American"@en ;
+    schema:url <https://angloamerican.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q541451> .

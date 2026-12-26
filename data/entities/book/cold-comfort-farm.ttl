@@ -1,0 +1,3 @@
+</book/cold-comfort-farm#id> a schema:Book ;
+    schema:name "Cold Comfort Farm"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5142221> .

@@ -1,0 +1,4 @@
+</company/tim-hortons#id> a schema:Organization ;
+    schema:name "Tim Hortons"@en ;
+    schema:url <https://www.timhortons.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q175106> .

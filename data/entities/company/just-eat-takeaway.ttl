@@ -1,0 +1,4 @@
+</company/just-eat-takeaway#id> a schema:Organization ;
+    schema:name "Just Eat Takeaway"@en ;
+    schema:url <https://www.justeattakeaway.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1359435> .

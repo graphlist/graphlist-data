@@ -1,0 +1,4 @@
+</company/lyondellbasell#id> a schema:Organization ;
+    schema:name "LyondellBasell"@en ;
+    schema:url <https://www.lyondellbasell.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q899255> .

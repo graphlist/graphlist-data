@@ -1,0 +1,4 @@
+</company/fluke#id> a schema:Organization ;
+    schema:name "Fluke Corporation"@en ;
+    schema:url <http://www.fluke.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1434157> .

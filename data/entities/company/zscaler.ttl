@@ -1,0 +1,4 @@
+</company/zscaler#id> a schema:Organization ;
+    schema:name "Zscaler"@en ;
+    schema:url <https://www.zscaler.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8074786> .

@@ -1,0 +1,4 @@
+</company/ceva-logistics#id> a schema:Organization ;
+    schema:name "CEVA Logistics"@en ;
+    schema:url <https://www.cevalogistics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2136905> .

@@ -1,0 +1,4 @@
+</company/costa-coffee#id> a schema:Organization ;
+    schema:name "Costa Coffee"@en ;
+    schema:url <https://www.costacoffee.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q608845> .

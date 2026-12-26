@@ -1,0 +1,4 @@
+</app/inkscape#id> a schema:SoftwareApplication ;
+    schema:name "Inkscape"@en ;
+    schema:url <https://inkscape.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8041> .

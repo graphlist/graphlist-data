@@ -1,0 +1,124 @@
+</films/horror#id> a graphlist:Category ;
+    skos:prefLabel "Horror Films"@en ;
+    schema:description "Horror films that won major awards or were chosen for national film preservation, from silent classics to recent ones."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q200092> ;
+    graphlist:memberType schema:Movie .
+
+</films/horror#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/horror#id> ;
+    graphlist:inclusionCriteria "Feature-length horror films recognized years after release, with major awards or selection for the National Film Registry, or a lasting influence on the genre, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/horror#entry-frankenstein> ,
+                 </films/horror#entry-get-out> ,
+                 </films/horror#entry-halloween> ,
+                 </films/horror#entry-night-of-the-living-dead> ,
+                 </films/horror#entry-nosferatu> ,
+                 </films/horror#entry-psycho> ,
+                 </films/horror#entry-rosemarys-baby> ,
+                 </films/horror#entry-the-exorcist> ,
+                 </films/horror#entry-the-shining> ,
+                 </films/horror#entry-the-texas-chain-saw-massacre> .
+
+</films/horror#entry-frankenstein> a graphlist:SelectionEntry ;
+    graphlist:entity </film/frankenstein#id> ;
+    graphlist:rationale "A 1931 horror film directed by James Whale, selected for the National Film Registry in 1991."@en ;
+    graphlist:citation </films/horror#citation-frankenstein-1> .
+
+</films/horror#citation-frankenstein-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frankenstein_(1931_film)> ;
+    dcterms:title "Frankenstein (1931 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-get-out> a graphlist:SelectionEntry ;
+    graphlist:entity </film/get-out#id> ;
+    graphlist:rationale "A 2017 psychological horror film written and directed by Jordan Peele that won the Academy Award for Best Original Screenplay and was nominated for Best Picture."@en ;
+    graphlist:citation </films/horror#citation-get-out-1> .
+
+</films/horror#citation-get-out-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Get_Out> ;
+    dcterms:title "Get Out - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-halloween> a graphlist:SelectionEntry ;
+    graphlist:entity </film/halloween#id> ;
+    graphlist:rationale "A 1978 independent slasher film directed and scored by John Carpenter, selected for the National Film Registry in 2006."@en ;
+    graphlist:citation </films/horror#citation-halloween-1> .
+
+</films/horror#citation-halloween-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Halloween_(1978_film)> ;
+    dcterms:title "Halloween (1978 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-night-of-the-living-dead> a graphlist:SelectionEntry ;
+    graphlist:entity </film/night-of-the-living-dead#id> ;
+    graphlist:rationale "A 1968 zombie horror film, selected for the National Film Registry in 1999."@en ;
+    graphlist:citation </films/horror#citation-night-of-the-living-dead-1> .
+
+</films/horror#citation-night-of-the-living-dead-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Night_of_the_Living_Dead> ;
+    dcterms:title "Night of the Living Dead - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-nosferatu> a graphlist:SelectionEntry ;
+    graphlist:entity </film/nosferatu#id> ;
+    graphlist:rationale "A 1922 German Expressionist silent vampire film, regarded as an influential masterpiece of cinema and the horror genre."@en ;
+    graphlist:citation </films/horror#citation-nosferatu-1> .
+
+</films/horror#citation-nosferatu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nosferatu> ;
+    dcterms:title "Nosferatu - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-psycho> a graphlist:SelectionEntry ;
+    graphlist:entity </film/psycho#id> ;
+    graphlist:rationale "A 1960 horror and thriller film produced and directed by Alfred Hitchcock, nominated for four Academy Awards and selected for the National Film Registry in 1992."@en ;
+    graphlist:citation </films/horror#citation-psycho-1> .
+
+</films/horror#citation-psycho-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Psycho_(1960_film)> ;
+    dcterms:title "Psycho (1960 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-rosemarys-baby> a graphlist:SelectionEntry ;
+    graphlist:entity </film/rosemarys-baby#id> ;
+    graphlist:rationale "A 1968 psychological horror film written and directed by Roman Polanski, which won the Academy Award for Best Supporting Actress."@en ;
+    graphlist:citation </films/horror#citation-rosemarys-baby-1> .
+
+</films/horror#citation-rosemarys-baby-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rosemary's_Baby_(film)> ;
+    dcterms:title "Rosemary's Baby (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-the-exorcist> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-exorcist#id> ;
+    graphlist:rationale "A 1973 supernatural horror film directed by William Friedkin, the first horror film nominated for the Academy Award for Best Picture, selected for the National Film Registry in 2010."@en ;
+    graphlist:citation </films/horror#citation-the-exorcist-1> .
+
+</films/horror#citation-the-exorcist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Exorcist> ;
+    dcterms:title "The Exorcist - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-the-shining> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-shining#id> ;
+    graphlist:rationale "A 1980 psychological horror film directed by Stanley Kubrick, selected for the National Film Registry in 2018."@en ;
+    graphlist:citation </films/horror#citation-the-shining-1> .
+
+</films/horror#citation-the-shining-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Shining_(film)> ;
+    dcterms:title "The Shining (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/horror#entry-the-texas-chain-saw-massacre> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-texas-chain-saw-massacre#id> ;
+    graphlist:rationale "A 1974 slasher film directed by Tobe Hooper, selected for the National Film Registry in 2024."@en ;
+    graphlist:citation </films/horror#citation-the-texas-chain-saw-massacre-1> .
+
+</films/horror#citation-the-texas-chain-saw-massacre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Texas_Chain_Saw_Massacre> ;
+    dcterms:title "The Texas Chain Saw Massacre - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

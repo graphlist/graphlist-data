@@ -1,0 +1,4 @@
+</company/zeiss#id> a schema:Organization ;
+    schema:name "Zeiss"@en ;
+    schema:url <https://www.zeiss.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q282186> .

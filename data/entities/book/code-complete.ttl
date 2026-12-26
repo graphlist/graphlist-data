@@ -1,0 +1,3 @@
+</book/code-complete#id> a schema:Book ;
+    schema:name "Code Complete"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5140024> .

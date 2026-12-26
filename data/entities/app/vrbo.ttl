@@ -1,0 +1,5 @@
+</app/vrbo#id> a schema:Service ;
+    schema:name "Vrbo"@en ;
+    schema:url <https://www.vrbo.com/> ;
+    schema:provider </company/expedia-group#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17091141> .

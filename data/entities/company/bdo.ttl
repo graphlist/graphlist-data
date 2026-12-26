@@ -1,0 +1,4 @@
+</company/bdo#id> a schema:Organization ;
+    schema:name "BDO"@en ;
+    schema:url <https://www.bdo.global/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q701027> .

@@ -1,0 +1,4 @@
+</company/baowu#id> a schema:Organization ;
+    schema:name "China Baowu Steel Group"@en ;
+    schema:url <http://www.baowugroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q249692> .

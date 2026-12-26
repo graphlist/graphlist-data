@@ -1,0 +1,4 @@
+</company/general-dynamics#id> a schema:Organization ;
+    schema:name "General Dynamics"@en ;
+    schema:url <https://www.gd.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q502940> .

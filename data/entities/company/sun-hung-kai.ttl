@@ -1,0 +1,4 @@
+</company/sun-hung-kai#id> a schema:Organization ;
+    schema:name "Sun Hung Kai Properties"@en ;
+    schema:url <http://www.shkp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1789188> .

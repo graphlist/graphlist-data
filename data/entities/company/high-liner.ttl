@@ -1,0 +1,4 @@
+</company/high-liner#id> a schema:Organization ;
+    schema:name "High Liner Foods"@en ;
+    schema:url <http://highlinerfoods.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25001014> .

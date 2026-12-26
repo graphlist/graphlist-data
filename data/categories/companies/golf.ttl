@@ -1,0 +1,126 @@
+</companies/golf#id> a graphlist:Category ;
+    skos:prefLabel "Golf Equipment Brands"@en ;
+    schema:description "Brands that make golf clubs, balls and accessories for players and professionals."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Toys, sports & hobbies"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/37470000> ;
+    skos:related </companies/sports-equipment#id> , </companies/sportswear#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/golf#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/golf#id> ;
+    graphlist:inclusionCriteria "Brands and companies whose main products are golf clubs, golf balls or golf accessories, described as golf equipment makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/golf#entry-bridgestone-golf> ,
+                 </companies/golf#entry-callaway> ,
+                 </companies/golf#entry-cleveland-golf> ,
+                 </companies/golf#entry-cobra-golf> ,
+                 </companies/golf#entry-mizuno> ,
+                 </companies/golf#entry-ping> ,
+                 </companies/golf#entry-scotty-cameron> ,
+                 </companies/golf#entry-srixon> ,
+                 </companies/golf#entry-taylormade> ,
+                 </companies/golf#entry-titleist> .
+
+</companies/golf#entry-bridgestone-golf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bridgestone-golf#id> ;
+    graphlist:rationale "A sports equipment company based in Covington, Georgia and a subsidiary of Bridgestone, which designs and manufactures golf balls, clubs and accessories under the Bridgestone and Precept brand names."@en ;
+    graphlist:citation </companies/golf#citation-bridgestone-golf-1> .
+
+</companies/golf#citation-bridgestone-golf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bridgestone_Golf> ;
+    dcterms:title "Bridgestone Golf - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-callaway> a graphlist:SelectionEntry ;
+    graphlist:entity </company/callaway#id> ;
+    graphlist:rationale "An American sports equipment manufacturer that designs, makes and sells golf clubs and balls and accessories such as bags, gloves and caps through golf retailers, mass merchants and online."@en ;
+    graphlist:citation </companies/golf#citation-callaway-1> .
+
+</companies/golf#citation-callaway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Callaway_Golf_Company> ;
+    dcterms:title "Callaway Golf Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-cleveland-golf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cleveland-golf#id> ;
+    graphlist:rationale "An American golf equipment manufacturer founded by Roger Cleveland in 1979 and owned since 2007 by SRI Sports, a subsidiary of Sumitomo Rubber Industries, headquartered in Huntington Beach, California."@en ;
+    graphlist:citation </companies/golf#citation-cleveland-golf-1> .
+
+</companies/golf#citation-cleveland-golf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cleveland_Golf> ;
+    dcterms:title "Cleveland Golf - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-cobra-golf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cobra-golf#id> ;
+    graphlist:rationale "A golf equipment company based in Carlsbad, California, founded in 1973 by Thomas L. Crow, making a wide range of golf clubs and currently a subsidiary of Puma."@en ;
+    graphlist:citation </companies/golf#citation-cobra-golf-1> .
+
+</companies/golf#citation-cobra-golf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cobra_Golf> ;
+    dcterms:title "Cobra Golf - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-mizuno> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mizuno#id> ;
+    graphlist:rationale "A Japanese sports equipment and sportswear company founded in Osaka in 1906 by Rihachi Mizuno, making equipment for golf and many other sports."@en ;
+    graphlist:citation </companies/golf#citation-mizuno-1> .
+
+</companies/golf#citation-mizuno-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mizuno_Corporation> ;
+    dcterms:title "Mizuno Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-ping> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ping#id> ;
+    graphlist:rationale "An American golf equipment manufacturer based in Phoenix, Arizona, founded by the engineer Karsten Solheim, who began making putters in his garage in 1959, producing golf clubs and golf bags."@en ;
+    graphlist:citation </companies/golf#citation-ping-1> .
+
+</companies/golf#citation-ping-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ping_(golf)> ;
+    dcterms:title "Ping (golf) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-scotty-cameron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/scotty-cameron#id> ;
+    graphlist:rationale "A golf equipment brand established by the club maker Don \"Scotty\" Cameron, primarily known for putters and part of the Acushnet Company brand portfolio since 2011."@en ;
+    graphlist:citation </companies/golf#citation-scotty-cameron-1> .
+
+</companies/golf#citation-scotty-cameron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Scotty_Cameron> ;
+    dcterms:title "Scotty Cameron - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-srixon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/srixon#id> ;
+    graphlist:rationale "A golf-focused sports equipment brand owned by SRI Sports, a subsidiary of Sumitomo Rubber Industries, whose balls hold the largest number of patents worldwide, with a full range of golf clubs and accessories."@en ;
+    graphlist:citation </companies/golf#citation-srixon-1> .
+
+</companies/golf#citation-srixon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Srixon> ;
+    dcterms:title "Srixon - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-taylormade> a graphlist:SelectionEntry ;
+    graphlist:entity </company/taylormade#id> ;
+    graphlist:rationale "An American golf equipment maker based in Carlsbad, California, producing golf clubs, balls and clothing, whose initial success came with the innovation of metal drivers."@en ;
+    graphlist:citation </companies/golf#citation-taylormade-1> .
+
+</companies/golf#citation-taylormade-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TaylorMade> ;
+    dcterms:title "TaylorMade - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/golf#entry-titleist> a graphlist:SelectionEntry ;
+    graphlist:entity </company/titleist#id> ;
+    graphlist:rationale "An American golf equipment brand of the Acushnet Company, established in 1932 by Philip E. Young, focused on golf balls such as the Pro V1, and also making clubs and golf bags."@en ;
+    graphlist:citation </companies/golf#citation-titleist-1> .
+
+</companies/golf#citation-titleist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Titleist> ;
+    dcterms:title "Titleist - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

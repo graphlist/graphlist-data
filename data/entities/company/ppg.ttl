@@ -1,0 +1,4 @@
+</company/ppg#id> a schema:Organization ;
+    schema:name "PPG Industries"@en ;
+    schema:url <https://www.ppg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48754> .

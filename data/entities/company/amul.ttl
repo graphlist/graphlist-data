@@ -1,0 +1,4 @@
+</company/amul#id> a schema:Organization ;
+    schema:name "Amul"@en ;
+    schema:url <http://www.amul.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2721482> .

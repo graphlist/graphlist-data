@@ -1,0 +1,4 @@
+</company/sncf#id> a schema:Organization ;
+    schema:name "SNCF"@en ;
+    schema:url <https://www.sncf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13646> .

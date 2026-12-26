@@ -1,0 +1,4 @@
+</company/smbc-aviation-capital#id> a schema:Organization ;
+    schema:name "SMBC Aviation Capital"@en ;
+    schema:url <http://www.smbc.aero> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7391108> .

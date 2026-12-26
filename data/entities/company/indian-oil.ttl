@@ -1,0 +1,4 @@
+</company/indian-oil#id> a schema:Organization ;
+    schema:name "Indian Oil Corporation"@en ;
+    schema:url <https://www.iocl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1289348> .

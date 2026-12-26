@@ -1,0 +1,4 @@
+</company/netapp#id> a schema:Organization ;
+    schema:name "NetApp"@en ;
+    schema:url <https://www.netapp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q727883> .

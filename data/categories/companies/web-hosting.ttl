@@ -1,0 +1,82 @@
+</companies/web-hosting#id> a graphlist:Category ;
+    skos:prefLabel "Web Hosting Companies"@en ;
+    schema:description "Companies that host websites and sell domain names, servers and website builders."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Cloud & internet infrastructure"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/631> ;
+    skos:related </companies/cloud#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/web-hosting#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/web-hosting#id> ;
+    graphlist:inclusionCriteria "Companies that provide web hosting and domain services to customers in many countries, described as web hosting companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/web-hosting#entry-godaddy> ,
+                 </companies/web-hosting#entry-hostinger> ,
+                 </companies/web-hosting#entry-ionos> ,
+                 </companies/web-hosting#entry-namecheap> ,
+                 </companies/web-hosting#entry-ovhcloud> ,
+                 </companies/web-hosting#entry-squarespace> .
+
+</companies/web-hosting#entry-godaddy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/godaddy#id> ;
+    graphlist:rationale "An American internet domain registry, registrar and web hosting company in Tempe, Arizona."@en ;
+    graphlist:citation </companies/web-hosting#citation-godaddy-1> .
+
+</companies/web-hosting#citation-godaddy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GoDaddy> ;
+    dcterms:title "GoDaddy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/web-hosting#entry-hostinger> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hostinger#id> ;
+    graphlist:rationale "A Lithuanian web hosting company headquartered in Vilnius."@en ;
+    graphlist:citation </companies/web-hosting#citation-hostinger-1> .
+
+</companies/web-hosting#citation-hostinger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hostinger> ;
+    dcterms:title "Hostinger - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/web-hosting#entry-ionos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ionos#id> ;
+    graphlist:rationale "A German internet service provider known for web hosting, domain and cloud computing products, part of the United Internet Group."@en ;
+    graphlist:citation </companies/web-hosting#citation-ionos-1> .
+
+</companies/web-hosting#citation-ionos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ionos> ;
+    dcterms:title "Ionos - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/web-hosting#entry-namecheap> a graphlist:SelectionEntry ;
+    graphlist:entity </company/namecheap#id> ;
+    graphlist:rationale "An American domain name registrar and web hosting company in Phoenix, Arizona, founded in 2000."@en ;
+    graphlist:citation </companies/web-hosting#citation-namecheap-1> .
+
+</companies/web-hosting#citation-namecheap-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Namecheap> ;
+    dcterms:title "Namecheap - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/web-hosting#entry-ovhcloud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ovhcloud#id> ;
+    graphlist:rationale "A French cloud computing company in Roubaix, founded in 1999 by the Klaba family, that offers VPS, dedicated servers and other web services."@en ;
+    graphlist:citation </companies/web-hosting#citation-ovhcloud-1> .
+
+</companies/web-hosting#citation-ovhcloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OVHcloud> ;
+    dcterms:title "OVHcloud - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/web-hosting#entry-squarespace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/squarespace#id> ;
+    graphlist:rationale "An American website building, hosting and domain registration company in New York City, founded in 2003."@en ;
+    graphlist:citation </companies/web-hosting#citation-squarespace-1> .
+
+</companies/web-hosting#citation-squarespace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Squarespace> ;
+    dcterms:title "Squarespace - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

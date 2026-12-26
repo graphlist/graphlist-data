@@ -1,0 +1,3 @@
+</book/the-pillars-of-the-earth#id> a schema:Book ;
+    schema:name "The Pillars of the Earth"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1163227> .

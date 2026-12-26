@@ -1,0 +1,4 @@
+</company/royal-bank-of-canada#id> a schema:Organization ;
+    schema:name "Royal Bank of Canada"@en ;
+    schema:url <https://www.rbc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q735261> .

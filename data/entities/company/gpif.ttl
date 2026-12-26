@@ -1,0 +1,4 @@
+</company/gpif#id> a schema:Organization ;
+    schema:name "Government Pension Investment Fund (GPIF)"@en ;
+    schema:url <https://www.gpif.go.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11483889> .

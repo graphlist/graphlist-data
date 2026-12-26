@@ -1,0 +1,5 @@
+</companies/media-and-entertainment#id> a graphlist:Sector ;
+    skos:prefLabel "Media & entertainment"@en ;
+    schema:description "Publishers, broadcasters, streaming services, game studios and other entertainment companies."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/J> , <http://data.europa.eu/ux2/nace2.1/S> .

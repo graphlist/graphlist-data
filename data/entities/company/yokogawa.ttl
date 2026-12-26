@@ -1,0 +1,4 @@
+</company/yokogawa#id> a schema:Organization ;
+    schema:name "Yokogawa Electric"@en ;
+    schema:url <https://www.yokogawa.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1779684> .

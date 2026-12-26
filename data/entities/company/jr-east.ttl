@@ -1,0 +1,4 @@
+</company/jr-east#id> a schema:Organization ;
+    schema:name "JR East"@en ;
+    schema:url <https://www.jreast.co.jp/e/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q499071> .

@@ -1,0 +1,4 @@
+</company/archer-aviation#id> a schema:Organization ;
+    schema:name "Archer Aviation"@en ;
+    schema:url <https://archer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q109369035> .

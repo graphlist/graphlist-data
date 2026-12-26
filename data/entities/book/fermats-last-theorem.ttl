@@ -1,0 +1,3 @@
+</book/fermats-last-theorem#id> a schema:Book ;
+    schema:name "Fermat's Last Theorem"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3819909> .

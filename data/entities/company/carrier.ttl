@@ -1,0 +1,4 @@
+</company/carrier#id> a schema:Organization ;
+    schema:name "Carrier"@en ;
+    schema:url <https://www.corporate.carrier.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q731912> .

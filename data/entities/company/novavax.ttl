@@ -1,0 +1,4 @@
+</company/novavax#id> a schema:Organization ;
+    schema:name "Novavax"@en ;
+    schema:url <https://www.novavax.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17072200> .

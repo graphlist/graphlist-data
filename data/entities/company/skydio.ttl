@@ -1,0 +1,4 @@
+</company/skydio#id> a schema:Organization ;
+    schema:name "Skydio"@en ;
+    schema:url <https://www.skydio.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q97321374> .

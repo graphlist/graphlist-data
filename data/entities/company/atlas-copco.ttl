@@ -1,0 +1,4 @@
+</company/atlas-copco#id> a schema:Organization ;
+    schema:name "Atlas Copco"@en ;
+    schema:url <http://www.atlascopco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q757164> .

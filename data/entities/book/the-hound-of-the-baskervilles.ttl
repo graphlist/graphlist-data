@@ -1,0 +1,3 @@
+</book/the-hound-of-the-baskervilles#id> a schema:Book ;
+    schema:name "The Hound of the Baskervilles"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q45192> .

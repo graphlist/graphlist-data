@@ -1,0 +1,71 @@
+</companies/glass#id> a graphlist:Category ;
+    skos:prefLabel "Glass Makers"@en ;
+    schema:description "Manufacturers of flat glass, glass containers and specialty glass."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Glass, paper & packaging"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/231> ;
+    skos:related </companies/building-products#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/glass#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/glass#id> ;
+    graphlist:inclusionCriteria "Glass manufacturers operating in many countries, described as glass makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/glass#entry-agc> ,
+                 </companies/glass#entry-corning> ,
+                 </companies/glass#entry-nippon-sheet-glass> ,
+                 </companies/glass#entry-o-i-glass> ,
+                 </companies/glass#entry-saint-gobain> .
+
+</companies/glass#entry-agc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agc#id> ;
+    graphlist:rationale "A Japanese global glass manufacturer headquartered in Tokyo, formerly Asahi Glass, renamed AGC on July 1, 2018."@en ;
+    graphlist:citation </companies/glass#citation-agc-1> .
+
+</companies/glass#citation-agc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AGC_Inc.> ;
+    dcterms:title "AGC Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/glass#entry-corning> a graphlist:SelectionEntry ;
+    graphlist:entity </company/corning#id> ;
+    graphlist:rationale "An American technology company in Corning, New York, specializing in glass, ceramics and related materials, a supplier to Apple since 2007."@en ;
+    graphlist:citation </companies/glass#citation-corning-1> .
+
+</companies/glass#citation-corning-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Corning_Inc.> ;
+    dcterms:title "Corning Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/glass#entry-nippon-sheet-glass> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nippon-sheet-glass#id> ;
+    graphlist:rationale "A Japanese glass manufacturing company that acquired Pilkington of the United Kingdom in 2006."@en ;
+    graphlist:citation </companies/glass#citation-nippon-sheet-glass-1> .
+
+</companies/glass#citation-nippon-sheet-glass-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Sheet_Glass> ;
+    dcterms:title "Nippon Sheet Glass - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/glass#entry-o-i-glass> a graphlist:SelectionEntry ;
+    graphlist:entity </company/o-i-glass#id> ;
+    graphlist:rationale "An American company, formerly Owens-Illinois, that specializes in container glass products."@en ;
+    graphlist:citation </companies/glass#citation-o-i-glass-1> .
+
+</companies/glass#citation-o-i-glass-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/O-I_Glass> ;
+    dcterms:title "O-I Glass - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/glass#entry-saint-gobain> a graphlist:SelectionEntry ;
+    graphlist:entity </company/saint-gobain#id> ;
+    graphlist:rationale "A French multinational founded in 1665 in Paris as the Manufacture royale de glaces de miroirs, a royal mirror glass works."@en ;
+    graphlist:citation </companies/glass#citation-saint-gobain-1> .
+
+</companies/glass#citation-saint-gobain-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saint-Gobain> ;
+    dcterms:title "Saint-Gobain - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

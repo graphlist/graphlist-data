@@ -1,0 +1,4 @@
+</company/egan-jones#id> a schema:Organization ;
+    schema:name "Egan-Jones Ratings Company"@en ;
+    schema:url <http://www.egan-jones.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1296728> .

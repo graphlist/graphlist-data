@@ -1,0 +1,4 @@
+</company/rohde-and-schwarz#id> a schema:Organization ;
+    schema:name "Rohde & Schwarz"@en ;
+    schema:url <https://www.rohde-schwarz.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q571907> .

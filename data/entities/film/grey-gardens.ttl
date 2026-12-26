@@ -1,0 +1,3 @@
+</film/grey-gardens#id> a schema:Movie ;
+    schema:name "Grey Gardens"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2104352> .

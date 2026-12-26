@@ -1,0 +1,4 @@
+</company/cargolux#id> a schema:Organization ;
+    schema:name "Cargolux"@en ;
+    schema:url <https://www.cargolux.com/Home> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1036100> .

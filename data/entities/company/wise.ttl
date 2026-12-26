@@ -1,0 +1,4 @@
+</company/wise#id> a schema:Organization ;
+    schema:name "Wise"@en ;
+    schema:url <https://wise.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7833987> .

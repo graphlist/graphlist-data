@@ -1,0 +1,4 @@
+</company/asahi#id> a schema:Organization ;
+    schema:name "Asahi Group"@en ;
+    schema:url <https://www.asahigroup-holdings.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q720479> .

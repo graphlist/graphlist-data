@@ -1,0 +1,4 @@
+</company/dc-comics#id> a schema:Organization ;
+    schema:name "DC Comics"@en ;
+    schema:url <https://www.dc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2924461> .

@@ -1,0 +1,4 @@
+</company/buhler#id> a schema:Organization ;
+    schema:name "Bühler Group"@en ;
+    schema:url <http://www.buhlergroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q664297> .

@@ -1,0 +1,4 @@
+</company/y-combinator#id> a schema:Organization ;
+    schema:name "Y Combinator"@en ;
+    schema:url <https://www.ycombinator.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2616400> .

@@ -1,0 +1,4 @@
+</company/openai#id> a schema:Organization ;
+    schema:name "OpenAI"@en ;
+    schema:url <https://openai.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21708200> .

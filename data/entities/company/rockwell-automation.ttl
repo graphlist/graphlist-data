@@ -1,0 +1,4 @@
+</company/rockwell-automation#id> a schema:Organization ;
+    schema:name "Rockwell Automation"@en ;
+    schema:url <https://www.rockwellautomation.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1529234> .

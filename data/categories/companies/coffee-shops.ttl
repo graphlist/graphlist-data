@@ -1,0 +1,80 @@
+</companies/coffee-shops#id> a graphlist:Category ;
+    skos:prefLabel "Coffee Shop Chains"@en ;
+    schema:description "Coffeehouse chains with hundreds or thousands of stores that serve coffee, tea and snacks."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/travel-and-hospitality#id> ;
+    graphlist:group "Restaurants & food service"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/coffee-shops#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/coffee-shops#id> ;
+    graphlist:inclusionCriteria "Coffeehouse chains with a thousand or more stores, among the largest in the world or in their home region and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/coffee-shops#entry-caffe-nero> ,
+                 </companies/coffee-shops#entry-costa-coffee> ,
+                 </companies/coffee-shops#entry-dunkin> ,
+                 </companies/coffee-shops#entry-luckin-coffee> ,
+                 </companies/coffee-shops#entry-starbucks> ,
+                 </companies/coffee-shops#entry-tim-hortons> .
+
+</companies/coffee-shops#entry-caffe-nero> a graphlist:SelectionEntry ;
+    graphlist:entity </company/caffe-nero#id> ;
+    graphlist:rationale "A coffee brand of The Nero Group, the largest independent coffeehouse group in Europe, established in its current form in 1997, with over 1,000 coffee houses in eleven countries."@en ;
+    graphlist:citation </companies/coffee-shops#citation-caffe-nero-1> .
+
+</companies/coffee-shops#citation-caffe-nero-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Caff%C3%A8_Nero> ;
+    dcterms:title "Caffè Nero - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/coffee-shops#entry-costa-coffee> a graphlist:SelectionEntry ;
+    graphlist:entity </company/costa-coffee#id> ;
+    graphlist:rationale "A British coffeehouse chain founded in London in 1971 by brothers Bruno and Sergio Costa, bought by The Coca-Cola Company in January 2019, with over 4,000 stores."@en ;
+    graphlist:citation </companies/coffee-shops#citation-costa-coffee-1> .
+
+</companies/coffee-shops#citation-costa-coffee-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Costa_Coffee> ;
+    dcterms:title "Costa Coffee - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/coffee-shops#entry-dunkin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dunkin#id> ;
+    graphlist:rationale "An American coffee and doughnut chain founded in 1950 by Bill Rosenberg in Quincy, Massachusetts, with approximately 14,200 locations in 39 countries."@en ;
+    graphlist:citation </companies/coffee-shops#citation-dunkin-1> .
+
+</companies/coffee-shops#citation-dunkin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dunkin'_Donuts> ;
+    dcterms:title "Dunkin' Donuts - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/coffee-shops#entry-luckin-coffee> a graphlist:SelectionEntry ;
+    graphlist:entity </company/luckin-coffee#id> ;
+    graphlist:rationale "A Chinese coffee chain founded in Beijing in 2017, with 35,000 stores globally in the first half of 2026."@en ;
+    graphlist:citation </companies/coffee-shops#citation-luckin-coffee-1> .
+
+</companies/coffee-shops#citation-luckin-coffee-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Luckin_Coffee> ;
+    dcterms:title "Luckin Coffee - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/coffee-shops#entry-starbucks> a graphlist:SelectionEntry ;
+    graphlist:entity </company/starbucks#id> ;
+    graphlist:rationale "An American coffeehouse chain founded in Seattle in 1971, with 41,607 stores worldwide as of September 2026."@en ;
+    graphlist:citation </companies/coffee-shops#citation-starbucks-1> .
+
+</companies/coffee-shops#citation-starbucks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Starbucks> ;
+    dcterms:title "Starbucks - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/coffee-shops#entry-tim-hortons> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tim-hortons#id> ;
+    graphlist:rationale "A Canadian coffeehouse and restaurant chain founded in Hamilton, Ontario, in 1964 and Canada's largest quick-service chain, with 6,043 restaurants in 14 countries."@en ;
+    graphlist:citation </companies/coffee-shops#citation-tim-hortons-1> .
+
+</companies/coffee-shops#citation-tim-hortons-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tim_Hortons> ;
+    dcterms:title "Tim Hortons - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

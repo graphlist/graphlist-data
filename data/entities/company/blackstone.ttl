@@ -1,0 +1,4 @@
+</company/blackstone#id> a schema:Organization ;
+    schema:name "Blackstone"@en ;
+    schema:url <https://www.blackstone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q880942> .

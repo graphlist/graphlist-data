@@ -1,0 +1,5 @@
+</companies/technology#id> a graphlist:Sector ;
+    skos:prefLabel "Technology"@en ;
+    schema:description "Companies that make software, chips, networks, cloud and other computing services."@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/K> .

@@ -1,0 +1,4 @@
+</company/lseg#id> a schema:Organization ;
+    schema:name "London Stock Exchange Group"@en ;
+    schema:url <https://www.lseg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5573225> .

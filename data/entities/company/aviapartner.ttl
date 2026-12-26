@@ -1,0 +1,4 @@
+</company/aviapartner#id> a schema:Organization ;
+    schema:name "Aviapartner"@en ;
+    schema:url <http://www.aviapartner.aero/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q790795> .

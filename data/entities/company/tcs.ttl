@@ -1,0 +1,4 @@
+</company/tcs#id> a schema:Organization ;
+    schema:name "Tata Consultancy Services"@en ;
+    schema:url <https://www.tcs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13227919> .

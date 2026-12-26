@@ -1,0 +1,4 @@
+</company/renfe#id> a schema:Organization ;
+    schema:name "Renfe"@en ;
+    schema:url <https://www.renfe.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2476154> .

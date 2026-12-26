@@ -1,0 +1,4 @@
+</company/westinghouse#id> a schema:Organization ;
+    schema:name "Westinghouse Electric Company"@en ;
+    schema:url <https://www.westinghousenuclear.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1133735> .

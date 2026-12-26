@@ -1,0 +1,114 @@
+</apps/video-editing#id> a graphlist:Category ;
+    skos:prefLabel "Video Editing Apps"@en ;
+    schema:description "Video editors for beginners and professionals, on desktop, mobile and the web."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Creativity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1373429> ;
+    skos:related </apps/photo-editing#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/video-editing#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/video-editing#id> ;
+    graphlist:inclusionCriteria "Video editing software, described as video editors or non-linear editing software in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/video-editing#entry-capcut> ,
+                 </apps/video-editing#entry-clipchamp> ,
+                 </apps/video-editing#entry-davinci-resolve> ,
+                 </apps/video-editing#entry-final-cut-pro> ,
+                 </apps/video-editing#entry-imovie> ,
+                 </apps/video-editing#entry-kdenlive> ,
+                 </apps/video-editing#entry-media-composer> ,
+                 </apps/video-editing#entry-shotcut> ,
+                 </apps/video-editing#entry-vegas-pro> .
+
+</apps/video-editing#entry-capcut> a graphlist:SelectionEntry ;
+    graphlist:entity </app/capcut#id> ;
+    graphlist:rationale "A video editor developed by ByteDance, known domestically as JianYing, available as a mobile, desktop and web app."@en ;
+    graphlist:citation </apps/video-editing#citation-capcut-1> .
+
+</apps/video-editing#citation-capcut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CapCut> ;
+    dcterms:title "CapCut - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-clipchamp> a graphlist:SelectionEntry ;
+    graphlist:entity </app/clipchamp#id> ;
+    graphlist:rationale "A freemium, web-based video editing tool developed by Clipchamp Pty Ltd., a subsidiary of Microsoft, designed to be easy for beginners."@en ;
+    graphlist:citation </apps/video-editing#citation-clipchamp-1> .
+
+</apps/video-editing#citation-clipchamp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_Clipchamp> ;
+    dcterms:title "Microsoft Clipchamp - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-davinci-resolve> a graphlist:SelectionEntry ;
+    graphlist:entity </app/davinci-resolve#id> ;
+    graphlist:rationale "An application for non-linear video editing, color correction and grading, visual effects and audio post-production, developed by Blackmagic Design."@en ;
+    graphlist:citation </apps/video-editing#citation-davinci-resolve-1> .
+
+</apps/video-editing#citation-davinci-resolve-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DaVinci_Resolve> ;
+    dcterms:title "DaVinci Resolve - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-final-cut-pro> a graphlist:SelectionEntry ;
+    graphlist:entity </app/final-cut-pro#id> ;
+    graphlist:rationale "A professional non-linear video-editing application developed by Apple since 1998 for macOS and iPadOS."@en ;
+    graphlist:citation </apps/video-editing#citation-final-cut-pro-1> .
+
+</apps/video-editing#citation-final-cut-pro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Final_Cut_Pro> ;
+    dcterms:title "Final Cut Pro - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-imovie> a graphlist:SelectionEntry ;
+    graphlist:entity </app/imovie#id> ;
+    graphlist:rationale "A freeware video editing application made by Apple for the Mac, iPhone and iPad, designed for users with little or no editing experience."@en ;
+    graphlist:citation </apps/video-editing#citation-imovie-1> .
+
+</apps/video-editing#citation-imovie-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IMovie> ;
+    dcterms:title "IMovie - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-kdenlive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/kdenlive#id> ;
+    graphlist:rationale "A free and open-source video editor based on the MLT Framework, KDE and Qt, started by Jason Wood in 2002."@en ;
+    graphlist:citation </apps/video-editing#citation-kdenlive-1> .
+
+</apps/video-editing#citation-kdenlive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kdenlive> ;
+    dcterms:title "Kdenlive - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-media-composer> a graphlist:SelectionEntry ;
+    graphlist:entity </app/media-composer#id> ;
+    graphlist:rationale "A non-linear editing application developed by Avid Technology, used in film, television and broadcast production."@en ;
+    graphlist:citation </apps/video-editing#citation-media-composer-1> .
+
+</apps/video-editing#citation-media-composer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Media_Composer> ;
+    dcterms:title "Media Composer - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-shotcut> a graphlist:SelectionEntry ;
+    graphlist:entity </app/shotcut#id> ;
+    graphlist:rationale "A free and open-source, cross-platform video, audio and image editor for FreeBSD, Linux, macOS and Windows, started in 2011 by Dan Dennedy."@en ;
+    graphlist:citation </apps/video-editing#citation-shotcut-1> .
+
+</apps/video-editing#citation-shotcut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shotcut> ;
+    dcterms:title "Shotcut - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/video-editing#entry-vegas-pro> a graphlist:SelectionEntry ;
+    graphlist:entity </app/vegas-pro#id> ;
+    graphlist:rationale "A professional non-linear video editing package for Microsoft Windows, formerly known as Sony Vegas, first released on June 11, 1999."@en ;
+    graphlist:citation </apps/video-editing#citation-vegas-pro-1> .
+
+</apps/video-editing#citation-vegas-pro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vegas_Pro> ;
+    dcterms:title "Vegas Pro - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

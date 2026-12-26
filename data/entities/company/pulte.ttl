@@ -1,0 +1,4 @@
+</company/pulte#id> a schema:Organization ;
+    schema:name "PulteGroup"@en ;
+    schema:url <http://pulte.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7259716> .

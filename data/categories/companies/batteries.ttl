@@ -1,0 +1,113 @@
+</companies/batteries#id> a graphlist:Category ;
+    skos:prefLabel "Battery Makers"@en ;
+    schema:description "Companies that make batteries for electric vehicles, energy storage, cars and everyday devices."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Power & grid"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/batteries#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/batteries#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is making batteries, among the largest in their field (electric vehicles, energy storage or consumer batteries) and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/batteries#entry-catl> ,
+                 </companies/batteries#entry-duracell> ,
+                 </companies/batteries#entry-energizer> ,
+                 </companies/batteries#entry-eve-energy> ,
+                 </companies/batteries#entry-gotion> ,
+                 </companies/batteries#entry-gs-yuasa> ,
+                 </companies/batteries#entry-lg-energy-solution> ,
+                 </companies/batteries#entry-samsung-sdi> ,
+                 </companies/batteries#entry-sk-on> .
+
+</companies/batteries#entry-catl> a graphlist:SelectionEntry ;
+    graphlist:entity </company/catl#id> ;
+    graphlist:rationale "A Chinese battery maker founded in 2011 and the biggest maker of electric vehicle and energy storage batteries in the world, with about 37% of the global market in 2022."@en ;
+    graphlist:citation </companies/batteries#citation-catl-1> .
+
+</companies/batteries#citation-catl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CATL> ;
+    dcterms:title "CATL - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-duracell> a graphlist:SelectionEntry ;
+    graphlist:entity </company/duracell#id> ;
+    graphlist:rationale "An American maker of alkaline batteries, specialty cells and rechargeables, owned by Berkshire Hathaway since 2016 and one of the largest players in alkaline batteries."@en ;
+    graphlist:citation </companies/batteries#citation-duracell-1> .
+
+</companies/batteries#citation-duracell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Duracell> ;
+    dcterms:title "Duracell - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-energizer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/energizer#id> ;
+    graphlist:rationale "An American battery maker, one of the largest in the world, producing under the Energizer, Ray-O-Vac, Varta and Eveready names."@en ;
+    graphlist:citation </companies/batteries#citation-energizer-1> .
+
+</companies/batteries#citation-energizer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Energizer> ;
+    dcterms:title "Energizer - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-eve-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eve-energy#id> ;
+    graphlist:rationale "A Chinese company founded in 2001 that makes lithium-ion batteries for energy storage and electric vehicles, and the third-largest maker of energy storage battery cells in 2023."@en ;
+    graphlist:citation </companies/batteries#citation-eve-energy-1> .
+
+</companies/batteries#citation-eve-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EVE_Energy> ;
+    dcterms:title "EVE Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-gotion> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gotion#id> ;
+    graphlist:rationale "A Chinese lithium-ion battery maker that ranked fifth worldwide by capacity installed in electric vehicles in 2025, with a 4.5% share; Volkswagen Group owns 24%."@en ;
+    graphlist:citation </companies/batteries#citation-gotion-1> .
+
+</companies/batteries#citation-gotion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gotion> ;
+    dcterms:title "Gotion - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-gs-yuasa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gs-yuasa#id> ;
+    graphlist:rationale "A Japanese company based in Kyoto that develops and makes lead acid and lithium-ion batteries for cars, motorcycles, aerospace and defense."@en ;
+    graphlist:citation </companies/batteries#citation-gs-yuasa-1> .
+
+</companies/batteries#citation-gs-yuasa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GS_Yuasa> ;
+    dcterms:title "GS Yuasa - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-lg-energy-solution> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lg-energy-solution#id> ;
+    graphlist:rationale "A South Korean battery company based in Seoul and one of the largest battery makers in the world, with batteries for electric vehicles and energy storage systems."@en ;
+    graphlist:citation </companies/batteries#citation-lg-energy-solution-1> .
+
+</companies/batteries#citation-lg-energy-solution-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LG_Energy_Solution> ;
+    dcterms:title "LG Energy Solution - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-samsung-sdi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/samsung-sdi#id> ;
+    graphlist:rationale "A South Korean maker of rechargeable batteries and electronic materials, ranked sixth in the world in the first half of 2022 with a 5% share, according to SNE Research."@en ;
+    graphlist:citation </companies/batteries#citation-samsung-sdi-1> .
+
+</companies/batteries#citation-samsung-sdi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Samsung_SDI> ;
+    dcterms:title "Samsung SDI - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/batteries#entry-sk-on> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sk-on#id> ;
+    graphlist:rationale "A South Korean battery company spun off from SK Innovation in 2021, whose batteries are used in electric vehicles and energy storage systems."@en ;
+    graphlist:citation </companies/batteries#citation-sk-on-1> .
+
+</companies/batteries#citation-sk-on-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SK_On> ;
+    dcterms:title "SK On - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

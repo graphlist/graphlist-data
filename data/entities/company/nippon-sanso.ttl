@@ -1,0 +1,4 @@
+</company/nippon-sanso#id> a schema:Organization ;
+    schema:name "Nippon Sanso Holdings"@en ;
+    schema:url <https://jp.nipponsanso.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11441729> .

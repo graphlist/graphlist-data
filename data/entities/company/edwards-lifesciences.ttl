@@ -1,0 +1,4 @@
+</company/edwards-lifesciences#id> a schema:Organization ;
+    schema:name "Edwards Lifesciences"@en ;
+    schema:url <https://www.edwards.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16966841> .

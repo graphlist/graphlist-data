@@ -1,0 +1,4 @@
+</company/mars#id> a schema:Organization ;
+    schema:name "Mars"@en ;
+    schema:url <https://www.mars.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q695087> .

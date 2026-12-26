@@ -1,0 +1,114 @@
+</companies/luxury-cars#id> a graphlist:Category ;
+    skos:prefLabel "Luxury Car Brands"@en ;
+    schema:description "Makers of luxury sports cars, grand tourers and luxury saloons."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:related </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/luxury-cars#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/luxury-cars#id> ;
+    graphlist:inclusionCriteria "Manufacturers of luxury cars, sports cars or grand tourers, described as luxury car makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/luxury-cars#entry-aston-martin> ,
+                 </companies/luxury-cars#entry-bentley> ,
+                 </companies/luxury-cars#entry-bugatti> ,
+                 </companies/luxury-cars#entry-ferrari> ,
+                 </companies/luxury-cars#entry-lamborghini> ,
+                 </companies/luxury-cars#entry-maserati> ,
+                 </companies/luxury-cars#entry-mclaren> ,
+                 </companies/luxury-cars#entry-porsche> ,
+                 </companies/luxury-cars#entry-rolls-royce-motor-cars> .
+
+</companies/luxury-cars#entry-aston-martin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aston-martin#id> ;
+    graphlist:rationale "A British maker of luxury sports cars and grand tourers whose predecessor was founded in 1913, with over 160 dealerships in 53 countries."@en ;
+    graphlist:citation </companies/luxury-cars#citation-aston-martin-1> .
+
+</companies/luxury-cars#citation-aston-martin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aston_Martin> ;
+    dcterms:title "Aston Martin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-bentley> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bentley#id> ;
+    graphlist:rationale "A British maker of luxury cars and SUVs in Crewe, founded by W. O. Bentley in 1919."@en ;
+    graphlist:citation </companies/luxury-cars#citation-bentley-1> .
+
+</companies/luxury-cars#citation-bentley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bentley> ;
+    dcterms:title "Bentley - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-bugatti> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bugatti#id> ;
+    graphlist:rationale "A French luxury sports car maker in Molsheim, Alsace, part of the Bugatti Rimac joint venture since November 2021."@en ;
+    graphlist:citation </companies/luxury-cars#citation-bugatti-1> .
+
+</companies/luxury-cars#citation-bugatti-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bugatti_Automobiles> ;
+    dcterms:title "Bugatti Automobiles - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-ferrari> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ferrari#id> ;
+    graphlist:rationale "An Italian luxury sports car maker in Maranello, founded in 1939 by Enzo Ferrari, whose Formula One team Scuderia Ferrari is the series' oldest."@en ;
+    graphlist:citation </companies/luxury-cars#citation-ferrari-1> .
+
+</companies/luxury-cars#citation-ferrari-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ferrari> ;
+    dcterms:title "Ferrari - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-lamborghini> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lamborghini#id> ;
+    graphlist:rationale "An Italian maker of luxury sports cars and SUVs in Sant'Agata Bolognese, founded in 1963 by Ferruccio Lamborghini and owned by the Volkswagen Group."@en ;
+    graphlist:citation </companies/luxury-cars#citation-lamborghini-1> .
+
+</companies/luxury-cars#citation-lamborghini-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lamborghini> ;
+    dcterms:title "Lamborghini - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-maserati> a graphlist:SelectionEntry ;
+    graphlist:entity </company/maserati#id> ;
+    graphlist:rationale "An Italian luxury car maker established on 1 December 1914 in Bologna and now headquartered in Modena."@en ;
+    graphlist:citation </companies/luxury-cars#citation-maserati-1> .
+
+</companies/luxury-cars#citation-maserati-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maserati> ;
+    dcterms:title "Maserati - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-mclaren> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mclaren#id> ;
+    graphlist:rationale "A British luxury car maker based at the McLaren Technology Centre in Woking, England."@en ;
+    graphlist:citation </companies/luxury-cars#citation-mclaren-1> .
+
+</companies/luxury-cars#citation-mclaren-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/McLaren_Automotive> ;
+    dcterms:title "McLaren Automotive - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-porsche> a graphlist:SelectionEntry ;
+    graphlist:entity </company/porsche#id> ;
+    graphlist:rationale "A German maker of luxury high-performance sports cars, SUVs and sedans in Stuttgart, whose origins date to 1931."@en ;
+    graphlist:citation </companies/luxury-cars#citation-porsche-1> .
+
+</companies/luxury-cars#citation-porsche-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Porsche> ;
+    dcterms:title "Porsche - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/luxury-cars#entry-rolls-royce-motor-cars> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rolls-royce-motor-cars#id> ;
+    graphlist:rationale "A British luxury car maker, a wholly owned subsidiary of BMW since 2003, whose line includes the Phantom and the Ghost."@en ;
+    graphlist:citation </companies/luxury-cars#citation-rolls-royce-motor-cars-1> .
+
+</companies/luxury-cars#citation-rolls-royce-motor-cars-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rolls-Royce_Motor_Cars> ;
+    dcterms:title "Rolls-Royce Motor Cars - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

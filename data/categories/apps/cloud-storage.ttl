@@ -1,0 +1,114 @@
+</apps/cloud-storage#id> a graphlist:Category ;
+    skos:prefLabel "Cloud Storage Services"@en ;
+    schema:description "Services for storing, syncing and sharing files online, including encrypted and self-hosted options."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Productivity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q914359> ;
+    skos:related </apps/office-suites#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/cloud-storage#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/cloud-storage#id> ;
+    graphlist:inclusionCriteria "Online file storage and synchronization services for individuals or businesses, described as cloud storage or file hosting services in independent reference sources, and offered today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/cloud-storage#entry-box> ,
+                 </apps/cloud-storage#entry-dropbox> ,
+                 </apps/cloud-storage#entry-google-drive> ,
+                 </apps/cloud-storage#entry-icloud> ,
+                 </apps/cloud-storage#entry-nextcloud> ,
+                 </apps/cloud-storage#entry-onedrive> ,
+                 </apps/cloud-storage#entry-pcloud> ,
+                 </apps/cloud-storage#entry-proton-drive> ,
+                 </apps/cloud-storage#entry-tresorit> .
+
+</apps/cloud-storage#entry-box> a graphlist:SelectionEntry ;
+    graphlist:entity </app/box#id> ;
+    graphlist:rationale "An American company based in Redwood City, California, that develops cloud-based content management, collaboration and file sharing tools for businesses."@en ;
+    graphlist:citation </apps/cloud-storage#citation-box-1> .
+
+</apps/cloud-storage#citation-box-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Box,_Inc.> ;
+    dcterms:title "Box, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-dropbox> a graphlist:SelectionEntry ;
+    graphlist:entity </app/dropbox#id> ;
+    graphlist:rationale "A file hosting service operated by Dropbox, Inc. of San Francisco that offers cloud storage and file synchronization, founded in 2007 by Drew Houston and Arash Ferdowsi."@en ;
+    graphlist:citation </apps/cloud-storage#citation-dropbox-1> .
+
+</apps/cloud-storage#citation-dropbox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dropbox> ;
+    dcterms:title "Dropbox - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-google-drive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-drive#id> ;
+    graphlist:rationale "A file-hosting and synchronization service developed by Google, launched on April 24, 2012, with a web interface and desktop and mobile apps."@en ;
+    graphlist:citation </apps/cloud-storage#citation-google-drive-1> .
+
+</apps/cloud-storage#citation-google-drive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Drive> ;
+    dcterms:title "Google Drive - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-icloud> a graphlist:SelectionEntry ;
+    graphlist:entity </app/icloud#id> ;
+    graphlist:rationale "A personal cloud service run by Apple, launched on October 12, 2011, for storing and syncing files, photos, contacts and backups across devices."@en ;
+    graphlist:citation </apps/cloud-storage#citation-icloud-1> .
+
+</apps/cloud-storage#citation-icloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ICloud> ;
+    dcterms:title "ICloud - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-nextcloud> a graphlist:SelectionEntry ;
+    graphlist:entity </app/nextcloud#id> ;
+    graphlist:rationale "A modular workspace platform for teams and businesses that combines data management with office suites, messaging and video-conferencing."@en ;
+    graphlist:citation </apps/cloud-storage#citation-nextcloud-1> .
+
+</apps/cloud-storage#citation-nextcloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nextcloud> ;
+    dcterms:title "Nextcloud - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-onedrive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/onedrive#id> ;
+    graphlist:rationale "A file-hosting service operated by Microsoft, first released as SkyDrive in August 2007, for storing, sharing and synchronizing files."@en ;
+    graphlist:citation </apps/cloud-storage#citation-onedrive-1> .
+
+</apps/cloud-storage#citation-onedrive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OneDrive> ;
+    dcterms:title "OneDrive - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-pcloud> a graphlist:SelectionEntry ;
+    graphlist:entity </app/pcloud#id> ;
+    graphlist:rationale "A Swiss-based cloud storage provider founded in 2013 that offers encrypted file storage with lifetime and subscription payment options."@en ;
+    graphlist:citation </apps/cloud-storage#citation-pcloud-1> .
+
+</apps/cloud-storage#citation-pcloud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PCloud> ;
+    dcterms:title "PCloud - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-proton-drive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/proton-drive#id> ;
+    graphlist:rationale "An end-to-end encrypted, cloud-based file storage and synchronization service developed by Proton AG, with web, desktop and mobile apps."@en ;
+    graphlist:citation </apps/cloud-storage#citation-proton-drive-1> .
+
+</apps/cloud-storage#citation-proton-drive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Proton_Drive> ;
+    dcterms:title "Proton Drive - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/cloud-storage#entry-tresorit> a graphlist:SelectionEntry ;
+    graphlist:entity </app/tresorit#id> ;
+    graphlist:rationale "A Swiss company providing end-to-end encrypted cloud storage and secure collaboration services, founded in 2011."@en ;
+    graphlist:citation </apps/cloud-storage#citation-tresorit-1> .
+
+</apps/cloud-storage#citation-tresorit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tresorit> ;
+    dcterms:title "Tresorit - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

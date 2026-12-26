@@ -1,0 +1,4 @@
+</company/viking#id> a schema:Organization ;
+    schema:name "Viking"@en ;
+    schema:url <https://www.vikingcruises.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24249643> .

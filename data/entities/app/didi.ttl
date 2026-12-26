@@ -1,0 +1,4 @@
+</app/didi#id> a schema:Service ;
+    schema:name "DiDi"@en ;
+    schema:url <https://www.didiglobal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21190510> .

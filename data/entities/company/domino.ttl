@@ -1,0 +1,4 @@
+</company/domino#id> a schema:Organization ;
+    schema:name "Domino Recording Company"@en ;
+    schema:url <https://www.dominomusic.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1238400> .

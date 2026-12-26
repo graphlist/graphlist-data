@@ -1,0 +1,103 @@
+</companies/whisky#id> a graphlist:Category ;
+    skos:prefLabel "Whisky Distilleries"@en ;
+    schema:description "Distilleries and brands known for Scotch, Irish, American, Japanese and Welsh whisky."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1101> ;
+    graphlist:memberType schema:Organization .
+
+</companies/whisky#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/whisky#id> ;
+    graphlist:inclusionCriteria "Whisky distilleries and brands with international distribution, described as whisky distilleries or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/whisky#entry-glenfiddich> ,
+                 </companies/whisky#entry-jack-daniels> ,
+                 </companies/whisky#entry-jameson> ,
+                 </companies/whisky#entry-lagavulin> ,
+                 </companies/whisky#entry-laphroaig> ,
+                 </companies/whisky#entry-makers-mark> ,
+                 </companies/whisky#entry-penderyn> ,
+                 </companies/whisky#entry-yamazaki> .
+
+</companies/whisky#entry-glenfiddich> a graphlist:SelectionEntry ;
+    graphlist:entity </company/glenfiddich#id> ;
+    graphlist:rationale "A Speyside single malt Scotch whisky distillery in Dufftown, Moray, owned by William Grant & Sons."@en ;
+    graphlist:citation </companies/whisky#citation-glenfiddich-1> .
+
+</companies/whisky#citation-glenfiddich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glenfiddich> ;
+    dcterms:title "Glenfiddich - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-jack-daniels> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jack-daniels#id> ;
+    graphlist:rationale "A brand of Tennessee whiskey made at the Jack Daniel Distillery in Lynchburg, Tennessee, owned by Brown-Forman since 1956."@en ;
+    graphlist:citation </companies/whisky#citation-jack-daniels-1> .
+
+</companies/whisky#citation-jack-daniels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jack_Daniel's> ;
+    dcterms:title "Jack Daniel's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-jameson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jameson#id> ;
+    graphlist:rationale "A blended Irish whiskey from the Irish Distillers subsidiary of Pernod Ricard, now distilled at the New Midleton Distillery in County Cork."@en ;
+    graphlist:citation </companies/whisky#citation-jameson-1> .
+
+</companies/whisky#citation-jameson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey> ;
+    dcterms:title "Jameson Irish Whiskey - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-lagavulin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lagavulin#id> ;
+    graphlist:rationale "An Islay single malt Scotch whisky distillery in the village of Lagavulin, owned by Diageo."@en ;
+    graphlist:citation </companies/whisky#citation-lagavulin-1> .
+
+</companies/whisky#citation-lagavulin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lagavulin_distillery> ;
+    dcterms:title "Lagavulin distillery - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-laphroaig> a graphlist:SelectionEntry ;
+    graphlist:entity </company/laphroaig#id> ;
+    graphlist:rationale "A single malt Scotch whisky distillery on the south coast of Islay, owned by Suntory Global Spirits."@en ;
+    graphlist:citation </companies/whisky#citation-laphroaig-1> .
+
+</companies/whisky#citation-laphroaig-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laphroaig_distillery> ;
+    dcterms:title "Laphroaig distillery - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-makers-mark> a graphlist:SelectionEntry ;
+    graphlist:entity </company/makers-mark#id> ;
+    graphlist:rationale "A small-batch bourbon whisky made in Loretto, Kentucky, by Suntory Global Spirits."@en ;
+    graphlist:citation </companies/whisky#citation-makers-mark-1> .
+
+</companies/whisky#citation-makers-mark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maker's_Mark> ;
+    dcterms:title "Maker's Mark - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-penderyn> a graphlist:SelectionEntry ;
+    graphlist:entity </company/penderyn#id> ;
+    graphlist:rationale "A Welsh whisky distillery that produced the first commercially available whisky made in Wales since the 19th century."@en ;
+    graphlist:citation </companies/whisky#citation-penderyn-1> .
+
+</companies/whisky#citation-penderyn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Penderyn_distillery> ;
+    dcterms:title "Penderyn distillery - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/whisky#entry-yamazaki> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yamazaki#id> ;
+    graphlist:rationale "A Japanese whisky distillery in Shimamoto, Osaka Prefecture, opened in 1923 and Japan's first commercial whisky distillery."@en ;
+    graphlist:citation </companies/whisky#citation-yamazaki-1> .
+
+</companies/whisky#citation-yamazaki-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yamazaki_distillery> ;
+    dcterms:title "Yamazaki distillery - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

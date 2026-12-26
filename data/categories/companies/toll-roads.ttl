@@ -1,0 +1,81 @@
+</companies/toll-roads#id> a graphlist:Category ;
+    skos:prefLabel "Toll Road Operators"@en ;
+    schema:description "Companies that build, manage and operate toll roads and highway concessions."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Rail & road passenger transport"@en ;
+    skos:related </companies/public-transport-operators#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/toll-roads#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/toll-roads#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is developing, managing or operating toll roads and highway concessions, described as toll road or motorway operators in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/toll-roads#entry-abertis> ,
+                 </companies/toll-roads#entry-cintra> ,
+                 </companies/toll-roads#entry-ecorodovias> ,
+                 </companies/toll-roads#entry-motiva> ,
+                 </companies/toll-roads#entry-mundys> ,
+                 </companies/toll-roads#entry-transurban> .
+
+</companies/toll-roads#entry-abertis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abertis#id> ;
+    graphlist:rationale "A Spanish corporation engaged in toll road management, headquartered in Madrid, which runs over 8,600 kilometres of toll roads."@en ;
+    graphlist:citation </companies/toll-roads#citation-abertis-1> .
+
+</companies/toll-roads#citation-abertis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Abertis> ;
+    dcterms:title "Abertis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/toll-roads#entry-cintra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cintra#id> ;
+    graphlist:rationale "A Spanish developer of transport infrastructure, Concesiones de Infraestructuras de Transporte, whose assets are fundamentally toll roads and car parks."@en ;
+    graphlist:citation </companies/toll-roads#citation-cintra-1> .
+
+</companies/toll-roads#citation-cintra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cintra> ;
+    dcterms:title "Cintra - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/toll-roads#entry-ecorodovias> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ecorodovias#id> ;
+    graphlist:rationale "A Brazilian transportation company mainly focused on highway concessions and associated services."@en ;
+    graphlist:citation </companies/toll-roads#citation-ecorodovias-1> .
+
+</companies/toll-roads#citation-ecorodovias-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EcoRodovias> ;
+    dcterms:title "EcoRodovias - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/toll-roads#entry-motiva> a graphlist:SelectionEntry ;
+    graphlist:entity </company/motiva#id> ;
+    graphlist:rationale "A Brazilian transportation company, formerly CCR, with interests in private highway concessions, airport operations and metro systems in Brazil and other countries."@en ;
+    graphlist:citation </companies/toll-roads#citation-motiva-1> .
+
+</companies/toll-roads#citation-motiva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Motiva_(CCR)> ;
+    dcterms:title "Motiva (CCR) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/toll-roads#entry-mundys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mundys#id> ;
+    graphlist:rationale "An Italian holding company, formerly Atlantia, active in motorway and airport infrastructure and mobility-related services, operating tolling services in 24 countries."@en ;
+    graphlist:citation </companies/toll-roads#citation-mundys-1> .
+
+</companies/toll-roads#citation-mundys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mundys> ;
+    dcterms:title "Mundys - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/toll-roads#entry-transurban> a graphlist:SelectionEntry ;
+    graphlist:entity </company/transurban#id> ;
+    graphlist:rationale "An Australian multinational road operations company that manages and develops urban toll road networks."@en ;
+    graphlist:citation </companies/toll-roads#citation-transurban-1> .
+
+</companies/toll-roads#citation-transurban-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Transurban> ;
+    dcterms:title "Transurban - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

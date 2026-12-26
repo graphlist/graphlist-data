@@ -1,0 +1,4 @@
+</company/helion-energy#id> a schema:Organization ;
+    schema:name "Helion Energy"@en ;
+    schema:url <https://www.helionenergy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18125525> .

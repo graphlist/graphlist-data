@@ -1,0 +1,4 @@
+</company/covestro#id> a schema:Organization ;
+    schema:name "Covestro"@en ;
+    schema:url <https://www.covestro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q812142> .

@@ -1,0 +1,4 @@
+</company/chanel#id> a schema:Organization ;
+    schema:name "Chanel"@en ;
+    schema:url <https://www.chanel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q218115> .

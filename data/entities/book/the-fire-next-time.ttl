@@ -1,0 +1,3 @@
+</book/the-fire-next-time#id> a schema:Book ;
+    schema:name "The Fire Next Time"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16385696> .

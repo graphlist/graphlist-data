@@ -1,0 +1,4 @@
+</company/rio-tinto#id> a schema:Organization ;
+    schema:name "Rio Tinto"@en ;
+    schema:url <https://www.riotinto.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q821293> .

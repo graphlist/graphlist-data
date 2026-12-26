@@ -1,0 +1,126 @@
+</companies/meat-and-poultry#id> a graphlist:Category ;
+    skos:prefLabel "Meat and Poultry Companies"@en ;
+    schema:description "Companies that process beef, pork and chicken and sell packaged meat products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/101> ;
+    skos:related </companies/dairy#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/meat-and-poultry#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/meat-and-poultry#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is processing and marketing meat or poultry, described as meat processing or meat and food companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/meat-and-poultry#entry-brf> ,
+                 </companies/meat-and-poultry#entry-hormel> ,
+                 </companies/meat-and-poultry#entry-jbs> ,
+                 </companies/meat-and-poultry#entry-marfrig> ,
+                 </companies/meat-and-poultry#entry-minerva> ,
+                 </companies/meat-and-poultry#entry-nh-foods> ,
+                 </companies/meat-and-poultry#entry-smithfield> ,
+                 </companies/meat-and-poultry#entry-tyson-foods> ,
+                 </companies/meat-and-poultry#entry-vion> ,
+                 </companies/meat-and-poultry#entry-wh-group> .
+
+</companies/meat-and-poultry#entry-brf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brf#id> ;
+    graphlist:rationale "A Brazilian food processing company with a portfolio of more than 30 brands, including Sadia and Perdigão, whose products are marketed in over 150 countries."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-brf-1> .
+
+</companies/meat-and-poultry#citation-brf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BRF_S.A.> ;
+    dcterms:title "BRF S.A. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-hormel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hormel#id> ;
+    graphlist:rationale "An American multinational food processing company founded in 1891 in Austin, Minnesota, by George A. Hormel."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-hormel-1> .
+
+</companies/meat-and-poultry#citation-hormel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hormel_Foods> ;
+    dcterms:title "Hormel Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-jbs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jbs#id> ;
+    graphlist:rationale "A Brazilian multinational meat processing company producing factory-processed beef, chicken, salmon, sheep and pork, and selling the by-products of the process."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-jbs-1> .
+
+</companies/meat-and-poultry#citation-jbs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JBS_N.V.> ;
+    dcterms:title "JBS N.V. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-marfrig> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marfrig#id> ;
+    graphlist:rationale "A Brazilian food processing company headquartered in São Paulo, with 33 production units around the world and operational bases in 22 countries."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-marfrig-1> .
+
+</companies/meat-and-poultry#citation-marfrig-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marfrig> ;
+    dcterms:title "Marfrig - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-minerva> a graphlist:SelectionEntry ;
+    graphlist:entity </company/minerva#id> ;
+    graphlist:rationale "A Brazilian food company founded in 1924 in Barretos, São Paulo, specializing in trading fresh beef, leather and derivatives and in exporting live cattle."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-minerva-1> .
+
+</companies/meat-and-poultry#citation-minerva-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Minerva_Foods> ;
+    dcterms:title "Minerva Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-nh-foods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nh-foods#id> ;
+    graphlist:rationale "A Japanese food processing conglomerate headquartered in Osaka, known before 2014 as Nippon Meat Packers."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-nh-foods-1> .
+
+</companies/meat-and-poultry#citation-nh-foods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nippon_Ham> ;
+    dcterms:title "Nippon Ham - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-smithfield> a graphlist:SelectionEntry ;
+    graphlist:entity </company/smithfield#id> ;
+    graphlist:rationale "An American pork producer and food-processing company based in Smithfield, Virginia, founded in 1936 as the Smithfield Packing Company and majority owned by the Hong Kong-based WH Group."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-smithfield-1> .
+
+</companies/meat-and-poultry#citation-smithfield-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Smithfield_Foods> ;
+    dcterms:title "Smithfield Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-tyson-foods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tyson-foods#id> ;
+    graphlist:rationale "An American multinational corporation based in Springdale, Arkansas, that operates in the food industry as a processor and marketer of chicken, beef and pork."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-tyson-foods-1> .
+
+</companies/meat-and-poultry#citation-tyson-foods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tyson_Foods> ;
+    dcterms:title "Tyson Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-vion> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vion#id> ;
+    graphlist:rationale "An internationally operating company of the meat and food industry, headquartered in Boxtel, Netherlands, with production sites in the Netherlands, Germany and other countries."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-vion-1> .
+
+</companies/meat-and-poultry#citation-vion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vion_NV> ;
+    dcterms:title "Vion NV - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/meat-and-poultry#entry-wh-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wh-group#id> ;
+    graphlist:rationale "A publicly traded, Hong Kong-based multinational meat and food processing company, formerly known as Shuanghui Group."@en ;
+    graphlist:citation </companies/meat-and-poultry#citation-wh-group-1> .
+
+</companies/meat-and-poultry#citation-wh-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/WH_Group> ;
+    dcterms:title "WH Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/atlassian#id> a schema:Organization ;
+    schema:name "Atlassian"@en ;
+    schema:url <https://www.atlassian.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q757307> .

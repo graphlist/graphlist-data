@@ -1,0 +1,4 @@
+</company/agbar#id> a schema:Organization ;
+    schema:name "Agbar"@en ;
+    schema:url <https://www.agbar.es/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3107359> .

@@ -1,0 +1,104 @@
+</companies/game-publishers#id> a graphlist:Category ;
+    skos:prefLabel "Video Game Publishers"@en ;
+    schema:description "Companies that publish video games and own major game franchises."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Games"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5821> ;
+    skos:related </companies/game-studios#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/game-publishers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/game-publishers#id> ;
+    graphlist:inclusionCriteria "Video game publishers with major franchises sold worldwide, described as video game publishers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/game-publishers#entry-bandai-namco-entertainment> ,
+                 </companies/game-publishers#entry-capcom> ,
+                 </companies/game-publishers#entry-electronic-arts> ,
+                 </companies/game-publishers#entry-nintendo> ,
+                 </companies/game-publishers#entry-sega> ,
+                 </companies/game-publishers#entry-square-enix> ,
+                 </companies/game-publishers#entry-take-two> ,
+                 </companies/game-publishers#entry-ubisoft> .
+
+</companies/game-publishers#entry-bandai-namco-entertainment> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bandai-namco-entertainment#id> ;
+    graphlist:rationale "A Japanese video game publisher founded in 2006 whose franchises include Pac-Man, Tekken, Soulcalibur and Ace Combat."@en ;
+    graphlist:citation </companies/game-publishers#citation-bandai-namco-entertainment-1> .
+
+</companies/game-publishers#citation-bandai-namco-entertainment-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment> ;
+    dcterms:title "Bandai Namco Entertainment - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-capcom> a graphlist:SelectionEntry ;
+    graphlist:entity </company/capcom#id> ;
+    graphlist:rationale "A Japanese video game company based in Osaka that has created a number of multi-million-selling game franchises."@en ;
+    graphlist:citation </companies/game-publishers#citation-capcom-1> .
+
+</companies/game-publishers#citation-capcom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Capcom> ;
+    dcterms:title "Capcom - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-electronic-arts> a graphlist:SelectionEntry ;
+    graphlist:entity </company/electronic-arts#id> ;
+    graphlist:rationale "An American video game company in Redwood City, California, founded in May 1982 by Trip Hawkins, whose franchises include Battlefield and Mass Effect."@en ;
+    graphlist:citation </companies/game-publishers#citation-electronic-arts-1> .
+
+</companies/game-publishers#citation-electronic-arts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Electronic_Arts> ;
+    dcterms:title "Electronic Arts - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-nintendo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nintendo#id> ;
+    graphlist:rationale "A Japanese video game developer in Kyoto, founded in 1889, whose consoles have sold over 870 million units as of November 2026."@en ;
+    graphlist:citation </companies/game-publishers#citation-nintendo-1> .
+
+</companies/game-publishers#citation-nintendo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nintendo> ;
+    dcterms:title "Nintendo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-sega> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sega#id> ;
+    graphlist:rationale "A Japanese video game company in Tokyo and a subsidiary of Sega Sammy Holdings, founded on June 3, 1960."@en ;
+    graphlist:citation </companies/game-publishers#citation-sega-1> .
+
+</companies/game-publishers#citation-sega-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sega> ;
+    dcterms:title "Sega - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-square-enix> a graphlist:SelectionEntry ;
+    graphlist:entity </company/square-enix#id> ;
+    graphlist:rationale "A Japanese video game developer and publisher formed in April 2003 from Square and Enix, whose Final Fantasy series has sold 212 million copies."@en ;
+    graphlist:citation </companies/game-publishers#citation-square-enix-1> .
+
+</companies/game-publishers#citation-square-enix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Square_Enix> ;
+    dcterms:title "Square Enix - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-take-two> a graphlist:SelectionEntry ;
+    graphlist:entity </company/take-two#id> ;
+    graphlist:rationale "An American video game holding company in New York City that owns the publishing labels Rockstar Games, 2K and Zynga."@en ;
+    graphlist:citation </companies/game-publishers#citation-take-two-1> .
+
+</companies/game-publishers#citation-take-two-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Take-Two_Interactive> ;
+    dcterms:title "Take-Two Interactive - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/game-publishers#entry-ubisoft> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ubisoft#id> ;
+    graphlist:rationale "A French video game publisher headquartered in Saint-Mandé, founded in 1984 by Yves Guillemot and his four brothers."@en ;
+    graphlist:citation </companies/game-publishers#citation-ubisoft-1> .
+
+</companies/game-publishers#citation-ubisoft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ubisoft> ;
+    dcterms:title "Ubisoft - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/waiting-for-godot#id> a schema:Book ;
+    schema:name "Waiting for Godot"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19871> .

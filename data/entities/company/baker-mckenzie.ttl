@@ -1,0 +1,4 @@
+</company/baker-mckenzie#id> a schema:Organization ;
+    schema:name "Baker McKenzie"@en ;
+    schema:url <https://www.bakermckenzie.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q804340> .

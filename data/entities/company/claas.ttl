@@ -1,0 +1,4 @@
+</company/claas#id> a schema:Organization ;
+    schema:name "Claas"@en ;
+    schema:url <https://www.claas.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q704756> .

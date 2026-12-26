@@ -1,0 +1,4 @@
+</company/deloitte#id> a schema:Organization ;
+    schema:name "Deloitte"@en ;
+    schema:url <https://www.deloitte.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q491748> .

@@ -1,0 +1,4 @@
+</company/pfizer#id> a schema:Organization ;
+    schema:name "Pfizer"@en ;
+    schema:url <https://www.pfizer.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q206921> .

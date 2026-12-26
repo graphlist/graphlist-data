@@ -1,0 +1,4 @@
+</company/hcltech#id> a schema:Organization ;
+    schema:name "HCL Technologies"@en ;
+    schema:url <https://www.hcltech.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5629103> .

@@ -1,0 +1,4 @@
+</company/bp#id> a schema:Organization ;
+    schema:name "BP"@en ;
+    schema:url <https://www.bp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152057> .

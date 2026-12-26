@@ -1,0 +1,3 @@
+</books#id> a graphlist:Topic ;
+    skos:prefLabel "Books"@en ;
+    schema:description "The best books of every kind, grouped by genre and subject."@en .

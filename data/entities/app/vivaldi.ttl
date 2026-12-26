@@ -1,0 +1,5 @@
+</app/vivaldi#id> a schema:SoftwareApplication ;
+    schema:name "Vivaldi"@en ;
+    schema:url <https://vivaldi.com> ;
+    schema:provider </company/vivaldi-technologies#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18913176> .

@@ -1,0 +1,4 @@
+</company/ups-airlines#id> a schema:Organization ;
+    schema:name "UPS Airlines"@en ;
+    schema:url <https://www.ups.com/aircargo/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1318737> .

@@ -1,0 +1,4 @@
+</company/statkraft#id> a schema:Organization ;
+    schema:name "Statkraft"@en ;
+    schema:url <https://www.statkraft.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1681145> .

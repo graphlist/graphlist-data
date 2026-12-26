@@ -1,0 +1,4 @@
+</company/hydro-tasmania#id> a schema:Organization ;
+    schema:name "Hydro Tasmania"@en ;
+    schema:url <http://www.hydro.com.au> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1640187> .

@@ -1,0 +1,5 @@
+</app/peacock#id> a schema:SoftwareApplication ;
+    schema:name "Peacock"@en ;
+    schema:url <https://www.peacocktv.com/> ;
+    schema:provider </company/nbcuniversal#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q67765302> .

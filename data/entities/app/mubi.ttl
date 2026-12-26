@@ -1,0 +1,4 @@
+</app/mubi#id> a schema:SoftwareApplication ;
+    schema:name "Mubi"@en ;
+    schema:url <https://mubi.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q693730> .

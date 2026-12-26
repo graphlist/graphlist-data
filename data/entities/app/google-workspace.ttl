@@ -1,0 +1,5 @@
+</app/google-workspace#id> a schema:SoftwareApplication ;
+    schema:name "Google Workspace"@en ;
+    schema:url <https://workspace.google.com/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q509284> .

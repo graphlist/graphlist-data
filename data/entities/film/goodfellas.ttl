@@ -1,0 +1,3 @@
+</film/goodfellas#id> a schema:Movie ;
+    schema:name "Goodfellas"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q42047> .

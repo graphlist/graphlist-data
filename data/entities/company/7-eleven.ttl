@@ -1,0 +1,4 @@
+</company/7-eleven#id> a schema:Organization ;
+    schema:name "7-Eleven"@en ;
+    schema:url <https://www.7-eleven.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q259340> .

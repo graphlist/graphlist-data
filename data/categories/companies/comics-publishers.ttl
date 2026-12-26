@@ -1,0 +1,103 @@
+</companies/comics-publishers#id> a graphlist:Category ;
+    skos:prefLabel "Comics and Manga Publishers"@en ;
+    schema:description "Publishers of comic books, graphic novels and manga."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Publishing & news"@en ;
+    skos:related </companies/book-publishers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/comics-publishers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/comics-publishers#id> ;
+    graphlist:inclusionCriteria "Publishers of comic books, graphic novels or manga, described as comics or manga publishers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/comics-publishers#entry-dark-horse-comics> ,
+                 </companies/comics-publishers#entry-dc-comics> ,
+                 </companies/comics-publishers#entry-image-comics> ,
+                 </companies/comics-publishers#entry-kodansha> ,
+                 </companies/comics-publishers#entry-marvel-comics> ,
+                 </companies/comics-publishers#entry-shogakukan> ,
+                 </companies/comics-publishers#entry-shueisha> ,
+                 </companies/comics-publishers#entry-viz-media> .
+
+</companies/comics-publishers#entry-dark-horse-comics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dark-horse-comics#id> ;
+    graphlist:rationale "An American comic book, graphic novel and art book publisher founded in Milwaukie, Oregon, by Mike Richardson, whose parent company was bought by Embracer Group."@en ;
+    graphlist:citation </companies/comics-publishers#citation-dark-horse-comics-1> .
+
+</companies/comics-publishers#citation-dark-horse-comics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dark_Horse_Comics> ;
+    dcterms:title "Dark Horse Comics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-dc-comics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dc-comics#id> ;
+    graphlist:rationale "An American comic book publisher owned by Skydance whose characters include Superman, Batman and Wonder Woman."@en ;
+    graphlist:citation </companies/comics-publishers#citation-dc-comics-1> .
+
+</companies/comics-publishers#citation-dc-comics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DC_Comics> ;
+    dcterms:title "DC Comics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-image-comics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/image-comics#id> ;
+    graphlist:rationale "An American independent comic book publisher founded in 1992 by several illustrators as a venue for creator-owned properties."@en ;
+    graphlist:citation </companies/comics-publishers#citation-image-comics-1> .
+
+</companies/comics-publishers#citation-image-comics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Image_Comics> ;
+    dcterms:title "Image Comics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-kodansha> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kodansha#id> ;
+    graphlist:rationale "A Japanese privately held publishing and music company headquartered in Bunkyō, Tokyo."@en ;
+    graphlist:citation </companies/comics-publishers#citation-kodansha-1> .
+
+</companies/comics-publishers#citation-kodansha-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kodansha> ;
+    dcterms:title "Kodansha - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-marvel-comics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marvel-comics#id> ;
+    graphlist:rationale "An American comic book publisher owned by the Walt Disney Company since December 31, 2009, whose characters include Spider-Man, the Hulk and Iron Man."@en ;
+    graphlist:citation </companies/comics-publishers#citation-marvel-comics-1> .
+
+</companies/comics-publishers#citation-marvel-comics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marvel_Comics> ;
+    dcterms:title "Marvel Comics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-shogakukan> a graphlist:SelectionEntry ;
+    graphlist:entity </company/shogakukan#id> ;
+    graphlist:rationale "A Japanese publisher of comics, magazines and other works that founded Shueisha, together forming the Hitotsubashi Group."@en ;
+    graphlist:citation </companies/comics-publishers#citation-shogakukan-1> .
+
+</companies/comics-publishers#citation-shogakukan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shogakukan> ;
+    dcterms:title "Shogakukan - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-shueisha> a graphlist:SelectionEntry ;
+    graphlist:entity </company/shueisha#id> ;
+    graphlist:rationale "A Japanese publishing company in Chiyoda, Tokyo, whose manga magazines include the Jump line, among them Weekly Shōnen Jump."@en ;
+    graphlist:citation </companies/comics-publishers#citation-shueisha-1> .
+
+</companies/comics-publishers#citation-shueisha-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shueisha> ;
+    dcterms:title "Shueisha - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/comics-publishers#entry-viz-media> a graphlist:SelectionEntry ;
+    graphlist:entity </company/viz-media#id> ;
+    graphlist:rationale "An American entertainment company focused on publishing manga and distributing and licensing Japanese anime, founded in 1986."@en ;
+    graphlist:citation </companies/comics-publishers#citation-viz-media-1> .
+
+</companies/comics-publishers#citation-viz-media-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Viz_Media> ;
+    dcterms:title "Viz Media - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

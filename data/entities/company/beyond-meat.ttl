@@ -1,0 +1,4 @@
+</company/beyond-meat#id> a schema:Organization ;
+    schema:name "Beyond Meat"@en ;
+    schema:url <https://beyondmeat.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18205509> .

@@ -1,0 +1,4 @@
+</company/recruit-holdings#id> a schema:Organization ;
+    schema:name "Recruit Holdings"@en ;
+    schema:url <https://recruit-holdings.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2135836> .

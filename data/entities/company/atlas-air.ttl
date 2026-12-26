@@ -1,0 +1,4 @@
+</company/atlas-air#id> a schema:Organization ;
+    schema:name "Atlas Air"@en ;
+    schema:url <https://www.atlasair.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q757135> .

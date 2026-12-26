@@ -1,0 +1,4 @@
+</company/beiersdorf#id> a schema:Organization ;
+    schema:name "Beiersdorf"@en ;
+    schema:url <https://www.beiersdorf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q201691> .

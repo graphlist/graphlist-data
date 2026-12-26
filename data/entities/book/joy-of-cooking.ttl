@@ -1,0 +1,3 @@
+</book/joy-of-cooking#id> a schema:Book ;
+    schema:name "Joy of Cooking"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2917079> .

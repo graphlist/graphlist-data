@@ -1,0 +1,4 @@
+</company/khnp#id> a schema:Organization ;
+    schema:name "Korea Hydro & Nuclear Power"@en ;
+    schema:url <https://www.khnp.co.kr/eng/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6431646> .

@@ -1,0 +1,4 @@
+</company/merlin-entertainments#id> a schema:Organization ;
+    schema:name "Merlin Entertainments"@en ;
+    schema:url <https://www.merlinentertainments.biz/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q573278> .

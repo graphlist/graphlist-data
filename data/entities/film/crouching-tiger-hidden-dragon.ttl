@@ -1,0 +1,3 @@
+</film/crouching-tiger-hidden-dragon#id> a schema:Movie ;
+    schema:name "Crouching Tiger, Hidden Dragon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q273978> .

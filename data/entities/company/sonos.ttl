@@ -1,0 +1,4 @@
+</company/sonos#id> a schema:Organization ;
+    schema:name "Sonos"@en ;
+    schema:url <https://www.sonos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3492619> .

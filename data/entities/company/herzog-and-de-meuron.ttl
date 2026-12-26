@@ -1,0 +1,4 @@
+</company/herzog-and-de-meuron#id> a schema:Organization ;
+    schema:name "Herzog & de Meuron"@en ;
+    schema:url <https://www.herzogdemeuron.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q308776> .

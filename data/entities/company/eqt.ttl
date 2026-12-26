@@ -1,0 +1,4 @@
+</company/eqt#id> a schema:Organization ;
+    schema:name "EQT"@en ;
+    schema:url <https://www.eqtgroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1275733> .

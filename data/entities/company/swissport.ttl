@@ -1,0 +1,4 @@
+</company/swissport#id> a schema:Organization ;
+    schema:name "Swissport"@en ;
+    schema:url <http://www.swissport.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q680965> .

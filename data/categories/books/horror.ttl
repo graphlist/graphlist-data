@@ -1,0 +1,113 @@
+</books/horror#id> a graphlist:Category ;
+    skos:prefLabel "Horror Novels"@en ;
+    schema:description "Horror novels and novellas, from Gothic classics to modern bestsellers, that shaped the genre."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026373> ;
+    graphlist:memberType schema:Book .
+
+</books/horror#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/horror#id> ;
+    graphlist:inclusionCriteria "Horror novels and novellas that won or were finalists for major awards, or that are widely recognised as defining or influential works of the genre in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/horror#entry-dracula> ,
+                 </books/horror#entry-i-am-legend> ,
+                 </books/horror#entry-it> ,
+                 </books/horror#entry-mexican-gothic> ,
+                 </books/horror#entry-pet-sematary> ,
+                 </books/horror#entry-rosemarys-baby> ,
+                 </books/horror#entry-the-haunting-of-hill-house> ,
+                 </books/horror#entry-the-shining> ,
+                 </books/horror#entry-the-turn-of-the-screw> .
+
+</books/horror#entry-dracula> a graphlist:SelectionEntry ;
+    graphlist:entity </book/dracula#id> ;
+    graphlist:rationale "Bram Stoker's 1897 Gothic horror novel told through letters and diaries, regarded as a seminal work of Gothic fiction and the centrepiece of vampire fiction."@en ;
+    graphlist:citation </books/horror#citation-dracula-1> .
+
+</books/horror#citation-dracula-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dracula> ;
+    dcterms:title "Dracula - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-i-am-legend> a graphlist:SelectionEntry ;
+    graphlist:entity </book/i-am-legend#id> ;
+    graphlist:rationale "Richard Matheson's 1954 post-apocalyptic horror novel, which inspired the modern development of zombie and vampire literature."@en ;
+    graphlist:citation </books/horror#citation-i-am-legend-1> .
+
+</books/horror#citation-i-am-legend-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I_Am_Legend_(novel)> ;
+    dcterms:title "I Am Legend (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-it> a graphlist:SelectionEntry ;
+    graphlist:entity </book/it#id> ;
+    graphlist:rationale "Stephen King's 1986 horror novel about seven children in Derry, Maine, which won the British Fantasy Award in 1987."@en ;
+    graphlist:citation </books/horror#citation-it-1> .
+
+</books/horror#citation-it-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/It_(novel)> ;
+    dcterms:title "It (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-mexican-gothic> a graphlist:SelectionEntry ;
+    graphlist:entity </book/mexican-gothic#id> ;
+    graphlist:rationale "Silvia Moreno-Garcia's 2020 gothic horror novel, which won the Locus Award for Best Horror Novel and the British Fantasy Award for Best Horror Novel."@en ;
+    graphlist:citation </books/horror#citation-mexican-gothic-1> .
+
+</books/horror#citation-mexican-gothic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mexican_Gothic> ;
+    dcterms:title "Mexican Gothic - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-pet-sematary> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pet-sematary#id> ;
+    graphlist:rationale "Stephen King's 1983 horror novel about a family living near a pet cemetery, nominated for the World Fantasy Award for Best Novel in 1984."@en ;
+    graphlist:citation </books/horror#citation-pet-sematary-1> .
+
+</books/horror#citation-pet-sematary-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pet_Sematary> ;
+    dcterms:title "Pet Sematary - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-rosemarys-baby> a graphlist:SelectionEntry ;
+    graphlist:entity </book/rosemarys-baby#id> ;
+    graphlist:rationale "Ira Levin's 1967 horror novel, the best-selling horror novel of the 1960s with over four million copies sold."@en ;
+    graphlist:citation </books/horror#citation-rosemarys-baby-1> .
+
+</books/horror#citation-rosemarys-baby-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rosemary's_Baby_(novel)> ;
+    dcterms:title "Rosemary's Baby (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-the-haunting-of-hill-house> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-haunting-of-hill-house#id> ;
+    graphlist:rationale "Shirley Jackson's 1959 gothic horror novel, a finalist for the National Book Award."@en ;
+    graphlist:citation </books/horror#citation-the-haunting-of-hill-house-1> .
+
+</books/horror#citation-the-haunting-of-hill-house-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Haunting_of_Hill_House> ;
+    dcterms:title "The Haunting of Hill House - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-the-shining> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-shining#id> ;
+    graphlist:rationale "Stephen King's 1977 horror novel set in the Overlook Hotel, his first hardcover bestseller, which established him in the horror genre."@en ;
+    graphlist:citation </books/horror#citation-the-shining-1> .
+
+</books/horror#citation-the-shining-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Shining_(novel)> ;
+    dcterms:title "The Shining (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/horror#entry-the-turn-of-the-screw> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-turn-of-the-screw#id> ;
+    graphlist:rationale "Henry James's 1898 gothic horror novella about a governess at a remote country house, the subject of a century of critical analysis."@en ;
+    graphlist:citation </books/horror#citation-the-turn-of-the-screw-1> .
+
+</books/horror#citation-the-turn-of-the-screw-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Turn_of_the_Screw> ;
+    dcterms:title "The Turn of the Screw - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/jameson#id> a schema:Organization ;
+    schema:name "Jameson"@en ;
+    schema:url <https://www.jamesonwhiskey.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2482> .

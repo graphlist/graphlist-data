@@ -1,0 +1,4 @@
+</company/glencore#id> a schema:Organization ;
+    schema:name "Glencore"@en ;
+    schema:url <https://www.glencore.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q169339> .

@@ -1,0 +1,4 @@
+</company/moet-and-chandon#id> a schema:Organization ;
+    schema:name "Moët & Chandon"@en ;
+    schema:url <https://www.moet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q699529> .

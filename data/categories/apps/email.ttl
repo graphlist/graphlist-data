@@ -1,0 +1,114 @@
+</apps/email#id> a graphlist:Category ;
+    skos:prefLabel "Email Services"@en ;
+    schema:description "Email services for personal and work use, from large free services to paid and encrypted providers."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Communication"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1273203> ;
+    skos:related </apps/messaging#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/email#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/email#id> ;
+    graphlist:inclusionCriteria "Email services that individuals can sign up for, described as email, webmail or mailbox providers in independent reference sources, and offered today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/email#entry-fastmail> ,
+                 </apps/email#entry-gmail> ,
+                 </apps/email#entry-gmx-mail> ,
+                 </apps/email#entry-mail-com> ,
+                 </apps/email#entry-mailbox> ,
+                 </apps/email#entry-outlook-com> ,
+                 </apps/email#entry-proton-mail> ,
+                 </apps/email#entry-tuta> ,
+                 </apps/email#entry-yahoo-mail> .
+
+</apps/email#entry-fastmail> a graphlist:SelectionEntry ;
+    graphlist:entity </app/fastmail#id> ;
+    graphlist:rationale "A subscription-based email hosting company based in Melbourne, Australia, which also operates the mailing list service Topicbox and the email service Pobox."@en ;
+    graphlist:citation </apps/email#citation-fastmail-1> .
+
+</apps/email#citation-fastmail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fastmail> ;
+    dcterms:title "Fastmail - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-gmail> a graphlist:SelectionEntry ;
+    graphlist:entity </app/gmail#id> ;
+    graphlist:rationale "A mailbox provider by Google, accessible through a web browser, mobile app or third-party email clients, launched as a beta in 2004."@en ;
+    graphlist:citation </apps/email#citation-gmail-1> .
+
+</apps/email#citation-gmail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gmail> ;
+    dcterms:title "Gmail - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-gmx-mail> a graphlist:SelectionEntry ;
+    graphlist:entity </app/gmx-mail#id> ;
+    graphlist:rationale "A free, advertising-supported email service from Germany, founded in 1997 and a subsidiary of Ionos SE."@en ;
+    graphlist:citation </apps/email#citation-gmx-mail-1> .
+
+</apps/email#citation-gmx-mail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GMX_Mail> ;
+    dcterms:title "GMX Mail - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-mail-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/mail-com#id> ;
+    graphlist:rationale "A web portal and web-based email service provider headquartered in Philadelphia and part of the United Internet Group of Montabaur, Germany."@en ;
+    graphlist:citation </apps/email#citation-mail-com-1> .
+
+</apps/email#citation-mail-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mail.com> ;
+    dcterms:title "Mail.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-mailbox> a graphlist:SelectionEntry ;
+    graphlist:entity </app/mailbox#id> ;
+    graphlist:rationale "A paid, encrypted email hosting service offered by Heinlein Hosting GmbH in Germany, which also offers calendar, video conferencing and cloud storage."@en ;
+    graphlist:citation </apps/email#citation-mailbox-1> .
+
+</apps/email#citation-mailbox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mailbox_(email)> ;
+    dcterms:title "Mailbox (email) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-outlook-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/outlook-com#id> ;
+    graphlist:rationale "A free personal email service offered by Microsoft, founded in 1995 as Hotmail, with mail, calendaring, contacts and tasks."@en ;
+    graphlist:citation </apps/email#citation-outlook-com-1> .
+
+</apps/email#citation-outlook-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Outlook.com> ;
+    dcterms:title "Outlook.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-proton-mail> a graphlist:SelectionEntry ;
+    graphlist:entity </app/proton-mail#id> ;
+    graphlist:rationale "An end-to-end encrypted email hosting service launched in 2014 and headquartered in Geneva, Switzerland, operated by Proton AG."@en ;
+    graphlist:citation </apps/email#citation-proton-mail-1> .
+
+</apps/email#citation-proton-mail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Proton_Mail> ;
+    dcterms:title "Proton Mail - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-tuta> a graphlist:SelectionEntry ;
+    graphlist:entity </app/tuta#id> ;
+    graphlist:rationale "An end-to-end encrypted email and calendar service, formerly Tutanota, run by Tutao GmbH, a German company established in 2011."@en ;
+    graphlist:citation </apps/email#citation-tuta-1> .
+
+</apps/email#citation-tuta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tuta_(email)> ;
+    dcterms:title "Tuta (email) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/email#entry-yahoo-mail> a graphlist:SelectionEntry ;
+    graphlist:entity </app/yahoo-mail#id> ;
+    graphlist:rationale "A mailbox provider by Yahoo, launched on October 8, 1997, accessible through a web browser, mobile app or third-party email clients."@en ;
+    graphlist:citation </apps/email#citation-yahoo-mail-1> .
+
+</apps/email#citation-yahoo-mail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yahoo_Mail> ;
+    dcterms:title "Yahoo Mail - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/foster-and-partners#id> a schema:Organization ;
+    schema:name "Foster + Partners"@en ;
+    schema:url <https://www.fosterandpartners.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1208016> .

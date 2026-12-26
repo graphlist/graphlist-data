@@ -1,0 +1,105 @@
+# A merge to main rebuilds and redeploys the site (Req 17.8). The Vercel
+# deploy hook URL is a secret: store it as VERCEL_DEPLOY_HOOK in this
+# repository's Actions secrets, never in a file.
+#
+# After the deploy is live, changed pages are sent to IndexNow (Bing, Yandex,
+# Seznam, Naver and others share submissions), so AI search tools that rely on
+# those indexes see new and corrected lists quickly. The IndexNow key is public
+# by design: the site serves it at https://graphlist.net/<key>.txt.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      submit_all:
+        description: "Send every sitemap URL to IndexNow (for a first submission), not only changed ones"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: true # only the newest data needs to be built
+
+env:
+  SITE: https://graphlist.net
+  INDEXNOW_KEY: d61593757e023ee761528f5b9fda025e
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Save the current sitemap
+        run: curl --silent --max-time 30 "${SITE}/sitemap.xml" > old-sitemap.xml || true
+
+      - name: Call the Vercel deploy hook
+        id: hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "${HOOK}" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK is not set; the site was not redeployed. See the setup notes (task 15, step 6)."
+            echo "triggered=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          curl --fail --silent --show-error --max-time 30 -X POST "${HOOK}" > /dev/null
+          echo "Deploy triggered for ${GITHUB_SHA}."
+          echo "triggered=true" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for the new sitemap
+        id: wait
+        if: steps.hook.outputs.triggered == 'true' && !inputs.submit_all
+        run: |
+          # Up to 25 minutes, checking every 30 seconds. A data change that changes no
+          # page date leaves the sitemap as it was; then nothing is sent.
+          for i in $(seq 1 50); do
+            sleep 30
+            curl --silent --max-time 30 "${SITE}/sitemap.xml" > new-sitemap.xml || continue
+            if ! cmp -s old-sitemap.xml new-sitemap.xml && grep -q "<urlset" new-sitemap.xml; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"; echo "Sitemap changed after $((i * 30)) s."; exit 0
+            fi
+          done
+          echo "::notice::The sitemap did not change within 25 minutes; nothing sent to IndexNow."
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+
+      - name: Send changed pages to IndexNow
+        if: steps.wait.outputs.changed == 'true' || inputs.submit_all
+        env:
+          SUBMIT_ALL: ${{ inputs.submit_all }}
+        run: |
+          [ -s new-sitemap.xml ] || curl --silent --max-time 30 "${SITE}/sitemap.xml" > new-sitemap.xml
+          python3 - <<'EOF'
+          import datetime, json, os, re, urllib.request
+          def entries(path):
+              try: x = open(path, encoding='utf-8').read()
+              except FileNotFoundError: return {}
+              out = {}
+              for u in re.findall(r'<url>([\s\S]*?)</url>', x):
+                  loc = re.search(r'<loc>([^<]+)</loc>', u)
+                  mod = re.search(r'<lastmod>([^<]+)</lastmod>', u)
+                  if loc: out[loc.group(1)] = mod.group(1)[:10] if mod else ''
+              return out
+          old, new = entries('old-sitemap.xml'), entries('new-sitemap.xml')
+          recent = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+          if os.environ.get('SUBMIT_ALL') == 'true':
+              urls = sorted(new)
+          else:
+              # New or changed pages, plus anything dated in the last two days (covers a run
+              # that a newer merge cancelled before it could send its pages).
+              urls = sorted(u for u, m in new.items() if old.get(u) != m or (m and m >= recent))
+          print(f'{len(urls)} of {len(new)} sitemap URLs to send.')
+          site, key = os.environ['SITE'], os.environ['INDEXNOW_KEY']
+          host = site.split('://', 1)[1]
+          for i in range(0, len(urls), 10000):
+              body = json.dumps({'host': host, 'key': key, 'keyLocation': f'{site}/{key}.txt', 'urlList': urls[i:i + 10000]}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r: print(f'IndexNow: HTTP {r.status} for {len(urls[i:i + 10000])} URLs.')
+              except Exception as e:
+                  print(f'::warning::IndexNow submission failed: {e}')
+          EOF

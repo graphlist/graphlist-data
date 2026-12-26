@@ -1,0 +1,4 @@
+</company/williams#id> a schema:Organization ;
+    schema:name "Williams Companies"@en ;
+    schema:url <http://www.williams.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q930639> .

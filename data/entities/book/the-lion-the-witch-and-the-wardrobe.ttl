@@ -1,0 +1,3 @@
+</book/the-lion-the-witch-and-the-wardrobe#id> a schema:Book ;
+    schema:name "The Lion, the Witch and the Wardrobe"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q485093> .

@@ -1,0 +1,81 @@
+</companies/enterprise-software#id> a graphlist:Category ;
+    skos:prefLabel "Enterprise Software Companies"@en ;
+    schema:description "Companies whose software runs the business, finance, sales and data operations of large organizations."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software companies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5829> ;
+    graphlist:memberType schema:Organization .
+
+</companies/enterprise-software#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/enterprise-software#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is software sold to businesses and governments, among the best known in their field and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/enterprise-software#entry-atlassian> ,
+                 </companies/enterprise-software#entry-palantir> ,
+                 </companies/enterprise-software#entry-salesforce> ,
+                 </companies/enterprise-software#entry-sap> ,
+                 </companies/enterprise-software#entry-servicenow> ,
+                 </companies/enterprise-software#entry-workday> .
+
+</companies/enterprise-software#entry-atlassian> a graphlist:SelectionEntry ;
+    graphlist:entity </company/atlassian#id> ;
+    graphlist:rationale "A software company headquartered in Sydney, founded in 2002, specializing in collaboration tools for software development and project management, with over 300,000 customers in more than 200 countries and territories."@en ;
+    graphlist:citation </companies/enterprise-software#citation-atlassian-1> .
+
+</companies/enterprise-software#citation-atlassian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Atlassian> ;
+    dcterms:title "Atlassian - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/enterprise-software#entry-palantir> a graphlist:SelectionEntry ;
+    graphlist:entity </company/palantir#id> ;
+    graphlist:rationale "An American company founded in 2003 that develops data integration and analytics software for government agencies, international organizations and private companies."@en ;
+    graphlist:citation </companies/enterprise-software#citation-palantir-1> .
+
+</companies/enterprise-software#citation-palantir-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Palantir_Technologies> ;
+    dcterms:title "Palantir Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/enterprise-software#entry-salesforce> a graphlist:SelectionEntry ;
+    graphlist:entity </company/salesforce#id> ;
+    graphlist:rationale "An American software company in San Francisco that develops customer relationship management software, sold as a subscription (software as a service)."@en ;
+    graphlist:citation </companies/enterprise-software#citation-salesforce-1> .
+
+</companies/enterprise-software#citation-salesforce-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Salesforce> ;
+    dcterms:title "Salesforce - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/enterprise-software#entry-sap> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sap#id> ;
+    graphlist:rationale "A German software company in Walldorf, founded in 1972 by five former IBM engineers, and the world's largest vendor of enterprise software."@en ;
+    graphlist:citation </companies/enterprise-software#citation-sap-1> .
+
+</companies/enterprise-software#citation-sap-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SAP> ;
+    dcterms:title "SAP - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/enterprise-software#entry-servicenow> a graphlist:SelectionEntry ;
+    graphlist:entity </company/servicenow#id> ;
+    graphlist:rationale "An American software company, founded in 2003 by Fred Luddy, that supplies cloud computing platforms for creating and managing automated business workflows."@en ;
+    graphlist:citation </companies/enterprise-software#citation-servicenow-1> .
+
+</companies/enterprise-software#citation-servicenow-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ServiceNow> ;
+    dcterms:title "ServiceNow - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/enterprise-software#entry-workday> a graphlist:SelectionEntry ;
+    graphlist:entity </company/workday#id> ;
+    graphlist:rationale "An American cloud-based provider of financial management and human capital management software, founded by former PeopleSoft executives David Duffield and Aneel Bhusri."@en ;
+    graphlist:citation </companies/enterprise-software#citation-workday-1> .
+
+</companies/enterprise-software#citation-workday-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Workday,_Inc.> ;
+    dcterms:title "Workday, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

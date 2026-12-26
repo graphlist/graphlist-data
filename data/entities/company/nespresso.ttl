@@ -1,0 +1,4 @@
+</company/nespresso#id> a schema:Organization ;
+    schema:name "Nespresso"@en ;
+    schema:url <https://www.nespresso.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q301301> .

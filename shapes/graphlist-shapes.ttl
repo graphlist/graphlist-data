@@ -1,0 +1,269 @@
+# SHACL Core shapes for the Graph_Source.
+#
+# Like ontology/graphlist.ttl, this file uses relative IRIs resolved against
+# `ontologyIri` from config, so `graphlist:` is the vocabulary namespace and
+# `gls:` resolves to <https://graphlist.net/shapes#>.
+#
+# Rules SHACL Core cannot express (file layout, slug collisions, cycles,
+# Schema.org subclassing, future dates, undefined graphlist: terms, …) are TypeScript
+# checks in tools/src/checks/. Shapes are not part of the published dataset,
+# so blank nodes are fine here.
+
+@prefix graphlist:     <#> .
+@prefix gls:     <shapes#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema:  <https://schema.org/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+
+# ---------------------------------------------------------------- Category (Req 6.5, 8.1, 13.3; topic, sector and country: task 23.1)
+
+gls:CategoryShape a sh:NodeShape ;
+    sh:targetClass graphlist:Category ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "A Category needs exactly one English name (skos:prefLabel)." ] ;
+    sh:property [
+        sh:path schema:description ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ; sh:maxLength 160 ;
+        sh:message "A Category needs exactly one English description of at most 160 characters." ] ;
+    sh:property [
+        sh:path graphlist:memberType ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:pattern "^https://schema\\.org/[A-Z]" ;
+        sh:message "A Category needs exactly one graphlist:memberType, a Schema.org class." ] ;
+    sh:property [
+        sh:path skos:broader ; sh:class graphlist:Category ;
+        sh:message "skos:broader must point to an existing Category." ] ;
+    sh:property [
+        sh:path skos:related ; sh:class graphlist:Category ;
+        sh:message "skos:related must point to an existing Category." ] ;
+    sh:property [
+        sh:path skos:narrower ; sh:maxCount 0 ;
+        sh:message "Do not write skos:narrower; state skos:broader on the child instead." ] ;
+    sh:property [
+        sh:path graphlist:topic ; sh:minCount 1 ; sh:maxCount 1 ; sh:class graphlist:Topic ;
+        sh:message "A Category needs exactly one home graphlist:topic pointing to a Topic." ] ;
+    sh:property [
+        sh:path graphlist:sector ; sh:maxCount 1 ; sh:class graphlist:Sector ;
+        sh:message "A Category may have at most one graphlist:sector, pointing to a Sector." ] ;
+    sh:property [
+        sh:path graphlist:group ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "A Category may have at most one English graphlist:group heading." ] ;
+    sh:property [
+        sh:path graphlist:countryCode ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[a-z]{2}$" ;
+        sh:message "graphlist:countryCode must be one lowercase two-letter ISO 3166-1 code, as a string." ] ;
+    sh:property gls:CloseMatchProperty ;
+    sh:property gls:PreviousSlugProperty .
+
+gls:CloseMatchProperty
+    sh:path skos:closeMatch ; sh:nodeKind sh:IRI ; sh:pattern "^https?://" ;
+    sh:message "skos:closeMatch must point to an http(s) concept IRI, for example a NACE or CPV code." .
+
+# ---------------------------------------------------------------- Topic and Sector (task 23.1)
+
+gls:TopicShape a sh:NodeShape ;
+    sh:targetClass graphlist:Topic ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "A Topic needs exactly one English name (skos:prefLabel)." ] ;
+    sh:property [
+        sh:path schema:description ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ; sh:maxLength 160 ;
+        sh:message "A Topic needs exactly one English description of at most 160 characters." ] .
+
+gls:SectorShape a sh:NodeShape ;
+    sh:targetClass graphlist:Sector ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "A Sector needs exactly one English name (skos:prefLabel)." ] ;
+    sh:property [
+        sh:path schema:description ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ; sh:maxLength 160 ;
+        sh:message "A Sector needs exactly one English description of at most 160 characters." ] ;
+    sh:property [
+        sh:path graphlist:topic ; sh:minCount 1 ; sh:maxCount 1 ; sh:class graphlist:Topic ;
+        sh:message "A Sector needs exactly one graphlist:topic pointing to a Topic." ] ;
+    sh:property [
+        sh:path skos:exactMatch ; sh:nodeKind sh:IRI ; sh:pattern "^https?://" ;
+        sh:message "skos:exactMatch must point to an http(s) concept IRI, for example a NACE section." ] ;
+    sh:property gls:CloseMatchProperty ;
+    sh:property gls:PreviousSlugProperty .
+
+gls:PreviousSlugProperty
+    sh:path graphlist:previousSlug ; sh:datatype xsd:string ;
+    sh:pattern "^[a-z0-9]+(-[a-z0-9]+)*$" ;
+    sh:message "A previous slug may contain only a-z, 0-9 and single hyphens." .
+
+# ---------------------------------------------------------------- Selection (Req 1.14, 8.2–8.8)
+
+gls:SelectionShape a sh:NodeShape ;
+    sh:targetClass graphlist:Selection ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path graphlist:forCategory ; sh:minCount 1 ; sh:maxCount 1 ; sh:class graphlist:Category ;
+        sh:message "A Selection needs exactly one graphlist:forCategory pointing to a Category." ] ;
+    sh:property [
+        sh:path graphlist:hasEntry ; sh:minCount 5 ; sh:maxCount 12 ; sh:class graphlist:SelectionEntry ;
+        sh:message "A Selection needs between 5 and 12 entries." ] ;
+    sh:property [
+        sh:path graphlist:citation ; sh:maxCount 3 ; sh:class graphlist:Citation ;
+        sh:message "A Selection may cite at most 3 recognition sources." ] ;
+    sh:property [
+        sh:path graphlist:inclusionCriteria ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ; sh:minLength 80 ;
+        sh:message "A Selection needs exactly one English inclusion criteria text of at least 80 characters." ] ;
+    sh:property [
+        sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "A Selection needs exactly one curator (prov:wasAttributedTo)." ] ;
+    sh:property [
+        sh:path dcterms:created ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ;
+        sh:message "A Selection needs exactly one creation date (dcterms:created) as xsd:date." ] ;
+    sh:property [
+        sh:path schema:lastReviewed ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ;
+        sh:message "A Selection needs exactly one last-reviewed date (schema:lastReviewed) as xsd:date." ] ;
+    sh:property [
+        sh:path schema:position ; sh:maxCount 0 ;
+        sh:message "Selections are unordered; schema:position is not allowed." ] .
+
+# ---------------------------------------------------------------- Selection entry (Req 8.9–8.11, 6.4)
+
+gls:SelectionEntryShape a sh:NodeShape ;
+    sh:targetClass graphlist:SelectionEntry ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path graphlist:entity ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "An entry needs exactly one graphlist:entity." ] ;
+    sh:property [
+        sh:path graphlist:rationale ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ; sh:minLength 40 ;
+        sh:message "An entry needs exactly one English rationale of at least 40 characters." ] ;
+    sh:property [
+        sh:path graphlist:citation ; sh:minCount 1 ; sh:class graphlist:Citation ;
+        sh:message "Every entry needs at least one citation." ] ;
+    sh:property [
+        sh:path schema:position ; sh:maxCount 0 ;
+        sh:message "Entries are unordered; schema:position is not allowed." ] .
+
+# ---------------------------------------------------------------- Citation (Req 8.12)
+
+gls:CitationShape a sh:NodeShape ;
+    sh:targetClass graphlist:Citation ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path graphlist:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+        sh:pattern "^https?://" ;
+        sh:message "A Citation needs exactly one graphlist:source, an http(s) URL." ] ;
+    sh:property [
+        sh:path dcterms:title ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ; sh:minLength 1 ;
+        sh:message "A Citation needs exactly one title (dcterms:title)." ] ;
+    sh:property [
+        sh:path graphlist:accessed ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ;
+        sh:message "A Citation needs exactly one access date (graphlist:accessed) as xsd:date." ] .
+
+# ---------------------------------------------------------------- Entity (Req 6.6, 6.8, 6.9, 7.1–7.4, 7.10)
+
+gls:EntityShape a sh:NodeShape ;
+    sh:targetObjectsOf graphlist:entity ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path rdf:type ; sh:minCount 1 ; sh:pattern "^https://schema\\.org/[A-Z]" ;
+        sh:message "An Entity needs at least one Schema.org type, and only Schema.org types." ] ;
+    sh:property [
+        sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "An Entity needs exactly one English name (schema:name)." ] ;
+    sh:property [
+        sh:path schema:url ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:pattern "^https?://" ;
+        sh:message "schema:url must be a single http(s) URL." ] ;
+    sh:property [
+        sh:path owl:sameAs ; sh:nodeKind sh:IRI ;
+        sh:pattern "^(http://www\\.wikidata\\.org/entity/Q[0-9]+|http://dbpedia\\.org/resource/.+)$" ;
+        sh:message "owl:sameAs must use the canonical form http://www.wikidata.org/entity/Q… or http://dbpedia.org/resource/…" ] ;
+    sh:property [
+        sh:path owl:sameAs ;
+        sh:qualifiedValueShape [ sh:pattern "^http://www\\.wikidata\\.org/entity/" ] ;
+        sh:qualifiedMaxCount 1 ;
+        sh:message "An Entity may link to at most one Wikidata item." ] ;
+    sh:property [
+        sh:path schema:isbn ; sh:datatype xsd:string ; sh:pattern "^[0-9]{13}$" ;
+        sh:message "schema:isbn must be a 13-digit ISBN without hyphens, as a string." ] ;
+    sh:property [
+        sh:path schema:provider ; sh:nodeKind sh:IRI ;
+        sh:message "schema:provider must point to a Graphlist thing, for example </company/{slug}#id>." ] ;
+    sh:property [
+        sh:path schema:author ; sh:nodeKind sh:IRI ;
+        sh:message "schema:author must point to a Graphlist person, for example </person/{slug}#id>." ] ;
+    sh:property [
+        sh:path graphlist:previousType ; sh:datatype xsd:string ;
+        sh:pattern "^[a-z0-9]+(-[a-z0-9]+)*$" ;
+        sh:message "A previous type may contain only a-z, 0-9 and single hyphens." ] ;
+    sh:property gls:PreviousSlugProperty .
+
+# sh:severity must sit on the property shape: a node shape's severity does not
+# propagate to its property shapes.
+gls:EntityWikidataWarningShape a sh:NodeShape ;
+    sh:targetObjectsOf graphlist:entity ;
+    sh:property [
+        sh:path owl:sameAs ; sh:severity sh:Warning ;
+        sh:qualifiedValueShape [ sh:pattern "^http://www\\.wikidata\\.org/entity/Q[0-9]+$" ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "No Wikidata link (owl:sameAs) for this Entity." ] .
+
+# ---------------------------------------------------------------- Price model (Req 18.10, 18.11)
+# Targets every thing that states one, listed or not. Whether it is an app, and
+# the checked date's presence and build-date rule, are the price-model check.
+
+gls:PriceModelShape a sh:NodeShape ;
+    sh:targetSubjectsOf graphlist:priceModel , graphlist:priceModelChecked ;
+    sh:property [
+        sh:path graphlist:priceModel ; sh:maxCount 1 ; sh:datatype xsd:string ;
+        sh:in ( "free" "freemium" "paid" "subscription" ) ;
+        sh:message "graphlist:priceModel must be one of \"free\", \"freemium\", \"paid\" or \"subscription\", as a string." ] ;
+    sh:property [
+        sh:path graphlist:priceModelChecked ; sh:maxCount 1 ; sh:datatype xsd:date ;
+        sh:message "graphlist:priceModelChecked must be one date (xsd:date)." ] .
+
+# ---------------------------------------------------------------- Person, as an author (Req 18.14)
+
+gls:PersonShape a sh:NodeShape ;
+    sh:targetObjectsOf schema:author ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path rdf:type ; sh:hasValue schema:Person ;
+        sh:message "schema:author must point to a person typed schema:Person, at /person/{slug}#id." ] ;
+    sh:property [
+        sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ; sh:languageIn ( "en" ) ;
+        sh:message "A person needs exactly one English name (schema:name)." ] ;
+    sh:property [
+        sh:path owl:sameAs ; sh:nodeKind sh:IRI ;
+        sh:pattern "^(http://www\\.wikidata\\.org/entity/Q[0-9]+|http://dbpedia\\.org/resource/.+)$" ;
+        sh:message "owl:sameAs must use the canonical form http://www.wikidata.org/entity/Q… or http://dbpedia.org/resource/…" ] ;
+    sh:property [
+        sh:path owl:sameAs ; sh:severity sh:Warning ;
+        sh:qualifiedValueShape [ sh:pattern "^http://www\\.wikidata\\.org/entity/Q[0-9]+$" ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "A person should link to exactly one Wikidata item (owl:sameAs)." ] ;
+    sh:property gls:PreviousSlugProperty .
+
+# ---------------------------------------------------------------- Curator (Req 8.3, 8.4)
+
+gls:CuratorShape a sh:NodeShape ;
+    sh:targetObjectsOf prov:wasAttributedTo ;
+    sh:nodeKind sh:IRI ;
+    sh:xone ( [ sh:class prov:Person ] [ sh:class prov:SoftwareAgent ] ) ;
+    sh:message "A Curator must be typed as exactly one of prov:Person or prov:SoftwareAgent." ;
+    sh:property [
+        sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ;
+        sh:message "A Curator needs exactly one name (schema:name)." ] .

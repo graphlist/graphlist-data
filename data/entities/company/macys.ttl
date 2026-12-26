@@ -1,0 +1,4 @@
+</company/macys#id> a schema:Organization ;
+    schema:name "Macy's"@en ;
+    schema:url <https://www.macys.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q629269> .

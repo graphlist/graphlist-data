@@ -1,0 +1,92 @@
+</companies/wineries#id> a graphlist:Category ;
+    skos:prefLabel "Wineries"@en ;
+    schema:description "Wine estates and producers from France, Italy, Chile, Australia and the United States."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1102> ;
+    graphlist:memberType schema:Organization .
+
+</companies/wineries#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/wineries#id> ;
+    graphlist:inclusionCriteria "Wine producers and estates with international distribution, described as wineries or wine companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/wineries#entry-antinori> ,
+                 </companies/wineries#entry-chateau-lafite-rothschild> ,
+                 </companies/wineries#entry-chateau-margaux> ,
+                 </companies/wineries#entry-concha-y-toro> ,
+                 </companies/wineries#entry-gallo> ,
+                 </companies/wineries#entry-moet-and-chandon> ,
+                 </companies/wineries#entry-penfolds> .
+
+</companies/wineries#entry-antinori> a graphlist:SelectionEntry ;
+    graphlist:entity </company/antinori#id> ;
+    graphlist:rationale "An Italian wine company in Florence whose history goes back to 1385, central to the \"Super-Tuscan\" revolution of the 1970s."@en ;
+    graphlist:citation </companies/wineries#citation-antinori-1> .
+
+</companies/wineries#citation-antinori-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Antinori> ;
+    dcterms:title "Antinori - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-chateau-lafite-rothschild> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chateau-lafite-rothschild#id> ;
+    graphlist:rationale "A Bordeaux wine estate in Pauillac, owned by members of the Rothschild family since the 19th century and rated a First Growth in the 1855 classification."@en ;
+    graphlist:citation </companies/wineries#citation-chateau-lafite-rothschild-1> .
+
+</companies/wineries#citation-chateau-lafite-rothschild-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafite_Rothschild> ;
+    dcterms:title "Château Lafite Rothschild - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-chateau-margaux> a graphlist:SelectionEntry ;
+    graphlist:entity </company/chateau-margaux#id> ;
+    graphlist:rationale "A Bordeaux wine estate in Margaux-Cantenac that achieved Premier cru status in the Bordeaux classification."@en ;
+    graphlist:citation </companies/wineries#citation-chateau-margaux-1> .
+
+</companies/wineries#citation-chateau-margaux-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ch%C3%A2teau_Margaux> ;
+    dcterms:title "Château Margaux - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-concha-y-toro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/concha-y-toro#id> ;
+    graphlist:rationale "A Chilean wine company that sold more than 33 million cases a year in 2014, distributed in 135 countries."@en ;
+    graphlist:citation </companies/wineries#citation-concha-y-toro-1> .
+
+</companies/wineries#citation-concha-y-toro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Concha_y_Toro> ;
+    dcterms:title "Concha y Toro - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-gallo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gallo#id> ;
+    graphlist:rationale "An American wine producer and distributor in Modesto, California, founded in 1933 by Ernest and Julio Gallo."@en ;
+    graphlist:citation </companies/wineries#citation-gallo-1> .
+
+</companies/wineries#citation-gallo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gallo_(winery)> ;
+    dcterms:title "Gallo (winery) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-moet-and-chandon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moet-and-chandon#id> ;
+    graphlist:rationale "A French champagne house and part of LVMH Moët Hennessy Louis Vuitton."@en ;
+    graphlist:citation </companies/wineries#citation-moet-and-chandon-1> .
+
+</companies/wineries#citation-moet-and-chandon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mo%C3%ABt_%26_Chandon> ;
+    dcterms:title "Moët & Chandon - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/wineries#entry-penfolds> a graphlist:SelectionEntry ;
+    graphlist:entity </company/penfolds#id> ;
+    graphlist:rationale "An Australian wine producer founded in Adelaide in 1844 by Christopher Rawson Penfold and his wife Mary."@en ;
+    graphlist:citation </companies/wineries#citation-penfolds-1> .
+
+</companies/wineries#citation-penfolds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Penfolds> ;
+    dcterms:title "Penfolds - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

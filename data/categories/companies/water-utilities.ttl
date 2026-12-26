@@ -1,0 +1,93 @@
+</companies/water-utilities#id> a graphlist:Category ;
+    skos:prefLabel "Water Utilities"@en ;
+    schema:description "Companies that supply drinking water and treat wastewater for homes and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Water"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3600> ;
+    skos:related </companies/utilities#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/water-utilities#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/water-utilities#id> ;
+    graphlist:inclusionCriteria "Water supply and wastewater utilities serving large populations, described as water utilities or water companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/water-utilities#entry-agbar> ,
+                 </companies/water-utilities#entry-american-water-works> ,
+                 </companies/water-utilities#entry-pennon> ,
+                 </companies/water-utilities#entry-sabesp> ,
+                 </companies/water-utilities#entry-severn-trent> ,
+                 </companies/water-utilities#entry-united-utilities> ,
+                 </companies/water-utilities#entry-veolia> .
+
+</companies/water-utilities#entry-agbar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agbar#id> ;
+    graphlist:rationale "A Spanish water utility, formerly Aigües de Barcelona, part of Veolia since 2022, operating water services in Spain and Latin America."@en ;
+    graphlist:citation </companies/water-utilities#citation-agbar-1> .
+
+</companies/water-utilities#citation-agbar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aguas_de_Barcelona> ;
+    dcterms:title "Aguas de Barcelona - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-american-water-works> a graphlist:SelectionEntry ;
+    graphlist:entity </company/american-water-works#id> ;
+    graphlist:rationale "An American public utility that provides water and wastewater services to approximately 1,700 communities in 14 states."@en ;
+    graphlist:citation </companies/water-utilities#citation-american-water-works-1> .
+
+</companies/water-utilities#citation-american-water-works-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Water_Works> ;
+    dcterms:title "American Water Works - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-pennon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pennon#id> ;
+    graphlist:rationale "A British water utility company in Exeter, listed on the London Stock Exchange."@en ;
+    graphlist:citation </companies/water-utilities#citation-pennon-1> .
+
+</companies/water-utilities#citation-pennon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pennon_Group> ;
+    dcterms:title "Pennon Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-sabesp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sabesp#id> ;
+    graphlist:rationale "A Brazilian water and waste management company in São Paulo, founded on June 29, 1973, that provides water and sewage services."@en ;
+    graphlist:citation </companies/water-utilities#citation-sabesp-1> .
+
+</companies/water-utilities#citation-sabesp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sabesp> ;
+    dcterms:title "Sabesp - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-severn-trent> a graphlist:SelectionEntry ;
+    graphlist:entity </company/severn-trent#id> ;
+    graphlist:rationale "A water company in Coventry, England, that supplies 4.6 million households and businesses across the Midlands, South West and Wales."@en ;
+    graphlist:citation </companies/water-utilities#citation-severn-trent-1> .
+
+</companies/water-utilities#citation-severn-trent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Severn_Trent> ;
+    dcterms:title "Severn Trent - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-united-utilities> a graphlist:SelectionEntry ;
+    graphlist:entity </company/united-utilities#id> ;
+    graphlist:rationale "The United Kingdom's largest listed water company, founded in 1995 by the merger of North West Water and NORWEB."@en ;
+    graphlist:citation </companies/water-utilities#citation-united-utilities-1> .
+
+</companies/water-utilities#citation-united-utilities-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Utilities> ;
+    dcterms:title "United Utilities - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/water-utilities#entry-veolia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/veolia#id> ;
+    graphlist:rationale "A French company with activities in water management, waste management and energy services, with 215,000 employees in 56 countries in 2025."@en ;
+    graphlist:citation </companies/water-utilities#citation-veolia-1> .
+
+</companies/water-utilities#citation-veolia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veolia> ;
+    dcterms:title "Veolia - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

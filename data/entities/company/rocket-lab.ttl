@@ -1,0 +1,4 @@
+</company/rocket-lab#id> a schema:Organization ;
+    schema:name "Rocket Lab"@en ;
+    schema:url <https://rocketlabcorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q116319> .

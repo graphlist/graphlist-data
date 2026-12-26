@@ -1,0 +1,4 @@
+</company/penske-truck-leasing#id> a schema:Organization ;
+    schema:name "Penske Truck Leasing"@en ;
+    schema:url <http://www.GoPenske.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7164817> .

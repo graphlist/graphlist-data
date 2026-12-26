@@ -1,0 +1,125 @@
+</apps/maps#id> a graphlist:Category ;
+    skos:prefLabel "Maps and Navigation Apps"@en ;
+    schema:description "Map, navigation and public transit apps for driving, walking, cycling and getting around cities."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Everyday"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q128800992> ;
+    skos:related </apps/ride-hailing#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/maps#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/maps#id> ;
+    graphlist:inclusionCriteria "Map, navigation or journey-planning apps available today, described as mapping, navigation or transit apps in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/maps#entry-apple-maps> ,
+                 </apps/maps#entry-citymapper> ,
+                 </apps/maps#entry-google-maps> ,
+                 </apps/maps#entry-here-wego> ,
+                 </apps/maps#entry-mapy-com> ,
+                 </apps/maps#entry-moovit> ,
+                 </apps/maps#entry-organic-maps> ,
+                 </apps/maps#entry-osmand> ,
+                 </apps/maps#entry-sygic> ,
+                 </apps/maps#entry-waze> .
+
+</apps/maps#entry-apple-maps> a graphlist:SelectionEntry ;
+    graphlist:entity </app/apple-maps#id> ;
+    graphlist:rationale "A web mapping service developed by Apple and the default map system of iOS, iPadOS and macOS, with directions for driving, walking, cycling and public transportation."@en ;
+    graphlist:citation </apps/maps#citation-apple-maps-1> .
+
+</apps/maps#citation-apple-maps-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_Maps> ;
+    dcterms:title "Apple Maps - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-citymapper> a graphlist:SelectionEntry ;
+    graphlist:entity </app/citymapper#id> ;
+    graphlist:rationale "A British public transit app and mapping service that shows transport options with live timing between two locations in a supported city."@en ;
+    graphlist:citation </apps/maps#citation-citymapper-1> .
+
+</apps/maps#citation-citymapper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Citymapper> ;
+    dcterms:title "Citymapper - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-google-maps> a graphlist:SelectionEntry ;
+    graphlist:entity </app/google-maps#id> ;
+    graphlist:rationale "A web mapping platform and consumer application developed by Google with satellite imagery, Street View, real-time traffic and route planning."@en ;
+    graphlist:citation </apps/maps#citation-google-maps-1> .
+
+</apps/maps#citation-google-maps-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Google_Maps> ;
+    dcterms:title "Google Maps - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-here-wego> a graphlist:SelectionEntry ;
+    graphlist:entity </app/here-wego#id> ;
+    graphlist:rationale "A web mapping and satellite navigation app for the web and mobile, operated by Here Technologies."@en ;
+    graphlist:citation </apps/maps#citation-here-wego-1> .
+
+</apps/maps#citation-here-wego-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Here_WeGo> ;
+    dcterms:title "Here WeGo - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-mapy-com> a graphlist:SelectionEntry ;
+    graphlist:entity </app/mapy-com#id> ;
+    graphlist:rationale "A map portal and mobile app covering the entire world, known until May 2025 as Mapy.cz."@en ;
+    graphlist:citation </apps/maps#citation-mapy-com-1> .
+
+</apps/maps#citation-mapy-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mapy.com> ;
+    dcterms:title "Mapy.com - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-moovit> a graphlist:SelectionEntry ;
+    graphlist:entity </app/moovit#id> ;
+    graphlist:rationale "An Israel-based mobility service and journey planner app that uses crowdsourced and official public transit data for route planning."@en ;
+    graphlist:citation </apps/maps#citation-moovit-1> .
+
+</apps/maps#citation-moovit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moovit> ;
+    dcterms:title "Moovit - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-organic-maps> a graphlist:SelectionEntry ;
+    graphlist:entity </app/organic-maps#id> ;
+    graphlist:rationale "An offline navigation app that uses map data from OpenStreetMap, designed to work without internet connectivity and without tracking user locations."@en ;
+    graphlist:citation </apps/maps#citation-organic-maps-1> .
+
+</apps/maps#citation-organic-maps-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Organic_Maps> ;
+    dcterms:title "Organic Maps - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-osmand> a graphlist:SelectionEntry ;
+    graphlist:entity </app/osmand#id> ;
+    graphlist:rationale "A free and open-source map and navigation app for Android and iOS that uses the OpenStreetMap database."@en ;
+    graphlist:citation </apps/maps#citation-osmand-1> .
+
+</apps/maps#citation-osmand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OsmAnd> ;
+    dcterms:title "OsmAnd - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-sygic> a graphlist:SelectionEntry ;
+    graphlist:entity </app/sygic#id> ;
+    graphlist:rationale "A Slovak GPS navigation software company based in Bratislava, founded in 2004, that develops navigation software for smartphones and commercial vehicles."@en ;
+    graphlist:citation </apps/maps#citation-sygic-1> .
+
+</apps/maps#citation-sygic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sygic> ;
+    dcterms:title "Sygic - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/maps#entry-waze> a graphlist:SelectionEntry ;
+    graphlist:entity </app/waze#id> ;
+    graphlist:rationale "A subsidiary of Google that provides satellite navigation software for smartphones, with turn-by-turn navigation and user-submitted travel times and route details."@en ;
+    graphlist:citation </apps/maps#citation-waze-1> .
+
+</apps/maps#citation-waze-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waze> ;
+    dcterms:title "Waze - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

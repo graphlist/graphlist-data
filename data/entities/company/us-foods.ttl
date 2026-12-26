@@ -1,0 +1,4 @@
+</company/us-foods#id> a schema:Organization ;
+    schema:name "US Foods"@en ;
+    schema:url <https://www.usfoods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1668265> .

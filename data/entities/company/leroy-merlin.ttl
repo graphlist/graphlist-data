@@ -1,0 +1,4 @@
+</company/leroy-merlin#id> a schema:Organization ;
+    schema:name "Leroy Merlin"@en ;
+    schema:url <https://www.leroymerlin.fr/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q889624> .

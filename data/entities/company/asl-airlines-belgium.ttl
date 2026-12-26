@@ -1,0 +1,4 @@
+</company/asl-airlines-belgium#id> a schema:Organization ;
+    schema:name "ASL Airlines Belgium"@en ;
+    schema:url <http://www.aslairlines.be/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1066031> .

@@ -1,0 +1,4 @@
+</company/volkswagen#id> a schema:Organization ;
+    schema:name "Volkswagen Group"@en ;
+    schema:url <https://www.volkswagenag.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q156578> .

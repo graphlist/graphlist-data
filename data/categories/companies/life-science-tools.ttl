@@ -1,0 +1,91 @@
+</companies/life-science-tools#id> a graphlist:Category ;
+    skos:prefLabel "Life Science Tools Companies"@en ;
+    schema:description "Companies that make laboratory instruments, reagents and software for research and drug development."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Life science tools & services"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/life-science-tools#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/life-science-tools#id> ;
+    graphlist:inclusionCriteria "Companies that make instruments, consumables and software for laboratories and life science research, described as such in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/life-science-tools#entry-agilent> ,
+                 </companies/life-science-tools#entry-bruker> ,
+                 </companies/life-science-tools#entry-danaher> ,
+                 </companies/life-science-tools#entry-illumina> ,
+                 </companies/life-science-tools#entry-revvity> ,
+                 </companies/life-science-tools#entry-thermo-fisher-scientific> ,
+                 </companies/life-science-tools#entry-waters> .
+
+</companies/life-science-tools#entry-agilent> a graphlist:SelectionEntry ;
+    graphlist:entity </company/agilent#id> ;
+    graphlist:rationale "An American company in Santa Clara that provides instruments, software, services and consumables for laboratories, established in 1999 as a spin-off from Hewlett-Packard."@en ;
+    graphlist:citation </companies/life-science-tools#citation-agilent-1> .
+
+</companies/life-science-tools#citation-agilent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Agilent_Technologies> ;
+    dcterms:title "Agilent Technologies - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-bruker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bruker#id> ;
+    graphlist:rationale "An American manufacturer of scientific instruments for molecular and materials research, based in Billerica, Massachusetts."@en ;
+    graphlist:citation </companies/life-science-tools#citation-bruker-1> .
+
+</companies/life-science-tools#citation-bruker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bruker> ;
+    dcterms:title "Bruker - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-danaher> a graphlist:SelectionEntry ;
+    graphlist:entity </company/danaher#id> ;
+    graphlist:rationale "An American healthcare company in Washington, D.C., that develops products for biotechnology, life sciences and diagnostics."@en ;
+    graphlist:citation </companies/life-science-tools#citation-danaher-1> .
+
+</companies/life-science-tools#citation-danaher-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Danaher_Corporation> ;
+    dcterms:title "Danaher Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-illumina> a graphlist:SelectionEntry ;
+    graphlist:entity </company/illumina#id> ;
+    graphlist:rationale "An American biotechnology company in San Diego, incorporated on April 1, 1998, that develops systems for the analysis of genetic variation and biological function."@en ;
+    graphlist:citation </companies/life-science-tools#citation-illumina-1> .
+
+</companies/life-science-tools#citation-illumina-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Illumina,_Inc.> ;
+    dcterms:title "Illumina, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-revvity> a graphlist:SelectionEntry ;
+    graphlist:entity </company/revvity#id> ;
+    graphlist:rationale "A multinational company in Waltham, Massachusetts, in life sciences and diagnostics, formed from the 2022 split of PerkinElmer."@en ;
+    graphlist:citation </companies/life-science-tools#citation-revvity-1> .
+
+</companies/life-science-tools#citation-revvity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Revvity> ;
+    dcterms:title "Revvity - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-thermo-fisher-scientific> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thermo-fisher-scientific#id> ;
+    graphlist:rationale "An American life science and clinical research company in Waltham, Massachusetts, with 2025 revenue of $44.556 billion."@en ;
+    graphlist:citation </companies/life-science-tools#citation-thermo-fisher-scientific-1> .
+
+</companies/life-science-tools#citation-thermo-fisher-scientific-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thermo_Fisher_Scientific> ;
+    dcterms:title "Thermo Fisher Scientific - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/life-science-tools#entry-waters> a graphlist:SelectionEntry ;
+    graphlist:entity </company/waters#id> ;
+    graphlist:rationale "An American company in Milford, Massachusetts, that provides analytical instruments and software for chromatography, mass spectrometry and laboratory informatics."@en ;
+    graphlist:citation </companies/life-science-tools#citation-waters-1> .
+
+</companies/life-science-tools#citation-waters-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waters_Corporation> ;
+    dcterms:title "Waters Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

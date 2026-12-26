@@ -1,0 +1,4 @@
+</company/air-france#id> a schema:Organization ;
+    schema:name "Air France"@en ;
+    schema:url <https://www.airfrance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131005> .

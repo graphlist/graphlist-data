@@ -1,0 +1,92 @@
+</companies/photonics#id> a graphlist:Category ;
+    skos:prefLabel "Optics and Photonics Companies"@en ;
+    schema:description "Companies that make lenses, lasers, optical sensors and other optical and photonic products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Hardware"@en ;
+    skos:related </companies/semiconductor-equipment#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/photonics#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/photonics#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are optical systems, lasers, optical sensors or photonic components, described as optics or photonics companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/photonics#entry-coherent> ,
+                 </companies/photonics#entry-hamamatsu> ,
+                 </companies/photonics#entry-hoya> ,
+                 </companies/photonics#entry-jenoptik> ,
+                 </companies/photonics#entry-nikon> ,
+                 </companies/photonics#entry-thorlabs> ,
+                 </companies/photonics#entry-zeiss> .
+
+</companies/photonics#entry-coherent> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coherent#id> ;
+    graphlist:rationale "An American manufacturer of optical materials and semiconductors, formerly II-VI Incorporated, with 26,622 employees as of 2023."@en ;
+    graphlist:citation </companies/photonics#citation-coherent-1> .
+
+</companies/photonics#citation-coherent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coherent_Corp.> ;
+    dcterms:title "Coherent Corp. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-hamamatsu> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hamamatsu#id> ;
+    graphlist:rationale "A Japanese manufacturer of optical sensors, including photomultiplier tubes, electric light sources and other optical devices and their applied instruments."@en ;
+    graphlist:citation </companies/photonics#citation-hamamatsu-1> .
+
+</companies/photonics#citation-hamamatsu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hamamatsu_Photonics> ;
+    dcterms:title "Hamamatsu Photonics - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-hoya> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hoya#id> ;
+    graphlist:rationale "A Japanese company manufacturing optical products such as photomasks, photomask blanks, hard disk drive platters, and contact lenses and eyeglass lenses for the healthcare market."@en ;
+    graphlist:citation </companies/photonics#citation-hoya-1> .
+
+</companies/photonics#citation-hoya-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hoya_Corporation> ;
+    dcterms:title "Hoya Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-jenoptik> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jenoptik#id> ;
+    graphlist:rationale "A Jena, Germany-based integrated photonics company listed on the Frankfurt Stock Exchange and included in the TecDAX stock index."@en ;
+    graphlist:citation </companies/photonics#citation-jenoptik-1> .
+
+</companies/photonics#citation-jenoptik-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jenoptik> ;
+    dcterms:title "Jenoptik - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-nikon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nikon#id> ;
+    graphlist:rationale "A Japanese manufacturer of optical and precision equipment headquartered in Tokyo, whose businesses include cameras and lenses."@en ;
+    graphlist:citation </companies/photonics#citation-nikon-1> .
+
+</companies/photonics#citation-nikon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nikon> ;
+    dcterms:title "Nikon - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-thorlabs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thorlabs#id> ;
+    graphlist:rationale "An American privately held optical equipment company headquartered in Newton, New Jersey, founded in 1989 by Alex Cable."@en ;
+    graphlist:citation </companies/photonics#citation-thorlabs-1> .
+
+</companies/photonics#citation-thorlabs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thorlabs> ;
+    dcterms:title "Thorlabs - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/photonics#entry-zeiss> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zeiss#id> ;
+    graphlist:rationale "A German manufacturer of optical systems and optoelectronics, founded in Jena in 1846 by the optician Carl Zeiss."@en ;
+    graphlist:citation </companies/photonics#citation-zeiss-1> .
+
+</companies/photonics#citation-zeiss-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zeiss_(company)> ;
+    dcterms:title "Zeiss (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

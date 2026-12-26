@@ -1,0 +1,4 @@
+</company/block#id> a schema:Organization ;
+    schema:name "Block, Inc."@en ;
+    schema:url <https://block.xyz/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110778747> .

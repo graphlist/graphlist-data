@@ -1,0 +1,3 @@
+</book/berserk#id> a schema:Book ;
+    schema:name "Berserk"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18558978> .

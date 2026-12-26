@@ -1,0 +1,4 @@
+</company/lightspeed#id> a schema:Organization ;
+    schema:name "Lightspeed Venture Partners"@en ;
+    schema:url <http://www.lsvp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6546580> .

@@ -1,0 +1,4 @@
+</company/ipsos#id> a schema:Organization ;
+    schema:name "Ipsos"@en ;
+    schema:url <https://www.ipsos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1672300> .

@@ -1,0 +1,4 @@
+</company/skims#id> a schema:Organization ;
+    schema:name "SKIMS"@en ;
+    schema:url <https://skims.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110778161> .

@@ -1,0 +1,125 @@
+</books/childrens-novels#id> a graphlist:Category ;
+    skos:prefLabel "Children's Novels"@en ;
+    schema:description "Novels for young readers that won the Newbery or Carnegie Medal or became lasting classics."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Children's and young adult"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q21615367> ;
+    skos:related </books/picture-books#id> ;
+    graphlist:memberType schema:Book .
+
+</books/childrens-novels#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/childrens-novels#id> ;
+    graphlist:inclusionCriteria "Novels for children that won a major award such as the Newbery Medal or the Carnegie Medal, or that are widely recognised as classics of children's literature in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/childrens-novels#entry-a-wrinkle-in-time> ,
+                 </books/childrens-novels#entry-alices-adventures-in-wonderland> ,
+                 </books/childrens-novels#entry-bridge-to-terabithia> ,
+                 </books/childrens-novels#entry-charlottes-web> ,
+                 </books/childrens-novels#entry-harry-potter-and-the-philosophers-stone> ,
+                 </books/childrens-novels#entry-holes> ,
+                 </books/childrens-novels#entry-island-of-the-blue-dolphins> ,
+                 </books/childrens-novels#entry-northern-lights> ,
+                 </books/childrens-novels#entry-the-giver> ,
+                 </books/childrens-novels#entry-the-lion-the-witch-and-the-wardrobe> .
+
+</books/childrens-novels#entry-a-wrinkle-in-time> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-wrinkle-in-time#id> ;
+    graphlist:rationale "Madeleine L'Engle's 1962 science fantasy novel, which won the Newbery Medal, the Sequoyah Book Award and the Lewis Carroll Shelf Award."@en ;
+    graphlist:citation </books/childrens-novels#citation-a-wrinkle-in-time-1> .
+
+</books/childrens-novels#citation-a-wrinkle-in-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Wrinkle_in_Time> ;
+    dcterms:title "A Wrinkle in Time - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-alices-adventures-in-wonderland> a graphlist:SelectionEntry ;
+    graphlist:entity </book/alices-adventures-in-wonderland#id> ;
+    graphlist:rationale "Lewis Carroll's 1865 children's novel, one of the best-known works of Victorian literature, never out of print and translated into 174 languages."@en ;
+    graphlist:citation </books/childrens-novels#citation-alices-adventures-in-wonderland-1> .
+
+</books/childrens-novels#citation-alices-adventures-in-wonderland-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alice's_Adventures_in_Wonderland> ;
+    dcterms:title "Alice's Adventures in Wonderland - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-bridge-to-terabithia> a graphlist:SelectionEntry ;
+    graphlist:entity </book/bridge-to-terabithia#id> ;
+    graphlist:rationale "Katherine Paterson's 1977 children's novel about fifth-grader Jesse Aarons, which won a Newbery Medal the year after publication."@en ;
+    graphlist:citation </books/childrens-novels#citation-bridge-to-terabithia-1> .
+
+</books/childrens-novels#citation-bridge-to-terabithia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(novel)> ;
+    dcterms:title "Bridge to Terabithia (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-charlottes-web> a graphlist:SelectionEntry ;
+    graphlist:entity </book/charlottes-web#id> ;
+    graphlist:rationale "E. B. White's 1952 children's book about the pig Wilbur and a spider, listed by Publishers Weekly in 2000 as the best-selling children's paperback of all time."@en ;
+    graphlist:citation </books/childrens-novels#citation-charlottes-web-1> .
+
+</books/childrens-novels#citation-charlottes-web-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Charlotte's_Web> ;
+    dcterms:title "Charlotte's Web - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-harry-potter-and-the-philosophers-stone> a graphlist:SelectionEntry ;
+    graphlist:entity </book/harry-potter-and-the-philosophers-stone#id> ;
+    graphlist:rationale "J. K. Rowling's debut novel and the first of the Harry Potter series, translated into 85 other languages and sold in excess of 120 million copies."@en ;
+    graphlist:citation </books/childrens-novels#citation-harry-potter-and-the-philosophers-stone-1> .
+
+</books/childrens-novels#citation-harry-potter-and-the-philosophers-stone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone> ;
+    dcterms:title "Harry Potter and the Philosopher's Stone - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-holes> a graphlist:SelectionEntry ;
+    graphlist:entity </book/holes#id> ;
+    graphlist:rationale "Louis Sachar's 1998 middle grade novel, which won the US National Book Award for Young People's Literature and the 1999 Newbery Medal."@en ;
+    graphlist:citation </books/childrens-novels#citation-holes-1> .
+
+</books/childrens-novels#citation-holes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Holes_(novel)> ;
+    dcterms:title "Holes (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-island-of-the-blue-dolphins> a graphlist:SelectionEntry ;
+    graphlist:entity </book/island-of-the-blue-dolphins#id> ;
+    graphlist:rationale "Scott O'Dell's 1960 novel about a girl stranded alone on an island off California, which won the Newbery Medal in 1961."@en ;
+    graphlist:citation </books/childrens-novels#citation-island-of-the-blue-dolphins-1> .
+
+</books/childrens-novels#citation-island-of-the-blue-dolphins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Island_of_the_Blue_Dolphins> ;
+    dcterms:title "Island of the Blue Dolphins - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-northern-lights> a graphlist:SelectionEntry ;
+    graphlist:entity </book/northern-lights#id> ;
+    graphlist:rationale "Philip Pullman's 1995 fantasy novel, which won the Carnegie Medal and was named the all-time \"Carnegie of Carnegies\" by public vote in 2007."@en ;
+    graphlist:citation </books/childrens-novels#citation-northern-lights-1> .
+
+</books/childrens-novels#citation-northern-lights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Northern_Lights_(Pullman_novel)> ;
+    dcterms:title "Northern Lights (Pullman novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-the-giver> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-giver#id> ;
+    graphlist:rationale "Lois Lowry's 1993 dystopian novel, which won the 1994 Newbery Medal and has sold more than 12 million copies."@en ;
+    graphlist:citation </books/childrens-novels#citation-the-giver-1> .
+
+</books/childrens-novels#citation-the-giver-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Giver> ;
+    dcterms:title "The Giver - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/childrens-novels#entry-the-lion-the-witch-and-the-wardrobe> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-lion-the-witch-and-the-wardrobe#id> ;
+    graphlist:rationale "C. S. Lewis's 1950 fantasy novel, the first published of the seven Chronicles of Narnia, ranked ninth on the BBC's Big Read poll in 2003."@en ;
+    graphlist:citation </books/childrens-novels#citation-the-lion-the-witch-and-the-wardrobe-1> .
+
+</books/childrens-novels#citation-the-lion-the-witch-and-the-wardrobe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe> ;
+    dcterms:title "The Lion, the Witch and the Wardrobe - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

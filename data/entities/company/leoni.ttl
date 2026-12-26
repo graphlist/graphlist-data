@@ -1,0 +1,4 @@
+</company/leoni#id> a schema:Organization ;
+    schema:name "Leoni"@en ;
+    schema:url <http://www.leoni.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q571800> .

@@ -1,0 +1,4 @@
+</company/polestar#id> a schema:Organization ;
+    schema:name "Polestar"@en ;
+    schema:url <https://www.polestar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4047174> .

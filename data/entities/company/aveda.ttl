@@ -1,0 +1,4 @@
+</company/aveda#id> a schema:Organization ;
+    schema:name "Aveda"@en ;
+    schema:url <http://www.aveda.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4827965> .

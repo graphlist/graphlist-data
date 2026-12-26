@@ -1,0 +1,5 @@
+</app/netease-cloud-music#id> a schema:SoftwareApplication ;
+    schema:name "NetEase Cloud Music"@en ;
+    schema:url <https://music.163.com> ;
+    schema:provider </company/netease#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20063955> .

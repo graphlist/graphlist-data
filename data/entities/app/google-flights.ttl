@@ -1,0 +1,5 @@
+</app/google-flights#id> a schema:Service ;
+    schema:name "Google Flights"@en ;
+    schema:url <https://www.google.com/flights/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5583836> .

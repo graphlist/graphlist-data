@@ -1,0 +1,4 @@
+</company/dewalt#id> a schema:Organization ;
+    schema:name "DeWalt"@en ;
+    schema:url <https://www.dewalt.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q847270> .

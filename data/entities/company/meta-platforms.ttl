@@ -1,0 +1,4 @@
+</company/meta-platforms#id> a schema:Organization ;
+    schema:name "Meta Platforms"@en ;
+    schema:url <https://www.meta.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q380> .

@@ -1,0 +1,80 @@
+</companies/ticketing#id> a graphlist:Category ;
+    skos:prefLabel "Ticketing Companies"@en ;
+    schema:description "Companies that sell and distribute tickets for concerts, sports and other live events."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Live entertainment & venues"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/ticketing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ticketing#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is selling, distributing or reselling tickets for live events, described as ticketing companies, ticket outlets or ticket marketplaces in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/ticketing#entry-axs> ,
+                 </companies/ticketing#entry-cts-eventim> ,
+                 </companies/ticketing#entry-eventbrite> ,
+                 </companies/ticketing#entry-stubhub> ,
+                 </companies/ticketing#entry-ticketmaster> ,
+                 </companies/ticketing#entry-viagogo> .
+
+</companies/ticketing#entry-axs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/axs#id> ;
+    graphlist:rationale "An American ticket outlet for sports and entertainment events, founded in 2011 and owned by Anschutz Entertainment Group."@en ;
+    graphlist:citation </companies/ticketing#citation-axs-1> .
+
+</companies/ticketing#citation-axs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AXS_(company)> ;
+    dcterms:title "AXS (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ticketing#entry-cts-eventim> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cts-eventim#id> ;
+    graphlist:rationale "A German company in the leisure-events market with ticketing and live entertainment businesses, headquartered in Bremen."@en ;
+    graphlist:citation </companies/ticketing#citation-cts-eventim-1> .
+
+</companies/ticketing#citation-cts-eventim-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CTS_Eventim> ;
+    dcterms:title "CTS Eventim - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ticketing#entry-eventbrite> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eventbrite#id> ;
+    graphlist:rationale "An American live events marketplace and website, launched in 2006 and headquartered in San Francisco, where users browse, create and promote local events."@en ;
+    graphlist:citation </companies/ticketing#citation-eventbrite-1> .
+
+</companies/ticketing#citation-eventbrite-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eventbrite> ;
+    dcterms:title "Eventbrite - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ticketing#entry-stubhub> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stubhub#id> ;
+    graphlist:rationale "An American ticket resale broker and primary ticket outlet, founded in 2000 by Eric Baker and Jeff Fluhr in San Francisco."@en ;
+    graphlist:citation </companies/ticketing#citation-stubhub-1> .
+
+</companies/ticketing#citation-stubhub-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/StubHub> ;
+    dcterms:title "StubHub - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ticketing#entry-ticketmaster> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ticketmaster#id> ;
+    graphlist:rationale "An American ticket sales and distribution company based in Beverly Hills, California, which merged with Live Nation in 2010 and continues to operate as a subsidiary."@en ;
+    graphlist:citation </companies/ticketing#citation-ticketmaster-1> .
+
+</companies/ticketing#citation-ticketmaster-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ticketmaster> ;
+    dcterms:title "Ticketmaster - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/ticketing#entry-viagogo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/viagogo#id> ;
+    graphlist:rationale "An American ticket exchange and resale company, founded in 2006 by Eric Baker, that operates an online marketplace for the secondary sale of tickets."@en ;
+    graphlist:citation </companies/ticketing#citation-viagogo-1> .
+
+</companies/ticketing#citation-viagogo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Viagogo> ;
+    dcterms:title "Viagogo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

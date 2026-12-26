@@ -1,0 +1,103 @@
+</apps/photo-editing#id> a graphlist:Category ;
+    skos:prefLabel "Photo Editing Apps"@en ;
+    schema:description "Apps for editing, retouching and organizing photos, from professional raw editors to free and mobile apps."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Creativity"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q2351962> ;
+    skos:related </apps/video-editing#id> , </apps/design#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/photo-editing#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/photo-editing#id> ;
+    graphlist:inclusionCriteria "Photo editing and raw development software, described as photo or raster graphics editors in independent reference sources, and actively maintained."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/photo-editing#entry-capture-one> ,
+                 </apps/photo-editing#entry-darktable> ,
+                 </apps/photo-editing#entry-gimp> ,
+                 </apps/photo-editing#entry-lightroom> ,
+                 </apps/photo-editing#entry-photopea> ,
+                 </apps/photo-editing#entry-photoshop> ,
+                 </apps/photo-editing#entry-pixelmator-pro> ,
+                 </apps/photo-editing#entry-vsco> .
+
+</apps/photo-editing#entry-capture-one> a graphlist:SelectionEntry ;
+    graphlist:entity </app/capture-one#id> ;
+    graphlist:rationale "A photography software suite with support for raw image files from over 650 cameras and tethering for over 200 cameras."@en ;
+    graphlist:citation </apps/photo-editing#citation-capture-one-1> .
+
+</apps/photo-editing#citation-capture-one-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Capture_One> ;
+    dcterms:title "Capture One - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-darktable> a graphlist:SelectionEntry ;
+    graphlist:entity </app/darktable#id> ;
+    graphlist:rationale "A free and open-source photography application and raw developer for non-destructive raw image post-production."@en ;
+    graphlist:citation </apps/photo-editing#citation-darktable-1> .
+
+</apps/photo-editing#citation-darktable-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Darktable> ;
+    dcterms:title "Darktable - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-gimp> a graphlist:SelectionEntry ;
+    graphlist:entity </app/gimp#id> ;
+    graphlist:rationale "A free and open-source raster graphics editor used for photo retouching, image editing, free-hand drawing and converting image formats."@en ;
+    graphlist:citation </apps/photo-editing#citation-gimp-1> .
+
+</apps/photo-editing#citation-gimp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GIMP> ;
+    dcterms:title "GIMP - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-lightroom> a graphlist:SelectionEntry ;
+    graphlist:entity </app/lightroom#id> ;
+    graphlist:rationale "An image organization and editing application developed by Adobe for photographers, available on Windows, macOS, iOS, iPadOS and Android."@en ;
+    graphlist:citation </apps/photo-editing#citation-lightroom-1> .
+
+</apps/photo-editing#citation-lightroom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adobe_Lightroom> ;
+    dcterms:title "Adobe Lightroom - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-photopea> a graphlist:SelectionEntry ;
+    graphlist:entity </app/photopea#id> ;
+    graphlist:rationale "A web-based photo and graphics editor developed by Ivan Kutskir, free and advertising-supported, with a premium ad-free subscription."@en ;
+    graphlist:citation </apps/photo-editing#citation-photopea-1> .
+
+</apps/photo-editing#citation-photopea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Photopea> ;
+    dcterms:title "Photopea - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-photoshop> a graphlist:SelectionEntry ;
+    graphlist:entity </app/photoshop#id> ;
+    graphlist:rationale "A raster graphics editor developed and published by Adobe for Windows and macOS, created in 1987 by Thomas and John Knoll."@en ;
+    graphlist:citation </apps/photo-editing#citation-photoshop-1> .
+
+</apps/photo-editing#citation-photoshop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adobe_Photoshop> ;
+    dcterms:title "Adobe Photoshop - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-pixelmator-pro> a graphlist:SelectionEntry ;
+    graphlist:entity </app/pixelmator-pro#id> ;
+    graphlist:rationale "A photo, video and vector graphic editor developed by Apple for macOS and iPadOS."@en ;
+    graphlist:citation </apps/photo-editing#citation-pixelmator-pro-1> .
+
+</apps/photo-editing#citation-pixelmator-pro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pixelmator_Pro> ;
+    dcterms:title "Pixelmator Pro - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/photo-editing#entry-vsco> a graphlist:SelectionEntry ;
+    graphlist:entity </app/vsco#id> ;
+    graphlist:rationale "A photography mobile app for iOS and Android, created by Joel Flory and Greg Lutze, for taking photos and editing them with preset filters."@en ;
+    graphlist:citation </apps/photo-editing#citation-vsco-1> .
+
+</apps/photo-editing#citation-vsco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/VSCO> ;
+    dcterms:title "VSCO - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

@@ -1,0 +1,3 @@
+</book/the-making-of-the-atomic-bomb#id> a schema:Book ;
+    schema:name "The Making of the Atomic Bomb"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7749726> .

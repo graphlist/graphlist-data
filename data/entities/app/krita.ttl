@@ -1,0 +1,4 @@
+</app/krita#id> a schema:SoftwareApplication ;
+    schema:name "Krita"@en ;
+    schema:url <https://krita.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q604945> .

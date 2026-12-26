@@ -1,0 +1,4 @@
+</company/balenciaga#id> a schema:Organization ;
+    schema:name "Balenciaga"@en ;
+    schema:url <https://www.balenciaga.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1530892> .

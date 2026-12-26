@@ -1,0 +1,4 @@
+</company/china-merchants-port#id> a schema:Organization ;
+    schema:name "China Merchants Port"@en ;
+    schema:url <http://www.cmport.com.hk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q268784> .

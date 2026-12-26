@@ -1,0 +1,82 @@
+</companies/market-research#id> a graphlist:Category ;
+    skos:prefLabel "Market Research Companies"@en ;
+    schema:description "Companies that measure audiences, survey consumers and sell research and data to businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Marketing & communications"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7320> ;
+    skos:related </companies/advertising-agencies#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/market-research#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/market-research#id> ;
+    graphlist:inclusionCriteria "Market research and audience measurement firms operating in many countries, described as market research companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/market-research#entry-gartner> ,
+                 </companies/market-research#entry-gfk> ,
+                 </companies/market-research#entry-ipsos> ,
+                 </companies/market-research#entry-kantar> ,
+                 </companies/market-research#entry-nielsen> ,
+                 </companies/market-research#entry-yougov> .
+
+</companies/market-research#entry-gartner> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gartner#id> ;
+    graphlist:rationale "An American research and advisory firm focusing on business and technology topics."@en ;
+    graphlist:citation </companies/market-research#citation-gartner-1> .
+
+</companies/market-research#citation-gartner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gartner> ;
+    dcterms:title "Gartner - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/market-research#entry-gfk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gfk#id> ;
+    graphlist:rationale "A German market research company, originally the Nuremberg Society for Consumer Research."@en ;
+    graphlist:citation </companies/market-research#citation-gfk-1> .
+
+</companies/market-research#citation-gfk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GfK> ;
+    dcterms:title "GfK - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/market-research#entry-ipsos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ipsos#id> ;
+    graphlist:rationale "A multinational market research company whose name comes from Institut Public de Sondage d'Opinion Secteur, which acquired Synovate in October 2011."@en ;
+    graphlist:citation </companies/market-research#citation-ipsos-1> .
+
+</companies/market-research#citation-ipsos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ipsos> ;
+    dcterms:title "Ipsos - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/market-research#entry-kantar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kantar#id> ;
+    graphlist:rationale "An international market research company in London, founded in 1992, majority owned by Bain Capital Private Equity since July 2019."@en ;
+    graphlist:citation </companies/market-research#citation-kantar-1> .
+
+</companies/market-research#citation-kantar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kantar_Group> ;
+    dcterms:title "Kantar Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/market-research#entry-nielsen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nielsen#id> ;
+    graphlist:rationale "An American media audience measurement firm that operates in over 100 countries."@en ;
+    graphlist:citation </companies/market-research#citation-nielsen-1> .
+
+</companies/market-research#citation-nielsen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nielsen_Holdings> ;
+    dcterms:title "Nielsen Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/market-research#entry-yougov> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yougov#id> ;
+    graphlist:rationale "An international internet-based market research and data analytics firm headquartered in the UK."@en ;
+    graphlist:citation </companies/market-research#citation-yougov-1> .
+
+</companies/market-research#citation-yougov-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/YouGov> ;
+    dcterms:title "YouGov - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

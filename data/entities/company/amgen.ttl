@@ -1,0 +1,4 @@
+</company/amgen#id> a schema:Organization ;
+    schema:name "Amgen"@en ;
+    schema:url <https://www.amgen.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q470517> .

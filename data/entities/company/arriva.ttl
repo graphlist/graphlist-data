@@ -1,0 +1,4 @@
+</company/arriva#id> a schema:Organization ;
+    schema:name "Arriva"@en ;
+    schema:url <http://www.arriva.co.uk> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q680991> .

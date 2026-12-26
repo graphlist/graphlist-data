@@ -1,0 +1,92 @@
+</companies/law-firms#id> a graphlist:Category ;
+    skos:prefLabel "Law Firms"@en ;
+    schema:description "Multinational law firms that advise companies and institutions in many countries."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Legal"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6910> ;
+    graphlist:memberType schema:Organization .
+
+</companies/law-firms#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/law-firms#id> ;
+    graphlist:inclusionCriteria "Multinational law firms with offices in many countries, described as law firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/law-firms#entry-baker-mckenzie> ,
+                 </companies/law-firms#entry-clifford-chance> ,
+                 </companies/law-firms#entry-dla-piper> ,
+                 </companies/law-firms#entry-freshfields> ,
+                 </companies/law-firms#entry-kirkland-and-ellis> ,
+                 </companies/law-firms#entry-latham-and-watkins> ,
+                 </companies/law-firms#entry-linklaters> .
+
+</companies/law-firms#entry-baker-mckenzie> a graphlist:SelectionEntry ;
+    graphlist:entity </company/baker-mckenzie#id> ;
+    graphlist:rationale "A multinational corporate law firm in Chicago, founded in 1949, with decentralized offices in 45 countries."@en ;
+    graphlist:citation </companies/law-firms#citation-baker-mckenzie-1> .
+
+</companies/law-firms#citation-baker-mckenzie-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baker_McKenzie> ;
+    dcterms:title "Baker McKenzie - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-clifford-chance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/clifford-chance#id> ;
+    graphlist:rationale "A British multinational law firm in London and a member of the \"Magic Circle\", with revenue of £2.04 billion in 2022-2023."@en ;
+    graphlist:citation </companies/law-firms#citation-clifford-chance-1> .
+
+</companies/law-firms#citation-clifford-chance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Clifford_Chance> ;
+    dcterms:title "Clifford Chance - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-dla-piper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dla-piper#id> ;
+    graphlist:rationale "A law firm with offices in over 40 countries, formed in its current shape in 2005 by the merger of Gray Cary, Piper Rudnick and DLA."@en ;
+    graphlist:citation </companies/law-firms#citation-dla-piper-1> .
+
+</companies/law-firms#citation-dla-piper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DLA_Piper> ;
+    dcterms:title "DLA Piper - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-freshfields> a graphlist:SelectionEntry ;
+    graphlist:entity </company/freshfields#id> ;
+    graphlist:rationale "A British multinational law firm in London and a member of the \"Magic Circle\", with 33 offices in 17 jurisdictions."@en ;
+    graphlist:citation </companies/law-firms#citation-freshfields-1> .
+
+</companies/law-firms#citation-freshfields-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Freshfields_Bruckhaus_Deringer> ;
+    dcterms:title "Freshfields Bruckhaus Deringer - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-kirkland-and-ellis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kirkland-and-ellis#id> ;
+    graphlist:rationale "An American multinational law firm in Chicago, founded in 1909."@en ;
+    graphlist:citation </companies/law-firms#citation-kirkland-and-ellis-1> .
+
+</companies/law-firms#citation-kirkland-and-ellis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kirkland_%26_Ellis> ;
+    dcterms:title "Kirkland & Ellis - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-latham-and-watkins> a graphlist:SelectionEntry ;
+    graphlist:entity </company/latham-and-watkins#id> ;
+    graphlist:rationale "An American multinational law firm founded in 1934 in Los Angeles, with more than 3,500 lawyers in 31 offices across 14 countries as of 2026."@en ;
+    graphlist:citation </companies/law-firms#citation-latham-and-watkins-1> .
+
+</companies/law-firms#citation-latham-and-watkins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Latham_%26_Watkins> ;
+    dcterms:title "Latham & Watkins - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/law-firms#entry-linklaters> a graphlist:SelectionEntry ;
+    graphlist:entity </company/linklaters#id> ;
+    graphlist:rationale "A British multinational law firm in London, founded in 1838, with about 3,100 lawyers in 30 offices across 20 countries."@en ;
+    graphlist:citation </companies/law-firms#citation-linklaters-1> .
+
+</companies/law-firms#citation-linklaters-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Linklaters> ;
+    dcterms:title "Linklaters - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

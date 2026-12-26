@@ -1,0 +1,4 @@
+</app/ola#id> a schema:Service ;
+    schema:name "Ola"@en ;
+    schema:url <https://www.olacabs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19059388> .

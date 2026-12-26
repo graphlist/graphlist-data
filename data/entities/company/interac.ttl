@@ -1,0 +1,4 @@
+</company/interac#id> a schema:Organization ;
+    schema:name "Interac"@en ;
+    schema:url <https://www.interac.ca> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3153067> .

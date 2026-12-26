@@ -1,0 +1,81 @@
+</companies/chocolate#id> a graphlist:Category ;
+    skos:prefLabel "Chocolate Makers"@en ;
+    schema:description "Companies that make chocolate and confectionery, from consumer brands to industrial cocoa."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1082> ;
+    graphlist:memberType schema:Organization .
+
+</companies/chocolate#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/chocolate#id> ;
+    graphlist:inclusionCriteria "Companies that make chocolate and cocoa products at international scale, described as chocolate or confectionery makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/chocolate#entry-barry-callebaut> ,
+                 </companies/chocolate#entry-ferrero> ,
+                 </companies/chocolate#entry-hershey> ,
+                 </companies/chocolate#entry-lindt> ,
+                 </companies/chocolate#entry-mars> ,
+                 </companies/chocolate#entry-mondelez> .
+
+</companies/chocolate#entry-barry-callebaut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/barry-callebaut#id> ;
+    graphlist:rationale "A Swiss-Belgian cocoa processor and chocolate manufacturer in Zürich, created in 1996 by the merger of Cacao Barry and Callebaut."@en ;
+    graphlist:citation </companies/chocolate#citation-barry-callebaut-1> .
+
+</companies/chocolate#citation-barry-callebaut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Barry_Callebaut> ;
+    dcterms:title "Barry Callebaut - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chocolate#entry-ferrero> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ferrero#id> ;
+    graphlist:rationale "An Italian multinational in Alba, Piedmont, founded in 1946, that makes branded chocolate and confectionery products, with 36 manufacturing plants as of 2025."@en ;
+    graphlist:citation </companies/chocolate#citation-ferrero-1> .
+
+</companies/chocolate#citation-ferrero-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ferrero_SpA> ;
+    dcterms:title "Ferrero SpA - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chocolate#entry-hershey> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hershey#id> ;
+    graphlist:rationale "An American confectionery company in Hershey, Pennsylvania, whose chocolate is available in 60 countries."@en ;
+    graphlist:citation </companies/chocolate#citation-hershey-1> .
+
+</companies/chocolate#citation-hershey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Hershey_Company> ;
+    dcterms:title "The Hershey Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chocolate#entry-lindt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lindt#id> ;
+    graphlist:rationale "A Swiss chocolatier founded in 1845 and based in Kilchberg, known for chocolate truffles and bars."@en ;
+    graphlist:citation </companies/chocolate#citation-lindt-1> .
+
+</companies/chocolate#citation-lindt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lindt_%26_Spr%C3%BCngli> ;
+    dcterms:title "Lindt & Sprüngli - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chocolate#entry-mars> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mars#id> ;
+    graphlist:rationale "An American manufacturer of confectionery, pet food and other food products, founded on June 23, 1911 and entirely owned by the Mars family."@en ;
+    graphlist:citation </companies/chocolate#citation-mars-1> .
+
+</companies/chocolate#citation-mars-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mars,_Incorporated> ;
+    dcterms:title "Mars, Incorporated - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/chocolate#entry-mondelez> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mondelez#id> ;
+    graphlist:rationale "An American confectionery, food and snack company in Chicago that operates in approximately 160 countries."@en ;
+    graphlist:citation </companies/chocolate#citation-mondelez-1> .
+
+</companies/chocolate#citation-mondelez-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mondelez_International> ;
+    dcterms:title "Mondelez International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

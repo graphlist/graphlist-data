@@ -1,0 +1,3 @@
+</book/whos-afraid-of-virginia-woolf#id> a schema:Book ;
+    schema:name "Who's Afraid of Virginia Woolf?"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q856274> .

@@ -1,0 +1,104 @@
+</companies/aluminum#id> a graphlist:Category ;
+    skos:prefLabel "Aluminum Producers"@en ;
+    schema:description "Companies that smelt, roll and recycle aluminum for packaging, cars and aircraft."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Metals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2442> ;
+    skos:related </companies/steel#id> , </companies/mining#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/aluminum#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/aluminum#id> ;
+    graphlist:inclusionCriteria "Companies that produce, roll or recycle aluminum, described as aluminum producers or aluminum manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/aluminum#entry-alcoa> ,
+                 </companies/aluminum#entry-century-aluminum> ,
+                 </companies/aluminum#entry-china-hongqiao> ,
+                 </companies/aluminum#entry-constellium> ,
+                 </companies/aluminum#entry-ega> ,
+                 </companies/aluminum#entry-hindalco> ,
+                 </companies/aluminum#entry-hydro> ,
+                 </companies/aluminum#entry-novelis> .
+
+</companies/aluminum#entry-alcoa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alcoa#id> ;
+    graphlist:rationale "An American industrial corporation, its name an acronym for the Aluminum Company of America, that produces aluminum and operates in 10 countries in mining, refining, smelting, fabricating and recycling."@en ;
+    graphlist:citation </companies/aluminum#citation-alcoa-1> .
+
+</companies/aluminum#citation-alcoa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alcoa> ;
+    dcterms:title "Alcoa - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-century-aluminum> a graphlist:SelectionEntry ;
+    graphlist:entity </company/century-aluminum#id> ;
+    graphlist:rationale "A US-based producer of primary aluminum with plants in Kentucky, South Carolina and Iceland, listed on the NASDAQ."@en ;
+    graphlist:citation </companies/aluminum#citation-century-aluminum-1> .
+
+</companies/aluminum#citation-century-aluminum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Century_Aluminum> ;
+    dcterms:title "Century Aluminum - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-china-hongqiao> a graphlist:SelectionEntry ;
+    graphlist:entity </company/china-hongqiao#id> ;
+    graphlist:rationale "A producer of primary aluminium headquartered in Binzhou, Shandong Province, and registered in Hong Kong, which rose from a textile background in the 1990s."@en ;
+    graphlist:citation </companies/aluminum#citation-china-hongqiao-1> .
+
+</companies/aluminum#citation-china-hongqiao-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Hongqiao_Group> ;
+    dcterms:title "China Hongqiao Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-constellium> a graphlist:SelectionEntry ;
+    graphlist:entity </company/constellium#id> ;
+    graphlist:rationale "A French-based manufacturer and recycler of aluminium rolled products, extruded products and structural components, primarily serving the aerospace, automotive and packaging sectors."@en ;
+    graphlist:citation </companies/aluminum#citation-constellium-1> .
+
+</companies/aluminum#citation-constellium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Constellium> ;
+    dcterms:title "Constellium - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-ega> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ega#id> ;
+    graphlist:rationale "An aluminium conglomerate with interests in bauxite, alumina and primary aluminium smelting, a state-owned enterprise jointly controlled by Mubadala Investment Company and the Investment Corporation of Dubai."@en ;
+    graphlist:citation </companies/aluminum#citation-ega-1> .
+
+</companies/aluminum#citation-ega-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Emirates_Global_Aluminium> ;
+    dcterms:title "Emirates Global Aluminium - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-hindalco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hindalco#id> ;
+    graphlist:rationale "An Indian aluminium and copper manufacturer headquartered in Mumbai and a subsidiary of the Aditya Birla Group."@en ;
+    graphlist:citation </companies/aluminum#citation-hindalco-1> .
+
+</companies/aluminum#citation-hindalco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hindalco_Industries> ;
+    dcterms:title "Hindalco Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-hydro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hydro#id> ;
+    graphlist:rationale "A Norwegian aluminium and renewable energy company headquartered in Oslo, with operations in some 50 countries around the world."@en ;
+    graphlist:citation </companies/aluminum#citation-hydro-1> .
+
+</companies/aluminum#citation-hydro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Norsk_Hydro> ;
+    dcterms:title "Norsk Hydro - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/aluminum#entry-novelis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/novelis#id> ;
+    graphlist:rationale "An American aluminum smelting company headquartered in Atlanta, Georgia, that produces rolled aluminum and recycles aluminum for sectors including beverage cans, automotive, aerospace and packaging."@en ;
+    graphlist:citation </companies/aluminum#citation-novelis-1> .
+
+</companies/aluminum#citation-novelis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Novelis> ;
+    dcterms:title "Novelis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

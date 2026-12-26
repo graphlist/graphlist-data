@@ -1,0 +1,81 @@
+</companies/outdoor-clothing#id> a graphlist:Category ;
+    skos:prefLabel "Outdoor Clothing Brands"@en ;
+    schema:description "Brands that make clothing and gear for hiking, climbing and other outdoor sports."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:related </companies/sportswear#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/outdoor-clothing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/outdoor-clothing#id> ;
+    graphlist:inclusionCriteria "Brands specializing in outdoor clothing and equipment sold in many countries, described as outdoor apparel companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/outdoor-clothing#entry-arcteryx> ,
+                 </companies/outdoor-clothing#entry-columbia-sportswear> ,
+                 </companies/outdoor-clothing#entry-fjallraven> ,
+                 </companies/outdoor-clothing#entry-mammut> ,
+                 </companies/outdoor-clothing#entry-patagonia> ,
+                 </companies/outdoor-clothing#entry-the-north-face> .
+
+</companies/outdoor-clothing#entry-arcteryx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/arcteryx#id> ;
+    graphlist:rationale "A Canadian company in North Vancouver, founded in 1989 as Rock Solid, specializing in technical apparel for mountaineering and alpine sports."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-arcteryx-1> .
+
+</companies/outdoor-clothing#citation-arcteryx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arc'teryx> ;
+    dcterms:title "Arc'teryx - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/outdoor-clothing#entry-columbia-sportswear> a graphlist:SelectionEntry ;
+    graphlist:entity </company/columbia-sportswear#id> ;
+    graphlist:rationale "An American company founded in 1938 by Paul Lamfrom that makes outerwear, sportswear and footwear, based near Portland, Oregon."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-columbia-sportswear-1> .
+
+</companies/outdoor-clothing#citation-columbia-sportswear-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbia_Sportswear> ;
+    dcterms:title "Columbia Sportswear - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/outdoor-clothing#entry-fjallraven> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fjallraven#id> ;
+    graphlist:rationale "A Swedish brand specialising in outdoor equipment, mostly clothing and luggage, founded in 1960 by Åke Nordin."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-fjallraven-1> .
+
+</companies/outdoor-clothing#citation-fjallraven-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fj%C3%A4llr%C3%A4ven> ;
+    dcterms:title "Fjällräven - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/outdoor-clothing#entry-mammut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mammut#id> ;
+    graphlist:rationale "A Swiss maker of clothing, footwear and equipment for alpine sports, founded in 1862 as a ropemaker, with around 900 employees."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-mammut-1> .
+
+</companies/outdoor-clothing#citation-mammut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mammut_Sports_Group> ;
+    dcterms:title "Mammut Sports Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/outdoor-clothing#entry-patagonia> a graphlist:SelectionEntry ;
+    graphlist:entity </company/patagonia#id> ;
+    graphlist:rationale "An American retailer of outdoor recreation clothing, equipment and food, founded by Yvon Chouinard in 1973 and based in Ventura, California."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-patagonia-1> .
+
+</companies/outdoor-clothing#citation-patagonia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Patagonia,_Inc.> ;
+    dcterms:title "Patagonia, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/outdoor-clothing#entry-the-north-face> a graphlist:SelectionEntry ;
+    graphlist:entity </company/the-north-face#id> ;
+    graphlist:rationale "An American outdoor recreation products company, founded in 1966 to supply climbers, that produces outdoor clothing, footwear and equipment."@en ;
+    graphlist:citation </companies/outdoor-clothing#citation-the-north-face-1> .
+
+</companies/outdoor-clothing#citation-the-north-face-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_North_Face> ;
+    dcterms:title "The North Face - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

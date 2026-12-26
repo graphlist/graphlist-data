@@ -1,0 +1,4 @@
+</company/swiss-re#id> a schema:Organization ;
+    schema:name "Swiss Re"@en ;
+    schema:url <https://www.swissre.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q605565> .

@@ -1,0 +1,4 @@
+</app/tresorit#id> a schema:Service ;
+    schema:name "Tresorit"@en ;
+    schema:url <http://tresorit.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14624883> .

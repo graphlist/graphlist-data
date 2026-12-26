@@ -1,0 +1,114 @@
+</books/manga#id> a graphlist:Category ;
+    skos:prefLabel "Manga"@en ;
+    schema:description "Japanese manga series that won major manga prizes or became among the best-selling comics ever."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Comics and graphic novels"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2022026036> ;
+    skos:related </books/graphic-novels#id> , </companies/comics-publishers#id> ;
+    graphlist:memberType schema:Book .
+
+</books/manga#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/manga#id> ;
+    graphlist:inclusionCriteria "Japanese manga series that won a major manga prize such as the Tezuka Osamu Cultural Prize, the Kodansha or Shogakukan Manga Award, or the Eisner, or that are among the best-selling manga, documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/manga#entry-akira> ,
+                 </books/manga#entry-attack-on-titan> ,
+                 </books/manga#entry-berserk> ,
+                 </books/manga#entry-fullmetal-alchemist> ,
+                 </books/manga#entry-monster> ,
+                 </books/manga#entry-one-piece> ,
+                 </books/manga#entry-pluto> ,
+                 </books/manga#entry-slam-dunk> ,
+                 </books/manga#entry-vagabond> .
+
+</books/manga#entry-akira> a graphlist:SelectionEntry ;
+    graphlist:entity </book/akira#id> ;
+    graphlist:rationale "Katsuhiro Otomo's 1982–1990 manga set in Neo-Tokyo, which won the Kodansha Manga Award, a Harvey Award and four Eisner Awards."@en ;
+    graphlist:citation </books/manga#citation-akira-1> .
+
+</books/manga#citation-akira-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Akira_(manga)> ;
+    dcterms:title "Akira (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-attack-on-titan> a graphlist:SelectionEntry ;
+    graphlist:entity </book/attack-on-titan#id> ;
+    graphlist:rationale "Hajime Isayama's manga about humanity living behind walls, which won the Kodansha Manga Award and the Harvey Award."@en ;
+    graphlist:citation </books/manga#citation-attack-on-titan-1> .
+
+</books/manga#citation-attack-on-titan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Attack_on_Titan> ;
+    dcterms:title "Attack on Titan - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-berserk> a graphlist:SelectionEntry ;
+    graphlist:entity </book/berserk#id> ;
+    graphlist:rationale "Kentaro Miura's dark fantasy manga, which received the Award for Excellence at the sixth Tezuka Osamu Cultural Prize in 2002."@en ;
+    graphlist:citation </books/manga#citation-berserk-1> .
+
+</books/manga#citation-berserk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Berserk_(manga)> ;
+    dcterms:title "Berserk (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-fullmetal-alchemist> a graphlist:SelectionEntry ;
+    graphlist:entity </book/fullmetal-alchemist#id> ;
+    graphlist:rationale "Hiromu Arakawa's manga, which received the 49th Shogakukan Manga Award for the shōnen category in 2004."@en ;
+    graphlist:citation </books/manga#citation-fullmetal-alchemist-1> .
+
+</books/manga#citation-fullmetal-alchemist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fullmetal_Alchemist> ;
+    dcterms:title "Fullmetal Alchemist - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-monster> a graphlist:SelectionEntry ;
+    graphlist:entity </book/monster#id> ;
+    graphlist:rationale "Naoki Urasawa's 1994–2001 manga, which won the third Tezuka Osamu Cultural Prize and the 46th Shogakukan Manga Award."@en ;
+    graphlist:citation </books/manga#citation-monster-1> .
+
+</books/manga#citation-monster-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monster_(manga)> ;
+    dcterms:title "Monster (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-one-piece> a graphlist:SelectionEntry ;
+    graphlist:entity </book/one-piece#id> ;
+    graphlist:rationale "Eiichiro Oda's manga about Monkey D. Luffy and the Straw Hats, the best-selling manga series ever, with over 600 million copies by March 2026."@en ;
+    graphlist:citation </books/manga#citation-one-piece-1> .
+
+</books/manga#citation-one-piece-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/One_Piece> ;
+    dcterms:title "One Piece - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-pluto> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pluto#id> ;
+    graphlist:rationale "Naoki Urasawa's 2003–2009 manga based on Osamu Tezuka's Astro Boy, which won the ninth Tezuka Osamu Cultural Prize."@en ;
+    graphlist:citation </books/manga#citation-pluto-1> .
+
+</books/manga#citation-pluto-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pluto_(manga)> ;
+    dcterms:title "Pluto (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-slam-dunk> a graphlist:SelectionEntry ;
+    graphlist:entity </book/slam-dunk#id> ;
+    graphlist:rationale "Takehiko Inoue's 1990–1996 basketball manga, which received the 40th Shogakukan Manga Award in 1994."@en ;
+    graphlist:citation </books/manga#citation-slam-dunk-1> .
+
+</books/manga#citation-slam-dunk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Slam_Dunk_(manga)> ;
+    dcterms:title "Slam Dunk (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/manga#entry-vagabond> a graphlist:SelectionEntry ;
+    graphlist:entity </book/vagabond#id> ;
+    graphlist:rationale "Takehiko Inoue's manga about the swordsman Miyamoto Musashi, which won the Kodansha Manga Award and the Grand Prize of the sixth Tezuka Osamu Cultural Prize."@en ;
+    graphlist:citation </books/manga#citation-vagabond-1> .
+
+</books/manga#citation-vagabond-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vagabond_(manga)> ;
+    dcterms:title "Vagabond (manga) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

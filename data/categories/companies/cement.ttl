@@ -1,0 +1,71 @@
+</companies/cement#id> a graphlist:Category ;
+    skos:prefLabel "Cement and Concrete Companies"@en ;
+    schema:description "Companies that make cement, concrete and aggregates for construction."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Building products & materials"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2351> ;
+    skos:related </companies/building-products#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cement#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cement#id> ;
+    graphlist:inclusionCriteria "Cement and building materials producers operating in many countries, described as cement or building materials companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/cement#entry-cemex> ,
+                 </companies/cement#entry-crh> ,
+                 </companies/cement#entry-heidelberg-materials> ,
+                 </companies/cement#entry-holcim> ,
+                 </companies/cement#entry-ultratech> .
+
+</companies/cement#entry-cemex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cemex#id> ;
+    graphlist:rationale "A Mexican multinational building materials company near Monterrey that operates 64 cement plants and 1,348 ready-mix concrete facilities on four continents."@en ;
+    graphlist:citation </companies/cement#citation-cemex-1> .
+
+</companies/cement#citation-cemex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cemex> ;
+    dcterms:title "Cemex - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cement#entry-crh> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crh#id> ;
+    graphlist:rationale "An American-Irish building materials provider in Dublin and New York that produces aggregates and cement and makes ready-mixed concrete and asphalt."@en ;
+    graphlist:citation </companies/cement#citation-crh-1> .
+
+</companies/cement#citation-crh-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CRH_plc> ;
+    dcterms:title "CRH plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cement#entry-heidelberg-materials> a graphlist:SelectionEntry ;
+    graphlist:entity </company/heidelberg-materials#id> ;
+    graphlist:rationale "A German multinational building materials company in Heidelberg, formerly HeidelbergCement, with activities in over 50 countries and around 130 cement plants."@en ;
+    graphlist:citation </companies/cement#citation-heidelberg-materials-1> .
+
+</companies/cement#citation-heidelberg-materials-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Heidelberg_Materials> ;
+    dcterms:title "Heidelberg Materials - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cement#entry-holcim> a graphlist:SelectionEntry ;
+    graphlist:entity </company/holcim#id> ;
+    graphlist:rationale "A Swiss-based global building materials and aggregates company founded in 1912."@en ;
+    graphlist:citation </companies/cement#citation-holcim-1> .
+
+</companies/cement#citation-holcim-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Holcim> ;
+    dcterms:title "Holcim - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/cement#entry-ultratech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ultratech#id> ;
+    graphlist:rationale "An Indian cement company in Mumbai that is the largest manufacturer of grey cement, ready-mix concrete and white cement in India."@en ;
+    graphlist:citation </companies/cement#citation-ultratech-1> .
+
+</companies/cement#citation-ultratech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UltraTech_Cement> ;
+    dcterms:title "UltraTech Cement - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

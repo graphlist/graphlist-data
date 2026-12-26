@@ -1,0 +1,5 @@
+</app/snapchat#id> a schema:SoftwareApplication ;
+    schema:name "Snapchat"@en ;
+    schema:url <https://www.snapchat.com/> ;
+    schema:provider </company/snap#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q333618> .

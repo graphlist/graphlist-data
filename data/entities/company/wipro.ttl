@@ -1,0 +1,4 @@
+</company/wipro#id> a schema:Organization ;
+    schema:name "Wipro"@en ;
+    schema:url <https://www.wipro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1364176> .

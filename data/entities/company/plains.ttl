@@ -1,0 +1,4 @@
+</company/plains#id> a schema:Organization ;
+    schema:name "Plains All American Pipeline"@en ;
+    schema:url <https://www.plainsallamerican.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7200719> .

@@ -1,0 +1,4 @@
+</company/berkshire-hathaway#id> a schema:Organization ;
+    schema:name "Berkshire Hathaway"@en ;
+    schema:url <https://www.berkshirehathaway.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217583> .

@@ -1,0 +1,4 @@
+</company/framestore#id> a schema:Organization ;
+    schema:name "Framestore"@en ;
+    schema:url <http://www.framestore.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1165638> .

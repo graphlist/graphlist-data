@@ -1,0 +1,4 @@
+</company/vodafone#id> a schema:Organization ;
+    schema:name "Vodafone"@en ;
+    schema:url <https://www.vodafone.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q122141> .

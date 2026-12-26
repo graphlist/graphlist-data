@@ -1,0 +1,4 @@
+</company/giant#id> a schema:Organization ;
+    schema:name "Giant Bicycles"@en ;
+    schema:url <https://www.giant-bicycles.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q703557> .

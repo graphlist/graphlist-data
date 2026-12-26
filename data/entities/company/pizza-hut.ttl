@@ -1,0 +1,4 @@
+</company/pizza-hut#id> a schema:Organization ;
+    schema:name "Pizza Hut"@en ;
+    schema:url <https://www.pizzahut.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191615> .

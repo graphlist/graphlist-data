@@ -1,0 +1,4 @@
+</company/cambridge-university-press#id> a schema:Organization ;
+    schema:name "Cambridge University Press"@en ;
+    schema:url <https://cambridge.org/universitypress> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q912887> .

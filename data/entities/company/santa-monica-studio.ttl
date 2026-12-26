@@ -1,0 +1,4 @@
+</company/santa-monica-studio#id> a schema:Organization ;
+    schema:name "Santa Monica Studio"@en ;
+    schema:url <https://sms.playstation.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q656710> .

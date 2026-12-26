@@ -1,0 +1,4 @@
+</company/mengniu#id> a schema:Organization ;
+    schema:name "Mengniu Dairy"@en ;
+    schema:url <https://www.mengniu.com.cn/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q985475> .

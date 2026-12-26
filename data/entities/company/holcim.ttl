@@ -1,0 +1,4 @@
+</company/holcim#id> a schema:Organization ;
+    schema:name "Holcim"@en ;
+    schema:url <http://www.holcim.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q267818> .

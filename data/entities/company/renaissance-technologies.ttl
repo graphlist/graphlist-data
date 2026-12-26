@@ -1,0 +1,4 @@
+</company/renaissance-technologies#id> a schema:Organization ;
+    schema:name "Renaissance Technologies"@en ;
+    schema:url <http://www.rentec.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3424738> .

@@ -1,0 +1,3 @@
+</book/moby-dick#id> a schema:Book ;
+    schema:name "Moby-Dick"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q174596> .

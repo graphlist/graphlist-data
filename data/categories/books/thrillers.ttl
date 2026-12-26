@@ -1,0 +1,92 @@
+</books/thrillers#id> a graphlist:Category ;
+    skos:prefLabel "Thrillers"@en ;
+    schema:description "Thriller novels that won the Edgar Award or became some of the best-selling novels of their time."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026571> ;
+    skos:related </books/mystery#id> , </books/spy-fiction#id> ;
+    graphlist:memberType schema:Book .
+
+</books/thrillers#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/thrillers#id> ;
+    graphlist:inclusionCriteria "Novels that their Wikipedia article describes as thrillers and that won a major prize such as the Edgar Award for Best Novel, or that independent sources document as best-selling or number-one titles."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/thrillers#entry-eye-of-the-needle> ,
+                 </books/thrillers#entry-gone-girl> ,
+                 </books/thrillers#entry-the-da-vinci-code> ,
+                 </books/thrillers#entry-the-day-of-the-jackal> ,
+                 </books/thrillers#entry-the-girl-on-the-train> ,
+                 </books/thrillers#entry-the-girl-with-the-dragon-tattoo> ,
+                 </books/thrillers#entry-the-silence-of-the-lambs> .
+
+</books/thrillers#entry-eye-of-the-needle> a graphlist:SelectionEntry ;
+    graphlist:entity </book/eye-of-the-needle#id> ;
+    graphlist:rationale "Ken Follett's spy thriller of 1978, his first best-selling novel, which won the 1979 Edgar Award for Best Novel."@en ;
+    graphlist:citation </books/thrillers#citation-eye-of-the-needle-1> .
+
+</books/thrillers#citation-eye-of-the-needle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eye_of_the_Needle_(novel)> ;
+    dcterms:title "Eye of the Needle (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-gone-girl> a graphlist:SelectionEntry ;
+    graphlist:entity </book/gone-girl#id> ;
+    graphlist:rationale "Gillian Flynn's 2012 psychological thriller about a wife's disappearance, which made the New York Times Best Seller list."@en ;
+    graphlist:citation </books/thrillers#citation-gone-girl-1> .
+
+</books/thrillers#citation-gone-girl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gone_Girl_(novel)> ;
+    dcterms:title "Gone Girl (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-the-da-vinci-code> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-da-vinci-code#id> ;
+    graphlist:rationale "Dan Brown's 2003 mystery thriller featuring the symbologist Robert Langdon, one of the best-selling American novels of all time."@en ;
+    graphlist:citation </books/thrillers#citation-the-da-vinci-code-1> .
+
+</books/thrillers#citation-the-da-vinci-code-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Da_Vinci_Code> ;
+    dcterms:title "The Da Vinci Code - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-the-day-of-the-jackal> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-day-of-the-jackal#id> ;
+    graphlist:rationale "Frederick Forsyth's 1971 political thriller about an assassin hired to kill Charles de Gaulle, which received the 1972 Edgar Award for Best Novel."@en ;
+    graphlist:citation </books/thrillers#citation-the-day-of-the-jackal-1> .
+
+</books/thrillers#citation-the-day-of-the-jackal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Day_of_the_Jackal> ;
+    dcterms:title "The Day of the Jackal - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-the-girl-on-the-train> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-girl-on-the-train#id> ;
+    graphlist:rationale "Paula Hawkins's 2015 psychological thriller, which stayed at number one on the New York Times fiction best-seller list for 13 weeks and won the 2016 Audie Award for Audiobook of the Year."@en ;
+    graphlist:citation </books/thrillers#citation-the-girl-on-the-train-1> .
+
+</books/thrillers#citation-the-girl-on-the-train-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Girl_on_the_Train_(novel)> ;
+    dcterms:title "The Girl on the Train (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-the-girl-with-the-dragon-tattoo> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-girl-with-the-dragon-tattoo#id> ;
+    graphlist:rationale "Stieg Larsson's psychological thriller, published after his death in 2005 and translated into English in 2008, an international bestseller."@en ;
+    graphlist:citation </books/thrillers#citation-the-girl-with-the-dragon-tattoo-1> .
+
+</books/thrillers#citation-the-girl-with-the-dragon-tattoo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo> ;
+    dcterms:title "The Girl with the Dragon Tattoo - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/thrillers#entry-the-silence-of-the-lambs> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-silence-of-the-lambs#id> ;
+    graphlist:rationale "Thomas Harris's 1988 psychological horror crime thriller, the best-known novel of the Hannibal Lecter series, which has sold over 10 million copies."@en ;
+    graphlist:citation </books/thrillers#citation-the-silence-of-the-lambs-1> .
+
+</books/thrillers#citation-the-silence-of-the-lambs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(novel)> ;
+    dcterms:title "The Silence of the Lambs (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

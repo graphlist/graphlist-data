@@ -1,0 +1,4 @@
+</app/evernote#id> a schema:SoftwareApplication ;
+    schema:name "Evernote"@en ;
+    schema:url <https://evernote.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q430526> .

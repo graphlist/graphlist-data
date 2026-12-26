@@ -1,0 +1,70 @@
+</apps/podcast-apps#id> a graphlist:Category ;
+    skos:prefLabel "Podcast Apps"@en ;
+    schema:description "Apps for finding, subscribing to and listening to podcasts."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Entertainment"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q24657198> ;
+    skos:related </apps/music-streaming#id> , </apps/ebooks-and-audiobooks#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/podcast-apps#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/podcast-apps#id> ;
+    graphlist:inclusionCriteria "Podcast apps and services, described as podcast apps, podcatchers or podcast services in independent reference sources, and actively offered."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/podcast-apps#entry-antennapod> ,
+                 </apps/podcast-apps#entry-apple-podcasts> ,
+                 </apps/podcast-apps#entry-castbox> ,
+                 </apps/podcast-apps#entry-overcast> ,
+                 </apps/podcast-apps#entry-pocket-casts> .
+
+</apps/podcast-apps#entry-antennapod> a graphlist:SelectionEntry ;
+    graphlist:entity </app/antennapod#id> ;
+    graphlist:rationale "A free and open-source podcast aggregator app for the Android operating system."@en ;
+    graphlist:citation </apps/podcast-apps#citation-antennapod-1> .
+
+</apps/podcast-apps#citation-antennapod-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AntennaPod> ;
+    dcterms:title "AntennaPod - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/podcast-apps#entry-apple-podcasts> a graphlist:SelectionEntry ;
+    graphlist:entity </app/apple-podcasts#id> ;
+    graphlist:rationale "An audio streaming service and media player app developed by Apple for playing podcasts, with a standalone mobile app since 2012."@en ;
+    graphlist:citation </apps/podcast-apps#citation-apple-podcasts-1> .
+
+</apps/podcast-apps#citation-apple-podcasts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Apple_Podcasts> ;
+    dcterms:title "Apple Podcasts - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/podcast-apps#entry-castbox> a graphlist:SelectionEntry ;
+    graphlist:entity </app/castbox#id> ;
+    graphlist:rationale "A Hong Kong-based podcast company that both hosts and produces its own podcasts."@en ;
+    graphlist:citation </apps/podcast-apps#citation-castbox-1> .
+
+</apps/podcast-apps#citation-castbox-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Castbox> ;
+    dcterms:title "Castbox - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/podcast-apps#entry-overcast> a graphlist:SelectionEntry ;
+    graphlist:entity </app/overcast#id> ;
+    graphlist:rationale "A podcast app for iOS launched in 2014 by Marco Arment."@en ;
+    graphlist:citation </apps/podcast-apps#citation-overcast-1> .
+
+</apps/podcast-apps#citation-overcast-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Overcast_(app)> ;
+    dcterms:title "Overcast (app) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/podcast-apps#entry-pocket-casts> a graphlist:SelectionEntry ;
+    graphlist:entity </app/pocket-casts#id> ;
+    graphlist:rationale "A podcast streaming service with apps originally launched in 2011 for iOS and Android, for searching, downloading and subscribing to podcasts with sync across devices."@en ;
+    graphlist:citation </apps/podcast-apps#citation-pocket-casts-1> .
+
+</apps/podcast-apps#citation-pocket-casts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pocket_Casts> ;
+    dcterms:title "Pocket Casts - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

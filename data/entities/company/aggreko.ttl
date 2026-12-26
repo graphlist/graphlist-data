@@ -1,0 +1,4 @@
+</company/aggreko#id> a schema:Organization ;
+    schema:name "Aggreko"@en ;
+    schema:url <http://www.aggreko.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2826823> .

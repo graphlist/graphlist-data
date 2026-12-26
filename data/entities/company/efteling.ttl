@@ -1,0 +1,4 @@
+</company/efteling#id> a schema:Organization ;
+    schema:name "Efteling"@en ;
+    schema:url <https://www.efteling.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q733234> .

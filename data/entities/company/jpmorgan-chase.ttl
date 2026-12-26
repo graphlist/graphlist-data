@@ -1,0 +1,4 @@
+</company/jpmorgan-chase#id> a schema:Organization ;
+    schema:name "JPMorgan Chase"@en ;
+    schema:url <https://www.jpmorganchase.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q192314> .

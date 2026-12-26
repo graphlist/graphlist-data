@@ -1,0 +1,4 @@
+</company/phillips-66#id> a schema:Organization ;
+    schema:name "Phillips 66"@en ;
+    schema:url <https://www.phillips66.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1656230> .

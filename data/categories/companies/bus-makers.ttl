@@ -1,0 +1,126 @@
+</companies/bus-makers#id> a graphlist:Category ;
+    skos:prefLabel "Bus Makers"@en ;
+    schema:description "Manufacturers of city buses, coaches and electric buses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/291> ;
+    skos:related </companies/truck-makers#id> , </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/bus-makers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/bus-makers#id> ;
+    graphlist:inclusionCriteria "Manufacturers whose main products are buses or coaches, described as bus manufacturers or bus and coach makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/bus-makers#entry-alexander-dennis> ,
+                 </companies/bus-makers#entry-daimler-buses> ,
+                 </companies/bus-makers#entry-gillig> ,
+                 </companies/bus-makers#entry-irizar> ,
+                 </companies/bus-makers#entry-marcopolo> ,
+                 </companies/bus-makers#entry-new-flyer> ,
+                 </companies/bus-makers#entry-solaris> ,
+                 </companies/bus-makers#entry-volvo-buses> ,
+                 </companies/bus-makers#entry-wrightbus> ,
+                 </companies/bus-makers#entry-yutong> .
+
+</companies/bus-makers#entry-alexander-dennis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alexander-dennis#id> ;
+    graphlist:rationale "A bus manufacturing company based in Larbert, Scotland."@en ;
+    graphlist:citation </companies/bus-makers#citation-alexander-dennis-1> .
+
+</companies/bus-makers#citation-alexander-dennis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alexander_Dennis> ;
+    dcterms:title "Alexander Dennis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-daimler-buses> a graphlist:SelectionEntry ;
+    graphlist:entity </company/daimler-buses#id> ;
+    graphlist:rationale "A German bus and coach manufacturer headquartered in Leinfelden-Echterdingen, formerly EvoBus, a wholly owned subsidiary of Daimler Truck selling under the Mercedes-Benz and Setra brands."@en ;
+    graphlist:citation </companies/bus-makers#citation-daimler-buses-1> .
+
+</companies/bus-makers#citation-daimler-buses-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Daimler_Buses> ;
+    dcterms:title "Daimler Buses - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-gillig> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gillig#id> ;
+    graphlist:rationale "An American designer and manufacturer of buses, with its headquarters and manufacturing operations in Livermore, California."@en ;
+    graphlist:citation </companies/bus-makers#citation-gillig-1> .
+
+</companies/bus-makers#citation-gillig-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gillig> ;
+    dcterms:title "Gillig - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-irizar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/irizar#id> ;
+    graphlist:rationale "A Spanish manufacturer of luxury buses and coaches established in 1889 in Ormaiztegi in the Basque Country, with a commercial presence in over 90 countries."@en ;
+    graphlist:citation </companies/bus-makers#citation-irizar-1> .
+
+</companies/bus-makers#citation-irizar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Irizar> ;
+    dcterms:title "Irizar - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-marcopolo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/marcopolo#id> ;
+    graphlist:rationale "A Brazilian bus, coach and rail manufacturer founded on 6 August 1949 in Caxias do Sul, making bodies for a whole range of coaches."@en ;
+    graphlist:citation </companies/bus-makers#citation-marcopolo-1> .
+
+</companies/bus-makers#citation-marcopolo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marcopolo_S.A.> ;
+    dcterms:title "Marcopolo S.A. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-new-flyer> a graphlist:SelectionEntry ;
+    graphlist:entity </company/new-flyer#id> ;
+    graphlist:rationale "A bus manufacturer headquartered in Winnipeg, Manitoba, specializing in transit buses and owned by the NFI Group."@en ;
+    graphlist:citation </companies/bus-makers#citation-new-flyer-1> .
+
+</companies/bus-makers#citation-new-flyer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Flyer> ;
+    dcterms:title "New Flyer - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-solaris> a graphlist:SelectionEntry ;
+    graphlist:entity </company/solaris#id> ;
+    graphlist:rationale "A Polish manufacturer of public transport vehicles, including buses, trolleybuses and trams, headquartered near Poznań and a subsidiary of the Spanish rolling stock manufacturer CAF."@en ;
+    graphlist:citation </companies/bus-makers#citation-solaris-1> .
+
+</companies/bus-makers#citation-solaris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Solaris_Bus_%26_Coach> ;
+    dcterms:title "Solaris Bus & Coach - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-volvo-buses> a graphlist:SelectionEntry ;
+    graphlist:entity </company/volvo-buses#id> ;
+    graphlist:rationale "A Swedish bus manufacturer based in Gothenburg, a business area of the Volvo Group that became an independent division in 1968, with a complete range of buses and coaches."@en ;
+    graphlist:citation </companies/bus-makers#citation-volvo-buses-1> .
+
+</companies/bus-makers#citation-volvo-buses-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Volvo_Buses> ;
+    dcterms:title "Volvo Buses - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-wrightbus> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wrightbus#id> ;
+    graphlist:rationale "A Northern Irish bus manufacturer and a pioneer of the low-floor bus, established in 1946 by Robert Wright."@en ;
+    graphlist:citation </companies/bus-makers#citation-wrightbus-1> .
+
+</companies/bus-makers#citation-wrightbus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wrightbus> ;
+    dcterms:title "Wrightbus - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/bus-makers#entry-yutong> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yutong#id> ;
+    graphlist:rationale "A Chinese manufacturer of commercial vehicles, especially electric buses, headquartered in Zhengzhou, Henan."@en ;
+    graphlist:citation </companies/bus-makers#citation-yutong-1> .
+
+</companies/bus-makers#citation-yutong-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yutong> ;
+    dcterms:title "Yutong - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

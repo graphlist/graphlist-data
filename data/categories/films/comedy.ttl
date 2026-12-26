@@ -1,0 +1,146 @@
+</films/comedy#id> a graphlist:Category ;
+    skos:prefLabel "Comedy Films"@en ;
+    schema:description "Comedies, from silent slapstick and screwball to satire, that won major awards or national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q157443> ;
+    graphlist:memberType schema:Movie .
+
+</films/comedy#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/comedy#id> ;
+    graphlist:inclusionCriteria "Feature-length comedy films recognized years after release, with major awards or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/comedy#entry-airplane> ,
+                 </films/comedy#entry-annie-hall> ,
+                 </films/comedy#entry-dr-strangelove> ,
+                 </films/comedy#entry-duck-soup> ,
+                 </films/comedy#entry-groundhog-day> ,
+                 </films/comedy#entry-his-girl-friday> ,
+                 </films/comedy#entry-it-happened-one-night> ,
+                 </films/comedy#entry-modern-times> ,
+                 </films/comedy#entry-some-like-it-hot> ,
+                 </films/comedy#entry-the-apartment> ,
+                 </films/comedy#entry-the-general> ,
+                 </films/comedy#entry-the-grand-budapest-hotel> .
+
+</films/comedy#entry-airplane> a graphlist:SelectionEntry ;
+    graphlist:entity </film/airplane#id> ;
+    graphlist:rationale "A 1980 comedy by David Zucker, Jim Abrahams and Jerry Zucker, a parody of the disaster film genre, selected for the National Film Registry in 2010."@en ;
+    graphlist:citation </films/comedy#citation-airplane-1> .
+
+</films/comedy#citation-airplane-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Airplane!> ;
+    dcterms:title "Airplane! - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-annie-hall> a graphlist:SelectionEntry ;
+    graphlist:entity </film/annie-hall#id> ;
+    graphlist:rationale "A 1977 romantic comedy directed by Woody Allen that won four Academy Awards including Best Picture, and was selected for the National Film Registry in 1992."@en ;
+    graphlist:citation </films/comedy#citation-annie-hall-1> .
+
+</films/comedy#citation-annie-hall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Annie_Hall> ;
+    dcterms:title "Annie Hall - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-dr-strangelove> a graphlist:SelectionEntry ;
+    graphlist:entity </film/dr-strangelove#id> ;
+    graphlist:rationale "A 1964 political satire directed by Stanley Kubrick, nominated for four Academy Awards including Best Picture, and among the first 25 films selected for the National Film Registry."@en ;
+    graphlist:citation </films/comedy#citation-dr-strangelove-1> .
+
+</films/comedy#citation-dr-strangelove-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dr._Strangelove> ;
+    dcterms:title "Dr. Strangelove - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-duck-soup> a graphlist:SelectionEntry ;
+    graphlist:entity </film/duck-soup#id> ;
+    graphlist:rationale "A 1933 musical comedy starring the four Marx Brothers, selected for the National Film Registry in 1990."@en ;
+    graphlist:citation </films/comedy#citation-duck-soup-1> .
+
+</films/comedy#citation-duck-soup-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Duck_Soup> ;
+    dcterms:title "Duck Soup - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-groundhog-day> a graphlist:SelectionEntry ;
+    graphlist:entity </film/groundhog-day#id> ;
+    graphlist:rationale "A 1993 fantasy romantic comedy directed by Harold Ramis and starring Bill Murray, which won a BAFTA Award for Best Original Screenplay and was selected for the National Film Registry in 2006."@en ;
+    graphlist:citation </films/comedy#citation-groundhog-day-1> .
+
+</films/comedy#citation-groundhog-day-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Groundhog_Day_(film)> ;
+    dcterms:title "Groundhog Day (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-his-girl-friday> a graphlist:SelectionEntry ;
+    graphlist:entity </film/his-girl-friday#id> ;
+    graphlist:rationale "A 1940 screwball comedy directed by Howard Hawks and starring Cary Grant and Rosalind Russell, selected for the National Film Registry in 1993."@en ;
+    graphlist:citation </films/comedy#citation-his-girl-friday-1> .
+
+</films/comedy#citation-his-girl-friday-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/His_Girl_Friday> ;
+    dcterms:title "His Girl Friday - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-it-happened-one-night> a graphlist:SelectionEntry ;
+    graphlist:entity </film/it-happened-one-night#id> ;
+    graphlist:rationale "A 1934 screwball comedy directed by Frank Capra, the first of only three films to win the \"Big Five\" Academy Awards."@en ;
+    graphlist:citation </films/comedy#citation-it-happened-one-night-1> .
+
+</films/comedy#citation-it-happened-one-night-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/It_Happened_One_Night> ;
+    dcterms:title "It Happened One Night - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-modern-times> a graphlist:SelectionEntry ;
+    graphlist:entity </film/modern-times#id> ;
+    graphlist:rationale "A 1936 satirical slapstick comedy by Charlie Chaplin, his last performance as the Little Tramp, and one of the first 25 films selected for the National Film Registry."@en ;
+    graphlist:citation </films/comedy#citation-modern-times-1> .
+
+</films/comedy#citation-modern-times-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Modern_Times_(film)> ;
+    dcterms:title "Modern Times (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-some-like-it-hot> a graphlist:SelectionEntry ;
+    graphlist:entity </film/some-like-it-hot#id> ;
+    graphlist:rationale "A 1959 crime comedy directed by Billy Wilder and starring Marilyn Monroe, Tony Curtis and Jack Lemmon, selected for the National Film Registry in 1989."@en ;
+    graphlist:citation </films/comedy#citation-some-like-it-hot-1> .
+
+</films/comedy#citation-some-like-it-hot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Some_Like_It_Hot> ;
+    dcterms:title "Some Like It Hot - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-the-apartment> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-apartment#id> ;
+    graphlist:rationale "A 1960 romantic comedy directed by Billy Wilder that won five Academy Awards, including Best Picture, Best Director and Best Screenplay."@en ;
+    graphlist:citation </films/comedy#citation-the-apartment-1> .
+
+</films/comedy#citation-the-apartment-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Apartment> ;
+    dcterms:title "The Apartment - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-the-general> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-general#id> ;
+    graphlist:rationale "A 1926 silent comedy starring and co-directed by Buster Keaton, inspired by the Great Locomotive Chase and included in the first class of the National Film Registry in 1989."@en ;
+    graphlist:citation </films/comedy#citation-the-general-1> .
+
+</films/comedy#citation-the-general-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_General_(1926_film)> ;
+    dcterms:title "The General (1926 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/comedy#entry-the-grand-budapest-hotel> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-grand-budapest-hotel#id> ;
+    graphlist:rationale "A 2014 comedy-drama written and directed by Wes Anderson that won four Academy Awards and was selected for the National Film Registry in 2025."@en ;
+    graphlist:citation </films/comedy#citation-the-grand-budapest-hotel-1> .
+
+</films/comedy#citation-the-grand-budapest-hotel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel> ;
+    dcterms:title "The Grand Budapest Hotel - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

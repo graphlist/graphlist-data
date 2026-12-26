@@ -1,0 +1,5 @@
+</app/line#id> a schema:SoftwareApplication ;
+    schema:name "Line"@en ;
+    schema:url <https://line.me/> ;
+    schema:provider </company/ly#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q602471> .

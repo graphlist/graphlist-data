@@ -1,0 +1,70 @@
+</companies/cruise-lines#id> a graphlist:Category ;
+    skos:prefLabel "Cruise Lines"@en ;
+    schema:description "Companies that run cruise ships and sell sea, river and expedition cruises around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Shipping & ports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5010> ;
+    graphlist:memberType schema:Organization .
+
+</companies/cruise-lines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cruise-lines#id> ;
+    graphlist:inclusionCriteria "Cruise companies that operate several ships and sell cruises in many countries, among the largest in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/cruise-lines#entry-carnival> ,
+                 </companies/cruise-lines#entry-msc-cruises> ,
+                 </companies/cruise-lines#entry-norwegian-cruise-line> ,
+                 </companies/cruise-lines#entry-royal-caribbean> ,
+                 </companies/cruise-lines#entry-viking> .
+
+</companies/cruise-lines#entry-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </company/carnival#id> ;
+    graphlist:rationale "A Bermuda-domiciled American cruise line operator that owns more than 90 vessels across eight brands."@en ;
+    graphlist:citation </companies/cruise-lines#citation-carnival-1> .
+
+</companies/cruise-lines#citation-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carnival_Corporation_%26_plc> ;
+    dcterms:title "Carnival Corporation & plc - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cruise-lines#entry-msc-cruises> a graphlist:SelectionEntry ;
+    graphlist:entity </company/msc-cruises#id> ;
+    graphlist:rationale "A cruise line founded in 1988 in Naples as part of the Mediterranean Shipping Company, based in Geneva, and the world's largest privately held cruise company."@en ;
+    graphlist:citation </companies/cruise-lines#citation-msc-cruises-1> .
+
+</companies/cruise-lines#citation-msc-cruises-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MSC_Cruises> ;
+    dcterms:title "MSC Cruises - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cruise-lines#entry-norwegian-cruise-line> a graphlist:SelectionEntry ;
+    graphlist:entity </company/norwegian-cruise-line#id> ;
+    graphlist:rationale "A holding company that operates three cruise lines: Norwegian Cruise Line, Oceania Cruises and Regent Seven Seas Cruises."@en ;
+    graphlist:citation </companies/cruise-lines#citation-norwegian-cruise-line-1> .
+
+</companies/cruise-lines#citation-norwegian-cruise-line-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Norwegian_Cruise_Line_Holdings> ;
+    dcterms:title "Norwegian Cruise Line Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cruise-lines#entry-royal-caribbean> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-caribbean#id> ;
+    graphlist:rationale "A cruise holding company in Miami and the world's second-largest cruise line operator, owning Royal Caribbean International, Celebrity Cruises and Silversea Cruises."@en ;
+    graphlist:citation </companies/cruise-lines#citation-royal-caribbean-1> .
+
+</companies/cruise-lines#citation-royal-caribbean-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Caribbean_Group> ;
+    dcterms:title "Royal Caribbean Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/cruise-lines#entry-viking> a graphlist:SelectionEntry ;
+    graphlist:entity </company/viking#id> ;
+    graphlist:rationale "A cruise line offering river, ocean and expedition cruises, with its operating headquarters in Basel, Switzerland."@en ;
+    graphlist:citation </companies/cruise-lines#citation-viking-1> .
+
+</companies/cruise-lines#citation-viking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Viking_(cruise_line)> ;
+    dcterms:title "Viking (cruise line) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

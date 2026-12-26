@@ -1,0 +1,4 @@
+</company/liverpool-fc#id> a schema:Organization ;
+    schema:name "Liverpool"@en ;
+    schema:url <https://www.liverpoolfc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1130849> .

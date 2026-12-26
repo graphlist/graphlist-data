@@ -1,0 +1,4 @@
+</company/wella#id> a schema:Organization ;
+    schema:name "Wella"@en ;
+    schema:url <https://www.wella.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q702674> .

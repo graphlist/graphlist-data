@@ -1,0 +1,4 @@
+</company/crisil#id> a schema:Organization ;
+    schema:name "CRISIL"@en ;
+    schema:url <http://www.crisil.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5013889> .

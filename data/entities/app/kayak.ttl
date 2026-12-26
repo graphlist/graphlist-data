@@ -1,0 +1,5 @@
+</app/kayak#id> a schema:Service ;
+    schema:name "Kayak"@en ;
+    schema:url <https://www.kayak.com> ;
+    schema:provider </company/booking-holdings#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6380402> .

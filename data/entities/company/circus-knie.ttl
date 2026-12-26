@@ -1,0 +1,4 @@
+</company/circus-knie#id> a schema:Organization ;
+    schema:name "Circus Knie"@en ;
+    schema:url <https://www.knie.ch/cirque/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q666924> .

@@ -1,0 +1,4 @@
+</company/dairy-farmers-of-america#id> a schema:Organization ;
+    schema:name "Dairy Farmers of America"@en ;
+    schema:url <http://www.dfamilk.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5209566> .

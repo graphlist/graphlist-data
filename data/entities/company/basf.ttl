@@ -1,0 +1,4 @@
+</company/basf#id> a schema:Organization ;
+    schema:name "BASF"@en ;
+    schema:url <https://www.basf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9401> .

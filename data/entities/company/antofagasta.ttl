@@ -1,0 +1,4 @@
+</company/antofagasta#id> a schema:Organization ;
+    schema:name "Antofagasta"@en ;
+    schema:url <https://www.antofagasta.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q585150> .

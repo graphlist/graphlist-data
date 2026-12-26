@@ -1,0 +1,5 @@
+</app/disney-plus#id> a schema:SoftwareApplication ;
+    schema:name "Disney+"@en ;
+    schema:url <https://www.disneyplus.com/> ;
+    schema:provider </company/walt-disney-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54958752> .

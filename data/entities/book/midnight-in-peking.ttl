@@ -1,0 +1,3 @@
+</book/midnight-in-peking#id> a schema:Book ;
+    schema:name "Midnight in Peking"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17125804> .

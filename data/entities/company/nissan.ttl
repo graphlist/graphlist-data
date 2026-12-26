@@ -1,0 +1,4 @@
+</company/nissan#id> a schema:Organization ;
+    schema:name "Nissan"@en ;
+    schema:url <https://www.nissan-global.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20165> .

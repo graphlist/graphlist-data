@@ -1,0 +1,4 @@
+</company/ebay#id> a schema:Organization ;
+    schema:name "eBay"@en ;
+    schema:url <https://www.ebay.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q58024> .

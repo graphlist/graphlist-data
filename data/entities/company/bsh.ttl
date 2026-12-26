@@ -1,0 +1,4 @@
+</company/bsh#id> a schema:Organization ;
+    schema:name "BSH Hausgeräte"@en ;
+    schema:url <https://www.bsh-group.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q614920> .

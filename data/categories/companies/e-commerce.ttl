@@ -1,0 +1,125 @@
+</companies/e-commerce#id> a graphlist:Category ;
+    skos:prefLabel "E-commerce Companies"@en ;
+    schema:description "Companies that run large online marketplaces and online shops, each leading in its own country or region."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Retail & e-commerce"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/479> ;
+    graphlist:memberType schema:Organization .
+
+</companies/e-commerce#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/e-commerce#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is running online marketplaces or online retail, among the largest in their country or region and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/e-commerce#entry-alibaba-group> ,
+                 </companies/e-commerce#entry-amazon> ,
+                 </companies/e-commerce#entry-coupang> ,
+                 </companies/e-commerce#entry-ebay> ,
+                 </companies/e-commerce#entry-flipkart> ,
+                 </companies/e-commerce#entry-jd-com> ,
+                 </companies/e-commerce#entry-mercadolibre> ,
+                 </companies/e-commerce#entry-rakuten> ,
+                 </companies/e-commerce#entry-shopee> ,
+                 </companies/e-commerce#entry-zalando> .
+
+</companies/e-commerce#entry-alibaba-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/alibaba-group#id> ;
+    graphlist:rationale "A Chinese company founded in Hangzhou in 1999 that hosts the world's largest B2B (Alibaba.com), C2C (Taobao) and B2C (Tmall) marketplaces."@en ;
+    graphlist:citation </companies/e-commerce#citation-alibaba-group-1> .
+
+</companies/e-commerce#citation-alibaba-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alibaba_Group> ;
+    dcterms:title "Alibaba Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-amazon> a graphlist:SelectionEntry ;
+    graphlist:entity </company/amazon#id> ;
+    graphlist:rationale "An American company that began in 1994 as an online book marketplace and, as of 2026, was the world's biggest online retailer."@en ;
+    graphlist:citation </companies/e-commerce#citation-amazon-1> .
+
+</companies/e-commerce#citation-amazon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amazon_(company)> ;
+    dcterms:title "Amazon (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-coupang> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coupang#id> ;
+    graphlist:rationale "Founded in South Korea in 2010, it runs an internet retail business, a food delivery service and a streaming service, mainly in South Korea and Taiwan."@en ;
+    graphlist:citation </companies/e-commerce#citation-coupang-1> .
+
+</companies/e-commerce#citation-coupang-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coupang> ;
+    dcterms:title "Coupang - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-ebay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ebay#id> ;
+    graphlist:rationale "An American company founded in 1995 whose online marketplaces let people buy and sell through auctions or \"Buy It Now\" in 190 markets worldwide."@en ;
+    graphlist:citation </companies/e-commerce#citation-ebay-1> .
+
+</companies/e-commerce#citation-ebay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/EBay> ;
+    dcterms:title "EBay - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-flipkart> a graphlist:SelectionEntry ;
+    graphlist:entity </company/flipkart#id> ;
+    graphlist:rationale "An Indian company based in Bengaluru that began by selling books online and, according to a 2023 report, held a 48% share of Indian e-commerce."@en ;
+    graphlist:citation </companies/e-commerce#citation-flipkart-1> .
+
+</companies/e-commerce#citation-flipkart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Flipkart> ;
+    dcterms:title "Flipkart - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-jd-com> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jd-com#id> ;
+    graphlist:rationale "A Chinese company and China's largest retailer by revenue, one of the two big B2C online retailers in China, with its retail platform online since 2004."@en ;
+    graphlist:citation </companies/e-commerce#citation-jd-com-1> .
+
+</companies/e-commerce#citation-jd-com-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JD.com> ;
+    dcterms:title "JD.com - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-mercadolibre> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mercadolibre#id> ;
+    graphlist:rationale "Of Argentine origin and based in Montevideo, it runs online marketplaces across Latin America, and in 2016 was the region's most popular e-commerce site by visitors."@en ;
+    graphlist:citation </companies/e-commerce#citation-mercadolibre-1> .
+
+</companies/e-commerce#citation-mercadolibre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MercadoLibre> ;
+    dcterms:title "MercadoLibre - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-rakuten> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rakuten#id> ;
+    graphlist:rationale "A Japanese company founded in 1997 whose internet services center on its online retail marketplace Rakuten Ichiba, operating in more than 30 countries and regions."@en ;
+    graphlist:citation </companies/e-commerce#citation-rakuten-1> .
+
+</companies/e-commerce#citation-rakuten-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rakuten> ;
+    dcterms:title "Rakuten - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-shopee> a graphlist:SelectionEntry ;
+    graphlist:entity </company/shopee#id> ;
+    graphlist:rationale "A Singaporean company that is the largest e-commerce platform in Southeast Asia, with a gross merchandise volume of $47.9 billion in 2023."@en ;
+    graphlist:citation </companies/e-commerce#citation-shopee-1> .
+
+</companies/e-commerce#citation-shopee-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shopee> ;
+    dcterms:title "Shopee - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/e-commerce#entry-zalando> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zalando#id> ;
+    graphlist:rationale "A German company founded in 2008 and Europe's largest online fashion retailer, serving 62 million active users in 30 European markets."@en ;
+    graphlist:citation </companies/e-commerce#citation-zalando-1> .
+
+</companies/e-commerce#citation-zalando-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zalando> ;
+    dcterms:title "Zalando - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

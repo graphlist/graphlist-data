@@ -1,0 +1,3 @@
+</book/the-hour-of-peril#id> a schema:Book ;
+    schema:name "The Hour of Peril"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30324328> .

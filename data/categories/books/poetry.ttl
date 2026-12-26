@@ -1,0 +1,102 @@
+</books/poetry#id> a graphlist:Category ;
+    skos:prefLabel "Poetry Books"@en ;
+    schema:description "Poetry collections and long poems that won major prizes or are called landmarks of their period."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026481> ;
+    graphlist:memberType schema:Book .
+
+</books/poetry#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/poetry#id> ;
+    graphlist:inclusionCriteria "Poetry collections and book-length poems that won a major prize such as the T. S. Eliot Prize, the National Book Critics Circle Award or the Forward Prize, or that independent sources call landmarks or major works of their literature."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/poetry#entry-birthday-letters> ,
+                 </books/poetry#entry-citizen> ,
+                 </books/poetry#entry-death-of-a-naturalist> ,
+                 </books/poetry#entry-les-fleurs-du-mal> ,
+                 </books/poetry#entry-lyrical-ballads> ,
+                 </books/poetry#entry-night-sky-with-exit-wounds> ,
+                 </books/poetry#entry-the-waste-land> ,
+                 </books/poetry#entry-time-is-a-mother> .
+
+</books/poetry#entry-birthday-letters> a graphlist:SelectionEntry ;
+    graphlist:entity </book/birthday-letters#id> ;
+    graphlist:rationale "Ted Hughes's collection of eighty-eight poems, released months before his death, which won the Whitbread Book of the Year, the Forward Poetry Prize for Best Collection and the T. S. Eliot Prize in 1999."@en ;
+    graphlist:citation </books/poetry#citation-birthday-letters-1> .
+
+</books/poetry#citation-birthday-letters-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Birthday_Letters> ;
+    dcterms:title "Birthday Letters - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-citizen> a graphlist:SelectionEntry ;
+    graphlist:entity </book/citizen#id> ;
+    graphlist:rationale "Claudia Rankine's 2014 book-length poem and lyric essays on race in the United States, which won the 2014 National Book Critics Circle Award for Poetry and the 2015 Forward Prize for Best Collection."@en ;
+    graphlist:citation </books/poetry#citation-citizen-1> .
+
+</books/poetry#citation-citizen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Citizen:_An_American_Lyric> ;
+    dcterms:title "Citizen: An American Lyric - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-death-of-a-naturalist> a graphlist:SelectionEntry ;
+    graphlist:entity </book/death-of-a-naturalist#id> ;
+    graphlist:rationale "Seamus Heaney's 1966 first collection, which won the Cholmondeley Award, the Gregory Award, the Somerset Maugham Award and the Geoffrey Faber Memorial Prize."@en ;
+    graphlist:citation </books/poetry#citation-death-of-a-naturalist-1> .
+
+</books/poetry#citation-death-of-a-naturalist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Death_of_a_Naturalist> ;
+    dcterms:title "Death of a Naturalist - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-les-fleurs-du-mal> a graphlist:SelectionEntry ;
+    graphlist:entity </book/les-fleurs-du-mal#id> ;
+    graphlist:rationale "Charles Baudelaire's volume of nearly all his poetry, first published in 1857, now considered a major work of French poetry and important to the symbolist and modernist movements."@en ;
+    graphlist:citation </books/poetry#citation-les-fleurs-du-mal-1> .
+
+</books/poetry#citation-les-fleurs-du-mal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Les_Fleurs_du_mal> ;
+    dcterms:title "Les Fleurs du mal - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-lyrical-ballads> a graphlist:SelectionEntry ;
+    graphlist:entity </book/lyrical-ballads#id> ;
+    graphlist:rationale "William Wordsworth and Samuel Taylor Coleridge's collection of 1798, generally considered to have marked the beginning of the English Romantic movement."@en ;
+    graphlist:citation </books/poetry#citation-lyrical-ballads-1> .
+
+</books/poetry#citation-lyrical-ballads-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lyrical_Ballads> ;
+    dcterms:title "Lyrical Ballads - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-night-sky-with-exit-wounds> a graphlist:SelectionEntry ;
+    graphlist:entity </book/night-sky-with-exit-wounds#id> ;
+    graphlist:rationale "Ocean Vuong's 2016 collection, which won the T. S. Eliot Prize in 2017, making him the youngest winner at the time, and the 2016 Whiting Award."@en ;
+    graphlist:citation </books/poetry#citation-night-sky-with-exit-wounds-1> .
+
+</books/poetry#citation-night-sky-with-exit-wounds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Night_Sky_with_Exit_Wounds> ;
+    dcterms:title "Night Sky with Exit Wounds - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-the-waste-land> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-waste-land#id> ;
+    graphlist:rationale "T. S. Eliot's 434-line poem of 1922, widely regarded as one of the most important English-language poems of the 20th century and a central work of modernist poetry."@en ;
+    graphlist:citation </books/poetry#citation-the-waste-land-1> .
+
+</books/poetry#citation-the-waste-land-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Waste_Land> ;
+    dcterms:title "The Waste Land - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/poetry#entry-time-is-a-mother> a graphlist:SelectionEntry ;
+    graphlist:entity </book/time-is-a-mother#id> ;
+    graphlist:rationale "Ocean Vuong's 2022 poetry collection, shortlisted for the 2023 Griffin Poetry Prize."@en ;
+    graphlist:citation </books/poetry#citation-time-is-a-mother-1> .
+
+</books/poetry#citation-time-is-a-mother-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Time_Is_a_Mother> ;
+    dcterms:title "Time Is a Mother - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

@@ -1,0 +1,92 @@
+</companies/construction#id> a graphlist:Category ;
+    skos:prefLabel "Construction Companies"@en ;
+    schema:description "Companies that build roads, bridges, buildings and other large projects around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/real-estate-and-construction#id> ;
+    graphlist:group "Construction"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/4100> , <http://data.europa.eu/ux2/nace2.1/42> , <http://data.europa.eu/cpv/cpv/45200000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/construction#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/construction#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is construction and civil engineering, among the largest in the world or in their region and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/construction#entry-acs> ,
+                 </companies/construction#entry-bechtel> ,
+                 </companies/construction#entry-bouygues> ,
+                 </companies/construction#entry-cscec> ,
+                 </companies/construction#entry-hochtief> ,
+                 </companies/construction#entry-skanska> ,
+                 </companies/construction#entry-vinci> .
+
+</companies/construction#entry-acs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/acs#id> ;
+    graphlist:rationale "A Spanish company in civil engineering, construction and services, one of the leading construction companies in the world, formed in 1997 by merging two Spanish construction firms."@en ;
+    graphlist:citation </companies/construction#citation-acs-1> .
+
+</companies/construction#citation-acs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ACS_Group> ;
+    dcterms:title "ACS Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-bechtel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bechtel#id> ;
+    graphlist:rationale "An American engineering, procurement, construction and project management company founded in San Francisco in 1898, ranked the second-largest construction company in the United States in 2022."@en ;
+    graphlist:citation </companies/construction#citation-bechtel-1> .
+
+</companies/construction#citation-bechtel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bechtel> ;
+    dcterms:title "Bechtel - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-bouygues> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bouygues#id> ;
+    graphlist:rationale "A French engineering group founded in 1952 by Francis Bouygues, specializing in construction through Colas Group and Bouygues Construction, as well as real estate, media and telecommunications."@en ;
+    graphlist:citation </companies/construction#citation-bouygues-1> .
+
+</companies/construction#citation-bouygues-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bouygues> ;
+    dcterms:title "Bouygues - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-cscec> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cscec#id> ;
+    graphlist:rationale "A Chinese state-owned construction company headquartered in Beijing and the largest construction company in the world by revenue as of 2020."@en ;
+    graphlist:citation </companies/construction#citation-cscec-1> .
+
+</companies/construction#citation-cscec-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_State_Construction_Engineering_Corporation> ;
+    dcterms:title "China State Construction Engineering Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-hochtief> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hochtief#id> ;
+    graphlist:rationale "A German infrastructure technology and construction services provider based in Essen, among the largest international construction firms in 2023, with 95% of its revenue from international projects."@en ;
+    graphlist:citation </companies/construction#citation-hochtief-1> .
+
+</companies/construction#citation-hochtief-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hochtief> ;
+    dcterms:title "Hochtief - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-skanska> a graphlist:SelectionEntry ;
+    graphlist:entity </company/skanska#id> ;
+    graphlist:rationale "A Swedish construction and development company established in 1887 as a concrete product manufacturer."@en ;
+    graphlist:citation </companies/construction#citation-skanska-1> .
+
+</companies/construction#citation-skanska-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skanska> ;
+    dcterms:title "Skanska - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/construction#entry-vinci> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vinci#id> ;
+    graphlist:rationale "A French concessions and construction company founded in 1899 as Société Générale d'Entreprises, with its head office in Nanterre."@en ;
+    graphlist:citation </companies/construction#citation-vinci-1> .
+
+</companies/construction#citation-vinci-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vinci_SA> ;
+    dcterms:title "Vinci SA - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

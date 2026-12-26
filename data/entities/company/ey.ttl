@@ -1,0 +1,4 @@
+</company/ey#id> a schema:Organization ;
+    schema:name "EY"@en ;
+    schema:url <https://www.ey.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q489097> .

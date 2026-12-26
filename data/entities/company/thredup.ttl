@@ -1,0 +1,4 @@
+</company/thredup#id> a schema:Organization ;
+    schema:name "ThredUp"@en ;
+    schema:url <http://www.thredup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105751519> .

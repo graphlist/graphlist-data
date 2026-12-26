@@ -1,0 +1,3 @@
+</book/interpreter-of-maladies#id> a schema:Book ;
+    schema:name "Interpreter of Maladies"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6056523> .

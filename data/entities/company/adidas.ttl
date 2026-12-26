@@ -1,0 +1,4 @@
+</company/adidas#id> a schema:Organization ;
+    schema:name "Adidas"@en ;
+    schema:url <https://www.adidas.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3895> .

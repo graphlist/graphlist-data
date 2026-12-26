@@ -1,0 +1,81 @@
+</companies/aircraft-engines#id> a graphlist:Category ;
+    skos:prefLabel "Aircraft Engine Makers"@en ;
+    schema:description "Companies that design and build engines for commercial and military aircraft."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Aerospace & defense"@en ;
+    skos:related </companies/aerospace#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/aircraft-engines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/aircraft-engines#id> ;
+    graphlist:inclusionCriteria "Manufacturers of aircraft engines for commercial or military aircraft, described as aircraft engine makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/aircraft-engines#entry-cfm-international> ,
+                 </companies/aircraft-engines#entry-ge-aerospace> ,
+                 </companies/aircraft-engines#entry-mtu-aero-engines> ,
+                 </companies/aircraft-engines#entry-pratt-and-whitney> ,
+                 </companies/aircraft-engines#entry-rolls-royce> ,
+                 </companies/aircraft-engines#entry-safran> .
+
+</companies/aircraft-engines#entry-cfm-international> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cfm-international#id> ;
+    graphlist:rationale "A Franco-American aircraft engine manufacturer and a joint venture between GE Aerospace and Safran Aircraft Engines."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-cfm-international-1> .
+
+</companies/aircraft-engines#citation-cfm-international-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CFM_International> ;
+    dcterms:title "CFM International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/aircraft-engines#entry-ge-aerospace> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ge-aerospace#id> ;
+    graphlist:rationale "An American aircraft engine supplier headquartered in Evendale, Ohio, the legal successor to the original General Electric, which also builds engines with partners such as CFM International."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-ge-aerospace-1> .
+
+</companies/aircraft-engines#citation-ge-aerospace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GE_Aerospace> ;
+    dcterms:title "GE Aerospace - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/aircraft-engines#entry-mtu-aero-engines> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mtu-aero-engines#id> ;
+    graphlist:rationale "A German aircraft engine manufacturer that develops, makes and services military and civil aircraft engines."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-mtu-aero-engines-1> .
+
+</companies/aircraft-engines#citation-mtu-aero-engines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MTU_Aero_Engines> ;
+    dcterms:title "MTU Aero Engines - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/aircraft-engines#entry-pratt-and-whitney> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pratt-and-whitney#id> ;
+    graphlist:rationale "An American aerospace manufacturer and subsidiary of RTX Corporation whose aircraft engines are widely used."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-pratt-and-whitney-1> .
+
+</companies/aircraft-engines#citation-pratt-and-whitney-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pratt_%26_Whitney> ;
+    dcterms:title "Pratt & Whitney - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/aircraft-engines#entry-rolls-royce> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rolls-royce#id> ;
+    graphlist:rationale "A British aerospace and defence company that owns Rolls-Royce, established in 1904, and is a commercial aircraft engine manufacturer."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-rolls-royce-1> .
+
+</companies/aircraft-engines#citation-rolls-royce-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rolls-Royce_Holdings> ;
+    dcterms:title "Rolls-Royce Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/aircraft-engines#entry-safran> a graphlist:SelectionEntry ;
+    graphlist:entity </company/safran#id> ;
+    graphlist:rationale "A French aerospace, defence and security group in Paris, founded in 2005 by the merger of engine maker SNECMA and SAGEM, with over 92,000 employees."@en ;
+    graphlist:citation </companies/aircraft-engines#citation-safran-1> .
+
+</companies/aircraft-engines#citation-safran-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Safran> ;
+    dcterms:title "Safran - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/owens-corning#id> a schema:Organization ;
+    schema:name "Owens Corning"@en ;
+    schema:url <https://www.owenscorning.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7114736> .

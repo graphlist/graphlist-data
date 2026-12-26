@@ -1,0 +1,104 @@
+</companies/developer-tools#id> a graphlist:Category ;
+    skos:prefLabel "Developer Tools Companies"@en ;
+    schema:description "Companies that make platforms and tools that software developers use to build, host and run software."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software companies"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6210> ;
+    skos:related </companies/enterprise-software#id> , </companies/software-development#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/developer-tools#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/developer-tools#id> ;
+    graphlist:inclusionCriteria "Companies that make tools, platforms or services for software developers, described as developer tools or developer platform companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/developer-tools#entry-atlassian> ,
+                 </companies/developer-tools#entry-datadog> ,
+                 </companies/developer-tools#entry-github> ,
+                 </companies/developer-tools#entry-gitlab> ,
+                 </companies/developer-tools#entry-hashicorp> ,
+                 </companies/developer-tools#entry-jetbrains> ,
+                 </companies/developer-tools#entry-postman> ,
+                 </companies/developer-tools#entry-vercel> .
+
+</companies/developer-tools#entry-atlassian> a graphlist:SelectionEntry ;
+    graphlist:entity </company/atlassian#id> ;
+    graphlist:rationale "A multinational software company in Sydney, founded there in 2002, that makes collaboration tools designed primarily for software development and serves over 300,000 customers."@en ;
+    graphlist:citation </companies/developer-tools#citation-atlassian-1> .
+
+</companies/developer-tools#citation-atlassian-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Atlassian> ;
+    dcterms:title "Atlassian - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-datadog> a graphlist:SelectionEntry ;
+    graphlist:entity </company/datadog#id> ;
+    graphlist:rationale "An American company that provides an observability service for cloud-scale applications, monitoring servers, databases, tools and services."@en ;
+    graphlist:citation </companies/developer-tools#citation-datadog-1> .
+
+</companies/developer-tools#citation-datadog-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Datadog> ;
+    dcterms:title "Datadog - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-github> a graphlist:SelectionEntry ;
+    graphlist:entity </company/github#id> ;
+    graphlist:rationale "A proprietary developer platform for creating, storing, managing and sharing code with Git, which reported over 100 million developers as of January 2023."@en ;
+    graphlist:citation </companies/developer-tools#citation-github-1> .
+
+</companies/developer-tools#citation-github-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GitHub> ;
+    dcterms:title "GitHub - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-gitlab> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gitlab#id> ;
+    graphlist:rationale "A software forge developed by GitLab Inc. and available as a free Community edition or a proprietary Enterprise edition."@en ;
+    graphlist:citation </companies/developer-tools#citation-gitlab-1> .
+
+</companies/developer-tools#citation-gitlab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GitLab> ;
+    dcterms:title "GitLab - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-hashicorp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hashicorp#id> ;
+    graphlist:rationale "An American software company in San Francisco and a subsidiary of IBM, which completed its acquisition on February 27, 2025."@en ;
+    graphlist:citation </companies/developer-tools#citation-hashicorp-1> .
+
+</companies/developer-tools#citation-hashicorp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HashiCorp> ;
+    dcterms:title "HashiCorp - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-jetbrains> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jetbrains#id> ;
+    graphlist:rationale "A software company founded in Prague in 2000 and headquartered in Amsterdam that develops IDEs including IntelliJ IDEA and created the Kotlin programming language."@en ;
+    graphlist:citation </companies/developer-tools#citation-jetbrains-1> .
+
+</companies/developer-tools#citation-jetbrains-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JetBrains> ;
+    dcterms:title "JetBrains - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-postman> a graphlist:SelectionEntry ;
+    graphlist:entity </company/postman#id> ;
+    graphlist:rationale "An American software company that offers an API testing platform for developers."@en ;
+    graphlist:citation </companies/developer-tools#citation-postman-1> .
+
+</companies/developer-tools#citation-postman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Postman_(software)> ;
+    dcterms:title "Postman (software) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/developer-tools#entry-vercel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vercel#id> ;
+    graphlist:rationale "An American cloud application company that created and maintains the Next.js web development framework."@en ;
+    graphlist:citation </companies/developer-tools#citation-vercel-1> .
+
+</companies/developer-tools#citation-vercel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vercel> ;
+    dcterms:title "Vercel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

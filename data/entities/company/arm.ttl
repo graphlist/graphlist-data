@@ -1,0 +1,4 @@
+</company/arm#id> a schema:Organization ;
+    schema:name "Arm Holdings"@en ;
+    schema:url <https://www.arm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q296782> .

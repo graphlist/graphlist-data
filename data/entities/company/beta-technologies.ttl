@@ -1,0 +1,4 @@
+</company/beta-technologies#id> a schema:Organization ;
+    schema:name "Beta Technologies"@en ;
+    schema:url <https://www.beta.team/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65119109> .

@@ -1,0 +1,3 @@
+</book/a-sand-county-almanac#id> a schema:Book ;
+    schema:name "A Sand County Almanac"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4659340> .

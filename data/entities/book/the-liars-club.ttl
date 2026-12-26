@@ -1,0 +1,3 @@
+</book/the-liars-club#id> a schema:Book ;
+    schema:name "The Liars' Club"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7747043> .

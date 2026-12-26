@@ -1,0 +1,4 @@
+</company/cpkc#id> a schema:Organization ;
+    schema:name "Canadian Pacific Kansas City"@en ;
+    schema:url <https://www.cpkcr.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q117706368> .

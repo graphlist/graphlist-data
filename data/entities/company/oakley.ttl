@@ -1,0 +1,4 @@
+</company/oakley#id> a schema:Organization ;
+    schema:name "Oakley"@en ;
+    schema:url <https://www.oakley.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q161906> .

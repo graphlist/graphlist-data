@@ -1,0 +1,69 @@
+</companies/lingerie#id> a graphlist:Category ;
+    skos:prefLabel "Lingerie Companies"@en ;
+    schema:description "Companies that design and sell lingerie, underwear and shapewear."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/lingerie#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/lingerie#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is making or selling lingerie, underwear or shapewear, described as lingerie or underwear manufacturers, labels or retailers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/lingerie#entry-hunkemoeller> ,
+                 </companies/lingerie#entry-intimissimi> ,
+                 </companies/lingerie#entry-skims> ,
+                 </companies/lingerie#entry-triumph> ,
+                 </companies/lingerie#entry-wacoal> .
+
+</companies/lingerie#entry-hunkemoeller> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hunkemoeller#id> ;
+    graphlist:rationale "A Dutch fast fashion retailer selling affordable lingerie and related products."@en ;
+    graphlist:citation </companies/lingerie#citation-hunkemoeller-1> .
+
+</companies/lingerie#citation-hunkemoeller-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hunkem%C3%B6ller> ;
+    dcterms:title "Hunkemöller - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lingerie#entry-intimissimi> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intimissimi#id> ;
+    graphlist:rationale "An Italian clothing label founded in 1996 that specializes in bras, briefs, lingerie, vests and pyjamas for women and men."@en ;
+    graphlist:citation </companies/lingerie#citation-intimissimi-1> .
+
+</companies/lingerie#citation-intimissimi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intimissimi> ;
+    dcterms:title "Intimissimi - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lingerie#entry-skims> a graphlist:SelectionEntry ;
+    graphlist:entity </company/skims#id> ;
+    graphlist:rationale "An American shapewear and clothing brand co-founded by Kim Kardashian and Jens Grede."@en ;
+    graphlist:citation </companies/lingerie#citation-skims-1> .
+
+</companies/lingerie#citation-skims-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SKIMS> ;
+    dcterms:title "SKIMS - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lingerie#entry-triumph> a graphlist:SelectionEntry ;
+    graphlist:entity </company/triumph#id> ;
+    graphlist:rationale "A Swiss underwear manufacturer founded in 1886 in Heubach, Germany, headquartered in Bad Zurzach since 1977, with branches in 45 countries."@en ;
+    graphlist:citation </companies/lingerie#citation-triumph-1> .
+
+</companies/lingerie#citation-triumph-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Triumph_International> ;
+    dcterms:title "Triumph International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/lingerie#entry-wacoal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wacoal#id> ;
+    graphlist:rationale "A Japanese manufacturer of women's lingerie and underwear, founded in 1949 by Koichi Tsukamoto, with divisions in North America and Europe."@en ;
+    graphlist:citation </companies/lingerie#citation-wacoal-1> .
+
+</companies/lingerie#citation-wacoal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wacoal> ;
+    dcterms:title "Wacoal - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

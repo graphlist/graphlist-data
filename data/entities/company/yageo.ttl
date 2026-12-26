@@ -1,0 +1,4 @@
+</company/yageo#id> a schema:Organization ;
+    schema:name "YAGEO"@en ;
+    schema:url <http://www.yageo.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4022370> .

@@ -1,0 +1,4 @@
+</company/sc-johnson#id> a schema:Organization ;
+    schema:name "S. C. Johnson & Son"@en ;
+    schema:url <http://www.scjohnson.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q683170> .

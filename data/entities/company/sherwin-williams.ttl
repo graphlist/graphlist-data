@@ -1,0 +1,4 @@
+</company/sherwin-williams#id> a schema:Organization ;
+    schema:name "Sherwin-Williams"@en ;
+    schema:url <https://www.sherwin-williams.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48881> .

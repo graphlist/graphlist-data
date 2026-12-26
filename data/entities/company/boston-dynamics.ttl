@@ -1,0 +1,4 @@
+</company/boston-dynamics#id> a schema:Organization ;
+    schema:name "Boston Dynamics"@en ;
+    schema:url <https://www.bostondynamics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2298325> .

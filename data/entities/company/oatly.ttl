@@ -1,0 +1,4 @@
+</company/oatly#id> a schema:Organization ;
+    schema:name "Oatly"@en ;
+    schema:url <https://www.oatly.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10605824> .

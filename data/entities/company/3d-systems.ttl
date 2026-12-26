@@ -1,0 +1,4 @@
+</company/3d-systems#id> a schema:Organization ;
+    schema:name "3D Systems"@en ;
+    schema:url <http://www.3dsystems.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4636301> .

@@ -1,0 +1,4 @@
+</company/compal#id> a schema:Organization ;
+    schema:name "Compal Electronics"@en ;
+    schema:url <http://www.compal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q705272> .

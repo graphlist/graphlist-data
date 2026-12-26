@@ -1,0 +1,4 @@
+</company/ball#id> a schema:Organization ;
+    schema:name "Ball Corporation"@en ;
+    schema:url <https://www.ball.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4034815> .

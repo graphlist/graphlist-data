@@ -1,0 +1,4 @@
+</company/stena-metall#id> a schema:Organization ;
+    schema:name "Stena Metall"@en ;
+    schema:url <https://www.stenametall.se/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10678277> .

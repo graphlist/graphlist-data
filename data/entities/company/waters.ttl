@@ -1,0 +1,4 @@
+</company/waters#id> a schema:Organization ;
+    schema:name "Waters Corporation"@en ;
+    schema:url <https://www.waters.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1322011> .

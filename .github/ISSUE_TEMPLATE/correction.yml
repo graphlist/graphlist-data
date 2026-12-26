@@ -1,0 +1,25 @@
+name: Suggest a correction
+description: Report an error in a list, or suggest adding or removing a pick.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the list or pick (filled in automatically from the "Suggest a correction" link).
+      placeholder: https://graphlist.net/companies/...
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and why?
+      description: Please include a source if you can. The order of picks is A–Z on purpose and is not a ranking.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      placeholder: https://...

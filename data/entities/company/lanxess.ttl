@@ -1,0 +1,4 @@
+</company/lanxess#id> a schema:Organization ;
+    schema:name "Lanxess"@en ;
+    schema:url <http://www.lanxess.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q682992> .

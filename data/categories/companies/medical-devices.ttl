@@ -1,0 +1,114 @@
+</companies/medical-devices#id> a graphlist:Category ;
+    skos:prefLabel "Medical Device Companies"@en ;
+    schema:description "Companies that make medical devices, imaging systems and surgical equipment used in hospitals around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Medical devices"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3250> , <http://data.europa.eu/cpv/cpv/33100000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/medical-devices#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/medical-devices#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is making medical devices or medical technology, among the largest in the world and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/medical-devices#entry-abbott> ,
+                 </companies/medical-devices#entry-becton-dickinson> ,
+                 </companies/medical-devices#entry-boston-scientific> ,
+                 </companies/medical-devices#entry-edwards-lifesciences> ,
+                 </companies/medical-devices#entry-ge-healthcare> ,
+                 </companies/medical-devices#entry-medtronic> ,
+                 </companies/medical-devices#entry-philips> ,
+                 </companies/medical-devices#entry-siemens-healthineers> ,
+                 </companies/medical-devices#entry-stryker> .
+
+</companies/medical-devices#entry-abbott> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abbott#id> ;
+    graphlist:rationale "An American medical devices and health care company founded in Chicago, operating in over 160 countries, with medical devices making up 45% of its 2024 revenue."@en ;
+    graphlist:citation </companies/medical-devices#citation-abbott-1> .
+
+</companies/medical-devices#citation-abbott-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Abbott_Laboratories> ;
+    dcterms:title "Abbott Laboratories - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-becton-dickinson> a graphlist:SelectionEntry ;
+    graphlist:entity </company/becton-dickinson#id> ;
+    graphlist:rationale "An American medical technology company that makes and sells medical devices, instrument systems and reagents, ranked 211th on the 2024 Fortune 500."@en ;
+    graphlist:citation </companies/medical-devices#citation-becton-dickinson-1> .
+
+</companies/medical-devices#citation-becton-dickinson-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BD_(company)> ;
+    dcterms:title "BD (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-boston-scientific> a graphlist:SelectionEntry ;
+    graphlist:entity </company/boston-scientific#id> ;
+    graphlist:rationale "An American maker of medical devices for interventional specialties such as cardiology, radiology, neuromodulation and endoscopy, known for the Taxus Stent."@en ;
+    graphlist:citation </companies/medical-devices#citation-boston-scientific-1> .
+
+</companies/medical-devices#citation-boston-scientific-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Boston_Scientific> ;
+    dcterms:title "Boston Scientific - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-edwards-lifesciences> a graphlist:SelectionEntry ;
+    graphlist:entity </company/edwards-lifesciences#id> ;
+    graphlist:rationale "An American medical technology company in Irvine, California, specializing in tissue heart valves and transcatheter technologies."@en ;
+    graphlist:citation </companies/medical-devices#citation-edwards-lifesciences-1> .
+
+</companies/medical-devices#citation-edwards-lifesciences-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edwards_Lifesciences> ;
+    dcterms:title "Edwards Lifesciences - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-ge-healthcare> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ge-healthcare#id> ;
+    graphlist:rationale "An American health technology company in Chicago, spun off from General Electric in 2023, with divisions in medical imaging, ultrasound and patient care in more than 100 countries."@en ;
+    graphlist:citation </companies/medical-devices#citation-ge-healthcare-1> .
+
+</companies/medical-devices#citation-ge-healthcare-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GE_HealthCare> ;
+    dcterms:title "GE HealthCare - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-medtronic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/medtronic#id> ;
+    graphlist:rationale "An international medical device company, legally based in Ireland, operating in more than 150 countries; its world-firsts include wearable and implantable pacemakers."@en ;
+    graphlist:citation </companies/medical-devices#citation-medtronic-1> .
+
+</companies/medical-devices#citation-medtronic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Medtronic> ;
+    dcterms:title "Medtronic - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-philips> a graphlist:SelectionEntry ;
+    graphlist:entity </company/philips#id> ;
+    graphlist:rationale "A Dutch health technology company founded in Eindhoven in 1891 as a light bulb maker, now reporting Diagnosis & Treatment, Connected Care and Personal Health segments."@en ;
+    graphlist:citation </companies/medical-devices#citation-philips-1> .
+
+</companies/medical-devices#citation-philips-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Philips> ;
+    dcterms:title "Philips - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-siemens-healthineers> a graphlist:SelectionEntry ;
+    graphlist:entity </company/siemens-healthineers#id> ;
+    graphlist:rationale "A German medical technology and medical imaging company, spun off from Siemens in 2017, which keeps a 67% stake."@en ;
+    graphlist:citation </companies/medical-devices#citation-siemens-healthineers-1> .
+
+</companies/medical-devices#citation-siemens-healthineers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Siemens_Healthineers> ;
+    dcterms:title "Siemens Healthineers - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/medical-devices#entry-stryker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stryker#id> ;
+    graphlist:rationale "An American medical technologies corporation in Portage, Michigan, whose products include surgical equipment, endoscopy systems and neurosurgical implants."@en ;
+    graphlist:citation </companies/medical-devices#citation-stryker-1> .
+
+</companies/medical-devices#citation-stryker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stryker_Corporation> ;
+    dcterms:title "Stryker Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

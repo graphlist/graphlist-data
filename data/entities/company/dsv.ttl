@@ -1,0 +1,4 @@
+</company/dsv#id> a schema:Organization ;
+    schema:name "DSV"@en ;
+    schema:url <https://www.dsv.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1155771> .

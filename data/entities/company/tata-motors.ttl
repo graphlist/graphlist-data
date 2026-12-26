@@ -1,0 +1,4 @@
+</company/tata-motors#id> a schema:Organization ;
+    schema:name "Tata Motors"@en ;
+    schema:url <https://www.tatamotors.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188514> .

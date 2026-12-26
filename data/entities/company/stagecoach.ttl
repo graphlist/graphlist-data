@@ -1,0 +1,4 @@
+</company/stagecoach#id> a schema:Organization ;
+    schema:name "Stagecoach Group"@en ;
+    schema:url <https://www.stagecoachgroup.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q660261> .

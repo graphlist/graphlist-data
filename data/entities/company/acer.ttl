@@ -1,0 +1,4 @@
+</company/acer#id> a schema:Organization ;
+    schema:name "Acer"@en ;
+    schema:url <https://www.acer-group.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q481778> .

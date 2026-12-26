@@ -1,0 +1,4 @@
+</company/mufg#id> a schema:Organization ;
+    schema:name "Mitsubishi UFJ Financial Group"@en ;
+    schema:url <https://www.mufg.jp/english/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1542175> .

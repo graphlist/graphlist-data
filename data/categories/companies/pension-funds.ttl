@@ -1,0 +1,115 @@
+</companies/pension-funds#id> a graphlist:Category ;
+    skos:prefLabel "Pension Funds"@en ;
+    schema:description "Public and industry pension funds that invest retirement savings for millions of members."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/643> ;
+    skos:related </companies/asset-managers#id> , </companies/sovereign-wealth-funds#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/pension-funds#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pension-funds#id> ;
+    graphlist:inclusionCriteria "Pension funds, pension investment boards and superannuation funds that independent reference sources describe as pension funds or pension investors. Entries state facts only and give no financial advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/pension-funds#entry-australiansuper> ,
+                 </companies/pension-funds#entry-calpers> ,
+                 </companies/pension-funds#entry-calstrs> ,
+                 </companies/pension-funds#entry-cpp-investments> ,
+                 </companies/pension-funds#entry-gpif> ,
+                 </companies/pension-funds#entry-la-caisse> ,
+                 </companies/pension-funds#entry-ny-common-retirement-fund> ,
+                 </companies/pension-funds#entry-pfzw> ,
+                 </companies/pension-funds#entry-psp-investments> .
+
+</companies/pension-funds#entry-australiansuper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/australiansuper#id> ;
+    graphlist:rationale "An Australian superannuation fund headquartered in Melbourne, an industry super fund that operates through a mutual fund structure, with over A$385 billion of retirement savings under management and more than 3.5 million members."@en ;
+    graphlist:citation </companies/pension-funds#citation-australiansuper-1> .
+
+</companies/pension-funds#citation-australiansuper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/AustralianSuper> ;
+    dcterms:title "AustralianSuper - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-calpers> a graphlist:SelectionEntry ;
+    graphlist:entity </company/calpers#id> ;
+    graphlist:rationale "An agency in the California executive branch that manages pension and health benefits for more than 1.5 million California public employees, retirees and their families, known for its shareholder activism."@en ;
+    graphlist:citation </companies/pension-funds#citation-calpers-1> .
+
+</companies/pension-funds#citation-calpers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CalPERS> ;
+    dcterms:title "CalPERS - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-calstrs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/calstrs#id> ;
+    graphlist:rationale "The California State Teachers' Retirement System, established by law in 1913, which provides retirement, disability and survivor benefits for 965,000 California educators from prekindergarten through community college, and managed a portfolio of $367.7 billion as of June 2025."@en ;
+    graphlist:citation </companies/pension-funds#citation-calstrs-1> .
+
+</companies/pension-funds#citation-calstrs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CalSTRS> ;
+    dcterms:title "CalSTRS - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-cpp-investments> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cpp-investments#id> ;
+    graphlist:rationale "A Canadian Crown corporation established by the 1997 Canada Pension Plan Investment Board Act to oversee and invest the funds contributed to the Canada Pension Plan, operating at arm's length from the government."@en ;
+    graphlist:citation </companies/pension-funds#citation-cpp-investments-1> .
+
+</companies/pension-funds#citation-cpp-investments-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CPP_Investments> ;
+    dcterms:title "CPP Investments - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-gpif> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gpif#id> ;
+    graphlist:rationale "An independent administrative institution established in 2006 by the Japanese government to invest public pension reserves, with ¥320 trillion ($2.02 trillion) in assets under management in the first quarter of 2026."@en ;
+    graphlist:citation </companies/pension-funds#citation-gpif-1> .
+
+</companies/pension-funds#citation-gpif-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Government_Pension_Investment_Fund> ;
+    dcterms:title "Government Pension Investment Fund - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-la-caisse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/la-caisse#id> ;
+    graphlist:rationale "A Quebec institutional investor, the Caisse de dépôt et placement du Québec, established on 15 July 1965 by an act of the National Assembly to manage the funds of the Quebec Pension Plan and other public and parapublic pension plans."@en ;
+    graphlist:citation </companies/pension-funds#citation-la-caisse-1> .
+
+</companies/pension-funds#citation-la-caisse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/La_Caisse> ;
+    dcterms:title "La Caisse - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-ny-common-retirement-fund> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ny-common-retirement-fund#id> ;
+    graphlist:rationale "A public pension plan for the employees of New York State government, overseen by the State Comptroller's office on behalf of more than one million members of the state and local retirement systems."@en ;
+    graphlist:citation </companies/pension-funds#citation-ny-common-retirement-fund-1> .
+
+</companies/pension-funds#citation-ny-common-retirement-fund-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_York_State_Common_Retirement_Fund> ;
+    dcterms:title "New York State Common Retirement Fund - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-pfzw> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pfzw#id> ;
+    graphlist:rationale "A Dutch pension fund for the health care and welfare sector, which uses the PGGM brand to market its asset management services."@en ;
+    graphlist:citation </companies/pension-funds#citation-pfzw-1> .
+
+</companies/pension-funds#citation-pfzw-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stichting_Pensioenfonds_Zorg_en_Welzijn> ;
+    dcterms:title "Stichting Pensioenfonds Zorg en Welzijn - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pension-funds#entry-psp-investments> a graphlist:SelectionEntry ;
+    graphlist:entity </company/psp-investments#id> ;
+    graphlist:rationale "A Canadian Crown corporation established by the Parliament of Canada on 14 September 1999 to invest public sector pension funds, with a head office in Ottawa and offices in Montreal, New York City, London and Hong Kong."@en ;
+    graphlist:citation </companies/pension-funds#citation-psp-investments-1> .
+
+</companies/pension-funds#citation-psp-investments-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Public_Sector_Pension_Investment_Board> ;
+    dcterms:title "Public Sector Pension Investment Board - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

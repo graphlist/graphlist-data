@@ -1,0 +1,4 @@
+</company/jde-peets#id> a schema:Organization ;
+    schema:name "JDE Peet's"@en ;
+    schema:url <https://www.jacobsdouweegberts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25303121> .

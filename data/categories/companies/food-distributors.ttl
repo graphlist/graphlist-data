@@ -1,0 +1,103 @@
+</companies/food-distributors#id> a graphlist:Category ;
+    skos:prefLabel "Food Distributors"@en ;
+    schema:description "Wholesalers and distributors that supply food to restaurants, caterers, institutions and retailers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:related </companies/supermarkets#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/food-distributors#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/food-distributors#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is distributing or wholesaling food to restaurants, caterers, institutions or retailers, described as food distributors or wholesalers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/food-distributors#entry-bidvest> ,
+                 </companies/food-distributors#entry-booker> ,
+                 </companies/food-distributors#entry-brakes> ,
+                 </companies/food-distributors#entry-gordon-food-service> ,
+                 </companies/food-distributors#entry-metro> ,
+                 </companies/food-distributors#entry-performance-food-group> ,
+                 </companies/food-distributors#entry-sysco> ,
+                 </companies/food-distributors#entry-us-foods> .
+
+</companies/food-distributors#entry-bidvest> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bidvest#id> ;
+    graphlist:rationale "A South African multinational services, trading and distribution company founded in 1988, headquartered in Johannesburg and listed on the JSE, operating over 250 businesses."@en ;
+    graphlist:citation </companies/food-distributors#citation-bidvest-1> .
+
+</companies/food-distributors#citation-bidvest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bidvest_Group> ;
+    dcterms:title "Bidvest Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-booker> a graphlist:SelectionEntry ;
+    graphlist:entity </company/booker#id> ;
+    graphlist:rationale "A British wholesale distributor and a subsidiary of Tesco, which bought the company for £3.7 billion in 2018."@en ;
+    graphlist:citation </companies/food-distributors#citation-booker-1> .
+
+</companies/food-distributors#citation-booker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Booker_Group> ;
+    dcterms:title "Booker Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-brakes> a graphlist:SelectionEntry ;
+    graphlist:entity </company/brakes#id> ;
+    graphlist:rationale "A United Kingdom-based foodservice wholesaler and distributor that supplies food, beverages and related products primarily to the catering industry through a network of more than 20 distribution centres."@en ;
+    graphlist:citation </companies/food-distributors#citation-brakes-1> .
+
+</companies/food-distributors#citation-brakes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brakes_(company)> ;
+    dcterms:title "Brakes (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-gordon-food-service> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gordon-food-service#id> ;
+    graphlist:rationale "A foodservice distributor based in Wyoming, Michigan, serving regions of the United States and coast to coast in Canada."@en ;
+    graphlist:citation </companies/food-distributors#citation-gordon-food-service-1> .
+
+</companies/food-distributors#citation-gordon-food-service-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gordon_Food_Service> ;
+    dcterms:title "Gordon Food Service - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-metro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/metro#id> ;
+    graphlist:rationale "A German multinational food wholesaler based in Düsseldorf that supplies hotels, restaurants, caterers and independent retailers through its cash-and-carry stores."@en ;
+    graphlist:citation </companies/food-distributors#citation-metro-1> .
+
+</companies/food-distributors#citation-metro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Metro_AG> ;
+    dcterms:title "Metro AG - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-performance-food-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/performance-food-group#id> ;
+    graphlist:rationale "An American food service distributor that supplies 250,000 products to 300,000 locations."@en ;
+    graphlist:citation </companies/food-distributors#citation-performance-food-group-1> .
+
+</companies/food-distributors#citation-performance-food-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Performance_Food_Group> ;
+    dcterms:title "Performance Food Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-sysco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sysco#id> ;
+    graphlist:rationale "An American multinational corporation that sells, markets and distributes food products to restaurants, healthcare and educational facilities, sports stadiums and other venues."@en ;
+    graphlist:citation </companies/food-distributors#citation-sysco-1> .
+
+</companies/food-distributors#citation-sysco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sysco> ;
+    dcterms:title "Sysco - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/food-distributors#entry-us-foods> a graphlist:SelectionEntry ;
+    graphlist:entity </company/us-foods#id> ;
+    graphlist:rationale "An American food service distributor, formerly known as U.S. Foodservice, that supplies 250,000 locations."@en ;
+    graphlist:citation </companies/food-distributors#citation-us-foods-1> .
+
+</companies/food-distributors#citation-us-foods-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/US_Foods> ;
+    dcterms:title "US Foods - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

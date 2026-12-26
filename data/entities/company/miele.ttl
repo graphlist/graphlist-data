@@ -1,0 +1,4 @@
+</company/miele#id> a schema:Organization ;
+    schema:name "Miele"@en ;
+    schema:url <https://www.miele.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q695230> .

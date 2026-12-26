@@ -1,0 +1,125 @@
+</companies/hair-care#id> a graphlist:Category ;
+    skos:prefLabel "Hair Care Brands"@en ;
+    schema:description "Hair care and hair color brands sold to consumers and salons worldwide."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Beauty & personal care"@en ;
+    skos:related </companies/beauty#id> , </companies/makeup#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/hair-care#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/hair-care#id> ;
+    graphlist:inclusionCriteria "Brands and companies whose products are mainly hair care, hair color or hair styling, described as hair care brands or companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/hair-care#entry-aveda> ,
+                 </companies/hair-care#entry-bumble-and-bumble> ,
+                 </companies/hair-care#entry-garnier> ,
+                 </companies/hair-care#entry-kerastase> ,
+                 </companies/hair-care#entry-moroccanoil> ,
+                 </companies/hair-care#entry-olaplex> ,
+                 </companies/hair-care#entry-pantene> ,
+                 </companies/hair-care#entry-redken> ,
+                 </companies/hair-care#entry-tresemme> ,
+                 </companies/hair-care#entry-wella> .
+
+</companies/hair-care#entry-aveda> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aveda#id> ;
+    graphlist:rationale "An American cosmetics company founded by Horst Rechelbacher, now owned by Estée Lauder Companies, that makes skin and body care, cosmetics, hair color and hair care products and trains students at its own institutes."@en ;
+    graphlist:citation </companies/hair-care#citation-aveda-1> .
+
+</companies/hair-care#citation-aveda-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aveda> ;
+    dcterms:title "Aveda - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-bumble-and-bumble> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bumble-and-bumble#id> ;
+    graphlist:rationale "A hair salon and product company established in 1977 by the hairdresser Michael Gordon, operating one flagship salon in New York City and owned by Estée Lauder Companies."@en ;
+    graphlist:citation </companies/hair-care#citation-bumble-and-bumble-1> .
+
+</companies/hair-care#citation-bumble-and-bumble-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bumble_and_bumble> ;
+    dcterms:title "Bumble and bumble - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-garnier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/garnier#id> ;
+    graphlist:rationale "A French mass-market cosmetics brand founded in 1904 in Blois by the hairdresser and perfumer Alfred Amour Garnier, owned by L'Oréal since 1965 and selling hair care, hair color, skin care and sun care products."@en ;
+    graphlist:citation </companies/hair-care#citation-garnier-1> .
+
+</companies/hair-care#citation-garnier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Garnier> ;
+    dcterms:title "Garnier - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-kerastase> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kerastase#id> ;
+    graphlist:rationale "A French luxury hair and scalp care line that distributes products internationally and belongs to the L'Oréal Professional Products Division."@en ;
+    graphlist:citation </companies/hair-care#citation-kerastase-1> .
+
+</companies/hair-care#citation-kerastase-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/K%C3%A9rastase> ;
+    dcterms:title "Kérastase - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-moroccanoil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moroccanoil#id> ;
+    graphlist:rationale "An Israeli cosmetics company headquartered in New York City, specializing in hair care products containing argan oil from Morocco, started in Tel Aviv in 2003 and sold in over 85 countries."@en ;
+    graphlist:citation </companies/hair-care#citation-moroccanoil-1> .
+
+</companies/hair-care#citation-moroccanoil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moroccanoil> ;
+    dcterms:title "Moroccanoil - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-olaplex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/olaplex#id> ;
+    graphlist:rationale "A hair care brand founded in 2014 by Dean Christal, whose product was developed by the chemists Eric Presley and Craig Hawker and is advertised to rebuild hair bonds broken by chemical, thermal and mechanical damage."@en ;
+    graphlist:citation </companies/hair-care#citation-olaplex-1> .
+
+</companies/hair-care#citation-olaplex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Olaplex> ;
+    dcterms:title "Olaplex - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-pantene> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pantene#id> ;
+    graphlist:rationale "An American hair care brand owned by Procter & Gamble, originating in Europe in 1945 with Hoffmann-La Roche of Switzerland and introduced in the United States and worldwide from 1985."@en ;
+    graphlist:citation </companies/hair-care#citation-pantene-1> .
+
+</companies/hair-care#citation-pantene-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pantene> ;
+    dcterms:title "Pantene - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-redken> a graphlist:SelectionEntry ;
+    graphlist:entity </company/redken#id> ;
+    graphlist:rationale "An American hair care brand owned by L'Oréal Group under its Professional Products division."@en ;
+    graphlist:citation </companies/hair-care#citation-redken-1> .
+
+</companies/hair-care#citation-redken-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Redken> ;
+    dcterms:title "Redken - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-tresemme> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tresemme#id> ;
+    graphlist:rationale "A hair care brand first manufactured in 1947 by the Godefroy Manufacturing Company in New York City, named after the hair care expert Edna L. Emme and initially marketed only to beauty salons."@en ;
+    graphlist:citation </companies/hair-care#citation-tresemme-1> .
+
+</companies/hair-care#citation-tresemme-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TRESemm%C3%A9> ;
+    dcterms:title "TRESemmé - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/hair-care#entry-wella> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wella#id> ;
+    graphlist:rationale "A multinational hair care and cosmetics company headquartered in Geneva, founded in 1880 in Germany by Franz Ströher, making professional and consumer hair coloring, styling and hair care products."@en ;
+    graphlist:citation </companies/hair-care#citation-wella-1> .
+
+</companies/hair-care#citation-wella-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wella> ;
+    dcterms:title "Wella - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

@@ -1,0 +1,3 @@
+</film/the-third-man#id> a schema:Movie ;
+    schema:name "The Third Man"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q271830> .

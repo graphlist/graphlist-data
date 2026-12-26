@@ -1,0 +1,3 @@
+</book/eulers-gem#id> a schema:Book ;
+    schema:name "Euler's Gem"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96377440> .

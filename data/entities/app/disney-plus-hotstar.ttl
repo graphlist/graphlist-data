@@ -1,0 +1,5 @@
+</app/disney-plus-hotstar#id> a schema:SoftwareApplication ;
+    schema:name "Disney+ Hotstar"@en ;
+    schema:url <https://www.hotstar.com/> ;
+    schema:provider </company/jiostar#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19758675> .

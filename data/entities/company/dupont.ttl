@@ -1,0 +1,4 @@
+</company/dupont#id> a schema:Organization ;
+    schema:name "DuPont"@en ;
+    schema:url <https://www.dupont.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q221062> .

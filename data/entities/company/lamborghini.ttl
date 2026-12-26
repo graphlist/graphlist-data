@@ -1,0 +1,4 @@
+</company/lamborghini#id> a schema:Organization ;
+    schema:name "Lamborghini"@en ;
+    schema:url <https://www.lamborghini.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35886> .

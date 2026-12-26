@@ -1,0 +1,4 @@
+</company/united-launch-alliance#id> a schema:Organization ;
+    schema:name "United Launch Alliance"@en ;
+    schema:url <https://www.ulalaunch.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1236833> .

@@ -1,0 +1,4 @@
+</company/laphroaig#id> a schema:Organization ;
+    schema:name "Laphroaig"@en ;
+    schema:url <https://www.laphroaig.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q51888> .

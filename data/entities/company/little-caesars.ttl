@@ -1,0 +1,4 @@
+</company/little-caesars#id> a schema:Organization ;
+    schema:name "Little Caesars"@en ;
+    schema:url <https://littlecaesars.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1393809> .

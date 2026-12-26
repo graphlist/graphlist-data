@@ -1,0 +1,4 @@
+</company/lululemon#id> a schema:Organization ;
+    schema:name "Lululemon"@en ;
+    schema:url <https://shop.lululemon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6702957> .

@@ -1,0 +1,4 @@
+</app/grab#id> a schema:Service ;
+    schema:name "Grab"@en ;
+    schema:url <https://www.grab.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20873932> .

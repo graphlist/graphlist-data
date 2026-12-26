@@ -1,0 +1,4 @@
+</company/pepsico#id> a schema:Organization ;
+    schema:name "PepsiCo"@en ;
+    schema:url <https://www.pepsico.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q334800> .

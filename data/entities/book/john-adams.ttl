@@ -1,0 +1,3 @@
+</book/john-adams#id> a schema:Book ;
+    schema:name "John Adams"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2160347> .

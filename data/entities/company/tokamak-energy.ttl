@@ -1,0 +1,4 @@
+</company/tokamak-energy#id> a schema:Organization ;
+    schema:name "Tokamak Energy"@en ;
+    schema:url <https://www.tokamakenergy.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30292241> .

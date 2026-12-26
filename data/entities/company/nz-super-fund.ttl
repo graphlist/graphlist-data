@@ -1,0 +1,4 @@
+</company/nz-super-fund#id> a schema:Organization ;
+    schema:name "New Zealand Superannuation Fund"@en ;
+    schema:url <http://www.nzsuperfund.co.nz> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7015766> .

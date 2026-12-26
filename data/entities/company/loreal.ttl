@@ -1,0 +1,4 @@
+</company/loreal#id> a schema:Organization ;
+    schema:name "L'Oréal"@en ;
+    schema:url <https://www.loreal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q156077> .

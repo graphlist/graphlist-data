@@ -1,0 +1,5 @@
+</app/apple-books#id> a schema:SoftwareApplication ;
+    schema:name "Apple Books"@en ;
+    schema:url <https://www.apple.com/apple-books/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q284115> .

@@ -1,0 +1,4 @@
+</company/teekay#id> a schema:Organization ;
+    schema:name "Teekay"@en ;
+    schema:url <http://www.teekay.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12005331> .

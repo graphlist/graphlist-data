@@ -1,0 +1,4 @@
+</company/audemars-piguet#id> a schema:Organization ;
+    schema:name "Audemars Piguet"@en ;
+    schema:url <https://www.audemarspiguet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q667425> .

@@ -1,0 +1,4 @@
+</company/continental#id> a schema:Organization ;
+    schema:name "Continental"@en ;
+    schema:url <https://continental.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q163241> .

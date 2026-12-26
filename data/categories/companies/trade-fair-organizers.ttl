@@ -1,0 +1,81 @@
+</companies/trade-fair-organizers#id> a graphlist:Category ;
+    skos:prefLabel "Trade Fair and Exhibition Organizers"@en ;
+    schema:description "Companies that organize trade fairs, exhibitions and conferences, often with their own exhibition grounds."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Marketing & communications"@en ;
+    skos:related </companies/advertising-agencies#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/trade-fair-organizers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/trade-fair-organizers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is organizing trade fairs, exhibitions or conferences, described as trade fair or exhibition organizers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/trade-fair-organizers#entry-fiera-milano> ,
+                 </companies/trade-fair-organizers#entry-informa> ,
+                 </companies/trade-fair-organizers#entry-koelnmesse> ,
+                 </companies/trade-fair-organizers#entry-messe-duesseldorf> ,
+                 </companies/trade-fair-organizers#entry-messe-frankfurt> ,
+                 </companies/trade-fair-organizers#entry-messe-muenchen> .
+
+</companies/trade-fair-organizers#entry-fiera-milano> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fiera-milano#id> ;
+    graphlist:rationale "A trade fair and exhibition organiser headquartered in Milan, listed on Borsa Italiana since 2002, hosting about seventy shows a year."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-fiera-milano-1> .
+
+</companies/trade-fair-organizers#citation-fiera-milano-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fiera_Milano> ;
+    dcterms:title "Fiera Milano - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/trade-fair-organizers#entry-informa> a graphlist:SelectionEntry ;
+    graphlist:entity </company/informa#id> ;
+    graphlist:rationale "A British publishing, business intelligence and exhibitions group headquartered in London, whose brands include Fan Expo, VidCon and Cannes Lions."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-informa-1> .
+
+</companies/trade-fair-organizers#citation-informa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Informa> ;
+    dcterms:title "Informa - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/trade-fair-organizers#entry-koelnmesse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/koelnmesse#id> ;
+    graphlist:rationale "An international trade fair and exhibition center in Cologne with around 80 trade fairs and over 2,000 conferences annually, founded in 1922."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-koelnmesse-1> .
+
+</companies/trade-fair-organizers#citation-koelnmesse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Koelnmesse> ;
+    dcterms:title "Koelnmesse - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/trade-fair-organizers#entry-messe-duesseldorf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/messe-duesseldorf#id> ;
+    graphlist:rationale "A German trade fair company based in Düsseldorf, founded in 1947, that operates an exhibition ground and organizes trade fairs and congresses."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-messe-duesseldorf-1> .
+
+</companies/trade-fair-organizers#citation-messe-duesseldorf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Messe_D%C3%BCsseldorf> ;
+    dcterms:title "Messe Düsseldorf - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/trade-fair-organizers#entry-messe-frankfurt> a graphlist:SelectionEntry ;
+    graphlist:entity </company/messe-frankfurt#id> ;
+    graphlist:rationale "A trade fair, congress and event organizer with its own exhibition grounds, owned by the City of Frankfurt (60 percent) and the state of Hesse (40 percent)."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-messe-frankfurt-1> .
+
+</companies/trade-fair-organizers#citation-messe-frankfurt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Messe_Frankfurt> ;
+    dcterms:title "Messe Frankfurt - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/trade-fair-organizers#entry-messe-muenchen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/messe-muenchen#id> ;
+    graphlist:rationale "The operator of the Neue Messe München exhibition center, which organizes some 16 trade fairs in Germany and another 47 abroad."@en ;
+    graphlist:citation </companies/trade-fair-organizers#citation-messe-muenchen-1> .
+
+</companies/trade-fair-organizers#citation-messe-muenchen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Messe_M%C3%BCnchen> ;
+    dcterms:title "Messe München - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

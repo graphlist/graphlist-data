@@ -1,0 +1,4 @@
+</company/sega#id> a schema:Organization ;
+    schema:name "Sega"@en ;
+    schema:url <https://www.sega.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q122741> .

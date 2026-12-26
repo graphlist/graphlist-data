@@ -1,0 +1,4 @@
+</company/sabesp#id> a schema:Organization ;
+    schema:name "Sabesp"@en ;
+    schema:url <https://www.sabesp.com.br/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183184> .

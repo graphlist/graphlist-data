@@ -1,0 +1,4 @@
+</company/godaddy#id> a schema:Organization ;
+    schema:name "GoDaddy"@en ;
+    schema:url <https://www.godaddy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1416215> .

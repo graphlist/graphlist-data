@@ -1,0 +1,4 @@
+</company/nintendo#id> a schema:Organization ;
+    schema:name "Nintendo"@en ;
+    schema:url <https://www.nintendo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8093> .

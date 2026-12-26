@@ -1,0 +1,4 @@
+</company/datadog#id> a schema:Organization ;
+    schema:name "Datadog"@en ;
+    schema:url <https://www.datadoghq.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16248637> .

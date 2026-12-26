@@ -1,0 +1,4 @@
+</company/walt-disney-studios#id> a schema:Organization ;
+    schema:name "Walt Disney Studios"@en ;
+    schema:url <http://www.waltdisneystudios.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2216535> .

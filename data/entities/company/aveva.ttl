@@ -1,0 +1,4 @@
+</company/aveva#id> a schema:Organization ;
+    schema:name "AVEVA"@en ;
+    schema:url <https://www.aveva.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q847869> .

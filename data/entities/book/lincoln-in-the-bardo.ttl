@@ -1,0 +1,3 @@
+</book/lincoln-in-the-bardo#id> a schema:Book ;
+    schema:name "Lincoln in the Bardo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28841909> .

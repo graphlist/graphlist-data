@@ -1,0 +1,125 @@
+</companies/banks#id> a graphlist:Category ;
+    skos:prefLabel "Banks"@en ;
+    schema:description "Some of the world's largest banks, with operations in many countries and supervised by their regulators."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Banking"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6419> , <http://data.europa.eu/cpv/cpv/66110000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/banks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/banks#id> ;
+    graphlist:inclusionCriteria "Regulated banks among the largest in the world or in their home region by assets or market value, documented in independent reference sources. Listing a bank is not a recommendation to use it."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/banks#entry-banco-santander> ,
+                 </companies/banks#entry-bank-of-america> ,
+                 </companies/banks#entry-barclays> ,
+                 </companies/banks#entry-bnp-paribas> ,
+                 </companies/banks#entry-hsbc> ,
+                 </companies/banks#entry-icbc> ,
+                 </companies/banks#entry-jpmorgan-chase> ,
+                 </companies/banks#entry-mufg> ,
+                 </companies/banks#entry-royal-bank-of-canada> ,
+                 </companies/banks#entry-ubs> .
+
+</companies/banks#entry-banco-santander> a graphlist:SelectionEntry ;
+    graphlist:entity </company/banco-santander#id> ;
+    graphlist:rationale "A Spanish multinational financial services company based in Santander, and Europe's fourth-largest bank by assets, with $2.251 trillion in assets."@en ;
+    graphlist:citation </companies/banks#citation-banco-santander-1> .
+
+</companies/banks#citation-banco-santander-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Banco_Santander> ;
+    dcterms:title "Banco Santander - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-bank-of-america> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bank-of-america#id> ;
+    graphlist:rationale "An American bank and financial services holding company in Charlotte, formed in 1998 by the merger of NationsBank and the older Bank of America, and the second-largest bank in the United States by consolidated assets."@en ;
+    graphlist:citation </companies/banks#citation-bank-of-america-1> .
+
+</companies/banks#citation-bank-of-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bank_of_America> ;
+    dcterms:title "Bank of America - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-barclays> a graphlist:SelectionEntry ;
+    graphlist:entity </company/barclays#id> ;
+    graphlist:rationale "A British universal bank headquartered in London, with origins in a goldsmith banking business of 1690, operating in over 40 countries with over 80,000 employees."@en ;
+    graphlist:citation </companies/banks#citation-barclays-1> .
+
+</companies/banks#citation-barclays-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Barclays> ;
+    dcterms:title "Barclays - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-bnp-paribas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bnp-paribas#id> ;
+    graphlist:rationale "A French universal bank formed in 2000 by merging BNP and Paribas, and, according to S&P Global's April 2026 report, Europe's largest bank by assets."@en ;
+    graphlist:citation </companies/banks#citation-bnp-paribas-1> .
+
+</companies/banks#citation-bnp-paribas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BNP_Paribas> ;
+    dcterms:title "BNP Paribas - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-hsbc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hsbc#id> ;
+    graphlist:rationale "A British universal bank headquartered in London, established in 1865 in Hong Kong, with offices in 57 countries and territories serving around 39 million customers."@en ;
+    graphlist:citation </companies/banks#citation-hsbc-1> .
+
+</companies/banks#citation-hsbc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HSBC> ;
+    dcterms:title "HSBC - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-icbc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/icbc#id> ;
+    graphlist:rationale "A partially state-owned Chinese bank in Beijing, created in 1984, the largest of China's big four banks and the world's largest bank by total assets since 2012."@en ;
+    graphlist:citation </companies/banks#citation-icbc-1> .
+
+</companies/banks#citation-icbc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China> ;
+    dcterms:title "Industrial and Commercial Bank of China - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-jpmorgan-chase> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jpmorgan-chase#id> ;
+    graphlist:rationale "An American bank in New York City, created in 2000 by merging J.P. Morgan & Co. and Chase Manhattan, and the largest bank in the United States."@en ;
+    graphlist:citation </companies/banks#citation-jpmorgan-chase-1> .
+
+</companies/banks#citation-jpmorgan-chase-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/JPMorgan_Chase> ;
+    dcterms:title "JPMorgan Chase - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-mufg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mufg#id> ;
+    graphlist:rationale "A Japanese bank holding company in Tokyo, created in 2005 by merging Mitsubishi Tokyo Financial Group and UFJ Holdings, and Japan's largest financial group."@en ;
+    graphlist:citation </companies/banks#citation-mufg-1> .
+
+</companies/banks#citation-mufg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MUFG> ;
+    dcterms:title "MUFG - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-royal-bank-of-canada> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-bank-of-canada#id> ;
+    graphlist:rationale "A Canadian financial services company founded in 1864 in Halifax, the largest bank in Canada by market capitalization, serving over 19 million clients."@en ;
+    graphlist:citation </companies/banks#citation-royal-bank-of-canada-1> .
+
+</companies/banks#citation-royal-bank-of-canada-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Bank_of_Canada> ;
+    dcterms:title "Royal Bank of Canada - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/banks#entry-ubs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ubs#id> ;
+    graphlist:rationale "A Swiss investment bank and financial services firm, the largest Swiss bank and the world's largest private bank, which acquired Credit Suisse in 2023."@en ;
+    graphlist:citation </companies/banks#citation-ubs-1> .
+
+</companies/banks#citation-ubs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UBS> ;
+    dcterms:title "UBS - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

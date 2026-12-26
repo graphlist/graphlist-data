@@ -1,0 +1,4 @@
+</company/adecco#id> a schema:Organization ;
+    schema:name "The Adecco Group"@en ;
+    schema:url <https://www.adeccogroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q353494> .

@@ -1,0 +1,4 @@
+</company/hannover-re#id> a schema:Organization ;
+    schema:name "Hannover Re"@en ;
+    schema:url <https://www.hannover-re.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q657359> .

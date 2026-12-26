@@ -1,0 +1,4 @@
+</company/zara#id> a schema:Organization ;
+    schema:name "Zara"@en ;
+    schema:url <https://www.zara.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q147662> .

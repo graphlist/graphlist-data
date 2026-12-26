@@ -1,0 +1,4 @@
+</company/advantest#id> a schema:Organization ;
+    schema:name "Advantest"@en ;
+    schema:url <https://www.advantest.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2722179> .

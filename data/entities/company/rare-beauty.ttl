@@ -1,0 +1,4 @@
+</company/rare-beauty#id> a schema:Organization ;
+    schema:name "Rare Beauty"@en ;
+    schema:url <https://www.rarebeauty.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q116030556> .

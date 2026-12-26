@@ -1,0 +1,4 @@
+</company/general-mills#id> a schema:Organization ;
+    schema:name "General Mills"@en ;
+    schema:url <https://www.generalmills.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q629998> .

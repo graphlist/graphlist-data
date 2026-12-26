@@ -1,0 +1,4 @@
+</company/ecorodovias#id> a schema:Organization ;
+    schema:name "EcoRodovias"@en ;
+    schema:url <https://www.ecorodovias.com.br> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5333122> .

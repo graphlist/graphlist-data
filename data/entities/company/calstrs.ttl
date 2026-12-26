@@ -1,0 +1,4 @@
+</company/calstrs#id> a schema:Organization ;
+    schema:name "CalSTRS"@en ;
+    schema:url <https://www.calstrs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14681677> .

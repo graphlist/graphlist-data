@@ -1,0 +1,3 @@
+</book/it-had-to-be-you#id> a schema:Book ;
+    schema:name "It Had to Be You"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16976983> .

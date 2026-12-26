@@ -1,0 +1,5 @@
+</app/dropbox#id> a schema:Service ;
+    schema:name "Dropbox"@en ;
+    schema:url <https://www.dropbox.com> ;
+    schema:provider </company/dropbox-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q142539> .

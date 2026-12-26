@@ -1,0 +1,114 @@
+</books/biographies#id> a graphlist:Category ;
+    skos:prefLabel "Biographies"@en ;
+    schema:description "Biographies of public figures that won the Pulitzer Prize or other major biography prizes."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026049> ;
+    skos:related </books/memoirs#id> , </books/history#id> ;
+    graphlist:memberType schema:Book .
+
+</books/biographies#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/biographies#id> ;
+    graphlist:inclusionCriteria "Biographies that won a major prize such as the Pulitzer Prize for Biography or Autobiography, the National Book Award or the Lincoln Prize, or that independent sources rank among the best biographies of their century."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/biographies#entry-alexander-hamilton> ,
+                 </books/biographies#entry-american-prometheus> ,
+                 </books/biographies#entry-john-adams> ,
+                 </books/biographies#entry-mornings-on-horseback> ,
+                 </books/biographies#entry-team-of-rivals> ,
+                 </books/biographies#entry-the-power-broker> ,
+                 </books/biographies#entry-the-rise-of-theodore-roosevelt> ,
+                 </books/biographies#entry-truman> ,
+                 </books/biographies#entry-washington-a-life> .
+
+</books/biographies#entry-alexander-hamilton> a graphlist:SelectionEntry ;
+    graphlist:entity </book/alexander-hamilton#id> ;
+    graphlist:rationale "Ron Chernow's 2004 biography of the American statesman, which won the inaugural George Washington Book Prize and was a nominee for the 2005 National Book Critics Circle Award in biography."@en ;
+    graphlist:citation </books/biographies#citation-alexander-hamilton-1> .
+
+</books/biographies#citation-alexander-hamilton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alexander_Hamilton_(book)> ;
+    dcterms:title "Alexander Hamilton (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-american-prometheus> a graphlist:SelectionEntry ;
+    graphlist:entity </book/american-prometheus#id> ;
+    graphlist:rationale "Kai Bird and Martin J. Sherwin's 2005 biography of J. Robert Oppenheimer, which won the 2006 Pulitzer Prize for Biography or Autobiography."@en ;
+    graphlist:citation </books/biographies#citation-american-prometheus-1> .
+
+</books/biographies#citation-american-prometheus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Prometheus> ;
+    dcterms:title "American Prometheus - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-john-adams> a graphlist:SelectionEntry ;
+    graphlist:entity </book/john-adams#id> ;
+    graphlist:rationale "David McCullough's 2001 biography of the second U.S. president, which won the 2002 Pulitzer Prize for Biography or Autobiography."@en ;
+    graphlist:citation </books/biographies#citation-john-adams-1> .
+
+</books/biographies#citation-john-adams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/John_Adams_(book)> ;
+    dcterms:title "John Adams (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-mornings-on-horseback> a graphlist:SelectionEntry ;
+    graphlist:entity </book/mornings-on-horseback#id> ;
+    graphlist:rationale "David McCullough's 1981 biography of the young Theodore Roosevelt, which won a National Book Award and the Los Angeles Times Prize for Biography."@en ;
+    graphlist:citation </books/biographies#citation-mornings-on-horseback-1> .
+
+</books/biographies#citation-mornings-on-horseback-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mornings_on_Horseback> ;
+    dcterms:title "Mornings on Horseback - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-team-of-rivals> a graphlist:SelectionEntry ;
+    graphlist:entity </book/team-of-rivals#id> ;
+    graphlist:rationale "Doris Kearns Goodwin's 2005 portrait of Abraham Lincoln, which won the 2006 Lincoln Prize and the inaugural New-York Historical Society American History Book Prize."@en ;
+    graphlist:citation </books/biographies#citation-team-of-rivals-1> .
+
+</books/biographies#citation-team-of-rivals-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Team_of_Rivals> ;
+    dcterms:title "Team of Rivals - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-the-power-broker> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-power-broker#id> ;
+    graphlist:rationale "Robert Caro's 1974 biography of Robert Moses, which won a Pulitzer Prize in 1975 and has been named one of the best biographies of the 20th century."@en ;
+    graphlist:citation </books/biographies#citation-the-power-broker-1> .
+
+</books/biographies#citation-the-power-broker-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Power_Broker> ;
+    dcterms:title "The Power Broker - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-the-rise-of-theodore-roosevelt> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-rise-of-theodore-roosevelt#id> ;
+    graphlist:rationale "Edmund Morris's 1979 biography, which won the 1980 Pulitzer Prize for Biography or Autobiography and the 1980 National Book Award in Biography."@en ;
+    graphlist:citation </books/biographies#citation-the-rise-of-theodore-roosevelt-1> .
+
+</books/biographies#citation-the-rise-of-theodore-roosevelt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Rise_of_Theodore_Roosevelt> ;
+    dcterms:title "The Rise of Theodore Roosevelt - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-truman> a graphlist:SelectionEntry ;
+    graphlist:entity </book/truman#id> ;
+    graphlist:rationale "David McCullough's 1992 biography of the 33rd U.S. president, which won the 1993 Pulitzer Prize for Biography or Autobiography."@en ;
+    graphlist:citation </books/biographies#citation-truman-1> .
+
+</books/biographies#citation-truman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Truman_(book)> ;
+    dcterms:title "Truman (book) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/biographies#entry-washington-a-life> a graphlist:SelectionEntry ;
+    graphlist:entity </book/washington-a-life#id> ;
+    graphlist:rationale "Ron Chernow's 2010 biography of George Washington, which won the 2011 Pulitzer Prize for Biography or Autobiography."@en ;
+    graphlist:citation </books/biographies#citation-washington-a-life-1> .
+
+</books/biographies#citation-washington-a-life-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Washington:_A_Life> ;
+    dcterms:title "Washington: A Life - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

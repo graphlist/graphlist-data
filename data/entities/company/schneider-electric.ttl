@@ -1,0 +1,4 @@
+</company/schneider-electric#id> a schema:Organization ;
+    schema:name "Schneider Electric"@en ;
+    schema:url <https://www.se.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49053> .

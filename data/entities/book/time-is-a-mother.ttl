@@ -1,0 +1,3 @@
+</book/time-is-a-mother#id> a schema:Book ;
+    schema:name "Time Is a Mother"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q126678160> .

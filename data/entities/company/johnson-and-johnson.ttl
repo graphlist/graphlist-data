@@ -1,0 +1,4 @@
+</company/johnson-and-johnson#id> a schema:Organization ;
+    schema:name "Johnson & Johnson"@en ;
+    schema:url <https://www.jnj.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q333718> .

@@ -1,0 +1,4 @@
+</company/remitly#id> a schema:Organization ;
+    schema:name "Remitly"@en ;
+    schema:url <https://www.remitly.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65073425> .

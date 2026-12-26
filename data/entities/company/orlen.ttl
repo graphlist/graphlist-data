@@ -1,0 +1,4 @@
+</company/orlen#id> a schema:Organization ;
+    schema:name "Orlen"@en ;
+    schema:url <https://www.orlen.pl/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q971649> .

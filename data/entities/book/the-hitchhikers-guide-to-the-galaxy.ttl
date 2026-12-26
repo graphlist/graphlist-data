@@ -1,0 +1,3 @@
+</book/the-hitchhikers-guide-to-the-galaxy#id> a schema:Book ;
+    schema:name "The Hitchhiker's Guide to the Galaxy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3107329> .

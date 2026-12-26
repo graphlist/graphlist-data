@@ -1,0 +1,4 @@
+</app/zomato#id> a schema:Service ;
+    schema:name "Zomato"@en ;
+    schema:url <https://www.zomato.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8073715> .

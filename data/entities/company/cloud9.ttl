@@ -1,0 +1,4 @@
+</company/cloud9#id> a schema:Organization ;
+    schema:name "Cloud9"@en ;
+    schema:url <https://cloud9.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19827848> .

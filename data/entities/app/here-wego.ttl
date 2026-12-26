@@ -1,0 +1,5 @@
+</app/here-wego#id> a schema:SoftwareApplication ;
+    schema:name "HERE WeGo"@en ;
+    schema:url <https://wego.here.com/> ;
+    schema:provider </company/here-technologies#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20647408> .

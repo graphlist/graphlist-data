@@ -1,0 +1,4 @@
+</company/europcar#id> a schema:Organization ;
+    schema:name "Europcar"@en ;
+    schema:url <https://www.europcar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1376256> .

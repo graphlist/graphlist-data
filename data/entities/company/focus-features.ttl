@@ -1,0 +1,4 @@
+</company/focus-features#id> a schema:Organization ;
+    schema:name "Focus Features"@en ;
+    schema:url <https://www.focusfeatures.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q649649> .

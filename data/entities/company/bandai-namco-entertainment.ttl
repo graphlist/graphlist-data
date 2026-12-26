@@ -1,0 +1,4 @@
+</company/bandai-namco-entertainment#id> a schema:Organization ;
+    schema:name "Bandai Namco Entertainment"@en ;
+    schema:url <https://www.bandainamcoent.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1194689> .

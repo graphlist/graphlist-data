@@ -1,0 +1,3 @@
+</film/the-grand-budapest-hotel#id> a schema:Movie ;
+    schema:name "The Grand Budapest Hotel"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3521099> .

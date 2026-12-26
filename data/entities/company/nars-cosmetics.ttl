@@ -1,0 +1,4 @@
+</company/nars-cosmetics#id> a schema:Organization ;
+    schema:name "NARS Cosmetics"@en ;
+    schema:url <https://www.narscosmetics.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3869356> .

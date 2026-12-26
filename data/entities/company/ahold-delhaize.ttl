@@ -1,0 +1,4 @@
+</company/ahold-delhaize#id> a schema:Organization ;
+    schema:name "Ahold Delhaize"@en ;
+    schema:url <https://www.aholddelhaize.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20539261> .

@@ -1,0 +1,3 @@
+</book/the-da-vinci-code#id> a schema:Book ;
+    schema:name "The Da Vinci Code"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q81689> .

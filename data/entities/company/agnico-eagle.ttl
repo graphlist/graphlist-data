@@ -1,0 +1,4 @@
+</company/agnico-eagle#id> a schema:Organization ;
+    schema:name "Agnico Eagle Mines"@en ;
+    schema:url <http://www.agnico-eagle.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q38676> .

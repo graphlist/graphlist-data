@@ -1,0 +1,4 @@
+</company/taiyo-yuden#id> a schema:Organization ;
+    schema:name "Taiyo Yuden"@en ;
+    schema:url <http://www.ty-top.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1141882> .

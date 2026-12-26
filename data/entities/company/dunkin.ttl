@@ -1,0 +1,4 @@
+</company/dunkin#id> a schema:Organization ;
+    schema:name "Dunkin'"@en ;
+    schema:url <https://www.dunkindonuts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q847743> .

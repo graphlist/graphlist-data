@@ -1,0 +1,4 @@
+</company/boosey-and-hawkes#id> a schema:Organization ;
+    schema:name "Boosey & Hawkes"@en ;
+    schema:url <http://www.boosey.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q834648> .

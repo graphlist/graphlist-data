@@ -1,0 +1,4 @@
+</company/hydro-quebec#id> a schema:Organization ;
+    schema:name "Hydro-Québec"@en ;
+    schema:url <https://www.hydroquebec.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q167840> .

@@ -1,0 +1,4 @@
+</company/pbf-energy#id> a schema:Organization ;
+    schema:name "PBF Energy"@en ;
+    schema:url <http://www.pbfenergy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16979157> .

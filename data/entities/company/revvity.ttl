@@ -1,0 +1,4 @@
+</company/revvity#id> a schema:Organization ;
+    schema:name "Revvity"@en ;
+    schema:url <https://revvity.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q120467527> .

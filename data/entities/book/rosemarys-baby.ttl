@@ -1,0 +1,3 @@
+</book/rosemarys-baby#id> a schema:Book ;
+    schema:name "Rosemary's Baby"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1194339> .

@@ -1,0 +1,4 @@
+</company/enel#id> a schema:Organization ;
+    schema:name "Enel"@en ;
+    schema:url <https://www.enel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q651222> .

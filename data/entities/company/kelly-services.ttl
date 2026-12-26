@@ -1,0 +1,4 @@
+</company/kelly-services#id> a schema:Organization ;
+    schema:name "Kelly Services"@en ;
+    schema:url <https://www.kellyservices.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1538585> .

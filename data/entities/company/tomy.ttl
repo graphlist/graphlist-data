@@ -1,0 +1,4 @@
+</company/tomy#id> a schema:Organization ;
+    schema:name "Tomy"@en ;
+    schema:url <https://www.takaratomy.co.jp/english/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1335998> .

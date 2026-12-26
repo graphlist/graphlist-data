@@ -1,0 +1,4 @@
+</company/warby-parker#id> a schema:Organization ;
+    schema:name "Warby Parker"@en ;
+    schema:url <https://www.warbyparker.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7968882> .

@@ -1,0 +1,4 @@
+</company/sunbelt-rentals#id> a schema:Organization ;
+    schema:name "Sunbelt Rentals"@en ;
+    schema:url <https://www.sunbeltrentals.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4805956> .

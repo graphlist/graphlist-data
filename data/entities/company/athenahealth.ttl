@@ -1,0 +1,4 @@
+</company/athenahealth#id> a schema:Organization ;
+    schema:name "athenahealth"@en ;
+    schema:url <https://www.athenahealth.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4813401> .

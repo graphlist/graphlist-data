@@ -1,0 +1,4 @@
+</company/eaton#id> a schema:Organization ;
+    schema:name "Eaton"@en ;
+    schema:url <https://www.eaton.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48872> .

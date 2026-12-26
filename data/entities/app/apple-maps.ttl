@@ -1,0 +1,5 @@
+</app/apple-maps#id> a schema:SoftwareApplication ;
+    schema:name "Apple Maps"@en ;
+    schema:url <https://maps.apple.com/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q276101> .

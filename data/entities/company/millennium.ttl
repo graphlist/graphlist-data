@@ -1,0 +1,4 @@
+</company/millennium#id> a schema:Organization ;
+    schema:name "Millennium Management"@en ;
+    schema:url <https://www.mlp.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65089884> .

@@ -1,0 +1,114 @@
+</books/memoirs#id> a graphlist:Category ;
+    skos:prefLabel "Memoirs"@en ;
+    schema:description "Memoirs and autobiographies that won major prizes or became long-running bestsellers."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2025026019> ;
+    skos:related </books/biographies#id> ;
+    graphlist:memberType schema:Book .
+
+</books/memoirs#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/memoirs#id> ;
+    graphlist:inclusionCriteria "Memoirs and autobiographies that won or were finalists for a major prize such as the Pulitzer Prize or the National Book Award, or that independent sources list among the top books of their era."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/memoirs#entry-angelas-ashes> ,
+                 </books/memoirs#entry-between-the-world-and-me> ,
+                 </books/memoirs#entry-educated> ,
+                 </books/memoirs#entry-i-know-why-the-caged-bird-sings> ,
+                 </books/memoirs#entry-the-diary-of-a-young-girl> ,
+                 </books/memoirs#entry-the-glass-castle> ,
+                 </books/memoirs#entry-the-liars-club> ,
+                 </books/memoirs#entry-the-woman-warrior> ,
+                 </books/memoirs#entry-the-year-of-magical-thinking> .
+
+</books/memoirs#entry-angelas-ashes> a graphlist:SelectionEntry ;
+    graphlist:entity </book/angelas-ashes#id> ;
+    graphlist:rationale "Frank McCourt's 1996 memoir of his childhood in Brooklyn and Limerick, which won the 1997 Pulitzer Prize for Biography or Autobiography."@en ;
+    graphlist:citation </books/memoirs#citation-angelas-ashes-1> .
+
+</books/memoirs#citation-angelas-ashes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Angela's_Ashes> ;
+    dcterms:title "Angela's Ashes - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-between-the-world-and-me> a graphlist:SelectionEntry ;
+    graphlist:entity </book/between-the-world-and-me#id> ;
+    graphlist:rationale "Ta-Nehisi Coates's 2015 letter to his teenage son, which won the 2015 National Book Award for Nonfiction and was a finalist for the 2016 Pulitzer Prize for General Nonfiction."@en ;
+    graphlist:citation </books/memoirs#citation-between-the-world-and-me-1> .
+
+</books/memoirs#citation-between-the-world-and-me-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Between_the_World_and_Me> ;
+    dcterms:title "Between the World and Me - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-educated> a graphlist:SelectionEntry ;
+    graphlist:entity </book/educated#id> ;
+    graphlist:rationale "Tara Westover's 2018 memoir, which spent 132 consecutive weeks on the New York Times hardcover nonfiction best-seller list and won a 2019 Alex Award."@en ;
+    graphlist:citation </books/memoirs#citation-educated-1> .
+
+</books/memoirs#citation-educated-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Educated_(memoir)> ;
+    dcterms:title "Educated (memoir) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-i-know-why-the-caged-bird-sings> a graphlist:SelectionEntry ;
+    graphlist:entity </book/i-know-why-the-caged-bird-sings#id> ;
+    graphlist:rationale "Maya Angelou's 1969 autobiography of her early years, nominated for a National Book Award in 1970 and two years on the New York Times paperback bestseller list."@en ;
+    graphlist:citation </books/memoirs#citation-i-know-why-the-caged-bird-sings-1> .
+
+</books/memoirs#citation-i-know-why-the-caged-bird-sings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I_Know_Why_the_Caged_Bird_Sings> ;
+    dcterms:title "I Know Why the Caged Bird Sings - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-the-diary-of-a-young-girl> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-diary-of-a-young-girl#id> ;
+    graphlist:rationale "Anne Frank's diary from two years in hiding during the Nazi occupation of the Netherlands, included in several lists of the top books of the 20th century."@en ;
+    graphlist:citation </books/memoirs#citation-the-diary-of-a-young-girl-1> .
+
+</books/memoirs#citation-the-diary-of-a-young-girl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl> ;
+    dcterms:title "The Diary of a Young Girl - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-the-glass-castle> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-glass-castle#id> ;
+    graphlist:rationale "Jeannette Walls's 2005 memoir, which won the Christopher Award and an Alex Award and spent over 260 weeks on the New York Times hardcover best-seller list."@en ;
+    graphlist:citation </books/memoirs#citation-the-glass-castle-1> .
+
+</books/memoirs#citation-the-glass-castle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Glass_Castle> ;
+    dcterms:title "The Glass Castle - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-the-liars-club> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-liars-club#id> ;
+    graphlist:rationale "Mary Karr's 1995 memoir of a Texas childhood, a New York Times bestseller that won the PEN/Martha Albrand Award and was a National Book Critics Circle Award finalist."@en ;
+    graphlist:citation </books/memoirs#citation-the-liars-club-1> .
+
+</books/memoirs#citation-the-liars-club-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Liars'_Club> ;
+    dcterms:title "The Liars' Club - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-the-woman-warrior> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-woman-warrior#id> ;
+    graphlist:rationale "Maxine Hong Kingston's 1976 memoir blending autobiography with Chinese folktales, which won the National Book Critics Circle Award and was named one of Time's top nonfiction books of the 1970s."@en ;
+    graphlist:citation </books/memoirs#citation-the-woman-warrior-1> .
+
+</books/memoirs#citation-the-woman-warrior-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Woman_Warrior> ;
+    dcterms:title "The Woman Warrior - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/memoirs#entry-the-year-of-magical-thinking> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-year-of-magical-thinking#id> ;
+    graphlist:rationale "Joan Didion's 2005 memoir of the year after her husband's death, which won the 2005 National Book Award for Nonfiction and was ranked 12th best book of the 21st century by the New York Times Book Review in 2024."@en ;
+    graphlist:citation </books/memoirs#citation-the-year-of-magical-thinking-1> .
+
+</books/memoirs#citation-the-year-of-magical-thinking-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Year_of_Magical_Thinking> ;
+    dcterms:title "The Year of Magical Thinking - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

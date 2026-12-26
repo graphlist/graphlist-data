@@ -1,0 +1,4 @@
+</company/oceanco#id> a schema:Organization ;
+    schema:name "Oceanco"@en ;
+    schema:url <https://www.oceancoyacht.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3348682> .

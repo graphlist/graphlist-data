@@ -1,0 +1,4 @@
+</company/republic-services#id> a schema:Organization ;
+    schema:name "Republic Services"@en ;
+    schema:url <https://www.republicservices.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7314415> .

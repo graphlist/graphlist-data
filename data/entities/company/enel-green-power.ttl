@@ -1,0 +1,4 @@
+</company/enel-green-power#id> a schema:Organization ;
+    schema:name "Enel Green Power"@en ;
+    schema:url <https://www.enelgreenpower.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3725218> .

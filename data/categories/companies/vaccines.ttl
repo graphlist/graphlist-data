@@ -1,0 +1,70 @@
+</companies/vaccines#id> a graphlist:Category ;
+    skos:prefLabel "Vaccine Makers"@en ;
+    schema:description "Pharmaceutical and biotech companies that develop and manufacture vaccines."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/health-and-life-sciences#id> ;
+    graphlist:group "Pharma & biotech"@en ;
+    skos:related </companies/biotech#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/vaccines#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/vaccines#id> ;
+    graphlist:inclusionCriteria "Companies that develop or manufacture vaccines, described as vaccine makers or developers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/vaccines#entry-biontech> ,
+                 </companies/vaccines#entry-gsk> ,
+                 </companies/vaccines#entry-moderna> ,
+                 </companies/vaccines#entry-novavax> ,
+                 </companies/vaccines#entry-serum-institute-of-india> .
+
+</companies/vaccines#entry-biontech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/biontech#id> ;
+    graphlist:rationale "A German biotechnology company in Mainz that develops immunotherapies and vaccines and, with Pfizer, developed Comirnaty."@en ;
+    graphlist:citation </companies/vaccines#citation-biontech-1> .
+
+</companies/vaccines#citation-biontech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BioNTech> ;
+    dcterms:title "BioNTech - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vaccines#entry-gsk> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gsk#id> ;
+    graphlist:rationale "A British pharmaceutical and biotechnology company established in 2000 by a merger, which developed the first malaria vaccine, RTS,S."@en ;
+    graphlist:citation </companies/vaccines#citation-gsk-1> .
+
+</companies/vaccines#citation-gsk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GSK_plc> ;
+    dcterms:title "GSK plc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vaccines#entry-moderna> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moderna#id> ;
+    graphlist:rationale "An American pharmaceutical and biotechnology company in Cambridge, Massachusetts, focused on RNA therapeutics, whose products include the Spikevax COVID-19 vaccine."@en ;
+    graphlist:citation </companies/vaccines#citation-moderna-1> .
+
+</companies/vaccines#citation-moderna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moderna> ;
+    dcterms:title "Moderna - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vaccines#entry-novavax> a graphlist:SelectionEntry ;
+    graphlist:entity </company/novavax#id> ;
+    graphlist:rationale "A company in Gaithersburg, Maryland, that develops vaccines against infectious diseases, including the Novavax COVID-19 vaccine now commercialized by Sanofi."@en ;
+    graphlist:citation </companies/vaccines#citation-novavax-1> .
+
+</companies/vaccines#citation-novavax-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Novavax> ;
+    dcterms:title "Novavax - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/vaccines#entry-serum-institute-of-india> a graphlist:SelectionEntry ;
+    graphlist:entity </company/serum-institute-of-india#id> ;
+    graphlist:rationale "An Indian biotechnology and biopharmaceuticals company in Pune and the world's largest manufacturer of vaccines by volume."@en ;
+    graphlist:citation </companies/vaccines#citation-serum-institute-of-india-1> .
+
+</companies/vaccines#citation-serum-institute-of-india-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Serum_Institute_of_India> ;
+    dcterms:title "Serum Institute of India - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

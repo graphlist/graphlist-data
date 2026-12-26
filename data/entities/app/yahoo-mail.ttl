@@ -1,0 +1,5 @@
+</app/yahoo-mail#id> a schema:Service ;
+    schema:name "Yahoo Mail"@en ;
+    schema:url <https://mail.yahoo.com> ;
+    schema:provider </company/yahoo#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q868165> .

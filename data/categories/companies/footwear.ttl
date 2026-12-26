@@ -1,0 +1,104 @@
+</companies/footwear#id> a graphlist:Category ;
+    skos:prefLabel "Footwear Brands"@en ;
+    schema:description "Brands known for shoes, from athletic sneakers to boots and sandals."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Fashion & accessories"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1520> ;
+    skos:related </companies/sportswear#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/footwear#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/footwear#id> ;
+    graphlist:inclusionCriteria "Footwear brands sold in many countries, described as footwear companies or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/footwear#entry-adidas> ,
+                 </companies/footwear#entry-asics> ,
+                 </companies/footwear#entry-birkenstock> ,
+                 </companies/footwear#entry-dr-martens> ,
+                 </companies/footwear#entry-new-balance> ,
+                 </companies/footwear#entry-nike> ,
+                 </companies/footwear#entry-puma> ,
+                 </companies/footwear#entry-skechers> .
+
+</companies/footwear#entry-adidas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/adidas#id> ;
+    graphlist:rationale "A German athletic apparel and footwear corporation in Herzogenaurach, started by Adolf Dassler in his mother's house."@en ;
+    graphlist:citation </companies/footwear#citation-adidas-1> .
+
+</companies/footwear#citation-adidas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adidas> ;
+    dcterms:title "Adidas - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-asics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/asics#id> ;
+    graphlist:rationale "A Japanese sportswear company in Kobe, formed in 1977, particularly known for its running shoes."@en ;
+    graphlist:citation </companies/footwear#citation-asics-1> .
+
+</companies/footwear#citation-asics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Asics> ;
+    dcterms:title "Asics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-birkenstock> a graphlist:SelectionEntry ;
+    graphlist:entity </company/birkenstock#id> ;
+    graphlist:rationale "A German shoe maker founded in 1774, known for sandals with contoured cork footbeds."@en ;
+    graphlist:citation </companies/footwear#citation-birkenstock-1> .
+
+</companies/footwear#citation-birkenstock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Birkenstock> ;
+    dcterms:title "Birkenstock - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-dr-martens> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dr-martens#id> ;
+    graphlist:rationale "A British footwear and clothing brand known for durable air-cushioned shoes with yellow stitching, made in the UK and Asia."@en ;
+    graphlist:citation </companies/footwear#citation-dr-martens-1> .
+
+</companies/footwear#citation-dr-martens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dr._Martens> ;
+    dcterms:title "Dr. Martens - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-new-balance> a graphlist:SelectionEntry ;
+    graphlist:entity </company/new-balance#id> ;
+    graphlist:rationale "An American athletic footwear company founded in 1906 in Boston, with manufacturing in the United States and the United Kingdom."@en ;
+    graphlist:citation </companies/footwear#citation-new-balance-1> .
+
+</companies/footwear#citation-new-balance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Balance> ;
+    dcterms:title "New Balance - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-nike> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nike#id> ;
+    graphlist:rationale "An American athletic footwear and apparel company near Beaverton, Oregon, founded on January 25, 1964, as Blue Ribbon Sports."@en ;
+    graphlist:citation </companies/footwear#citation-nike-1> .
+
+</companies/footwear#citation-nike-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nike,_Inc.> ;
+    dcterms:title "Nike, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-puma> a graphlist:SelectionEntry ;
+    graphlist:entity </company/puma#id> ;
+    graphlist:rationale "A German athletic apparel and footwear corporation in Herzogenaurach, founded in 1948 by Rudolf Dassler and operating in over 120 countries as of 2022."@en ;
+    graphlist:citation </companies/footwear#citation-puma-1> .
+
+</companies/footwear#citation-puma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Puma_(brand)> ;
+    dcterms:title "Puma (brand) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/footwear#entry-skechers> a graphlist:SelectionEntry ;
+    graphlist:entity </company/skechers#id> ;
+    graphlist:rationale "An American footwear and apparel company founded in 1992 and based in Manhattan Beach, California."@en ;
+    graphlist:citation </companies/footwear#citation-skechers-1> .
+
+</companies/footwear#citation-skechers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skechers> ;
+    dcterms:title "Skechers - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

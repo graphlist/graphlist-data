@@ -1,0 +1,4 @@
+</company/ls-cable#id> a schema:Organization ;
+    schema:name "LS Cable & System"@en ;
+    schema:url <http://www.lscns.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q489456> .

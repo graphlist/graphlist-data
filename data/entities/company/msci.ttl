@@ -1,0 +1,4 @@
+</company/msci#id> a schema:Organization ;
+    schema:name "MSCI"@en ;
+    schema:url <https://www.msci.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q768773> .

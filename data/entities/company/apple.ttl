@@ -1,0 +1,4 @@
+</company/apple#id> a schema:Organization ;
+    schema:name "Apple"@en ;
+    schema:url <https://www.apple.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q312> .

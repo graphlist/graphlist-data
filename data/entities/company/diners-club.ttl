@@ -1,0 +1,4 @@
+</company/diners-club#id> a schema:Organization ;
+    schema:name "Diners Club International"@en ;
+    schema:url <https://www.dinersclub.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q877332> .

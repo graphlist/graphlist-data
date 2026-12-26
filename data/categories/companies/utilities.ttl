@@ -1,0 +1,93 @@
+</companies/utilities#id> a graphlist:Category ;
+    skos:prefLabel "Electric Utilities"@en ;
+    schema:description "Companies that generate, transmit and sell electricity to homes and businesses."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/energy-and-utilities#id> ;
+    graphlist:group "Power & grid"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/3511> ;
+    skos:related </companies/renewable-energy#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/utilities#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/utilities#id> ;
+    graphlist:inclusionCriteria "Electric utility companies that generate, distribute or sell electricity at national or multinational scale, documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/utilities#entry-duke-energy> ,
+                 </companies/utilities#entry-edf> ,
+                 </companies/utilities#entry-enel> ,
+                 </companies/utilities#entry-engie> ,
+                 </companies/utilities#entry-iberdrola> ,
+                 </companies/utilities#entry-nextera-energy> ,
+                 </companies/utilities#entry-state-grid> .
+
+</companies/utilities#entry-duke-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/duke-energy#id> ;
+    graphlist:rationale "An American electric power and natural gas holding company in Charlotte, North Carolina, serving over 7 million customers in the eastern United States."@en ;
+    graphlist:citation </companies/utilities#citation-duke-energy-1> .
+
+</companies/utilities#citation-duke-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Duke_Energy> ;
+    dcterms:title "Duke Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-edf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/edf#id> ;
+    graphlist:rationale "A French state-owned electric utility with at least 120 gigawatts of generation capacity and 56 active nuclear reactors in France."@en ;
+    graphlist:citation </companies/utilities#citation-edf-1> .
+
+</companies/utilities#citation-edf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France> ;
+    dcterms:title "Électricité de France - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-enel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/enel#id> ;
+    graphlist:rationale "An Italian multinational producer and distributor of electricity and gas, established in 1962 and privatized in 1999."@en ;
+    graphlist:citation </companies/utilities#citation-enel-1> .
+
+</companies/utilities#citation-enel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enel> ;
+    dcterms:title "Enel - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-engie> a graphlist:SelectionEntry ;
+    graphlist:entity </company/engie#id> ;
+    graphlist:rationale "A French multinational electric utility formed in 2008 by the merger of Gaz de France and Suez, supplying electricity in 48 countries."@en ;
+    graphlist:citation </companies/utilities#citation-engie-1> .
+
+</companies/utilities#citation-engie-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Engie> ;
+    dcterms:title "Engie - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-iberdrola> a graphlist:SelectionEntry ;
+    graphlist:entity </company/iberdrola#id> ;
+    graphlist:rationale "A Spanish electric utility based in Bilbao with around 40,000 employees and about 30 million customers, including through ScottishPower, Avangrid and Neoenergia."@en ;
+    graphlist:citation </companies/utilities#citation-iberdrola-1> .
+
+</companies/utilities#citation-iberdrola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Iberdrola> ;
+    dcterms:title "Iberdrola - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-nextera-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nextera-energy#id> ;
+    graphlist:rationale "An American energy company whose subsidiary Florida Power & Light is the third largest electric utility in the United States, with 73 gigawatts of generating capacity."@en ;
+    graphlist:citation </companies/utilities#citation-nextera-energy-1> .
+
+</companies/utilities#citation-nextera-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NextEra_Energy> ;
+    dcterms:title "NextEra Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/utilities#entry-state-grid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/state-grid#id> ;
+    graphlist:rationale "A Chinese state-owned electric utility with 1.3 million employees and revenue equivalent to US$546 billion in 2023."@en ;
+    graphlist:citation </companies/utilities#citation-state-grid-1> .
+
+</companies/utilities#citation-state-grid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China> ;
+    dcterms:title "State Grid Corporation of China - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

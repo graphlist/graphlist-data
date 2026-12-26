@@ -1,0 +1,4 @@
+</company/lsg-group#id> a schema:Organization ;
+    schema:name "LSG Group"@en ;
+    schema:url <http://www.lsgskychefs.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q648408> .

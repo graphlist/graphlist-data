@@ -1,0 +1,3 @@
+</book/the-house-of-the-spirits#id> a schema:Book ;
+    schema:name "The House of the Spirits"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1168267> .

@@ -1,0 +1,4 @@
+</app/mailbox#id> a schema:Service ;
+    schema:name "mailbox"@en ;
+    schema:url <https://mailbox.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23787498> .

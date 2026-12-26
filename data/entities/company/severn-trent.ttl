@@ -1,0 +1,4 @@
+</company/severn-trent#id> a schema:Organization ;
+    schema:name "Severn Trent"@en ;
+    schema:url <https://www.stwater.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q503077> .

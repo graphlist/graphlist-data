@@ -1,0 +1,4 @@
+</company/moneygram#id> a schema:Organization ;
+    schema:name "MoneyGram"@en ;
+    schema:url <https://www.moneygram.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1944412> .

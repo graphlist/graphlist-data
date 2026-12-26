@@ -1,0 +1,71 @@
+</companies/machine-tools#id> a graphlist:Category ;
+    skos:prefLabel "Machine Tool Makers"@en ;
+    schema:description "Manufacturers of CNC machine tools, lasers and other machines that cut and shape metal."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/284> ;
+    skos:related </companies/industrial-automation#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/machine-tools#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/machine-tools#id> ;
+    graphlist:inclusionCriteria "Manufacturers of machine tools and numerical control systems sold in many countries, described as machine tool builders in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/machine-tools#entry-fanuc> ,
+                 </companies/machine-tools#entry-haas> ,
+                 </companies/machine-tools#entry-mazak> ,
+                 </companies/machine-tools#entry-okuma> ,
+                 </companies/machine-tools#entry-trumpf> .
+
+</companies/machine-tools#entry-fanuc> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fanuc#id> ;
+    graphlist:rationale "A Japanese group of companies that provides automation products such as robotics and computer numerical control systems, which began as part of Fujitsu."@en ;
+    graphlist:citation </companies/machine-tools#citation-fanuc-1> .
+
+</companies/machine-tools#citation-fanuc-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fanuc> ;
+    dcterms:title "Fanuc - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/machine-tools#entry-haas> a graphlist:SelectionEntry ;
+    graphlist:entity </company/haas#id> ;
+    graphlist:rationale "An American machine tool builder in Oxnard, California, that designs and makes lower cost machine tools."@en ;
+    graphlist:citation </companies/machine-tools#citation-haas-1> .
+
+</companies/machine-tools#citation-haas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Haas_Automation> ;
+    dcterms:title "Haas Automation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/machine-tools#entry-mazak> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mazak#id> ;
+    graphlist:rationale "A Japanese machine tool builder based in Oguchi, Japan."@en ;
+    graphlist:citation </companies/machine-tools#citation-mazak-1> .
+
+</companies/machine-tools#citation-mazak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yamazaki_Mazak_Corporation> ;
+    dcterms:title "Yamazaki Mazak Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/machine-tools#entry-okuma> a graphlist:SelectionEntry ;
+    graphlist:entity </company/okuma#id> ;
+    graphlist:rationale "A machine tool builder based in Ōguchi, Aichi Prefecture, Japan, listed on the Tokyo Stock Exchange."@en ;
+    graphlist:citation </companies/machine-tools#citation-okuma-1> .
+
+</companies/machine-tools#citation-okuma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Okuma_Corporation> ;
+    dcterms:title "Okuma Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/machine-tools#entry-trumpf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/trumpf#id> ;
+    graphlist:rationale "A German family-owned company based in Ditzingen near Stuttgart, originating from Julius Geiger's mechanical workshop."@en ;
+    graphlist:citation </companies/machine-tools#citation-trumpf-1> .
+
+</companies/machine-tools#citation-trumpf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trumpf> ;
+    dcterms:title "Trumpf - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

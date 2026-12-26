@@ -1,0 +1,4 @@
+</company/gen-g#id> a schema:Organization ;
+    schema:name "Gen.G"@en ;
+    schema:url <https://geng.gg/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55726679> .

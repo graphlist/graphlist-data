@@ -1,0 +1,4 @@
+</company/bmg#id> a schema:Organization ;
+    schema:name "BMG Rights Management"@en ;
+    schema:url <https://www.bmg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q796316> .

@@ -1,0 +1,4 @@
+</company/malaysia-airports#id> a schema:Organization ;
+    schema:name "Malaysia Airports"@en ;
+    schema:url <http://www.malaysiaairports.com.my/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4202182> .

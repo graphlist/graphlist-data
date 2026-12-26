@@ -1,0 +1,93 @@
+</companies/auto-parts#id> a graphlist:Category ;
+    skos:prefLabel "Auto Parts Suppliers"@en ;
+    schema:description "Companies that make components and systems for cars and commercial vehicles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/293> ;
+    skos:related </companies/car-makers#id> , </companies/tires#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/auto-parts#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/auto-parts#id> ;
+    graphlist:inclusionCriteria "Automotive suppliers that make components and systems for vehicle makers worldwide, described as automotive suppliers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/auto-parts#entry-aisin> ,
+                 </companies/auto-parts#entry-bosch> ,
+                 </companies/auto-parts#entry-denso> ,
+                 </companies/auto-parts#entry-hyundai-mobis> ,
+                 </companies/auto-parts#entry-magna> ,
+                 </companies/auto-parts#entry-valeo> ,
+                 </companies/auto-parts#entry-zf> .
+
+</companies/auto-parts#entry-aisin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aisin#id> ;
+    graphlist:rationale "A Japanese corporation founded in 1965 that develops and produces components and systems for the automotive industry."@en ;
+    graphlist:citation </companies/auto-parts#citation-aisin-1> .
+
+</companies/auto-parts#citation-aisin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aisin> ;
+    dcterms:title "Aisin - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-bosch> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bosch#id> ;
+    graphlist:rationale "A German multinational engineering and technology company founded in 1886, whose mobility sector makes automotive hardware and software."@en ;
+    graphlist:citation </companies/auto-parts#citation-bosch-1> .
+
+</companies/auto-parts#citation-bosch-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bosch_(company)> ;
+    dcterms:title "Bosch (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-denso> a graphlist:SelectionEntry ;
+    graphlist:entity </company/denso#id> ;
+    graphlist:rationale "A global automotive components manufacturer in Kariya, Aichi, Japan, founded in 1949, about 25% owned by Toyota."@en ;
+    graphlist:citation </companies/auto-parts#citation-denso-1> .
+
+</companies/auto-parts#citation-denso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Denso> ;
+    dcterms:title "Denso - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-hyundai-mobis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hyundai-mobis#id> ;
+    graphlist:rationale "A South Korean car parts company founded in 1977 and a member of Hyundai Motor Group."@en ;
+    graphlist:citation </companies/auto-parts#citation-hyundai-mobis-1> .
+
+</companies/auto-parts#citation-hyundai-mobis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hyundai_Mobis> ;
+    dcterms:title "Hyundai Mobis - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-magna> a graphlist:SelectionEntry ;
+    graphlist:entity </company/magna#id> ;
+    graphlist:rationale "A Canadian automotive supplier in Aurora, Ontario, with 158,000 employees in 342 manufacturing operations."@en ;
+    graphlist:citation </companies/auto-parts#citation-magna-1> .
+
+</companies/auto-parts#citation-magna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Magna_International> ;
+    dcterms:title "Magna International - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-valeo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/valeo#id> ;
+    graphlist:rationale "A French global automotive supplier listed on the Paris Stock Exchange that supplies automakers and the aftermarket."@en ;
+    graphlist:citation </companies/auto-parts#citation-valeo-1> .
+
+</companies/auto-parts#citation-valeo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Valeo> ;
+    dcterms:title "Valeo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/auto-parts#entry-zf> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zf#id> ;
+    graphlist:rationale "A German technology manufacturer whose products include driveline and chassis technology for cars and commercial vehicles."@en ;
+    graphlist:citation </companies/auto-parts#citation-zf-1> .
+
+</companies/auto-parts#citation-zf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ZF_Friedrichshafen> ;
+    dcterms:title "ZF Friedrichshafen - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/srixon#id> a schema:Organization ;
+    schema:name "Srixon"@en ;
+    schema:url <http://www.srixon.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7586542> .

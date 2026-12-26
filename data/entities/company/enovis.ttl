@@ -1,0 +1,4 @@
+</company/enovis#id> a schema:Organization ;
+    schema:name "Enovis"@en ;
+    schema:url <http://www.colfaxcorp.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2579502> .

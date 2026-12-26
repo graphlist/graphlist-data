@@ -1,0 +1,4 @@
+</company/ehang#id> a schema:Organization ;
+    schema:name "EHang"@en ;
+    schema:url <https://www.ehang.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18124524> .

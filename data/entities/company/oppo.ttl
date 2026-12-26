@@ -1,0 +1,4 @@
+</company/oppo#id> a schema:Organization ;
+    schema:name "Oppo"@en ;
+    schema:url <https://www.oppo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2084900> .

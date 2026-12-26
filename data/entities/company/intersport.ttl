@@ -1,0 +1,4 @@
+</company/intersport#id> a schema:Organization ;
+    schema:name "Intersport"@en ;
+    schema:url <https://www.intersport.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q666888> .

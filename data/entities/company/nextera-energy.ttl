@@ -1,0 +1,4 @@
+</company/nextera-energy#id> a schema:Organization ;
+    schema:name "NextEra Energy"@en ;
+    schema:url <https://www.nexteraenergy.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q967868> .

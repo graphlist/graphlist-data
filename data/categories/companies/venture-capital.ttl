@@ -1,0 +1,103 @@
+</companies/venture-capital#id> a graphlist:Category ;
+    skos:prefLabel "Venture Capital Firms"@en ;
+    schema:description "Investment firms that fund early-stage and growth-stage technology companies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Investing"@en ;
+    skos:related </companies/asset-managers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/venture-capital#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/venture-capital#id> ;
+    graphlist:inclusionCriteria "Venture capital firms that invest in early-stage and growth-stage companies, described as venture capital firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/venture-capital#entry-accel> ,
+                 </companies/venture-capital#entry-andreessen-horowitz> ,
+                 </companies/venture-capital#entry-benchmark> ,
+                 </companies/venture-capital#entry-index-ventures> ,
+                 </companies/venture-capital#entry-kleiner-perkins> ,
+                 </companies/venture-capital#entry-lightspeed> ,
+                 </companies/venture-capital#entry-sequoia-capital> ,
+                 </companies/venture-capital#entry-y-combinator> .
+
+</companies/venture-capital#entry-accel> a graphlist:SelectionEntry ;
+    graphlist:entity </company/accel#id> ;
+    graphlist:rationale "An American global venture capital firm with offices in Palo Alto, San Francisco, London and India, investing in enterprise, SaaS and consumer companies."@en ;
+    graphlist:citation </companies/venture-capital#citation-accel-1> .
+
+</companies/venture-capital#citation-accel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Accel_(company)> ;
+    dcterms:title "Accel (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-andreessen-horowitz> a graphlist:SelectionEntry ;
+    graphlist:entity </company/andreessen-horowitz#id> ;
+    graphlist:rationale "A privately held American venture capital firm in Menlo Park, founded in 2009 by Marc Andreessen and Ben Horowitz, with $90 billion in assets under management as of January 2026."@en ;
+    graphlist:citation </companies/venture-capital#citation-andreessen-horowitz-1> .
+
+</companies/venture-capital#citation-andreessen-horowitz-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Andreessen_Horowitz> ;
+    dcterms:title "Andreessen Horowitz - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-benchmark> a graphlist:SelectionEntry ;
+    graphlist:entity </company/benchmark#id> ;
+    graphlist:rationale "An American venture capital firm founded in 1995, known for its equal partnership structure."@en ;
+    graphlist:citation </companies/venture-capital#citation-benchmark-1> .
+
+</companies/venture-capital#citation-benchmark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Benchmark_(venture_capital_firm)> ;
+    dcterms:title "Benchmark (venture capital firm) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-index-ventures> a graphlist:SelectionEntry ;
+    graphlist:entity </company/index-ventures#id> ;
+    graphlist:rationale "A European venture capital firm headquartered in London with offices in San Francisco, New York City, Geneva and Jersey."@en ;
+    graphlist:citation </companies/venture-capital#citation-index-ventures-1> .
+
+</companies/venture-capital#citation-index-ventures-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Index_Ventures> ;
+    dcterms:title "Index Ventures - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-kleiner-perkins> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kleiner-perkins#id> ;
+    graphlist:rationale "An American venture capital firm in Menlo Park, founded in 1972, that invests in early-stage and growth companies."@en ;
+    graphlist:citation </companies/venture-capital#citation-kleiner-perkins-1> .
+
+</companies/venture-capital#citation-kleiner-perkins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kleiner_Perkins> ;
+    dcterms:title "Kleiner Perkins - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-lightspeed> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lightspeed#id> ;
+    graphlist:rationale "An American venture capital firm with eleven offices that invests in seed, early and growth-stage companies in enterprise, fintech, consumer and healthcare."@en ;
+    graphlist:citation </companies/venture-capital#citation-lightspeed-1> .
+
+</companies/venture-capital#citation-lightspeed-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners> ;
+    dcterms:title "Lightspeed Venture Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-sequoia-capital> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sequoia-capital#id> ;
+    graphlist:rationale "An American venture capital firm in Menlo Park, California, that invests in seed, early and growth-stage private companies in technology."@en ;
+    graphlist:citation </companies/venture-capital#citation-sequoia-capital-1> .
+
+</companies/venture-capital#citation-sequoia-capital-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sequoia_Capital> ;
+    dcterms:title "Sequoia Capital - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/venture-capital#entry-y-combinator> a graphlist:SelectionEntry ;
+    graphlist:entity </company/y-combinator#id> ;
+    graphlist:rationale "An American startup accelerator and venture capital firm in San Francisco that has invested in more than 5,000 companies since its founding in 2005."@en ;
+    graphlist:citation </companies/venture-capital#citation-y-combinator-1> .
+
+</companies/venture-capital#citation-y-combinator-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Y_Combinator> ;
+    dcterms:title "Y Combinator - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

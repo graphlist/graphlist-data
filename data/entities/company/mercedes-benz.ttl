@@ -1,0 +1,4 @@
+</company/mercedes-benz#id> a schema:Organization ;
+    schema:name "Mercedes-Benz Group"@en ;
+    schema:url <https://group.mercedes-benz.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27530> .

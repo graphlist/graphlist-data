@@ -1,0 +1,3 @@
+</book/how-to-solve-it#id> a schema:Book ;
+    schema:name "How to Solve It"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4119391> .

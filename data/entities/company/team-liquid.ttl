@@ -1,0 +1,4 @@
+</company/team-liquid#id> a schema:Organization ;
+    schema:name "Team Liquid"@en ;
+    schema:url <http://www.teamliquid.net/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1054000> .

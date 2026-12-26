@@ -1,0 +1,92 @@
+</companies/architecture#id> a graphlist:Category ;
+    skos:prefLabel "Architecture Firms"@en ;
+    schema:description "Architecture practices with large international portfolios of buildings and urban projects."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Architecture, engineering & testing"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/7111> ;
+    graphlist:memberType schema:Organization .
+
+</companies/architecture#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/architecture#id> ;
+    graphlist:inclusionCriteria "International architecture firms with notable built projects in many countries, described as architecture firms in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/architecture#entry-big> ,
+                 </companies/architecture#entry-foster-and-partners> ,
+                 </companies/architecture#entry-gensler> ,
+                 </companies/architecture#entry-herzog-and-de-meuron> ,
+                 </companies/architecture#entry-hok> ,
+                 </companies/architecture#entry-som> ,
+                 </companies/architecture#entry-zha> .
+
+</companies/architecture#entry-big> a graphlist:SelectionEntry ;
+    graphlist:entity </company/big#id> ;
+    graphlist:rationale "A Copenhagen-based group of architects and designers working in architecture, product, landscape design and planning."@en ;
+    graphlist:citation </companies/architecture#citation-big-1> .
+
+</companies/architecture#citation-big-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bjarke_Ingels_Group> ;
+    dcterms:title "Bjarke Ingels Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-foster-and-partners> a graphlist:SelectionEntry ;
+    graphlist:entity </company/foster-and-partners#id> ;
+    graphlist:rationale "A British architecture firm in London, founded in 1967 by Norman Foster, that has won both the Pritzker Architecture Prize and the Stirling Prize."@en ;
+    graphlist:citation </companies/architecture#citation-foster-and-partners-1> .
+
+</companies/architecture#citation-foster-and-partners-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Foster_+_Partners> ;
+    dcterms:title "Foster + Partners - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-gensler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gensler#id> ;
+    graphlist:rationale "A global design and architecture firm in San Francisco with 58 offices in 16 countries as of late 2026."@en ;
+    graphlist:citation </companies/architecture#citation-gensler-1> .
+
+</companies/architecture#citation-gensler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gensler> ;
+    dcterms:title "Gensler - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-herzog-and-de-meuron> a graphlist:SelectionEntry ;
+    graphlist:entity </company/herzog-and-de-meuron#id> ;
+    graphlist:rationale "A Swiss architecture firm in Basel, founded in 1978, whose portfolio includes more than 600 projects in 40 countries."@en ;
+    graphlist:citation </companies/architecture#citation-herzog-and-de-meuron-1> .
+
+</companies/architecture#citation-herzog-and-de-meuron-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Herzog_%26_de_Meuron> ;
+    dcterms:title "Herzog & de Meuron - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-hok> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hok#id> ;
+    graphlist:rationale "An American design, architecture, engineering and urban planning firm founded in 1955 and based in St. Louis, Missouri."@en ;
+    graphlist:citation </companies/architecture#citation-hok-1> .
+
+</companies/architecture#citation-hok-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HOK_(firm)> ;
+    dcterms:title "HOK (firm) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-som> a graphlist:SelectionEntry ;
+    graphlist:entity </company/som#id> ;
+    graphlist:rationale "An American architectural, urban planning and engineering firm in Chicago, founded in 1936, whose work includes several of the world's tallest buildings."@en ;
+    graphlist:citation </companies/architecture#citation-som-1> .
+
+</companies/architecture#citation-som-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Skidmore,_Owings_%26_Merrill> ;
+    dcterms:title "Skidmore, Owings & Merrill - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/architecture#entry-zha> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zha#id> ;
+    graphlist:rationale "A British architecture and design firm founded by Zaha Hadid, with its main office in Clerkenwell, London."@en ;
+    graphlist:citation </companies/architecture#citation-zha-1> .
+
+</companies/architecture#citation-zha-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zaha_Hadid_Architects> ;
+    dcterms:title "Zaha Hadid Architects - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

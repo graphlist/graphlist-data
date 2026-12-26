@@ -1,0 +1,4 @@
+</company/charles-river#id> a schema:Organization ;
+    schema:name "Charles River Laboratories"@en ;
+    schema:url <http://www.criver.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5082076> .

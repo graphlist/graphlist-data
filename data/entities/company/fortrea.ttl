@@ -1,0 +1,4 @@
+</company/fortrea#id> a schema:Organization ;
+    schema:name "Fortrea"@en ;
+    schema:url <https://www.fortrea.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q909356> .

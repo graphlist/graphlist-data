@@ -1,0 +1,4 @@
+</company/mosaic#id> a schema:Organization ;
+    schema:name "The Mosaic Company"@en ;
+    schema:url <http://www.mosaicco.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7752327> .

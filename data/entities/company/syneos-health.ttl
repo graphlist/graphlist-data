@@ -1,0 +1,4 @@
+</company/syneos-health#id> a schema:Organization ;
+    schema:name "Syneos Health"@en ;
+    schema:url <http://www.syneoshealth.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18153430> .

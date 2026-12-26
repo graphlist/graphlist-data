@@ -1,0 +1,4 @@
+</company/saint-gobain#id> a schema:Organization ;
+    schema:name "Saint-Gobain"@en ;
+    schema:url <https://www.saint-gobain.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q678565> .

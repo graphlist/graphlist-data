@@ -1,0 +1,4 @@
+</company/crrc#id> a schema:Organization ;
+    schema:name "CRRC"@en ;
+    schema:url <https://www.crrcgc.cc/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19840026> .

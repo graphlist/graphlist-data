@@ -1,0 +1,4 @@
+</app/tiktok#id> a schema:SoftwareApplication ;
+    schema:name "TikTok"@en ;
+    schema:url <https://tiktok.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48938223> .

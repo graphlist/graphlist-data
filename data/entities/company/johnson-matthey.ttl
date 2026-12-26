@@ -1,0 +1,4 @@
+</company/johnson-matthey#id> a schema:Organization ;
+    schema:name "Johnson Matthey"@en ;
+    schema:url <http://www.matthey.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q502470> .

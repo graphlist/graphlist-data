@@ -1,0 +1,4 @@
+</company/royal-enfield#id> a schema:Organization ;
+    schema:name "Royal Enfield"@en ;
+    schema:url <https://www.royalenfield.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2668720> .

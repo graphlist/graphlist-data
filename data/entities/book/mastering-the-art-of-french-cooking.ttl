@@ -1,0 +1,3 @@
+</book/mastering-the-art-of-french-cooking#id> a schema:Book ;
+    schema:name "Mastering the Art of French Cooking"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1808021> .

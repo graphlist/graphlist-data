@@ -1,0 +1,5 @@
+</app/trip-com#id> a schema:Service ;
+    schema:name "Trip.com"@en ;
+    schema:url <https://trip.com> ;
+    schema:provider </company/trip-com-group#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18345164> .

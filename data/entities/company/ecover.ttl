@@ -1,0 +1,4 @@
+</company/ecover#id> a schema:Organization ;
+    schema:name "Ecover"@en ;
+    schema:url <http://be.ecover.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1282167> .

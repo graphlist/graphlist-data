@@ -1,0 +1,4 @@
+</company/rupay#id> a schema:Organization ;
+    schema:name "RuPay"@en ;
+    schema:url <https://www.rupay.co.in/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3633394> .

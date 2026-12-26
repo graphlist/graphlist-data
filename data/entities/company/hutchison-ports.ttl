@@ -1,0 +1,4 @@
+</company/hutchison-ports#id> a schema:Organization ;
+    schema:name "Hutchison Ports"@en ;
+    schema:url <https://hutchisonports.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3313471> .

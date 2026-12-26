@@ -1,0 +1,125 @@
+</apps/ride-hailing#id> a graphlist:Category ;
+    skos:prefLabel "Ride-Hailing Apps"@en ;
+    schema:description "Apps for booking rides with drivers, many also offering delivery and other services."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Travel and transport"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q27973> ;
+    skos:related </apps/food-delivery#id> ;
+    graphlist:memberType schema:Service .
+
+</apps/ride-hailing#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/ride-hailing#id> ;
+    graphlist:inclusionCriteria "App-based services whose main offer includes ride-hailing, described as ride-hailing, ridesharing or mobility platforms in independent reference sources, and operating today."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/ride-hailing#entry-bolt> ,
+                 </apps/ride-hailing#entry-cabify> ,
+                 </apps/ride-hailing#entry-careem> ,
+                 </apps/ride-hailing#entry-didi> ,
+                 </apps/ride-hailing#entry-gojek> ,
+                 </apps/ride-hailing#entry-grab> ,
+                 </apps/ride-hailing#entry-indrive> ,
+                 </apps/ride-hailing#entry-lyft> ,
+                 </apps/ride-hailing#entry-ola> ,
+                 </apps/ride-hailing#entry-uber> .
+
+</apps/ride-hailing#entry-bolt> a graphlist:SelectionEntry ;
+    graphlist:entity </app/bolt#id> ;
+    graphlist:rationale "An Estonian mobility company headquartered in Tallinn that offers ride-hailing, micromobility rental, food and grocery delivery and carsharing in more than 50 countries."@en ;
+    graphlist:citation </apps/ride-hailing#citation-bolt-1> .
+
+</apps/ride-hailing#citation-bolt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bolt_(company)> ;
+    dcterms:title "Bolt (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-cabify> a graphlist:SelectionEntry ;
+    graphlist:entity </app/cabify#id> ;
+    graphlist:rationale "A platform for transporting people and objects, founded in 2011 by Juan de Antonio, operating in Spain, Colombia, Peru, Argentina, Chile and Uruguay."@en ;
+    graphlist:citation </apps/ride-hailing#citation-cabify-1> .
+
+</apps/ride-hailing#citation-cabify-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cabify> ;
+    dcterms:title "Cabify - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-careem> a graphlist:SelectionEntry ;
+    graphlist:entity </app/careem#id> ;
+    graphlist:rationale "A Dubai-based super-app operating in over 70 cities in 10 countries in the Middle East, Africa and South Asia, offering ride-hailing, food delivery and digital wallets."@en ;
+    graphlist:citation </apps/ride-hailing#citation-careem-1> .
+
+</apps/ride-hailing#citation-careem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Careem> ;
+    dcterms:title "Careem - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-didi> a graphlist:SelectionEntry ;
+    graphlist:entity </app/didi#id> ;
+    graphlist:rationale "A Chinese mobility technology company headquartered in Beijing that offers app-based ride-hailing, taxi services and bike sharing, founded in 2012 by Cheng Wei."@en ;
+    graphlist:citation </apps/ride-hailing#citation-didi-1> .
+
+</apps/ride-hailing#citation-didi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DiDi> ;
+    dcterms:title "DiDi - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-gojek> a graphlist:SelectionEntry ;
+    graphlist:entity </app/gojek#id> ;
+    graphlist:rationale "An Indonesian on-demand multi-service platform based in Jakarta, established in 2009, whose app launched in 2015 with GoRide, GoSend, GoShop and GoFood."@en ;
+    graphlist:citation </apps/ride-hailing#citation-gojek-1> .
+
+</apps/ride-hailing#citation-gojek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gojek> ;
+    dcterms:title "Gojek - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-grab> a graphlist:SelectionEntry ;
+    graphlist:entity </app/grab#id> ;
+    graphlist:rationale "The super-app of Grab Holdings, a Singaporean technology company, for ride-hailing, food delivery and digital payments in Singapore, Malaysia, Indonesia, the Philippines, Thailand and Vietnam."@en ;
+    graphlist:citation </apps/ride-hailing#citation-grab-1> .
+
+</apps/ride-hailing#citation-grab-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grab_Holdings> ;
+    dcterms:title "Grab Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-indrive> a graphlist:SelectionEntry ;
+    graphlist:entity </app/indrive#id> ;
+    graphlist:rationale "A mobility and delivery platform headquartered in Mountain View, California, launched in 2013, offering ride-hailing, intercity transportation and courier services in 47 countries."@en ;
+    graphlist:citation </apps/ride-hailing#citation-indrive-1> .
+
+</apps/ride-hailing#citation-indrive-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/InDrive> ;
+    dcterms:title "InDrive - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-lyft> a graphlist:SelectionEntry ;
+    graphlist:entity </app/lyft#id> ;
+    graphlist:rationale "An American company offering ride-hailing services, e-scooters and bicycle-sharing systems in the United States and Canada, and in Europe through its Freenow app."@en ;
+    graphlist:citation </apps/ride-hailing#citation-lyft-1> .
+
+</apps/ride-hailing#citation-lyft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lyft> ;
+    dcterms:title "Lyft - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-ola> a graphlist:SelectionEntry ;
+    graphlist:entity </app/ola#id> ;
+    graphlist:rationale "An Indian transportation company headquartered in Bangalore, formerly Ola Cabs, that provides ride-hailing services in more than 250 Indian cities."@en ;
+    graphlist:citation </apps/ride-hailing#citation-ola-1> .
+
+</apps/ride-hailing#citation-ola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ola_Consumer> ;
+    dcterms:title "Ola Consumer - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/ride-hailing#entry-uber> a graphlist:SelectionEntry ;
+    graphlist:entity </app/uber#id> ;
+    graphlist:rationale "An American transportation company headquartered in San Francisco that provides ride-hailing, courier services, food delivery and freight transport in approximately 70 countries."@en ;
+    graphlist:citation </apps/ride-hailing#citation-uber-1> .
+
+</apps/ride-hailing#citation-uber-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uber> ;
+    dcterms:title "Uber - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

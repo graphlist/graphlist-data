@@ -1,0 +1,4 @@
+</company/freshfields#id> a schema:Organization ;
+    schema:name "Freshfields"@en ;
+    schema:url <https://www.freshfields.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1051613> .

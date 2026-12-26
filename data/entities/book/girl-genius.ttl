@@ -1,0 +1,3 @@
+</book/girl-genius#id> a schema:Book ;
+    schema:name "Girl Genius"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2639409> .

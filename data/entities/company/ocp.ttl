@@ -1,0 +1,4 @@
+</company/ocp#id> a schema:Organization ;
+    schema:name "OCP Group"@en ;
+    schema:url <https://www.ocpgroup.ma/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q501605> .

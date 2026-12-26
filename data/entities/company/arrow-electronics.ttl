@@ -1,0 +1,4 @@
+</company/arrow-electronics#id> a schema:Organization ;
+    schema:name "Arrow Electronics"@en ;
+    schema:url <http://www.arrow.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2059537> .

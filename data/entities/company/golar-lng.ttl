@@ -1,0 +1,4 @@
+</company/golar-lng#id> a schema:Organization ;
+    schema:name "Golar LNG"@en ;
+    schema:url <http://www.golargas.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5578424> .

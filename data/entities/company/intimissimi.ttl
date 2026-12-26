@@ -1,0 +1,4 @@
+</company/intimissimi#id> a schema:Organization ;
+    schema:name "Intimissimi"@en ;
+    schema:url <http://www.intimissimi.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q305404> .

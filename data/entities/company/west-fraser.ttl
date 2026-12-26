@@ -1,0 +1,4 @@
+</company/west-fraser#id> a schema:Organization ;
+    schema:name "West Fraser"@en ;
+    schema:url <http://www.westfraser.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1765036> .

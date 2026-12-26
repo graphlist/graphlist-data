@@ -1,0 +1,70 @@
+</companies/soft-drinks#id> a graphlist:Category ;
+    skos:prefLabel "Soft Drink Companies"@en ;
+    schema:description "Beverage groups that make soft drinks and energy drinks sold around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Food & drink"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/1107> ;
+    graphlist:memberType schema:Organization .
+
+</companies/soft-drinks#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/soft-drinks#id> ;
+    graphlist:inclusionCriteria "Beverage companies that make soft drinks or energy drinks with international distribution, described as soft drink or beverage companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/soft-drinks#entry-coca-cola> ,
+                 </companies/soft-drinks#entry-keurig-dr-pepper> ,
+                 </companies/soft-drinks#entry-monster-beverage> ,
+                 </companies/soft-drinks#entry-pepsico> ,
+                 </companies/soft-drinks#entry-red-bull> .
+
+</companies/soft-drinks#entry-coca-cola> a graphlist:SelectionEntry ;
+    graphlist:entity </company/coca-cola#id> ;
+    graphlist:rationale "An American multinational founded in January 1892 and based in Atlanta, which makes soft drinks and sells syrup concentrate to bottlers around the world."@en ;
+    graphlist:citation </companies/soft-drinks#citation-coca-cola-1> .
+
+</companies/soft-drinks#citation-coca-cola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coca-Cola_Company> ;
+    dcterms:title "Coca-Cola Company - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/soft-drinks#entry-keurig-dr-pepper> a graphlist:SelectionEntry ;
+    graphlist:entity </company/keurig-dr-pepper#id> ;
+    graphlist:rationale "An American drinks conglomerate formed on July 9, 2018, that owns Dr Pepper, Snapple, Crush and Canada Dry."@en ;
+    graphlist:citation </companies/soft-drinks#citation-keurig-dr-pepper-1> .
+
+</companies/soft-drinks#citation-keurig-dr-pepper-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Keurig_Dr_Pepper> ;
+    dcterms:title "Keurig Dr Pepper - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/soft-drinks#entry-monster-beverage> a graphlist:SelectionEntry ;
+    graphlist:entity </company/monster-beverage#id> ;
+    graphlist:rationale "An American beverage company, founded as Hansen's in 1935, that makes energy drinks including Monster Energy, Relentless, Reign and Burn."@en ;
+    graphlist:citation </companies/soft-drinks#citation-monster-beverage-1> .
+
+</companies/soft-drinks#citation-monster-beverage-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monster_Beverage> ;
+    dcterms:title "Monster Beverage - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/soft-drinks#entry-pepsico> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pepsico#id> ;
+    graphlist:rationale "An American multinational food and beverage corporation in Harrison, New York, with 23 brands that each have over $1 billion in annual sales."@en ;
+    graphlist:citation </companies/soft-drinks#citation-pepsico-1> .
+
+</companies/soft-drinks#citation-pepsico-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PepsiCo> ;
+    dcterms:title "PepsiCo - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/soft-drinks#entry-red-bull> a graphlist:SelectionEntry ;
+    graphlist:entity </company/red-bull#id> ;
+    graphlist:rationale "An Austrian privately held multinational that created the Red Bull energy drink and also runs sporting events and teams."@en ;
+    graphlist:citation </companies/soft-drinks#citation-red-bull-1> .
+
+</companies/soft-drinks#citation-red-bull-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Red_Bull_GmbH> ;
+    dcterms:title "Red Bull GmbH - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

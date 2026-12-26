@@ -1,0 +1,4 @@
+</company/specialized#id> a schema:Organization ;
+    schema:name "Specialized"@en ;
+    schema:url <https://www.specialized.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1200510> .

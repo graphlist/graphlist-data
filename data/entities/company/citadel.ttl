@@ -1,0 +1,4 @@
+</company/citadel#id> a schema:Organization ;
+    schema:name "Citadel"@en ;
+    schema:url <http://www.citadel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2974366> .

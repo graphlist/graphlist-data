@@ -1,0 +1,3 @@
+</book/fire-lover#id> a schema:Book ;
+    schema:name "Fire Lover"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q140321557> .

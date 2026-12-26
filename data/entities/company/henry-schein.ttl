@@ -1,0 +1,4 @@
+</company/henry-schein#id> a schema:Organization ;
+    schema:name "Henry Schein"@en ;
+    schema:url <http://www.henryschein.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q905086> .

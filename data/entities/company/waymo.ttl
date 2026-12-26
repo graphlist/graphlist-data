@@ -1,0 +1,4 @@
+</company/waymo#id> a schema:Organization ;
+    schema:name "Waymo"@en ;
+    schema:url <https://waymo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15330> .

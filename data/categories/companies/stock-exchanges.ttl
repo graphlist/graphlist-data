@@ -1,0 +1,103 @@
+</companies/stock-exchanges#id> a graphlist:Category ;
+    skos:prefLabel "Stock Exchanges"@en ;
+    schema:description "Exchange operators that run the markets where company shares and other securities are traded."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Markets & financial data"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6611> ;
+    graphlist:memberType schema:Organization .
+
+</companies/stock-exchanges#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/stock-exchanges#id> ;
+    graphlist:inclusionCriteria "Stock exchange operators and exchange groups, described as stock exchanges or exchange operators in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/stock-exchanges#entry-deutsche-boerse> ,
+                 </companies/stock-exchanges#entry-euronext> ,
+                 </companies/stock-exchanges#entry-hkex> ,
+                 </companies/stock-exchanges#entry-ice> ,
+                 </companies/stock-exchanges#entry-jpx> ,
+                 </companies/stock-exchanges#entry-lseg> ,
+                 </companies/stock-exchanges#entry-nasdaq> ,
+                 </companies/stock-exchanges#entry-nyse> .
+
+</companies/stock-exchanges#entry-deutsche-boerse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/deutsche-boerse#id> ;
+    graphlist:rationale "A German multinational that offers a marketplace for trading shares and other securities, and in August 2023 formed EuroCTP with other bourses."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-deutsche-boerse-1> .
+
+</companies/stock-exchanges#citation-deutsche-boerse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse> ;
+    dcterms:title "Deutsche Börse - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-euronext> a graphlist:SelectionEntry ;
+    graphlist:entity </company/euronext#id> ;
+    graphlist:rationale "A European bourse registered in Amsterdam that provides trading and post-trade services, tracing its origins to the bourses of Bruges (1285), Antwerp (1485) and Amsterdam (1602)."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-euronext-1> .
+
+</companies/stock-exchanges#citation-euronext-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Euronext> ;
+    dcterms:title "Euronext - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-hkex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hkex#id> ;
+    graphlist:rationale "The operator of equity, commodity, fixed income and currency markets in Hong Kong, with 2,673 listed companies as of February 2026."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-hkex-1> .
+
+</companies/stock-exchanges#citation-hkex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hong_Kong_Exchanges_and_Clearing> ;
+    dcterms:title "Hong Kong Exchanges and Clearing - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-ice> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ice#id> ;
+    graphlist:rationale "An American financial services company that operates 13 regulated exchanges and six clearing houses, including the New York Stock Exchange."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-ice-1> .
+
+</companies/stock-exchanges#citation-ice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intercontinental_Exchange> ;
+    dcterms:title "Intercontinental Exchange - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-jpx> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jpx#id> ;
+    graphlist:rationale "A Japanese financial services company formed on January 1, 2013, by the merger of Tokyo Stock Exchange Group and Osaka Securities Exchange."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-jpx-1> .
+
+</companies/stock-exchanges#citation-jpx-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Japan_Exchange_Group> ;
+    dcterms:title "Japan Exchange Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-lseg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/lseg#id> ;
+    graphlist:rationale "A British global provider of financial markets data and infrastructure, headquartered in London, that owns the London Stock Exchange."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-lseg-1> .
+
+</companies/stock-exchanges#citation-lseg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/London_Stock_Exchange_Group> ;
+    dcterms:title "London Stock Exchange Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-nasdaq> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nasdaq#id> ;
+    graphlist:rationale "An American financial services corporation that owns and operates three stock exchanges in the United States, including the Nasdaq Stock Exchange."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-nasdaq-1> .
+
+</companies/stock-exchanges#citation-nasdaq-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nasdaq,_Inc.> ;
+    dcterms:title "Nasdaq, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/stock-exchanges#entry-nyse> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nyse#id> ;
+    graphlist:rationale "An American stock exchange in the Financial District of Lower Manhattan, nicknamed \"the Big Board\"."@en ;
+    graphlist:citation </companies/stock-exchanges#citation-nyse-1> .
+
+</companies/stock-exchanges#citation-nyse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_York_Stock_Exchange> ;
+    dcterms:title "New York Stock Exchange - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

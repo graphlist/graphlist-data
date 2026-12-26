@@ -1,0 +1,4 @@
+</app/sketch#id> a schema:SoftwareApplication ;
+    schema:name "Sketch"@en ;
+    schema:url <https://www.sketch.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22808097> .

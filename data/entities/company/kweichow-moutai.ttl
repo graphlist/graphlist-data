@@ -1,0 +1,4 @@
+</company/kweichow-moutai#id> a schema:Organization ;
+    schema:name "Kweichow Moutai"@en ;
+    schema:url <https://www.moutaichina.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1518607> .

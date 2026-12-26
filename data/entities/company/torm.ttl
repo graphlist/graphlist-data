@@ -1,0 +1,4 @@
+</company/torm#id> a schema:Organization ;
+    schema:name "TORM"@en ;
+    schema:url <http://www.torm.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q694872> .

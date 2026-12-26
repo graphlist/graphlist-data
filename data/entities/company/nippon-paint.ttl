@@ -1,0 +1,4 @@
+</company/nippon-paint#id> a schema:Organization ;
+    schema:name "Nippon Paint"@en ;
+    schema:url <https://www.nipponpaint-holdings.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3661655> .

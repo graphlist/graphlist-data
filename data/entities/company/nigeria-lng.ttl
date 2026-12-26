@@ -1,0 +1,4 @@
+</company/nigeria-lng#id> a schema:Organization ;
+    schema:name "Nigeria LNG"@en ;
+    schema:url <http://www.nlng.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7032809> .

@@ -1,0 +1,4 @@
+</company/ecolab#id> a schema:Organization ;
+    schema:name "Ecolab"@en ;
+    schema:url <https://www.ecolab.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1282031> .

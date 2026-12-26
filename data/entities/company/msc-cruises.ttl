@@ -1,0 +1,4 @@
+</company/msc-cruises#id> a schema:Organization ;
+    schema:name "MSC Cruises"@en ;
+    schema:url <https://www.msccruises.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q663626> .

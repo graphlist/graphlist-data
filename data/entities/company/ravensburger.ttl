@@ -1,0 +1,4 @@
+</company/ravensburger#id> a schema:Organization ;
+    schema:name "Ravensburger"@en ;
+    schema:url <https://www.ravensburger.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q697136> .

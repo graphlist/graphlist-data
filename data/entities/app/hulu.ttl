@@ -1,0 +1,5 @@
+</app/hulu#id> a schema:SoftwareApplication ;
+    schema:name "Hulu"@en ;
+    schema:url <https://www.hulu.com/> ;
+    schema:provider </company/walt-disney-company#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1630304> .

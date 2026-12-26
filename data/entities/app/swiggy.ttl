@@ -1,0 +1,4 @@
+</app/swiggy#id> a schema:Service ;
+    schema:name "Swiggy"@en ;
+    schema:url <https://www.swiggy.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65944364> .

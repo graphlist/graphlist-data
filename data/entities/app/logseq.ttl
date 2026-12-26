@@ -1,0 +1,4 @@
+</app/logseq#id> a schema:SoftwareApplication ;
+    schema:name "Logseq"@en ;
+    schema:url <https://logseq.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q116748304> .

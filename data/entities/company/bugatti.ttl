@@ -1,0 +1,4 @@
+</company/bugatti#id> a schema:Organization ;
+    schema:name "Bugatti"@en ;
+    schema:url <https://www.bugatti.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2308012> .

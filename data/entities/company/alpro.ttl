@@ -1,0 +1,4 @@
+</company/alpro#id> a schema:Organization ;
+    schema:name "Alpro"@en ;
+    schema:url <https://www.alpro.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q498666> .

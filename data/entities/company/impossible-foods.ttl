@@ -1,0 +1,4 @@
+</company/impossible-foods#id> a schema:Organization ;
+    schema:name "Impossible Foods"@en ;
+    schema:url <https://impossiblefoods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21515382> .

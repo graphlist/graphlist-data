@@ -1,0 +1,5 @@
+</app/amazon-music#id> a schema:SoftwareApplication ;
+    schema:name "Amazon Music"@en ;
+    schema:url <https://music.amazon.com> ;
+    schema:provider </company/amazon#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4740860> .

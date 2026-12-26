@@ -1,0 +1,3 @@
+</book/alices-adventures-in-wonderland#id> a schema:Book ;
+    schema:name "Alice's Adventures in Wonderland"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q92640> .

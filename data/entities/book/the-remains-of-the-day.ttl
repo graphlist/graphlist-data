@@ -1,0 +1,3 @@
+</book/the-remains-of-the-day#id> a schema:Book ;
+    schema:name "The Remains of the Day"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q829934> .

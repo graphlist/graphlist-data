@@ -1,0 +1,4 @@
+</company/leonardo#id> a schema:Organization ;
+    schema:name "Leonardo"@en ;
+    schema:url <https://www.leonardo.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q910379> .

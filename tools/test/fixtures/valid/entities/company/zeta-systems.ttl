@@ -1,0 +1,7 @@
+# FIXTURE: fictional test data.
+
+</company/zeta-systems#id> a schema:Organization ;
+    schema:name "Zeta Systems"@en ;
+    schema:url <https://zeta-systems.example> ;
+    graphlist:previousSlug "zeta-corp" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900106> .

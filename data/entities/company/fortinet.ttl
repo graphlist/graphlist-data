@@ -1,0 +1,4 @@
+</company/fortinet#id> a schema:Organization ;
+    schema:name "Fortinet"@en ;
+    schema:url <https://www.fortinet.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2749364> .

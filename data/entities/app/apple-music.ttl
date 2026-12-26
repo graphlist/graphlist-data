@@ -1,0 +1,5 @@
+</app/apple-music#id> a schema:SoftwareApplication ;
+    schema:name "Apple Music"@en ;
+    schema:url <https://music.apple.com/us> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20056642> .

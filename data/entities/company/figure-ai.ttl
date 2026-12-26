@@ -1,0 +1,4 @@
+</company/figure-ai#id> a schema:Organization ;
+    schema:name "Figure AI"@en ;
+    schema:url <https://www.figure.ai/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124989007> .

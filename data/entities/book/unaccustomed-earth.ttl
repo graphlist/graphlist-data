@@ -1,0 +1,3 @@
+</book/unaccustomed-earth#id> a schema:Book ;
+    schema:name "Unaccustomed Earth"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7882215> .

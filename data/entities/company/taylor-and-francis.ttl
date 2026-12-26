@@ -1,0 +1,4 @@
+</company/taylor-and-francis#id> a schema:Organization ;
+    schema:name "Taylor & Francis"@en ;
+    schema:url <https://taylorandfrancis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q880582> .

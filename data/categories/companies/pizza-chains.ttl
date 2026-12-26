@@ -1,0 +1,82 @@
+</companies/pizza-chains#id> a graphlist:Category ;
+    skos:prefLabel "Pizza Chains"@en ;
+    schema:description "Restaurant chains that specialize in pizza, for delivery, takeaway or dining in."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/travel-and-hospitality#id> ;
+    graphlist:group "Restaurants & food service"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5611> ;
+    skos:related </companies/fast-food#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/pizza-chains#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pizza-chains#id> ;
+    graphlist:inclusionCriteria "Pizza restaurant chains with locations in many cities or countries, described as pizza chains in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/pizza-chains#entry-dominos> ,
+                 </companies/pizza-chains#entry-little-caesars> ,
+                 </companies/pizza-chains#entry-papa-johns> ,
+                 </companies/pizza-chains#entry-papa-murphys> ,
+                 </companies/pizza-chains#entry-pizza-hut> ,
+                 </companies/pizza-chains#entry-sbarro> .
+
+</companies/pizza-chains#entry-dominos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dominos#id> ;
+    graphlist:rationale "An American pizza chain founded in 1960, with about 15,000 stores in more than 83 countries as of 2018."@en ;
+    graphlist:citation </companies/pizza-chains#citation-dominos-1> .
+
+</companies/pizza-chains#citation-dominos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Domino's> ;
+    dcterms:title "Domino's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pizza-chains#entry-little-caesars> a graphlist:SelectionEntry ;
+    graphlist:entity </company/little-caesars#id> ;
+    graphlist:rationale "An American multinational chain of pizza restaurants founded in 1959."@en ;
+    graphlist:citation </companies/pizza-chains#citation-little-caesars-1> .
+
+</companies/pizza-chains#citation-little-caesars-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Little_Caesars> ;
+    dcterms:title "Little Caesars - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pizza-chains#entry-papa-johns> a graphlist:SelectionEntry ;
+    graphlist:entity </company/papa-johns#id> ;
+    graphlist:rationale "An American pizza restaurant chain founded by John Schnatter in Jeffersonville, Indiana, in 1984, with over 5,500 locations in 49 countries and territories as of March 2022."@en ;
+    graphlist:citation </companies/pizza-chains#citation-papa-johns-1> .
+
+</companies/pizza-chains#citation-papa-johns-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Papa_John's> ;
+    dcterms:title "Papa John's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pizza-chains#entry-papa-murphys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/papa-murphys#id> ;
+    graphlist:rationale "A take-and-bake pizza company in Vancouver, Washington, formed in 1995 by the merger of two local take-and-bake pizza companies."@en ;
+    graphlist:citation </companies/pizza-chains#citation-papa-murphys-1> .
+
+</companies/pizza-chains#citation-papa-murphys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Papa_Murphy's> ;
+    dcterms:title "Papa Murphy's - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pizza-chains#entry-pizza-hut> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pizza-hut#id> ;
+    graphlist:rationale "An American pizza chain founded in 1958 in Wichita, Kansas, by brothers Dan and Frank Carney, with 19,974 restaurants worldwide as of 2025."@en ;
+    graphlist:citation </companies/pizza-chains#citation-pizza-hut-1> .
+
+</companies/pizza-chains#citation-pizza-hut-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pizza_Hut> ;
+    dcterms:title "Pizza Hut - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/pizza-chains#entry-sbarro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sbarro#id> ;
+    graphlist:rationale "An American fast food restaurant that specializes in New York-style pizza sold by the slice and other Italian-American dishes."@en ;
+    graphlist:citation </companies/pizza-chains#citation-sbarro-1> .
+
+</companies/pizza-chains#citation-sbarro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sbarro> ;
+    dcterms:title "Sbarro - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

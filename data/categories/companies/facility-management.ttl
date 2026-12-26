@@ -1,0 +1,81 @@
+</companies/facility-management#id> a graphlist:Category ;
+    skos:prefLabel "Facility Management Companies"@en ;
+    schema:description "Companies that run cleaning, catering, technical and workplace services for buildings and organizations."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/professional-services#id> ;
+    graphlist:group "Facilities & workplace"@en ;
+    skos:related </companies/construction#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/facility-management#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/facility-management#id> ;
+    graphlist:inclusionCriteria "Companies that provide facility management or integrated facilities services, described as facility management providers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/facility-management#entry-abm> ,
+                 </companies/facility-management#entry-aramark> ,
+                 </companies/facility-management#entry-iss> ,
+                 </companies/facility-management#entry-mitie> ,
+                 </companies/facility-management#entry-ocs-group> ,
+                 </companies/facility-management#entry-sodexo> .
+
+</companies/facility-management#entry-abm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/abm#id> ;
+    graphlist:rationale "An American facility management provider founded in 1909 by Morris Rosenberg in San Francisco, offering facility services such as electrical and lighting."@en ;
+    graphlist:citation </companies/facility-management#citation-abm-1> .
+
+</companies/facility-management#citation-abm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ABM_Industries> ;
+    dcterms:title "ABM Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/facility-management#entry-aramark> a graphlist:SelectionEntry ;
+    graphlist:entity </company/aramark#id> ;
+    graphlist:rationale "An American food service and facilities services provider to clients in education, prisons, healthcare, business and leisure."@en ;
+    graphlist:citation </companies/facility-management#citation-aramark-1> .
+
+</companies/facility-management#citation-aramark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Aramark> ;
+    dcterms:title "Aramark - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/facility-management#entry-iss> a graphlist:SelectionEntry ;
+    graphlist:entity </company/iss#id> ;
+    graphlist:rationale "A facility management services company founded in Copenhagen in 1901, whose core services include security, cleaning, technical, food and workplace services."@en ;
+    graphlist:citation </companies/facility-management#citation-iss-1> .
+
+</companies/facility-management#citation-iss-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ISS_A/S> ;
+    dcterms:title "ISS A/S - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/facility-management#entry-mitie> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mitie#id> ;
+    graphlist:rationale "A British strategic outsourcing and energy services company providing infrastructure consultancy, facilities management, property management, energy and healthcare services."@en ;
+    graphlist:citation </companies/facility-management#citation-mitie-1> .
+
+</companies/facility-management#citation-mitie-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mitie> ;
+    dcterms:title "Mitie - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/facility-management#entry-ocs-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ocs-group#id> ;
+    graphlist:rationale "A multinational facilities management business based in Ipswich, UK."@en ;
+    graphlist:citation </companies/facility-management#citation-ocs-group-1> .
+
+</companies/facility-management#citation-ocs-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OCS_Group> ;
+    dcterms:title "OCS Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/facility-management#entry-sodexo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sodexo#id> ;
+    graphlist:rationale "A French food services and facilities management company, formerly Sodexho Alliance, headquartered in Issy-les-Moulineaux, with 443,536 employees as of August 2026."@en ;
+    graphlist:citation </companies/facility-management#citation-sodexo-1> .
+
+</companies/facility-management#citation-sodexo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sodexo> ;
+    dcterms:title "Sodexo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

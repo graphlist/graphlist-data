@@ -1,0 +1,4 @@
+</company/far-eastern-new-century#id> a schema:Organization ;
+    schema:name "Far Eastern New Century"@en ;
+    schema:url <http://www.fenc.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15922559> .

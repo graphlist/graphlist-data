@@ -1,0 +1,4 @@
+</company/jcr#id> a schema:Organization ;
+    schema:name "Japan Credit Rating Agency"@en ;
+    schema:url <http://www.jcr.co.jp/english/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1989932> .

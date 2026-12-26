@@ -1,0 +1,5 @@
+</app/safari#id> a schema:SoftwareApplication ;
+    schema:name "Safari"@en ;
+    schema:url <https://www.apple.com/safari/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35773> .

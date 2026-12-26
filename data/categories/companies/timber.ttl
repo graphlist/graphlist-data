@@ -1,0 +1,81 @@
+</companies/timber#id> a graphlist:Category ;
+    skos:prefLabel "Timber and Wood Products Companies"@en ;
+    schema:description "Companies that own timberland and produce lumber, panels and other wood products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Glass, paper & packaging"@en ;
+    skos:related </companies/paper#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/timber#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/timber#id> ;
+    graphlist:inclusionCriteria "Companies that own or manage timberland, or whose main business is producing lumber and other wood products, described as timber or forest products companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/timber#entry-canfor> ,
+                 </companies/timber#entry-potlatchdeltic> ,
+                 </companies/timber#entry-rayonier> ,
+                 </companies/timber#entry-sodra> ,
+                 </companies/timber#entry-west-fraser> ,
+                 </companies/timber#entry-weyerhaeuser> .
+
+</companies/timber#entry-canfor> a graphlist:SelectionEntry ;
+    graphlist:entity </company/canfor#id> ;
+    graphlist:rationale "A Canadian integrated forest products company based in Vancouver, British Columbia."@en ;
+    graphlist:citation </companies/timber#citation-canfor-1> .
+
+</companies/timber#citation-canfor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canfor> ;
+    dcterms:title "Canfor - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/timber#entry-potlatchdeltic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/potlatchdeltic#id> ;
+    graphlist:rationale "An American diversified forest products company based in Spokane, Washington, that manufactures and sells lumber, panels and particleboard."@en ;
+    graphlist:citation </companies/timber#citation-potlatchdeltic-1> .
+
+</companies/timber#citation-potlatchdeltic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/PotlatchDeltic> ;
+    dcterms:title "PotlatchDeltic - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/timber#entry-rayonier> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rayonier#id> ;
+    graphlist:rationale "A timberland real estate investment trust headquartered in Wildlight, Florida, with timberland in softwood growing regions in the United States and New Zealand."@en ;
+    graphlist:citation </companies/timber#citation-rayonier-1> .
+
+</companies/timber#citation-rayonier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rayonier> ;
+    dcterms:title "Rayonier - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/timber#entry-sodra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sodra#id> ;
+    graphlist:rationale "A forestry cooperative based in Växjö, Sweden, with more than 52,000 member forest owners, whose business areas produce sawn timber, paper pulp, building systems and bioproducts."@en ;
+    graphlist:citation </companies/timber#citation-sodra-1> .
+
+</companies/timber#citation-sodra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S%C3%B6dra> ;
+    dcterms:title "Södra - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/timber#entry-west-fraser> a graphlist:SelectionEntry ;
+    graphlist:entity </company/west-fraser#id> ;
+    graphlist:rationale "A Canadian forestry company based in Vancouver that produces lumber, laminated veneer lumber, MDF, OSB, plywood, pulp, newsprint and wood chips."@en ;
+    graphlist:citation </companies/timber#citation-west-fraser-1> .
+
+</companies/timber#citation-west-fraser-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/West_Fraser_Timber> ;
+    dcterms:title "West Fraser Timber - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/timber#entry-weyerhaeuser> a graphlist:SelectionEntry ;
+    graphlist:entity </company/weyerhaeuser#id> ;
+    graphlist:rationale "An American timberland company that owns approximately 10.4 million acres of timberlands in the U.S. and operates as a real estate investment trust."@en ;
+    graphlist:citation </companies/timber#citation-weyerhaeuser-1> .
+
+</companies/timber#citation-weyerhaeuser-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Weyerhaeuser> ;
+    dcterms:title "Weyerhaeuser - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

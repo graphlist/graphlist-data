@@ -1,0 +1,4 @@
+</company/bumble-and-bumble#id> a schema:Organization ;
+    schema:name "Bumble and bumble"@en ;
+    schema:url <http://www.bumbleandbumble.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2928140> .

@@ -1,0 +1,125 @@
+</companies/tableware#id> a graphlist:Category ;
+    skos:prefLabel "Porcelain and Tableware Makers"@en ;
+    schema:description "Historic porcelain and tableware manufacturers, from Sèvres and Royal Copenhagen to Wedgwood and Noritake."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Home & kitchen"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/234> ;
+    graphlist:memberType schema:Organization .
+
+</companies/tableware#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/tableware#id> ;
+    graphlist:inclusionCriteria "Manufacturers whose main products are porcelain, fine china or tableware, as described in independent reference sources, including long-established porcelain manufactories."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/tableware#entry-bernardaud> ,
+                 </companies/tableware#entry-herend> ,
+                 </companies/tableware#entry-noritake> ,
+                 </companies/tableware#entry-nymphenburg> ,
+                 </companies/tableware#entry-rosenthal> ,
+                 </companies/tableware#entry-royal-copenhagen> ,
+                 </companies/tableware#entry-royal-doulton> ,
+                 </companies/tableware#entry-sevres> ,
+                 </companies/tableware#entry-villeroy-and-boch> ,
+                 </companies/tableware#entry-wedgwood> .
+
+</companies/tableware#entry-bernardaud> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bernardaud#id> ;
+    graphlist:rationale "A French family business that manufactures Limoges porcelain, chaired by Michel Bernardaud of the fourth generation of the family and a member of the Comité Colbert since 1964."@en ;
+    graphlist:citation </companies/tableware#citation-bernardaud-1> .
+
+</companies/tableware#citation-bernardaud-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bernardaud> ;
+    dcterms:title "Bernardaud - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-herend> a graphlist:SelectionEntry ;
+    graphlist:entity </company/herend#id> ;
+    graphlist:rationale "A Hungarian manufacturing company founded in 1826 and specializing in luxury hand-painted and gilded porcelain, purveyor to the Habsburg dynasty and aristocratic customers across Europe in the mid-19th century."@en ;
+    graphlist:citation </companies/tableware#citation-herend-1> .
+
+</companies/tableware#citation-herend-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Herend_Porcelain_Manufactory> ;
+    dcterms:title "Herend Porcelain Manufactory - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-noritake> a graphlist:SelectionEntry ;
+    graphlist:entity </company/noritake#id> ;
+    graphlist:rationale "A Japanese porcelain, fine ceramics and sharpening stone manufacturer headquartered in Nagoya, Japan."@en ;
+    graphlist:citation </companies/tableware#citation-noritake-1> .
+
+</companies/tableware#citation-noritake-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Noritake> ;
+    dcterms:title "Noritake - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-nymphenburg> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nymphenburg#id> ;
+    graphlist:rationale "A porcelain manufactory in Munich, Germany, established in 1747 and producing porcelain of high quality, one of the last porcelain producers in the world where every part is made entirely by hand."@en ;
+    graphlist:citation </companies/tableware#citation-nymphenburg-1> .
+
+</companies/tableware#citation-nymphenburg-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nymphenburg_Porcelain_Manufactory> ;
+    dcterms:title "Nymphenburg Porcelain Manufactory - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-rosenthal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rosenthal#id> ;
+    graphlist:rationale "A German manufacturer of porcelain products and other household goods, founded in 1879 in Selb, Bavaria and owned since 2009 by the Italian company Sambonet Paderno Industrie."@en ;
+    graphlist:citation </companies/tableware#citation-rosenthal-1> .
+
+</companies/tableware#citation-rosenthal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rosenthal_(company)> ;
+    dcterms:title "Rosenthal (company) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-royal-copenhagen> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-copenhagen#id> ;
+    graphlist:rationale "A Danish porcelain manufacturer, officially the Royal Porcelain Factory, founded in Copenhagen in 1775 under the protection of Dowager Queen Juliane Marie and recognized by its mark of three wavy lines."@en ;
+    graphlist:citation </companies/tableware#citation-royal-copenhagen-1> .
+
+</companies/tableware#citation-royal-copenhagen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Copenhagen> ;
+    dcterms:title "Royal Copenhagen - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-royal-doulton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-doulton#id> ;
+    graphlist:rationale "An English ceramic and home accessories manufacturer founded in 1815 that opened a factory in Burslem, Stoke-on-Trent in 1882, the centre of English pottery."@en ;
+    graphlist:citation </companies/tableware#citation-royal-doulton-1> .
+
+</companies/tableware#citation-royal-doulton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Doulton> ;
+    dcterms:title "Royal Doulton - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-sevres> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sevres#id> ;
+    graphlist:rationale "One of the principal European porcelain factories, in Sèvres near Paris, continuing the Vincennes porcelain founded in 1740, owned by the French crown or government since 1759 and still creating contemporary objects."@en ;
+    graphlist:citation </companies/tableware#citation-sevres-1> .
+
+</companies/tableware#citation-sevres-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Manufacture_nationale_de_S%C3%A8vres> ;
+    dcterms:title "Manufacture nationale de Sèvres - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-villeroy-and-boch> a graphlist:SelectionEntry ;
+    graphlist:entity </company/villeroy-and-boch#id> ;
+    graphlist:rationale "A German manufacturer of ceramic goods headquartered in Mettlach, Saarland, with origins dating back to 1748, named after its founders François Boch and Nicolas Villeroy and selling its products in around 140 countries."@en ;
+    graphlist:citation </companies/tableware#citation-villeroy-and-boch-1> .
+
+</companies/tableware#citation-villeroy-and-boch-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Villeroy_%26_Boch> ;
+    dcterms:title "Villeroy & Boch - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tableware#entry-wedgwood> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wedgwood#id> ;
+    graphlist:rationale "An English fine china, porcelain and luxury accessories manufacturer founded on 1 May 1759 by the potter Josiah Wedgwood and incorporated in 1895 as Josiah Wedgwood and Sons."@en ;
+    graphlist:citation </companies/tableware#citation-wedgwood-1> .
+
+</companies/tableware#citation-wedgwood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wedgwood> ;
+    dcterms:title "Wedgwood - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

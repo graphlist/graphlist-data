@@ -1,0 +1,3 @@
+</book/not-quite-a-husband#id> a schema:Book ;
+    schema:name "Not Quite a Husband"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21004505> .

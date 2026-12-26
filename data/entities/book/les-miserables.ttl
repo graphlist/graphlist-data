@@ -1,0 +1,3 @@
+</book/les-miserables#id> a schema:Book ;
+    schema:name "Les Misérables"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180736> .

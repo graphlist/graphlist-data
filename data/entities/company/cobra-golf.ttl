@@ -1,0 +1,4 @@
+</company/cobra-golf#id> a schema:Organization ;
+    schema:name "Cobra Golf"@en ;
+    schema:url <https://www.cobragolf.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1104769> .

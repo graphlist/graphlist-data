@@ -1,0 +1,104 @@
+</companies/fertilizers#id> a graphlist:Category ;
+    skos:prefLabel "Fertilizer Makers"@en ;
+    schema:description "Companies that mine, make and sell nitrogen, phosphate and potash fertilizers."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Chemicals"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2015> , <http://data.europa.eu/cpv/cpv/24400000> ;
+    skos:related </companies/chemicals#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/fertilizers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/fertilizers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is mining or manufacturing fertilizers, described as fertilizer producers or manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/fertilizers#entry-cf-industries> ,
+                 </companies/fertilizers#entry-icl> ,
+                 </companies/fertilizers#entry-intrepid-potash> ,
+                 </companies/fertilizers#entry-k-s> ,
+                 </companies/fertilizers#entry-mosaic> ,
+                 </companies/fertilizers#entry-nutrien> ,
+                 </companies/fertilizers#entry-ocp> ,
+                 </companies/fertilizers#entry-yara> .
+
+</companies/fertilizers#entry-cf-industries> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cf-industries#id> ;
+    graphlist:rationale "An American manufacturer and distributor of agricultural fertilizers, including ammonia, urea and ammonium nitrate, based in Northbrook, Illinois and founded in 1946 as the Central Farmers Fertilizer Company."@en ;
+    graphlist:citation </companies/fertilizers#citation-cf-industries-1> .
+
+</companies/fertilizers#citation-cf-industries-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CF_Industries> ;
+    dcterms:title "CF Industries - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-icl> a graphlist:SelectionEntry ;
+    graphlist:entity </company/icl#id> ;
+    graphlist:rationale "A multinational manufacturer, formerly Israel Chemicals, that develops, produces and markets fertilizers, metals and other special-purpose chemical products, serving mainly the agriculture, food and engineered materials markets."@en ;
+    graphlist:citation </companies/fertilizers#citation-icl-1> .
+
+</companies/fertilizers#citation-icl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ICL_Group> ;
+    dcterms:title "ICL Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-intrepid-potash> a graphlist:SelectionEntry ;
+    graphlist:entity </company/intrepid-potash#id> ;
+    graphlist:rationale "A fertilizer manufacturer based in Denver, Colorado, and the only producer of potassium chloride, also called muriate of potash, in the United States, with three mines in the western United States."@en ;
+    graphlist:citation </companies/fertilizers#citation-intrepid-potash-1> .
+
+</companies/fertilizers#citation-intrepid-potash-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Intrepid_Potash> ;
+    dcterms:title "Intrepid Potash - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-k-s> a graphlist:SelectionEntry ;
+    graphlist:entity </company/k-s#id> ;
+    graphlist:rationale "A German chemical company headquartered in Kassel that supplies potash for use in fertilizer and produces other mineral fertilizers, such as those from magnesium and sulfur."@en ;
+    graphlist:citation </companies/fertilizers#citation-k-s-1> .
+
+</companies/fertilizers#citation-k-s-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/K+S> ;
+    dcterms:title "K+S - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-mosaic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mosaic#id> ;
+    graphlist:rationale "An American chemical company based in Tampa, Florida, that mines phosphate and potash and collects urea for fertilizer, with distribution networks that include Mosaic Fertilizantes."@en ;
+    graphlist:citation </companies/fertilizers#citation-mosaic-1> .
+
+</companies/fertilizers#citation-mosaic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Mosaic_Company> ;
+    dcterms:title "The Mosaic Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-nutrien> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nutrien#id> ;
+    graphlist:rationale "A Canadian fertilizer company based in Saskatoon, Saskatchewan, producing potash and nitrogen fertilizer, with over 2,000 retail locations across several continents."@en ;
+    graphlist:citation </companies/fertilizers#citation-nutrien-1> .
+
+</companies/fertilizers#citation-nutrien-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nutrien> ;
+    dcterms:title "Nutrien - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-ocp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ocp#id> ;
+    graphlist:rationale "A Moroccan state-owned phosphate rock miner, phosphoric acid manufacturer and fertilizer producer, founded in 1920 as the Office Chérifien des Phosphates."@en ;
+    graphlist:citation </companies/fertilizers#citation-ocp-1> .
+
+</companies/fertilizers#citation-ocp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OCP_Group> ;
+    dcterms:title "OCP Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/fertilizers#entry-yara> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yara#id> ;
+    graphlist:rationale "A Norwegian chemical company that produces, distributes and sells nitrogen-based mineral fertilizers and related industrial products, with a product line that also includes phosphate and potash-based and specialty fertilizers."@en ;
+    graphlist:citation </companies/fertilizers#citation-yara-1> .
+
+</companies/fertilizers#citation-yara-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yara_International> ;
+    dcterms:title "Yara International - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

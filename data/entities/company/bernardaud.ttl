@@ -1,0 +1,4 @@
+</company/bernardaud#id> a schema:Organization ;
+    schema:name "Bernardaud"@en ;
+    schema:url <http://www.bernardaud.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2898869> .

@@ -1,0 +1,4 @@
+</company/go-ahead#id> a schema:Organization ;
+    schema:name "Go-Ahead Group"@en ;
+    schema:url <https://go-ahead.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1166056> .

@@ -1,0 +1,6 @@
+# FIXTURE: fictional test data.
+
+</company/nordlys-data#id> a schema:Organization ;
+    schema:name "Nordlys Data"@en ;
+    schema:url <https://nordlys-data.example> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9900108> .

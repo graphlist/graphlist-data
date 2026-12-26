@@ -1,0 +1,3 @@
+</book/fences#id> a schema:Book ;
+    schema:name "Fences"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5442998> .

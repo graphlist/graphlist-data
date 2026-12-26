@@ -1,0 +1,4 @@
+</company/autostore#id> a schema:Organization ;
+    schema:name "AutoStore"@en ;
+    schema:url <https://www.autostoresystem.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106457791> .

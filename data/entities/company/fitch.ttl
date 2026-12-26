@@ -1,0 +1,4 @@
+</company/fitch#id> a schema:Organization ;
+    schema:name "Fitch Ratings"@en ;
+    schema:url <http://www.fitchratings.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q871325> .

@@ -1,0 +1,4 @@
+</company/newmont#id> a schema:Organization ;
+    schema:name "Newmont"@en ;
+    schema:url <http://www.newmont.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1785405> .

@@ -1,0 +1,4 @@
+</company/jpx#id> a schema:Organization ;
+    schema:name "Japan Exchange Group"@en ;
+    schema:url <https://www.jpx.co.jp/english/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11507487> .

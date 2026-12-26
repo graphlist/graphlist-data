@@ -1,0 +1,4 @@
+</company/orix#id> a schema:Organization ;
+    schema:name "ORIX"@en ;
+    schema:url <http://www.orix.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q906055> .

@@ -1,0 +1,103 @@
+</books/fairy-tales#id> a graphlist:Category ;
+    skos:prefLabel "Fairy Tale Collections"@en ;
+    schema:description "Collections of fairy tales that shaped the genre, from Basile and Perrault to the Grimms and Calvino."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Children's and young adult"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026329> ;
+    skos:related </books/childrens-novels#id> , </books/picture-books#id> ;
+    graphlist:memberType schema:Book .
+
+</books/fairy-tales#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/fairy-tales#id> ;
+    graphlist:inclusionCriteria "Collections of fairy tales that their Wikipedia article describes as seminal, the earliest source of well-known tales or a popular collection of a national tradition, or that won a literary prize."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </books/fairy-tales#entry-grimms-fairy-tales> ,
+                 </books/fairy-tales#entry-histoires-ou-contes-du-temps-passe> ,
+                 </books/fairy-tales#entry-italian-folktales> ,
+                 </books/fairy-tales#entry-langs-fairy-books> ,
+                 </books/fairy-tales#entry-pentamerone> ,
+                 </books/fairy-tales#entry-russian-fairy-tales> ,
+                 </books/fairy-tales#entry-the-bloody-chamber> ,
+                 </books/fairy-tales#entry-the-tales-of-beedle-the-bard> .
+
+</books/fairy-tales#entry-grimms-fairy-tales> a graphlist:SelectionEntry ;
+    graphlist:entity </book/grimms-fairy-tales#id> ;
+    graphlist:rationale "The Brothers Grimm's German collection, first published in 1812 and grown to 200 tales by 1857, considered the seminal work of Western children's literature and listed in UNESCO's Memory of the World Register."@en ;
+    graphlist:citation </books/fairy-tales#citation-grimms-fairy-tales-1> .
+
+</books/fairy-tales#citation-grimms-fairy-tales-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grimms'_Fairy_Tales> ;
+    dcterms:title "Grimms' Fairy Tales - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-histoires-ou-contes-du-temps-passe> a graphlist:SelectionEntry ;
+    graphlist:entity </book/histoires-ou-contes-du-temps-passe#id> ;
+    graphlist:rationale "Charles Perrault's collection of literary fairy tales, published in Paris in 1697 and also known as Mother Goose Tales, which became popular when fairy tales were fashionable in Parisian literary salons."@en ;
+    graphlist:citation </books/fairy-tales#citation-histoires-ou-contes-du-temps-passe-1> .
+
+</books/fairy-tales#citation-histoires-ou-contes-du-temps-passe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Histoires_ou_contes_du_temps_pass%C3%A9> ;
+    dcterms:title "Histoires ou contes du temps passé - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-italian-folktales> a graphlist:SelectionEntry ;
+    graphlist:entity </book/italian-folktales#id> ;
+    graphlist:rationale "Italo Calvino's 1956 collection of 200 Italian folktales, which he compiled from the work of folklorists to give the general reader a popular collection of Italian fairy tales."@en ;
+    graphlist:citation </books/fairy-tales#citation-italian-folktales-1> .
+
+</books/fairy-tales#citation-italian-folktales-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Italian_Folktales> ;
+    dcterms:title "Italian Folktales - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-langs-fairy-books> a graphlist:SelectionEntry ;
+    graphlist:entity </book/langs-fairy-books#id> ;
+    graphlist:rationale "Andrew Lang and Leonora Blanche Lang's series of 25 collections published between 1889 and 1913, whose twelve coloured fairy books are its best known part, with 798 stories in all."@en ;
+    graphlist:citation </books/fairy-tales#citation-langs-fairy-books-1> .
+
+</books/fairy-tales#citation-langs-fairy-books-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Langs'_Fairy_Books> ;
+    dcterms:title "The Langs' Fairy Books - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-pentamerone> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pentamerone#id> ;
+    graphlist:rationale "Giambattista Basile's seventeenth-century Neapolitan fairy tale collection, which contains the earliest versions of Rapunzel, Cinderella and Sleeping Beauty."@en ;
+    graphlist:citation </books/fairy-tales#citation-pentamerone-1> .
+
+</books/fairy-tales#citation-pentamerone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pentamerone> ;
+    dcterms:title "Pentamerone - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-russian-fairy-tales> a graphlist:SelectionEntry ;
+    graphlist:entity </book/russian-fairy-tales#id> ;
+    graphlist:rationale "Alexander Afanasyev's collection of nearly 600 fairy and folktales published from 1855 to 1863, on which Vladimir Propp drew heavily for his Morphology of the Folktale."@en ;
+    graphlist:citation </books/fairy-tales#citation-russian-fairy-tales-1> .
+
+</books/fairy-tales#citation-russian-fairy-tales-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Russian_Fairy_Tales> ;
+    dcterms:title "Russian Fairy Tales - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-the-bloody-chamber> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-bloody-chamber#id> ;
+    graphlist:rationale "Angela Carter's 1979 collection of ten stories based on fairytales and folk tales, which won the Cheltenham Festival Literary Prize."@en ;
+    graphlist:citation </books/fairy-tales#citation-the-bloody-chamber-1> .
+
+</books/fairy-tales#citation-the-bloody-chamber-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Bloody_Chamber> ;
+    dcterms:title "The Bloody Chamber - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</books/fairy-tales#entry-the-tales-of-beedle-the-bard> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-tales-of-beedle-the-bard#id> ;
+    graphlist:rationale "J. K. Rowling's book of fairy tales, whose handwritten copy sold at auction for £1.95 million, the highest price achieved at auction for a modern literary manuscript."@en ;
+    graphlist:citation </books/fairy-tales#citation-the-tales-of-beedle-the-bard-1> .
+
+</books/fairy-tales#citation-the-tales-of-beedle-the-bard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Tales_of_Beedle_the_Bard> ;
+    dcterms:title "The Tales of Beedle the Bard - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

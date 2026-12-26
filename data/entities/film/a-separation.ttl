@@ -1,0 +1,3 @@
+</film/a-separation#id> a schema:Movie ;
+    schema:name "A Separation"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q640561> .

@@ -1,0 +1,4 @@
+</company/tencent#id> a schema:Organization ;
+    schema:name "Tencent"@en ;
+    schema:url <https://www.tencent.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q860580> .

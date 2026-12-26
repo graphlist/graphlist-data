@@ -1,0 +1,4 @@
+</company/alibaba-cloud#id> a schema:Organization ;
+    schema:name "Alibaba Cloud"@en ;
+    schema:url <https://www.alibabacloud.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17062154> .

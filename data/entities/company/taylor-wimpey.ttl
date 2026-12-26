@@ -1,0 +1,4 @@
+</company/taylor-wimpey#id> a schema:Organization ;
+    schema:name "Taylor Wimpey"@en ;
+    schema:url <http://www.taylorwimpey.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q746365> .

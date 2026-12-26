@@ -1,0 +1,4 @@
+</company/baker-hughes#id> a schema:Organization ;
+    schema:name "Baker Hughes"@en ;
+    schema:url <http://www.bakerhughes.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q804353> .

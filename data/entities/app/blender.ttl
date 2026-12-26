@@ -1,0 +1,4 @@
+</app/blender#id> a schema:SoftwareApplication ;
+    schema:name "Blender"@en ;
+    schema:url <https://www.blender.org> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q173136> .

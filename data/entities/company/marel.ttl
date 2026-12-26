@@ -1,0 +1,4 @@
+</company/marel#id> a schema:Organization ;
+    schema:name "Marel"@en ;
+    schema:url <https://marel.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2937983> .

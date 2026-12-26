@@ -1,0 +1,3 @@
+</book/the-riddle-of-the-sands#id> a schema:Book ;
+    schema:name "The Riddle of the Sands"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1170204> .

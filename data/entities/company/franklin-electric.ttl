@@ -1,0 +1,4 @@
+</company/franklin-electric#id> a schema:Organization ;
+    schema:name "Franklin Electric"@en ;
+    schema:url <http://www.franklin-electric.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5491478> .

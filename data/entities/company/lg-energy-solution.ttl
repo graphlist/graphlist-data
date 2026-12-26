@@ -1,0 +1,4 @@
+</company/lg-energy-solution#id> a schema:Organization ;
+    schema:name "LG Energy Solution"@en ;
+    schema:url <https://www.lgensol.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q109464416> .

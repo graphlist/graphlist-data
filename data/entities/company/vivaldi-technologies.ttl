@@ -1,0 +1,4 @@
+</company/vivaldi-technologies#id> a schema:Organization ;
+    schema:name "Vivaldi Technologies"@en ;
+    schema:url <https://vivaldi.net> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23498557> .

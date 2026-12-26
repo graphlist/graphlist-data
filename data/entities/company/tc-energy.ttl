@@ -1,0 +1,4 @@
+</company/tc-energy#id> a schema:Organization ;
+    schema:name "TC Energy"@en ;
+    schema:url <https://www.tcenergy.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1516108> .

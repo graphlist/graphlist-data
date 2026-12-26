@@ -1,0 +1,81 @@
+</books/nature-writing#id> a graphlist:Category ;
+    skos:prefLabel "Nature Writing"@en ;
+    schema:description "Books on the natural world that won major prizes or are called landmarks of nature writing."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q3337126> ;
+    skos:related </books/popular-science#id> ;
+    graphlist:memberType schema:Book .
+
+</books/nature-writing#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/nature-writing#id> ;
+    graphlist:inclusionCriteria "Books about the natural world that won a major prize such as the Pulitzer Prize for General Nonfiction or the Samuel Johnson Prize, or that independent sources call landmarks or classics of nature writing."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/nature-writing#entry-a-sand-county-almanac> ,
+                 </books/nature-writing#entry-braiding-sweetgrass> ,
+                 </books/nature-writing#entry-desert-solitaire> ,
+                 </books/nature-writing#entry-h-is-for-hawk> ,
+                 </books/nature-writing#entry-pilgrim-at-tinker-creek> ,
+                 </books/nature-writing#entry-silent-spring> .
+
+</books/nature-writing#entry-a-sand-county-almanac> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-sand-county-almanac#id> ;
+    graphlist:rationale "Aldo Leopold's 1949 essays on the land around his Wisconsin home, considered a landmark in the American conservation movement, with over two million copies printed."@en ;
+    graphlist:citation </books/nature-writing#citation-a-sand-county-almanac-1> .
+
+</books/nature-writing#citation-a-sand-county-almanac-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Sand_County_Almanac> ;
+    dcterms:title "A Sand County Almanac - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/nature-writing#entry-braiding-sweetgrass> a graphlist:SelectionEntry ;
+    graphlist:entity </book/braiding-sweetgrass#id> ;
+    graphlist:rationale "Robin Wall Kimmerer's 2013 book on Indigenous knowledge and the role of plants, which has appeared on several bestseller lists."@en ;
+    graphlist:citation </books/nature-writing#citation-braiding-sweetgrass-1> .
+
+</books/nature-writing#citation-braiding-sweetgrass-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Braiding_Sweetgrass> ;
+    dcterms:title "Braiding Sweetgrass - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/nature-writing#entry-desert-solitaire> a graphlist:SelectionEntry ;
+    graphlist:entity </book/desert-solitaire#id> ;
+    graphlist:rationale "Edward Abbey's 1968 account of a season as a park ranger at Arches National Monument, recognized as an iconic work of nature writing."@en ;
+    graphlist:citation </books/nature-writing#citation-desert-solitaire-1> .
+
+</books/nature-writing#citation-desert-solitaire-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Desert_Solitaire> ;
+    dcterms:title "Desert Solitaire - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/nature-writing#entry-h-is-for-hawk> a graphlist:SelectionEntry ;
+    graphlist:entity </book/h-is-for-hawk#id> ;
+    graphlist:rationale "Helen Macdonald's 2014 memoir of training a goshawk, which won the Samuel Johnson Prize and the Costa Book of the Year award."@en ;
+    graphlist:citation </books/nature-writing#citation-h-is-for-hawk-1> .
+
+</books/nature-writing#citation-h-is-for-hawk-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/H_is_for_Hawk> ;
+    dcterms:title "H is for Hawk - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/nature-writing#entry-pilgrim-at-tinker-creek> a graphlist:SelectionEntry ;
+    graphlist:entity </book/pilgrim-at-tinker-creek#id> ;
+    graphlist:rationale "Annie Dillard's 1974 year of observation near her Virginia home, which won the 1975 Pulitzer Prize for General Nonfiction and was included in the Modern Library's 100 Best Nonfiction Books in 1998."@en ;
+    graphlist:citation </books/nature-writing#citation-pilgrim-at-tinker-creek-1> .
+
+</books/nature-writing#citation-pilgrim-at-tinker-creek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pilgrim_at_Tinker_Creek> ;
+    dcterms:title "Pilgrim at Tinker Creek - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/nature-writing#entry-silent-spring> a graphlist:SelectionEntry ;
+    graphlist:entity </book/silent-spring#id> ;
+    graphlist:rationale "Rachel Carson's 1962 book on the environmental harm caused by DDT, named one of the 25 greatest science books of all time by the editors of Discover magazine in 2006."@en ;
+    graphlist:citation </books/nature-writing#citation-silent-spring-1> .
+
+</books/nature-writing#citation-silent-spring-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Silent_Spring> ;
+    dcterms:title "Silent Spring - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

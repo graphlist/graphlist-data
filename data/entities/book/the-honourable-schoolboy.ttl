@@ -1,0 +1,3 @@
+</book/the-honourable-schoolboy#id> a schema:Book ;
+    schema:name "The Honourable Schoolboy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1239133> .

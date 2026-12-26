@@ -1,0 +1,4 @@
+</company/hydro#id> a schema:Organization ;
+    schema:name "Norsk Hydro"@en ;
+    schema:url <https://hydro.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q511031> .

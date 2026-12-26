@@ -1,0 +1,4 @@
+</company/de-gruyter-brill#id> a schema:Organization ;
+    schema:name "De Gruyter Brill"@en ;
+    schema:url <https://www.degruyterbrill.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q135983870> .

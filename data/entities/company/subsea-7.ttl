@@ -1,0 +1,4 @@
+</company/subsea-7#id> a schema:Organization ;
+    schema:name "Subsea 7"@en ;
+    schema:url <https://www.subsea7.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1476377> .

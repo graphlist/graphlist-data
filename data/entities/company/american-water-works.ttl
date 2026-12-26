@@ -1,0 +1,4 @@
+</company/american-water-works#id> a schema:Organization ;
+    schema:name "American Water Works"@en ;
+    schema:url <http://www.amwater.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q467238> .

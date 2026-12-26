@@ -1,0 +1,3 @@
+</book/ill-give-you-the-sun#id> a schema:Book ;
+    schema:name "I'll Give You the Sun"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20850750> .

@@ -1,0 +1,3 @@
+</film/the-lives-of-others#id> a schema:Movie ;
+    schema:name "The Lives of Others"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q153882> .

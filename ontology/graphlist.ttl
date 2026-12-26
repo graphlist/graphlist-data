@@ -1,0 +1,185 @@
+# Graphlist vocabulary (Ontology_Document).
+#
+# This file uses RELATIVE IRIs on purpose: `<>` is the ontology and `graphlist:` is
+# `<#>`. Both resolve against `ontologyIri` in config/graphlist.config.json, so the
+# domain is written in exactly one place (Requirement 2.11).
+#
+# To open it in Protégé, use the published https://graphlist.net/ontology.ttl, or
+# `npx graphlist cat ontology/graphlist.ttl`, both of which contain absolute IRIs. Opening
+# this source file directly would resolve the IRIs against its file path.
+#
+# Terms are never deleted. Retire a term with:
+#   graphlist:oldTerm owl:deprecated true ; dcterms:isReplacedBy graphlist:newTerm .
+
+@prefix graphlist:     <#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema:  <https://schema.org/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# ---------------------------------------------------------------- Ontology
+
+<> a owl:Ontology ;
+    dcterms:title "Graphlist Vocabulary"@en ;
+    dcterms:description "Terms for publishing curated, unordered best-of selections with their rationale and cited sources."@en ;
+    dcterms:creator </about#curator-editor> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.3.0" .
+
+# ---------------------------------------------------------------- Classes
+
+graphlist:Category a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Category"@en ;
+    rdfs:comment "A subject area for which Graphlist publishes one best-of Selection, for example AI companies. Its address is /{topic}/{slug}, or /{topic}/{slug}/{country} for a country version."@en ;
+    skos:example """</companies/ai#id> a graphlist:Category ;
+    skos:prefLabel "AI Companies"@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:memberType schema:Organization .""" .
+
+graphlist:Topic a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Topic"@en ;
+    rdfs:comment "A top-level subject area that groups Categories, for example companies or books. It is the first segment of every list address and has no picks of its own."@en ;
+    skos:example """</companies#id> a graphlist:Topic ;
+    skos:prefLabel "Companies"@en .""" .
+
+graphlist:Sector a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Sector"@en ;
+    rdfs:comment "A grouping of Categories within one Topic, for example the technology sector of companies. It has no picks of its own and is linked to official classifications where they exist."@en ;
+    skos:example """</companies/technology#id> a graphlist:Sector ;
+    skos:prefLabel "Technology"@en ;
+    graphlist:topic </companies#id> ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/K> .""" .
+
+graphlist:Selection a owl:Class ;
+    rdfs:subClassOf schema:ItemList ;
+    rdfs:label "Selection"@en ;
+    rdfs:comment "The curated set of best-of Entities for one Category. Membership is unordered and conveys no relative ranking between members."@en ;
+    skos:example """</companies/ai#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/ai#id> ;
+    graphlist:hasEntry </companies/ai#entry-anthropic> .""" .
+
+graphlist:SelectionEntry a owl:Class ;
+    rdfs:subClassOf schema:ListItem ;
+    rdfs:label "Selection entry"@en ;
+    rdfs:comment "One membership record in a Selection, binding exactly one Entity to the curator's rationale and at least one Citation. It carries no position."@en ;
+    skos:example """</companies/ai#entry-anthropic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/anthropic#id> ;
+    graphlist:rationale "Builds the Claude family of models with a research focus on AI safety."@en ;
+    graphlist:citation </companies/ai#citation-anthropic-1> .""" .
+
+graphlist:Citation a owl:Class ;
+    rdfs:label "Citation"@en ;
+    rdfs:comment "A reference from a Selection or a Selection entry to an external source document, recording the source's title and the date it was accessed. No established vocabulary term records both, so Graphlist defines this class."@en ;
+    skos:example """</companies/ai#citation-anthropic-1> a graphlist:Citation ;
+    graphlist:source <https://www.forbes.com/lists/ai50/> ;
+    dcterms:title "Forbes AI 50 (2026)" ;
+    graphlist:accessed "2026-10-15"^^xsd:date .""" .
+
+# ---------------------------------------------------------------- Object properties
+
+graphlist:forCategory a owl:ObjectProperty ;
+    rdfs:domain graphlist:Selection ;
+    rdfs:range graphlist:Category ;
+    rdfs:label "for category"@en ;
+    rdfs:comment "Links a Selection to the Category it is the best-of set for."@en .
+
+graphlist:hasEntry a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:itemListElement ;
+    rdfs:domain graphlist:Selection ;
+    rdfs:range graphlist:SelectionEntry ;
+    rdfs:label "has entry"@en ;
+    rdfs:comment "Links a Selection to one of its member entries. The set of entries is unordered."@en .
+
+graphlist:entity a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:item ;
+    rdfs:domain graphlist:SelectionEntry ;
+    rdfs:label "entity"@en ;
+    rdfs:comment "Links a Selection entry to the thing it selects, for example a company or a book."@en .
+
+graphlist:citation a owl:ObjectProperty ;
+    rdfs:range graphlist:Citation ;
+    rdfs:label "citation"@en ;
+    rdfs:comment "Links a Selection or a Selection entry to a Citation supporting it. On a Selection it cites a recognition source covering the list as a whole; on an entry it supports that entry specifically."@en .
+
+graphlist:source a owl:ObjectProperty ;
+    rdfs:subPropertyOf dcterms:source ;
+    rdfs:domain graphlist:Citation ;
+    rdfs:label "source"@en ;
+    rdfs:comment "Links a Citation to the external web document it refers to, identified by that document's own URL."@en .
+
+graphlist:memberType a owl:ObjectProperty ;
+    rdfs:domain graphlist:Category ;
+    rdfs:label "member type"@en ;
+    rdfs:comment "The Schema.org class that every Entity selected for this Category must have, for example schema:Organization or schema:Book."@en .
+
+graphlist:topic a owl:ObjectProperty ;
+    rdfs:range graphlist:Topic ;
+    rdfs:label "topic"@en ;
+    rdfs:comment "Links a Category or a Sector to its one home Topic, which is the first segment of its address."@en .
+
+graphlist:sector a owl:ObjectProperty ;
+    rdfs:domain graphlist:Category ;
+    rdfs:range graphlist:Sector ;
+    rdfs:label "sector"@en ;
+    rdfs:comment "Links a Category to the Sector it is listed under on its Topic page. The sector does not appear in the Category's address."@en .
+
+# ---------------------------------------------------------------- Datatype properties
+
+graphlist:inclusionCriteria a owl:DatatypeProperty ;
+    rdfs:domain graphlist:Selection ;
+    rdfs:range rdf:langString ;
+    rdfs:label "inclusion criteria"@en ;
+    rdfs:comment "The curator's plain-language statement of what qualifies an Entity for membership in this Selection."@en .
+
+graphlist:rationale a owl:DatatypeProperty ;
+    rdfs:domain graphlist:SelectionEntry ;
+    rdfs:range rdf:langString ;
+    rdfs:label "rationale"@en ;
+    rdfs:comment "The curator's one-sentence reason why the entry's Entity belongs in the Selection."@en .
+
+graphlist:accessed a owl:DatatypeProperty ;
+    rdfs:domain graphlist:Citation ;
+    rdfs:range xsd:date ;
+    rdfs:label "accessed"@en ;
+    rdfs:comment "The date on which the curator last accessed the cited source."@en .
+
+graphlist:group a owl:DatatypeProperty ;
+    rdfs:domain graphlist:Category ;
+    rdfs:range rdf:langString ;
+    rdfs:label "group"@en ;
+    rdfs:comment "The heading under which a Category is shown within its Sector, for example Emerging technology. It is a display label, not an address."@en .
+
+graphlist:countryCode a owl:DatatypeProperty ;
+    rdfs:domain graphlist:Category ;
+    rdfs:range xsd:string ;
+    rdfs:label "country code"@en ;
+    rdfs:comment "The lowercase ISO 3166-1 alpha-2 code of the country a Category is limited to, for example de. A country version is narrower (skos:broader) than the worldwide Category of the same name."@en .
+
+graphlist:previousType a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "previous type"@en ;
+    rdfs:comment "A type segment formerly used in the address of an Entity, for example app before it became company. Requests for the old address are permanently redirected to the current one."@en .
+
+graphlist:priceModel a owl:DatatypeProperty ;
+    rdfs:domain schema:SoftwareApplication ;
+    rdfs:range xsd:string ;
+    rdfs:label "price model"@en ;
+    rdfs:comment "How an app is paid for, as checked by the curator on its official website: free, freemium (free with paid options), paid, or subscription. It is never a price figure, and is always stated together with graphlist:priceModelChecked."@en .
+
+graphlist:priceModelChecked a owl:DatatypeProperty ;
+    rdfs:domain schema:SoftwareApplication ;
+    rdfs:range xsd:date ;
+    rdfs:label "price model checked"@en ;
+    rdfs:comment "The date on which the curator last checked the app's price model on its official website. Price models change often, so a checked date older than the staleness threshold is reported for review."@en .
+
+graphlist:previousSlug a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "previous slug"@en ;
+    rdfs:comment "A slug formerly used in the address of a Category or Entity. Requests for the old address are permanently redirected to the current one."@en .

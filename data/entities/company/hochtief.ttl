@@ -1,0 +1,4 @@
+</company/hochtief#id> a schema:Organization ;
+    schema:name "Hochtief"@en ;
+    schema:url <https://www.hochtief.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q136542> .

@@ -1,0 +1,3 @@
+</film/senna#id> a schema:Movie ;
+    schema:name "Senna"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q534785> .

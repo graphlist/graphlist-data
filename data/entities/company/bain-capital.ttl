@@ -1,0 +1,4 @@
+</company/bain-capital#id> a schema:Organization ;
+    schema:name "Bain Capital"@en ;
+    schema:url <https://www.baincapital.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q803873> .

@@ -1,0 +1,114 @@
+</companies/esports-organizations#id> a graphlist:Category ;
+    skos:prefLabel "Esports Organizations"@en ;
+    schema:description "Professional esports organizations that field teams across games and compete in international leagues."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/media-and-entertainment#id> ;
+    graphlist:group "Games"@en ;
+    skos:related </companies/game-publishers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/esports-organizations#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/esports-organizations#id> ;
+    graphlist:inclusionCriteria "Organizations that run professional esports teams in several games, described as esports organizations or esports companies in independent reference sources. Entries state facts only and do not rank teams."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/esports-organizations#entry-astralis> ,
+                 </companies/esports-organizations#entry-cloud9> ,
+                 </companies/esports-organizations#entry-fnatic> ,
+                 </companies/esports-organizations#entry-gen-g> ,
+                 </companies/esports-organizations#entry-natus-vincere> ,
+                 </companies/esports-organizations#entry-og-esports> ,
+                 </companies/esports-organizations#entry-t1-esports> ,
+                 </companies/esports-organizations#entry-team-liquid> ,
+                 </companies/esports-organizations#entry-team-vitality> .
+
+</companies/esports-organizations#entry-astralis> a graphlist:SelectionEntry ;
+    graphlist:entity </company/astralis#id> ;
+    graphlist:rationale "A Danish esports organization best known for its Counter-Strike teams, whose parent group was the first esports organization to conduct an initial public offering."@en ;
+    graphlist:citation </companies/esports-organizations#citation-astralis-1> .
+
+</companies/esports-organizations#citation-astralis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Astralis> ;
+    dcterms:title "Astralis - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-cloud9> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cloud9#id> ;
+    graphlist:rationale "An American professional esports company based in Santa Monica, California, founded as a League of Legends team by Jack and Paullie Etienne in May 2013."@en ;
+    graphlist:citation </companies/esports-organizations#citation-cloud9-1> .
+
+</companies/esports-organizations#citation-cloud9-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cloud9> ;
+    dcterms:title "Cloud9 - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-fnatic> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fnatic#id> ;
+    graphlist:rationale "A professional esports organisation headquartered in London, founded on 23 July 2004, with players from around the world competing in several games."@en ;
+    graphlist:citation </companies/esports-organizations#citation-fnatic-1> .
+
+</companies/esports-organizations#citation-fnatic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fnatic> ;
+    dcterms:title "Fnatic - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-gen-g> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gen-g#id> ;
+    graphlist:rationale "A professional esports organization with headquarters in Santa Monica, Seoul and Shanghai, also known as Gen.G Esports and previously as KSV Esports."@en ;
+    graphlist:citation </companies/esports-organizations#citation-gen-g-1> .
+
+</companies/esports-organizations#citation-gen-g-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gen.G> ;
+    dcterms:title "Gen.G - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-natus-vincere> a graphlist:SelectionEntry ;
+    graphlist:entity </company/natus-vincere#id> ;
+    graphlist:rationale "A Ukrainian esports organization based in Kyiv, founded in 2009, with teams competing in games such as Counter-Strike 2, Dota 2 and VALORANT."@en ;
+    graphlist:citation </companies/esports-organizations#citation-natus-vincere-1> .
+
+</companies/esports-organizations#citation-natus-vincere-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Natus_Vincere> ;
+    dcterms:title "Natus Vincere - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-og-esports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/og-esports#id> ;
+    graphlist:rationale "A professional esports organisation based in Europe and Southeast Asia, formed in 2015 and best known for its Dota 2 team."@en ;
+    graphlist:citation </companies/esports-organizations#citation-og-esports-1> .
+
+</companies/esports-organizations#citation-og-esports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OG_(esports)> ;
+    dcterms:title "OG (esports) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-t1-esports> a graphlist:SelectionEntry ;
+    graphlist:entity </company/t1-esports#id> ;
+    graphlist:rationale "A South Korean esports organization operated by T1 Entertainment & Sports, a joint venture between SK Telecom and Comcast Spectacor, founded in 2002."@en ;
+    graphlist:citation </companies/esports-organizations#citation-t1-esports-1> .
+
+</companies/esports-organizations#citation-t1-esports-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/T1_(esports)> ;
+    dcterms:title "T1 (esports) - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-team-liquid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/team-liquid#id> ;
+    graphlist:rationale "A multi-regional professional esports organization based in the Netherlands, founded in 2000, which signed its first professional players with the release of StarCraft II."@en ;
+    graphlist:citation </companies/esports-organizations#citation-team-liquid-1> .
+
+</companies/esports-organizations#citation-team-liquid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Team_Liquid> ;
+    dcterms:title "Team Liquid - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/esports-organizations#entry-team-vitality> a graphlist:SelectionEntry ;
+    graphlist:entity </company/team-vitality#id> ;
+    graphlist:rationale "A French esports club founded in 2013 with teams in ten PC and console esports titles, including League of Legends, Valorant and Counter-Strike 2."@en ;
+    graphlist:citation </companies/esports-organizations#citation-team-vitality-1> .
+
+</companies/esports-organizations#citation-team-vitality-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Team_Vitality> ;
+    dcterms:title "Team Vitality - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

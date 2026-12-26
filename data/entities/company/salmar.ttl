@@ -1,0 +1,4 @@
+</company/salmar#id> a schema:Organization ;
+    schema:name "SalMar"@en ;
+    schema:url <http://www.salmar.no> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7403259> .

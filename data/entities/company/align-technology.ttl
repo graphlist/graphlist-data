@@ -1,0 +1,4 @@
+</company/align-technology#id> a schema:Organization ;
+    schema:name "Align Technology"@en ;
+    schema:url <https://www.aligntech.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30272258> .

@@ -1,0 +1,4 @@
+</company/clifford-chance#id> a schema:Organization ;
+    schema:name "Clifford Chance"@en ;
+    schema:url <https://www.cliffordchance.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1101257> .

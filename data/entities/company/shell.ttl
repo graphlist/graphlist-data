@@ -1,0 +1,4 @@
+</company/shell#id> a schema:Organization ;
+    schema:name "Shell"@en ;
+    schema:url <https://www.shell.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q154950> .

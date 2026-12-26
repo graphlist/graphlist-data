@@ -1,0 +1,4 @@
+</company/gatx#id> a schema:Organization ;
+    schema:name "GATX"@en ;
+    schema:url <https://www.gatx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q940421> .

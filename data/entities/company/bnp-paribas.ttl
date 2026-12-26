@@ -1,0 +1,4 @@
+</company/bnp-paribas#id> a schema:Organization ;
+    schema:name "BNP Paribas"@en ;
+    schema:url <https://group.bnpparibas/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q499707> .

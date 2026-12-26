@@ -1,0 +1,4 @@
+</company/beneteau#id> a schema:Organization ;
+    schema:name "Beneteau"@en ;
+    schema:url <https://www.beneteau.com/en> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q962626> .

@@ -1,0 +1,4 @@
+</company/tpg#id> a schema:Organization ;
+    schema:name "TPG"@en ;
+    schema:url <https://www.tpg.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2164606> .

@@ -1,0 +1,4 @@
+</company/fantasy-flight-games#id> a schema:Organization ;
+    schema:name "Fantasy Flight Games"@en ;
+    schema:url <https://www.fantasyflightgames.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1029276> .

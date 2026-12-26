@@ -1,0 +1,4 @@
+</app/joplin#id> a schema:SoftwareApplication ;
+    schema:name "Joplin"@en ;
+    schema:url <https://joplinapp.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q97175797> .

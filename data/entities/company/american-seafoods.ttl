@@ -1,0 +1,4 @@
+</company/american-seafoods#id> a schema:Organization ;
+    schema:name "American Seafoods Group"@en ;
+    schema:url <http://www.americanseafoods.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4744959> .

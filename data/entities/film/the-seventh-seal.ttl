@@ -1,0 +1,3 @@
+</film/the-seventh-seal#id> a schema:Movie ;
+    schema:name "The Seventh Seal"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217189> .

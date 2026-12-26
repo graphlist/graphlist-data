@@ -1,0 +1,4 @@
+</company/n26#id> a schema:Organization ;
+    schema:name "N26"@en ;
+    schema:url <https://n26.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27479372> .

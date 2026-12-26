@@ -1,0 +1,103 @@
+</books/superhero-comics#id> a graphlist:Category ;
+    skos:prefLabel "Superhero Comics"@en ;
+    schema:description "Superhero comic series and stories that won Eisner Awards or are widely named among the best."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Comics and graphic novels"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026562> ;
+    skos:related </books/graphic-novels#id> ;
+    graphlist:memberType schema:Book .
+
+</books/superhero-comics#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/superhero-comics#id> ;
+    graphlist:inclusionCriteria "Superhero comic series, miniseries and storylines that won or were nominated for an Eisner Award or other major comics prizes, or that independent sources call among the greatest of their kind."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </books/superhero-comics#entry-all-star-superman> ,
+                 </books/superhero-comics#entry-batman-the-killing-joke> ,
+                 </books/superhero-comics#entry-batman-the-long-halloween> ,
+                 </books/superhero-comics#entry-marvels> ,
+                 </books/superhero-comics#entry-superman-red-son> ,
+                 </books/superhero-comics#entry-the-dark-knight-returns> ,
+                 </books/superhero-comics#entry-the-dark-phoenix-saga> ,
+                 </books/superhero-comics#entry-watchmen> .
+
+</books/superhero-comics#entry-all-star-superman> a graphlist:SelectionEntry ;
+    graphlist:entity </book/all-star-superman#id> ;
+    graphlist:rationale "Grant Morrison and Frank Quitely's twelve-issue series of 2005–2008, now widely seen as one of the greatest Superman stories and one of the best comic books of all time."@en ;
+    graphlist:citation </books/superhero-comics#citation-all-star-superman-1> .
+
+</books/superhero-comics#citation-all-star-superman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/All-Star_Superman> ;
+    dcterms:title "All-Star Superman - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-batman-the-killing-joke> a graphlist:SelectionEntry ;
+    graphlist:entity </book/batman-the-killing-joke#id> ;
+    graphlist:rationale "Alan Moore and Brian Bolland's 1988 one-shot, which won the 1989 Eisner Award for Best Graphic Album and which many critics regard as the definitive Joker story."@en ;
+    graphlist:citation </books/superhero-comics#citation-batman-the-killing-joke-1> .
+
+</books/superhero-comics#citation-batman-the-killing-joke-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke> ;
+    dcterms:title "Batman: The Killing Joke - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-batman-the-long-halloween> a graphlist:SelectionEntry ;
+    graphlist:entity </book/batman-the-long-halloween#id> ;
+    graphlist:rationale "Jeph Loeb and Tim Sale's 13-issue series of 1996–1997, critically acclaimed and considered one of the definitive Batman stories."@en ;
+    graphlist:citation </books/superhero-comics#citation-batman-the-long-halloween-1> .
+
+</books/superhero-comics#citation-batman-the-long-halloween-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Batman:_The_Long_Halloween> ;
+    dcterms:title "Batman: The Long Halloween - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-marvels> a graphlist:SelectionEntry ;
+    graphlist:entity </book/marvels#id> ;
+    graphlist:rationale "Kurt Busiek and Alex Ross's four-issue miniseries of 1994, which won multiple awards and established the careers of both creators."@en ;
+    graphlist:citation </books/superhero-comics#citation-marvels-1> .
+
+</books/superhero-comics#citation-marvels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Marvels_(comics)> ;
+    dcterms:title "Marvels (comics) - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-superman-red-son> a graphlist:SelectionEntry ;
+    graphlist:entity </book/superman-red-son#id> ;
+    graphlist:rationale "Mark Millar's 2003 miniseries asking what if Superman had been raised in the Soviet Union, nominated for the 2004 Eisner Award for Best Limited Series."@en ;
+    graphlist:citation </books/superhero-comics#citation-superman-red-son-1> .
+
+</books/superhero-comics#citation-superman-red-son-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Superman:_Red_Son> ;
+    dcterms:title "Superman: Red Son - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-the-dark-knight-returns> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-dark-knight-returns#id> ;
+    graphlist:rationale "Frank Miller's 1986 four-issue miniseries, widely considered one of the greatest and most influential Batman stories."@en ;
+    graphlist:citation </books/superhero-comics#citation-the-dark-knight-returns-1> .
+
+</books/superhero-comics#citation-the-dark-knight-returns-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Dark_Knight_Returns> ;
+    dcterms:title "The Dark Knight Returns - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-the-dark-phoenix-saga> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-dark-phoenix-saga#id> ;
+    graphlist:rationale "Chris Claremont and John Byrne's 1980 X-Men storyline, widely considered a classic by critics and heavily referenced in superhero comics."@en ;
+    graphlist:citation </books/superhero-comics#citation-the-dark-phoenix-saga-1> .
+
+</books/superhero-comics#citation-the-dark-phoenix-saga-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Dark_Phoenix_Saga> ;
+    dcterms:title "The Dark Phoenix Saga - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</books/superhero-comics#entry-watchmen> a graphlist:SelectionEntry ;
+    graphlist:entity </book/watchmen#id> ;
+    graphlist:rationale "Alan Moore, Dave Gibbons and John Higgins's 1986–1987 limited series, included in Time's list of the 100 best English-language novels since 1923."@en ;
+    graphlist:citation </books/superhero-comics#citation-watchmen-1> .
+
+</books/superhero-comics#citation-watchmen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Watchmen> ;
+    dcterms:title "Watchmen - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

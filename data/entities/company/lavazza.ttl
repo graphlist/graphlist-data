@@ -1,0 +1,4 @@
+</company/lavazza#id> a schema:Organization ;
+    schema:name "Lavazza"@en ;
+    schema:url <https://www.lavazza.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q543750> .

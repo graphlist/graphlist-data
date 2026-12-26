@@ -1,0 +1,4 @@
+</company/el-corte-ingles#id> a schema:Organization ;
+    schema:name "El Corte Inglés"@en ;
+    schema:url <https://www.elcorteingles.es/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q623133> .

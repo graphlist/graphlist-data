@@ -1,0 +1,4 @@
+</company/medpace#id> a schema:Organization ;
+    schema:name "Medpace"@en ;
+    schema:url <http://www.medpace.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17108701> .

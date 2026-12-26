@@ -1,0 +1,4 @@
+</company/taco-bell#id> a schema:Organization ;
+    schema:name "Taco Bell"@en ;
+    schema:url <https://www.tacobell.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q752941> .

@@ -1,0 +1,4 @@
+</company/first-quantum#id> a schema:Organization ;
+    schema:name "First Quantum Minerals"@en ;
+    schema:url <http://www.first-quantum.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1419532> .

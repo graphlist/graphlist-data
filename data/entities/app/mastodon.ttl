@@ -1,0 +1,4 @@
+</app/mastodon#id> a schema:SoftwareApplication ;
+    schema:name "Mastodon"@en ;
+    schema:url <https://joinmastodon.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27986619> .

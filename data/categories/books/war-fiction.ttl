@@ -1,0 +1,125 @@
+</books/war-fiction#id> a graphlist:Category ;
+    skos:prefLabel "War Novels"@en ;
+    schema:description "Novels about war that won major prizes or are called among the best war novels."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Fiction"@en ;
+    skos:closeMatch <http://id.loc.gov/authorities/genreForms/gf2014026590> ;
+    skos:related </books/historical-fiction#id> ;
+    graphlist:memberType schema:Book .
+
+</books/war-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/war-fiction#id> ;
+    graphlist:inclusionCriteria "Novels set in or about war that won a major prize such as the Pulitzer Prize for Fiction, the National Book Award or the Booker Prize, or that independent sources rank among the best novels or the best war novels."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-17"^^xsd:date ;
+    schema:lastReviewed "2026-12-17"^^xsd:date ;
+    graphlist:hasEntry </books/war-fiction#entry-a-farewell-to-arms> ,
+                 </books/war-fiction#entry-all-quiet-on-the-western-front> ,
+                 </books/war-fiction#entry-birdsong> ,
+                 </books/war-fiction#entry-cold-mountain> ,
+                 </books/war-fiction#entry-johnny-got-his-gun> ,
+                 </books/war-fiction#entry-regeneration> ,
+                 </books/war-fiction#entry-the-english-patient> ,
+                 </books/war-fiction#entry-the-killer-angels> ,
+                 </books/war-fiction#entry-the-naked-and-the-dead> ,
+                 </books/war-fiction#entry-war-and-peace> .
+
+</books/war-fiction#entry-a-farewell-to-arms> a graphlist:SelectionEntry ;
+    graphlist:entity </book/a-farewell-to-arms#id> ;
+    graphlist:rationale "Ernest Hemingway's 1929 novel set during the Italian campaign of World War I, his first best-seller, called \"the premier American war novel\" of that war."@en ;
+    graphlist:citation </books/war-fiction#citation-a-farewell-to-arms-1> .
+
+</books/war-fiction#citation-a-farewell-to-arms-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Farewell_to_Arms> ;
+    dcterms:title "A Farewell to Arms - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-all-quiet-on-the-western-front> a graphlist:SelectionEntry ;
+    graphlist:entity </book/all-quiet-on-the-western-front#id> ;
+    graphlist:rationale "Erich Maria Remarque's semi-autobiographical novel by a German veteran of World War I, billed by some as the greatest war novel of all time, with 2.5 million copies sold in 22 languages in its first 18 months."@en ;
+    graphlist:citation </books/war-fiction#citation-all-quiet-on-the-western-front-1> .
+
+</books/war-fiction#citation-all-quiet-on-the-western-front-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front> ;
+    dcterms:title "All Quiet on the Western Front - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-birdsong> a graphlist:SelectionEntry ;
+    graphlist:entity </book/birdsong#id> ;
+    graphlist:rationale "Sebastian Faulks's 1993 war novel and family saga, listed as the 13th favourite book in Britain in the BBC's 2003 Big Read survey."@en ;
+    graphlist:citation </books/war-fiction#citation-birdsong-1> .
+
+</books/war-fiction#citation-birdsong-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Birdsong_(novel)> ;
+    dcterms:title "Birdsong (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-cold-mountain> a graphlist:SelectionEntry ;
+    graphlist:entity </book/cold-mountain#id> ;
+    graphlist:rationale "Charles Frazier's 1997 novel of a wounded Confederate deserter, which won the National Book Award for Fiction and sold roughly three million copies worldwide."@en ;
+    graphlist:citation </books/war-fiction#citation-cold-mountain-1> .
+
+</books/war-fiction#citation-cold-mountain-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cold_Mountain_(novel)> ;
+    dcterms:title "Cold Mountain (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-johnny-got-his-gun> a graphlist:SelectionEntry ;
+    graphlist:entity </book/johnny-got-his-gun#id> ;
+    graphlist:rationale "Dalton Trumbo's 1938 war novel, which won one of the early National Book Awards, the Most Original Book of 1939."@en ;
+    graphlist:citation </books/war-fiction#citation-johnny-got-his-gun-1> .
+
+</books/war-fiction#citation-johnny-got-his-gun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Johnny_Got_His_Gun> ;
+    dcterms:title "Johnny Got His Gun - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-regeneration> a graphlist:SelectionEntry ;
+    graphlist:entity </book/regeneration#id> ;
+    graphlist:rationale "Pat Barker's 1991 anti-war novel, a Booker Prize nominee that the New York Times Book Review named one of the four best novels of its year."@en ;
+    graphlist:citation </books/war-fiction#citation-regeneration-1> .
+
+</books/war-fiction#citation-regeneration-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Regeneration_(novel)> ;
+    dcterms:title "Regeneration (novel) - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-the-english-patient> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-english-patient#id> ;
+    graphlist:rationale "Michael Ondaatje's 1992 novel set in Italy in World War II, which won the 1992 Booker Prize, the 1992 Governor General's Award and the 2018 Golden Man Booker."@en ;
+    graphlist:citation </books/war-fiction#citation-the-english-patient-1> .
+
+</books/war-fiction#citation-the-english-patient-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_English_Patient> ;
+    dcterms:title "The English Patient - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-the-killer-angels> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-killer-angels#id> ;
+    graphlist:rationale "Michael Shaara's 1974 novel of the three days of the Battle of Gettysburg, awarded the Pulitzer Prize for Fiction in 1975."@en ;
+    graphlist:citation </books/war-fiction#citation-the-killer-angels-1> .
+
+</books/war-fiction#citation-the-killer-angels-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Killer_Angels> ;
+    dcterms:title "The Killer Angels - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-the-naked-and-the-dead> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-naked-and-the-dead#id> ;
+    graphlist:rationale "Norman Mailer's 1948 debut novel about a World War II platoon, ranked 51st on the Modern Library's list of the 100 best English-language novels of the 20th century."@en ;
+    graphlist:citation </books/war-fiction#citation-the-naked-and-the-dead-1> .
+
+</books/war-fiction#citation-the-naked-and-the-dead-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Naked_and_the_Dead> ;
+    dcterms:title "The Naked and the Dead - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .
+
+</books/war-fiction#entry-war-and-peace> a graphlist:SelectionEntry ;
+    graphlist:entity </book/war-and-peace#id> ;
+    graphlist:rationale "Leo Tolstoy's epic novel set during the Napoleonic Wars, which has claims to be the greatest novel written and remains an internationally praised classic."@en ;
+    graphlist:citation </books/war-fiction#citation-war-and-peace-1> .
+
+</books/war-fiction#citation-war-and-peace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/War_and_Peace> ;
+    dcterms:title "War and Peace - Wikipedia" ;
+    graphlist:accessed "2026-12-17"^^xsd:date .

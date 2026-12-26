@@ -1,0 +1,4 @@
+</company/elanco#id> a schema:Organization ;
+    schema:name "Elanco"@en ;
+    schema:url <https://www.elanco.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30280160> .

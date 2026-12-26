@@ -1,0 +1,4 @@
+</company/nexans#id> a schema:Organization ;
+    schema:name "Nexans"@en ;
+    schema:url <https://www.nexans.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q141644> .

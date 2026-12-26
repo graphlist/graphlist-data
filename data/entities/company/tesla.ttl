@@ -1,0 +1,4 @@
+</company/tesla#id> a schema:Organization ;
+    schema:name "Tesla"@en ;
+    schema:url <https://www.tesla.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q478214> .

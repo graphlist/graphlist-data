@@ -1,0 +1,114 @@
+</companies/credit-rating-agencies#id> a graphlist:Category ;
+    skos:prefLabel "Credit Rating Agencies"@en ;
+    schema:description "Agencies that publish credit ratings on debt issued by companies, governments and structured finance vehicles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/finance-and-insurance#id> ;
+    graphlist:group "Financial markets"@en ;
+    skos:related </companies/investment-banks#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/credit-rating-agencies#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/credit-rating-agencies#id> ;
+    graphlist:inclusionCriteria "Companies that publish credit ratings and are described as credit rating agencies in independent reference sources, including agencies designated by the US SEC as nationally recognized statistical rating organizations. Entries state facts only and give no financial advice."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/credit-rating-agencies#entry-am-best> ,
+                 </companies/credit-rating-agencies#entry-crisil> ,
+                 </companies/credit-rating-agencies#entry-egan-jones> ,
+                 </companies/credit-rating-agencies#entry-fitch> ,
+                 </companies/credit-rating-agencies#entry-jcr> ,
+                 </companies/credit-rating-agencies#entry-kbra> ,
+                 </companies/credit-rating-agencies#entry-moodys-ratings> ,
+                 </companies/credit-rating-agencies#entry-morningstar-dbrs> ,
+                 </companies/credit-rating-agencies#entry-sp-global-ratings> .
+
+</companies/credit-rating-agencies#entry-am-best> a graphlist:SelectionEntry ;
+    graphlist:entity </company/am-best#id> ;
+    graphlist:rationale "An American credit rating agency headquartered in Oldwick, New Jersey, that focuses on the insurance industry and is designated as a nationally recognized statistical rating organization by the US SEC and the National Association of Insurance Commissioners."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-am-best-1> .
+
+</companies/credit-rating-agencies#citation-am-best-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A._M._Best> ;
+    dcterms:title "A. M. Best - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-crisil> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crisil#id> ;
+    graphlist:rationale "An Indian credit rating company headquartered in Mumbai, incorporated in 1987 as India's first credit rating agency and now a subsidiary of S&P Global."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-crisil-1> .
+
+</companies/credit-rating-agencies#citation-crisil-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CRISIL> ;
+    dcterms:title "CRISIL - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-egan-jones> a graphlist:SelectionEntry ;
+    graphlist:entity </company/egan-jones#id> ;
+    graphlist:rationale "An American credit rating agency and nationally recognized statistical rating organization founded in 1995 and based in Haverford, Pennsylvania, which positions itself as primarily investor-supported."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-egan-jones-1> .
+
+</companies/credit-rating-agencies#citation-egan-jones-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Egan-Jones_Ratings_Company> ;
+    dcterms:title "Egan-Jones Ratings Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-fitch> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fitch#id> ;
+    graphlist:rationale "An American–British credit rating agency designated as one of the nationally recognized statistical rating organizations by the US SEC, considered one of the Big Three credit rating agencies with Moody's and S&P Global Ratings."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-fitch-1> .
+
+</companies/credit-rating-agencies#citation-fitch-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fitch_Ratings> ;
+    dcterms:title "Fitch Ratings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-jcr> a graphlist:SelectionEntry ;
+    graphlist:entity </company/jcr#id> ;
+    graphlist:rationale "A Japanese financial services company established in 1985 that publishes credit ratings for Japanese companies and local governments and is approved by Japan's Financial Services Agency for use by local banks under Basel II."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-jcr-1> .
+
+</companies/credit-rating-agencies#citation-jcr-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Japan_Credit_Rating_Agency> ;
+    dcterms:title "Japan Credit Rating Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-kbra> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kbra#id> ;
+    graphlist:rationale "An American credit rating agency that publishes ratings on debt issued by companies, governments and structured finance vehicles, one of ten agencies designated by the US SEC as nationally recognized statistical rating organizations."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-kbra-1> .
+
+</companies/credit-rating-agencies#citation-kbra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kroll_Bond_Rating_Agency> ;
+    dcterms:title "Kroll Bond Rating Agency - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-moodys-ratings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/moodys-ratings#id> ;
+    graphlist:rationale "The credit ratings division of Moody's Corporation, known as Moody's Investors Service until March 2024, which provides international financial research on bonds and is one of the Big Three credit rating agencies."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-moodys-ratings-1> .
+
+</companies/credit-rating-agencies#citation-moodys-ratings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Moody's_Ratings> ;
+    dcterms:title "Moody's Ratings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-morningstar-dbrs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/morningstar-dbrs#id> ;
+    graphlist:rationale "A global credit rating agency with offices in Toronto, New York, Chicago, London, Frankfurt and Madrid, founded in 1976 as Dominion Bond Rating Service and combined with Morningstar Credit Ratings after Morningstar acquired it in 2019."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-morningstar-dbrs-1> .
+
+</companies/credit-rating-agencies#citation-morningstar-dbrs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Morningstar_DBRS> ;
+    dcterms:title "Morningstar DBRS - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/credit-rating-agencies#entry-sp-global-ratings> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sp-global-ratings#id> ;
+    graphlist:rationale "An American credit rating agency and division of S&P Global, previously Standard & Poor's, that publishes credit ratings on debt issued by companies, governments and structured finance vehicles and is one of the Big Three credit rating agencies."@en ;
+    graphlist:citation </companies/credit-rating-agencies#citation-sp-global-ratings-1> .
+
+</companies/credit-rating-agencies#citation-sp-global-ratings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S%26P_Global_Ratings> ;
+    dcterms:title "S&P Global Ratings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

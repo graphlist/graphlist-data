@@ -1,0 +1,3 @@
+</book/the-immortal-life-of-henrietta-lacks#id> a schema:Book ;
+    schema:name "The Immortal Life of Henrietta Lacks"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7741489> .

@@ -1,0 +1,4 @@
+</company/newrest#id> a schema:Organization ;
+    schema:name "Newrest"@en ;
+    schema:url <https://www.newrest.eu/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3339143> .

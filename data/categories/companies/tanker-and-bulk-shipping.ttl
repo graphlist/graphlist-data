@@ -1,0 +1,126 @@
+</companies/tanker-and-bulk-shipping#id> a graphlist:Category ;
+    skos:prefLabel "Tanker and Bulk Shipping Companies"@en ;
+    schema:description "Shipping companies that carry crude oil, refined products and dry bulk cargoes."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Shipping & ports"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/502> ;
+    skos:related </companies/container-shipping#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/tanker-and-bulk-shipping#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/tanker-and-bulk-shipping#id> ;
+    graphlist:inclusionCriteria "Shipping companies whose main business is transporting crude oil, refined petroleum products or dry bulk commodities, described as tanker or bulk shipping companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/tanker-and-bulk-shipping#entry-bw-group> ,
+                 </companies/tanker-and-bulk-shipping#entry-cmb-tech> ,
+                 </companies/tanker-and-bulk-shipping#entry-frontline> ,
+                 </companies/tanker-and-bulk-shipping#entry-golden-ocean> ,
+                 </companies/tanker-and-bulk-shipping#entry-navios> ,
+                 </companies/tanker-and-bulk-shipping#entry-oldendorff> ,
+                 </companies/tanker-and-bulk-shipping#entry-pacific-basin> ,
+                 </companies/tanker-and-bulk-shipping#entry-scorpio-tankers> ,
+                 </companies/tanker-and-bulk-shipping#entry-teekay> ,
+                 </companies/tanker-and-bulk-shipping#entry-torm> .
+
+</companies/tanker-and-bulk-shipping#entry-bw-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/bw-group#id> ;
+    graphlist:rationale "A maritime company involved in shipping, floating gas infrastructure and deep-water oil and gas production, with about 300 vessels and over 12,000 staff."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-bw-group-1> .
+
+</companies/tanker-and-bulk-shipping#citation-bw-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BW_Group> ;
+    dcterms:title "BW Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-cmb-tech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cmb-tech#id> ;
+    graphlist:rationale "A crude oil tanker transport company, known as Euronav until October 2024, whose fleet consists of VLCCs, Suezmaxes and FSOs."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-cmb-tech-1> .
+
+</companies/tanker-and-bulk-shipping#citation-cmb-tech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CMB.TECH> ;
+    dcterms:title "CMB.TECH - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-frontline> a graphlist:SelectionEntry ;
+    graphlist:entity </company/frontline#id> ;
+    graphlist:rationale "An oil tanker shipping company based in Limassol, Cyprus, whose primary business is transporting crude oil."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-frontline-1> .
+
+</companies/tanker-and-bulk-shipping#citation-frontline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frontline_Ltd.> ;
+    dcterms:title "Frontline Ltd. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-golden-ocean> a graphlist:SelectionEntry ;
+    graphlist:entity </company/golden-ocean#id> ;
+    graphlist:rationale "A dry bulk shipping company registered in Bermuda and based in Norway."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-golden-ocean-1> .
+
+</companies/tanker-and-bulk-shipping#citation-golden-ocean-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Golden_Ocean_Group> ;
+    dcterms:title "Golden Ocean Group - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-navios> a graphlist:SelectionEntry ;
+    graphlist:entity </company/navios#id> ;
+    graphlist:rationale "A multinational, vertically integrated seaborne shipping and logistics company focused on transporting drybulk commodities including iron ore, coal and grain."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-navios-1> .
+
+</companies/tanker-and-bulk-shipping#citation-navios-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Navios_Maritime_Holdings> ;
+    dcterms:title "Navios Maritime Holdings - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-oldendorff> a graphlist:SelectionEntry ;
+    graphlist:entity </company/oldendorff#id> ;
+    graphlist:rationale "A family-owned bulk shipping company headquartered in Lübeck, Germany, operating around 700 ships, some of them chartered."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-oldendorff-1> .
+
+</companies/tanker-and-bulk-shipping#citation-oldendorff-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oldendorff_Carriers> ;
+    dcterms:title "Oldendorff Carriers - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-pacific-basin> a graphlist:SelectionEntry ;
+    graphlist:entity </company/pacific-basin#id> ;
+    graphlist:rationale "A maritime transport company engaged in international dry bulk shipping through the operation of a fleet of vessels carrying diverse cargoes for commodity groups."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-pacific-basin-1> .
+
+</companies/tanker-and-bulk-shipping#citation-pacific-basin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pacific_Basin_Shipping_Limited> ;
+    dcterms:title "Pacific Basin Shipping Limited - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-scorpio-tankers> a graphlist:SelectionEntry ;
+    graphlist:entity </company/scorpio-tankers#id> ;
+    graphlist:rationale "A tanker shipping company founded by Emanuele A. Lauro on 1 July 2009, transporting refined petroleum products, headquartered in Monaco and trading on the New York Stock Exchange."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-scorpio-tankers-1> .
+
+</companies/tanker-and-bulk-shipping#citation-scorpio-tankers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Scorpio_Tankers> ;
+    dcterms:title "Scorpio Tankers - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-teekay> a graphlist:SelectionEntry ;
+    graphlist:entity </company/teekay#id> ;
+    graphlist:rationale "A Canadian shipping corporation that specialises in shipping crude oil."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-teekay-1> .
+
+</companies/tanker-and-bulk-shipping#citation-teekay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Teekay> ;
+    dcterms:title "Teekay - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/tanker-and-bulk-shipping#entry-torm> a graphlist:SelectionEntry ;
+    graphlist:entity </company/torm#id> ;
+    graphlist:rationale "A shipping company based in Copenhagen, Denmark, that owns and operates product tankers carrying refined oil products such as gasoline, jet fuel, naphtha and diesel."@en ;
+    graphlist:citation </companies/tanker-and-bulk-shipping#citation-torm-1> .
+
+</companies/tanker-and-bulk-shipping#citation-torm-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TORM> ;
+    dcterms:title "TORM - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

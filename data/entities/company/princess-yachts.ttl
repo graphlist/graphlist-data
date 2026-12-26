@@ -1,0 +1,4 @@
+</company/princess-yachts#id> a schema:Organization ;
+    schema:name "Princess Yachts"@en ;
+    schema:url <https://www.princessyachts.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4574529> .

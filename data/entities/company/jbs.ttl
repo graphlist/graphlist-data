@@ -1,0 +1,4 @@
+</company/jbs#id> a schema:Organization ;
+    schema:name "JBS"@en ;
+    schema:url <http://www.jbs.com.br> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1676554> .

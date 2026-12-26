@@ -1,0 +1,4 @@
+</company/a-lange-and-sohne#id> a schema:Organization ;
+    schema:name "A. Lange & Söhne"@en ;
+    schema:url <https://www.alange-soehne.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q278880> .

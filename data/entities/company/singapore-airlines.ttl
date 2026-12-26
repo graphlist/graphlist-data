@@ -1,0 +1,4 @@
+</company/singapore-airlines#id> a schema:Organization ;
+    schema:name "Singapore Airlines"@en ;
+    schema:url <https://www.singaporeair.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q32245> .

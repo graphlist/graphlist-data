@@ -1,0 +1,4 @@
+</company/general-fusion#id> a schema:Organization ;
+    schema:name "General Fusion"@en ;
+    schema:url <https://generalfusion.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5531916> .

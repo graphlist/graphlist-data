@@ -1,0 +1,4 @@
+</app/netflix#id> a schema:SoftwareApplication ;
+    schema:name "Netflix"@en ;
+    schema:url <https://www.netflix.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q907311> .

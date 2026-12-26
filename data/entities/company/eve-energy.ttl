@@ -1,0 +1,4 @@
+</company/eve-energy#id> a schema:Organization ;
+    schema:name "EVE Energy"@en ;
+    schema:url <https://www.evebattery.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q105966435> .

@@ -1,0 +1,4 @@
+</company/turkish-airlines#id> a schema:Organization ;
+    schema:name "Turkish Airlines"@en ;
+    schema:url <https://www.turkishairlines.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4548> .

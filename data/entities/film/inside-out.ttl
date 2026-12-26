@@ -1,0 +1,3 @@
+</film/inside-out#id> a schema:Movie ;
+    schema:name "Inside Out"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6144664> .

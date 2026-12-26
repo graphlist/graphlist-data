@@ -1,0 +1,4 @@
+</company/breville#id> a schema:Organization ;
+    schema:name "Breville"@en ;
+    schema:url <https://brevillegroup.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16846299> .

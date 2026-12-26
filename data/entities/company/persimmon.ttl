@@ -1,0 +1,4 @@
+</company/persimmon#id> a schema:Organization ;
+    schema:name "Persimmon"@en ;
+    schema:url <https://www.persimmonhomes.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1118657> .

@@ -1,0 +1,4 @@
+</company/ola-electric#id> a schema:Organization ;
+    schema:name "Ola Electric"@en ;
+    schema:url <https://olaelectric.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q108337007> .

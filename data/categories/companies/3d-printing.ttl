@@ -1,0 +1,69 @@
+</companies/3d-printing#id> a graphlist:Category ;
+    skos:prefLabel "3D Printing Companies"@en ;
+    schema:description "Companies that make 3D printers, materials and software for additive manufacturing."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    graphlist:memberType schema:Organization .
+
+</companies/3d-printing#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/3d-printing#id> ;
+    graphlist:inclusionCriteria "Companies that make 3D printers, software or materials for additive manufacturing, described as 3D printing companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/3d-printing#entry-3d-systems> ,
+                 </companies/3d-printing#entry-desktop-metal> ,
+                 </companies/3d-printing#entry-formlabs> ,
+                 </companies/3d-printing#entry-markforged> ,
+                 </companies/3d-printing#entry-stratasys> .
+
+</companies/3d-printing#entry-3d-systems> a graphlist:SelectionEntry ;
+    graphlist:entity </company/3d-systems#id> ;
+    graphlist:rationale "An American company in Rock Hill, South Carolina, that engineers, makes and sells 3D printing materials and application engineering services."@en ;
+    graphlist:citation </companies/3d-printing#citation-3d-systems-1> .
+
+</companies/3d-printing#citation-3d-systems-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/3D_Systems> ;
+    dcterms:title "3D Systems - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/3d-printing#entry-desktop-metal> a graphlist:SelectionEntry ;
+    graphlist:entity </company/desktop-metal#id> ;
+    graphlist:rationale "An American technology company in Burlington, Massachusetts, that designs and markets 3D printing systems."@en ;
+    graphlist:citation </companies/3d-printing#citation-desktop-metal-1> .
+
+</companies/3d-printing#citation-desktop-metal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Desktop_Metal> ;
+    dcterms:title "Desktop Metal - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/3d-printing#entry-formlabs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/formlabs#id> ;
+    graphlist:rationale "A 3D printing technology developer in Somerville, Massachusetts, founded in September 2011 by three MIT Media Lab students."@en ;
+    graphlist:citation </companies/3d-printing#citation-formlabs-1> .
+
+</companies/3d-printing#citation-formlabs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Formlabs> ;
+    dcterms:title "Formlabs - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/3d-printing#entry-markforged> a graphlist:SelectionEntry ;
+    graphlist:entity </company/markforged#id> ;
+    graphlist:rationale "An American additive manufacturing company in Waltham, Massachusetts, that makes an industrial platform of 3D printers, software and materials."@en ;
+    graphlist:citation </companies/3d-printing#citation-markforged-1> .
+
+</companies/3d-printing#citation-markforged-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Markforged> ;
+    dcterms:title "Markforged - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/3d-printing#entry-stratasys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/stratasys#id> ;
+    graphlist:rationale "An American-Israeli manufacturer of 3D printers, software and materials for polymer additive manufacturing."@en ;
+    graphlist:citation </companies/3d-printing#citation-stratasys-1> .
+
+</companies/3d-printing#citation-stratasys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stratasys> ;
+    dcterms:title "Stratasys - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

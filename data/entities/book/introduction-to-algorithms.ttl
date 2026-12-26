@@ -1,0 +1,3 @@
+</book/introduction-to-algorithms#id> a schema:Book ;
+    schema:name "Introduction to Algorithms"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1141518> .

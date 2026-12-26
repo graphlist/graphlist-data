@@ -1,0 +1,4 @@
+</company/ivoclar#id> a schema:Organization ;
+    schema:name "Ivoclar"@en ;
+    schema:url <http://www.ivoclarvivadent.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1663496> .

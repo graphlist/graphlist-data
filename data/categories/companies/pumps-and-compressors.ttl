@@ -1,0 +1,125 @@
+</companies/pumps-and-compressors#id> a graphlist:Category ;
+    skos:prefLabel "Pump and Compressor Makers"@en ;
+    schema:description "Companies that make pumps, compressors and vacuum equipment for industry, buildings and water systems."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/manufacturing-and-industrials#id> ;
+    graphlist:group "Machinery & automation"@en ;
+    skos:related </companies/industrial-automation#id> , </companies/water-technology#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/pumps-and-compressors#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/pumps-and-compressors#id> ;
+    graphlist:inclusionCriteria "Companies whose main products are pumps, compressors or related fluid-handling equipment, described as pump or compressor manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/pumps-and-compressors#entry-atlas-copco> ,
+                 </companies/pumps-and-compressors#entry-ebara> ,
+                 </companies/pumps-and-compressors#entry-flowserve> ,
+                 </companies/pumps-and-compressors#entry-franklin-electric> ,
+                 </companies/pumps-and-compressors#entry-gorman-rupp> ,
+                 </companies/pumps-and-compressors#entry-grundfos> ,
+                 </companies/pumps-and-compressors#entry-ingersoll-rand> ,
+                 </companies/pumps-and-compressors#entry-kirloskar> ,
+                 </companies/pumps-and-compressors#entry-wilo> ,
+                 </companies/pumps-and-compressors#entry-xylem> .
+
+</companies/pumps-and-compressors#entry-atlas-copco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/atlas-copco#id> ;
+    graphlist:rationale "A Swedish multinational industrial company that manufactures compressors, vacuum equipment, pumps, generators, assembly tools and quality assurance equipment."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-atlas-copco-1> .
+
+</companies/pumps-and-compressors#citation-atlas-copco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Atlas_Copco> ;
+    dcterms:title "Atlas Copco - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-ebara> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ebara#id> ;
+    graphlist:rationale "A publicly traded manufacturing company based in Tokyo, Japan, that makes environmental and industrial machinery such as pumps and turbines."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-ebara-1> .
+
+</companies/pumps-and-compressors#citation-ebara-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ebara_Corporation> ;
+    dcterms:title "Ebara Corporation - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-flowserve> a graphlist:SelectionEntry ;
+    graphlist:entity </company/flowserve#id> ;
+    graphlist:rationale "An American multinational corporation that supplies industrial and environmental machinery such as pumps, valves, end face mechanical seals, automation and services."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-flowserve-1> .
+
+</companies/pumps-and-compressors#citation-flowserve-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Flowserve> ;
+    dcterms:title "Flowserve - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-franklin-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/franklin-electric#id> ;
+    graphlist:rationale "A manufacturer and distributor of products and systems focused on the movement and management of water and energy, offering pumps, motors, drives and controls."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-franklin-electric-1> .
+
+</companies/pumps-and-compressors#citation-franklin-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Franklin_Electric> ;
+    dcterms:title "Franklin Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-gorman-rupp> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gorman-rupp#id> ;
+    graphlist:rationale "A pump manufacturer in Mansfield, Ohio, making pumps for municipal, water, wastewater, sewage, industrial, construction, petroleum, fire and OEM markets."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-gorman-rupp-1> .
+
+</companies/pumps-and-compressors#citation-gorman-rupp-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gorman-Rupp_Company> ;
+    dcterms:title "Gorman-Rupp Company - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-grundfos> a graphlist:SelectionEntry ;
+    graphlist:entity </company/grundfos#id> ;
+    graphlist:rationale "A pump manufacturer based in Denmark with more than 19,000 employees globally and an annual production of more than 16 million pump units."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-grundfos-1> .
+
+</companies/pumps-and-compressors#citation-grundfos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grundfos> ;
+    dcterms:title "Grundfos - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-ingersoll-rand> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ingersoll-rand#id> ;
+    graphlist:rationale "An American multinational company that provides industrial products, formed in February 2020 through the spinoff of the industrial segment of Ingersoll-Rand plc."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-ingersoll-rand-1> .
+
+</companies/pumps-and-compressors#citation-ingersoll-rand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ingersoll_Rand> ;
+    dcterms:title "Ingersoll Rand - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-kirloskar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kirloskar#id> ;
+    graphlist:rationale "An Indian pump manufacturing company involved in engineering and manufacture of systems for fluid management, established in 1888 and incorporated in 1920."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-kirloskar-1> .
+
+</companies/pumps-and-compressors#citation-kirloskar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kirloskar_Brothers> ;
+    dcterms:title "Kirloskar Brothers - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-wilo> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wilo#id> ;
+    graphlist:rationale "A German manufacturer of pumps and pump systems for the building technology, water and industrial sectors, headquartered in Dortmund and founded in 1872 as a copper and brass factory by Louis Opländer."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-wilo-1> .
+
+</companies/pumps-and-compressors#citation-wilo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wilo> ;
+    dcterms:title "Wilo - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/pumps-and-compressors#entry-xylem> a graphlist:SelectionEntry ;
+    graphlist:entity </company/xylem#id> ;
+    graphlist:rationale "An American water technology provider serving public utility, industrial, commercial, agricultural and residential settings in more than 150 countries, launched in 2011 as a spinoff."@en ;
+    graphlist:citation </companies/pumps-and-compressors#citation-xylem-1> .
+
+</companies/pumps-and-compressors#citation-xylem-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Xylem_Inc.> ;
+    dcterms:title "Xylem Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

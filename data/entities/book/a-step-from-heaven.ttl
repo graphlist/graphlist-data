@@ -1,0 +1,3 @@
+</book/a-step-from-heaven#id> a schema:Book ;
+    schema:name "A Step from Heaven"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4659792> .

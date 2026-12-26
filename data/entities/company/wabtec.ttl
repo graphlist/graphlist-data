@@ -1,0 +1,4 @@
+</company/wabtec#id> a schema:Organization ;
+    schema:name "Wabtec"@en ;
+    schema:url <https://www.wabteccorp.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q741707> .

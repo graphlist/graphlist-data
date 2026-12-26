@@ -1,0 +1,4 @@
+</company/mckinsey#id> a schema:Organization ;
+    schema:name "McKinsey & Company"@en ;
+    schema:url <https://www.mckinsey.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q310207> .

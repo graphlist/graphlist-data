@@ -1,0 +1,4 @@
+</company/flughafen-zuerich#id> a schema:Organization ;
+    schema:name "Flughafen Zürich AG"@en ;
+    schema:url <http://www.flughafen-zuerich.ch/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1280993> .

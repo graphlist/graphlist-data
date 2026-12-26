@@ -1,0 +1,4 @@
+</company/gordon-food-service#id> a schema:Organization ;
+    schema:name "Gordon Food Service"@en ;
+    schema:url <http://gfs.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1538006> .

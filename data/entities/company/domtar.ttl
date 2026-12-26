@@ -1,0 +1,4 @@
+</company/domtar#id> a schema:Organization ;
+    schema:name "Domtar"@en ;
+    schema:url <http://www.domtar.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1238739> .

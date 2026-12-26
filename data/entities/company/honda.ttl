@@ -1,0 +1,4 @@
+</company/honda#id> a schema:Organization ;
+    schema:name "Honda"@en ;
+    schema:url <https://global.honda/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9584> .

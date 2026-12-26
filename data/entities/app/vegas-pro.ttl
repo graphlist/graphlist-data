@@ -1,0 +1,4 @@
+</app/vegas-pro#id> a schema:SoftwareApplication ;
+    schema:name "Vegas Pro"@en ;
+    schema:url <https://www.vegascreativesoftware.com/vegas-pro/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28969703> .

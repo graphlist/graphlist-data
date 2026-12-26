@@ -1,0 +1,3 @@
+</book/mexican-gothic#id> a schema:Book ;
+    schema:name "Mexican Gothic"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q99838669> .

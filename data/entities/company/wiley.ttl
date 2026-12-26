@@ -1,0 +1,4 @@
+</company/wiley#id> a schema:Organization ;
+    schema:name "Wiley"@en ;
+    schema:url <https://www.wiley.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1479654> .

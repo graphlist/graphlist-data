@@ -1,0 +1,4 @@
+</company/hostinger#id> a schema:Organization ;
+    schema:name "Hostinger"@en ;
+    schema:url <https://www.hostinger.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55613975> .

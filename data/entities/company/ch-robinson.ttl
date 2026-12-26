@@ -1,0 +1,4 @@
+</company/ch-robinson#id> a schema:Organization ;
+    schema:name "C. H. Robinson Worldwide"@en ;
+    schema:url <https://www.chrobinson.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q931200> .

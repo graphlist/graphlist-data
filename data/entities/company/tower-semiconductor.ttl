@@ -1,0 +1,4 @@
+</company/tower-semiconductor#id> a schema:Organization ;
+    schema:name "Tower Semiconductor"@en ;
+    schema:url <https://towersemi.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7829730> .

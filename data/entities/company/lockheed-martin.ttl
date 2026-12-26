@@ -1,0 +1,4 @@
+</company/lockheed-martin#id> a schema:Organization ;
+    schema:name "Lockheed Martin"@en ;
+    schema:url <https://www.lockheedmartin.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7240> .

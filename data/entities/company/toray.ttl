@@ -1,0 +1,4 @@
+</company/toray#id> a schema:Organization ;
+    schema:name "Toray Industries"@en ;
+    schema:url <http://www.toray.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q168115> .

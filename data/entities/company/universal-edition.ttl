@@ -1,0 +1,4 @@
+</company/universal-edition#id> a schema:Organization ;
+    schema:name "Universal Edition"@en ;
+    schema:url <http://www.universaledition.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q569779> .

@@ -1,0 +1,71 @@
+</companies/software-development#id> a graphlist:Category ;
+    skos:prefLabel "Software Development Companies"@en ;
+    schema:description "Technology services firms that design and build software for other companies."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software & IT services"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6210> ;
+    skos:related </companies/it-services#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/software-development#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/software-development#id> ;
+    graphlist:inclusionCriteria "Technology services firms that design, build and deliver software for clients, described as software development or IT services companies in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/software-development#entry-endava> ,
+                 </companies/software-development#entry-globant> ,
+                 </companies/software-development#entry-infosys> ,
+                 </companies/software-development#entry-luxoft> ,
+                 </companies/software-development#entry-thoughtworks> .
+
+</companies/software-development#entry-endava> a graphlist:SelectionEntry ;
+    graphlist:entity </company/endava#id> ;
+    graphlist:rationale "A British technology services company in London that provides outsourced software development and IT consulting services."@en ;
+    graphlist:citation </companies/software-development#citation-endava-1> .
+
+</companies/software-development#citation-endava-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Endava> ;
+    dcterms:title "Endava - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/software-development#entry-globant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/globant#id> ;
+    graphlist:rationale "An IT and software development company operating internationally, formed in 2003 in Buenos Aires and later headquartered in Luxembourg."@en ;
+    graphlist:citation </companies/software-development#citation-globant-1> .
+
+</companies/software-development#citation-globant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Globant> ;
+    dcterms:title "Globant - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/software-development#entry-infosys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/infosys#id> ;
+    graphlist:rationale "An Indian multinational technology company in Bengaluru, founded in 1981 by seven engineers, offering IT, business consulting and outsourcing services."@en ;
+    graphlist:citation </companies/software-development#citation-infosys-1> .
+
+</companies/software-development#citation-infosys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Infosys> ;
+    dcterms:title "Infosys - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/software-development#entry-luxoft> a graphlist:SelectionEntry ;
+    graphlist:entity </company/luxoft#id> ;
+    graphlist:rationale "A DXC Technology subsidiary headquartered in Zug, Switzerland, with more than 17,000 employees in 21 countries."@en ;
+    graphlist:citation </companies/software-development#citation-luxoft-1> .
+
+</companies/software-development#citation-luxoft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Luxoft> ;
+    dcterms:title "Luxoft - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/software-development#entry-thoughtworks> a graphlist:SelectionEntry ;
+    graphlist:entity </company/thoughtworks#id> ;
+    graphlist:rationale "A privately held global technology company with 49 offices in 18 countries that provides software design and delivery and consulting services."@en ;
+    graphlist:citation </companies/software-development#citation-thoughtworks-1> .
+
+</companies/software-development#citation-thoughtworks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thoughtworks> ;
+    dcterms:title "Thoughtworks - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

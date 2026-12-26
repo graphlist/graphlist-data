@@ -1,0 +1,4 @@
+</company/tiffany#id> a schema:Organization ;
+    schema:name "Tiffany & Co."@en ;
+    schema:url <https://www.tiffany.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1066858> .

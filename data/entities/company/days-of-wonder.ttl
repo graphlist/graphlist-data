@@ -1,0 +1,4 @@
+</company/days-of-wonder#id> a schema:Organization ;
+    schema:name "Days of Wonder"@en ;
+    schema:url <https://www.daysofwonder.com/en/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q509534> .

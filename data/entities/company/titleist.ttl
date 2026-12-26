@@ -1,0 +1,4 @@
+</company/titleist#id> a schema:Organization ;
+    schema:name "Titleist"@en ;
+    schema:url <https://www.titleist.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q609502> .

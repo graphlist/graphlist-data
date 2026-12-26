@@ -1,0 +1,82 @@
+</companies/makeup#id> a graphlist:Category ;
+    skos:prefLabel "Makeup Brands"@en ;
+    schema:description "Cosmetics brands known for makeup such as foundation, lipstick and eye products."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Beauty & personal care"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2042> ;
+    skos:related </companies/beauty#id> , </companies/skincare#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/makeup#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/makeup#id> ;
+    graphlist:inclusionCriteria "Makeup and cosmetics brands sold in many countries, described as cosmetics brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/makeup#entry-fenty-beauty> ,
+                 </companies/makeup#entry-huda-beauty> ,
+                 </companies/makeup#entry-mac-cosmetics> ,
+                 </companies/makeup#entry-maybelline> ,
+                 </companies/makeup#entry-nars-cosmetics> ,
+                 </companies/makeup#entry-rare-beauty> .
+
+</companies/makeup#entry-fenty-beauty> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fenty-beauty#id> ;
+    graphlist:rationale "A cosmetics brand by singer Rihanna and LVMH, launched on September 8, 2017."@en ;
+    graphlist:citation </companies/makeup#citation-fenty-beauty-1> .
+
+</companies/makeup#citation-fenty-beauty-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fenty_Beauty> ;
+    dcterms:title "Fenty Beauty - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/makeup#entry-huda-beauty> a graphlist:SelectionEntry ;
+    graphlist:entity </company/huda-beauty#id> ;
+    graphlist:rationale "A cosmetics line launched in 2013 by Huda Kattan."@en ;
+    graphlist:citation </companies/makeup#citation-huda-beauty-1> .
+
+</companies/makeup#citation-huda-beauty-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Huda_Beauty> ;
+    dcterms:title "Huda Beauty - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/makeup#entry-mac-cosmetics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/mac-cosmetics#id> ;
+    graphlist:rationale "A Canadian cosmetics maker founded in Toronto in 1984 by Frank Toskan and Frank Angelo."@en ;
+    graphlist:citation </companies/makeup#citation-mac-cosmetics-1> .
+
+</companies/makeup#citation-mac-cosmetics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/MAC_Cosmetics> ;
+    dcterms:title "MAC Cosmetics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/makeup#entry-maybelline> a graphlist:SelectionEntry ;
+    graphlist:entity </company/maybelline#id> ;
+    graphlist:rationale "An American multinational cosmetics brand, formerly The Maybelline Company."@en ;
+    graphlist:citation </companies/makeup#citation-maybelline-1> .
+
+</companies/makeup#citation-maybelline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Maybelline> ;
+    dcterms:title "Maybelline - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/makeup#entry-nars-cosmetics> a graphlist:SelectionEntry ;
+    graphlist:entity </company/nars-cosmetics#id> ;
+    graphlist:rationale "A French cosmetics and skin care company founded by make-up artist François Nars in 1994, which began with twelve lipsticks."@en ;
+    graphlist:citation </companies/makeup#citation-nars-cosmetics-1> .
+
+</companies/makeup#citation-nars-cosmetics-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NARS_Cosmetics> ;
+    dcterms:title "NARS Cosmetics - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/makeup#entry-rare-beauty> a graphlist:SelectionEntry ;
+    graphlist:entity </company/rare-beauty#id> ;
+    graphlist:rationale "An American cosmetics company founded by Selena Gomez and launched on September 3, 2020."@en ;
+    graphlist:citation </companies/makeup#citation-rare-beauty-1> .
+
+</companies/makeup#citation-rare-beauty-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rare_Beauty> ;
+    dcterms:title "Rare Beauty - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/santos#id> a schema:Organization ;
+    schema:name "Santos"@en ;
+    schema:url <http://www.santos.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q846914> .

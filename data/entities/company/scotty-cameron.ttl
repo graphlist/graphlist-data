@@ -1,0 +1,4 @@
+</company/scotty-cameron#id> a schema:Organization ;
+    schema:name "Scotty Cameron"@en ;
+    schema:url <https://www.scottycameron.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7438219> .

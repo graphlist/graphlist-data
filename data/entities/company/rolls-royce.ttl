@@ -1,0 +1,4 @@
+</company/rolls-royce#id> a schema:Organization ;
+    schema:name "Rolls-Royce Holdings"@en ;
+    schema:url <https://www.rolls-royce.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q243278> .

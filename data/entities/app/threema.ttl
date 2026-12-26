@@ -1,0 +1,4 @@
+</app/threema#id> a schema:SoftwareApplication ;
+    schema:name "Threema"@en ;
+    schema:url <https://threema.ch> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13512316> .

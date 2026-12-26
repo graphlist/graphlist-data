@@ -1,0 +1,4 @@
+</company/egon-zehnder#id> a schema:Organization ;
+    schema:name "Egon Zehnder"@en ;
+    schema:url <http://www.egonzehnder.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1298997> .

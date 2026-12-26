@@ -1,0 +1,3 @@
+</film/pans-labyrinth#id> a schema:Movie ;
+    schema:name "Pan's Labyrinth"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q216006> .

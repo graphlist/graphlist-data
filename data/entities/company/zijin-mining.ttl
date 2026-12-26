@@ -1,0 +1,4 @@
+</company/zijin-mining#id> a schema:Organization ;
+    schema:name "Zijin Mining"@en ;
+    schema:url <http://www.zijinmining.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q202841> .

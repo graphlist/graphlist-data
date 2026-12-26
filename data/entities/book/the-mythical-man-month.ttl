@@ -1,0 +1,3 @@
+</book/the-mythical-man-month#id> a schema:Book ;
+    schema:name "The Mythical Man-Month"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1192316> .

@@ -1,0 +1,3 @@
+</film/snow-white-and-the-seven-dwarfs#id> a schema:Movie ;
+    schema:name "Snow White and the Seven Dwarfs"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q134430> .

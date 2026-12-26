@@ -1,0 +1,4 @@
+</company/pls#id> a schema:Organization ;
+    schema:name "PLS"@en ;
+    schema:url <http://www.pilbaraminerals.com.au/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56064089> .

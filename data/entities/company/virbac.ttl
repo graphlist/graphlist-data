@@ -1,0 +1,4 @@
+</company/virbac#id> a schema:Organization ;
+    schema:name "Virbac"@en ;
+    schema:url <https://corporate.virbac.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3560575> .

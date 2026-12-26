@@ -1,0 +1,4 @@
+</company/rtx#id> a schema:Organization ;
+    schema:name "RTX"@en ;
+    schema:url <https://www.rtx.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q89368734> .

@@ -1,0 +1,4 @@
+</company/lionsgate#id> a schema:Organization ;
+    schema:name "Lionsgate Studios"@en ;
+    schema:url <https://lionsgate.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q126193019> .

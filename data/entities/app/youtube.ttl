@@ -1,0 +1,5 @@
+</app/youtube#id> a schema:SoftwareApplication ;
+    schema:name "YouTube"@en ;
+    schema:url <https://www.youtube.com/> ;
+    schema:provider </company/google#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q866> .

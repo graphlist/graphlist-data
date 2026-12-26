@@ -1,0 +1,4 @@
+</company/houlihan-lokey#id> a schema:Organization ;
+    schema:name "Houlihan Lokey"@en ;
+    schema:url <https://www.hl.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1410137> .

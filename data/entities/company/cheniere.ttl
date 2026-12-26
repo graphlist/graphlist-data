@@ -1,0 +1,4 @@
+</company/cheniere#id> a schema:Organization ;
+    schema:name "Cheniere Energy"@en ;
+    schema:url <http://www.cheniere.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q27926500> .

@@ -1,0 +1,4 @@
+</company/chateau-lafite-rothschild#id> a schema:Organization ;
+    schema:name "Château Lafite Rothschild"@en ;
+    schema:url <https://www.lafite.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1090558> .

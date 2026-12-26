@@ -1,0 +1,135 @@
+</films/international#id> a graphlist:Category ;
+    skos:prefLabel "International Feature Films"@en ;
+    schema:description "Films not in English that won major international awards such as the Palme d’Or, the Golden Lion or the Academy Award."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By era and form"@en ;
+    skos:related </films/drama#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/international#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/international#id> ;
+    graphlist:inclusionCriteria "Feature films made mainly in a language other than English, recognized with major international awards (such as the Palme d’Or, the Golden Lion, the Golden Bear or the Academy Award for Best International Feature Film) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/international#entry-a-separation> ,
+                 </films/international#entry-amelie> ,
+                 </films/international#entry-bicycle-thieves> ,
+                 </films/international#entry-cinema-paradiso> ,
+                 </films/international#entry-crouching-tiger-hidden-dragon> ,
+                 </films/international#entry-pans-labyrinth> ,
+                 </films/international#entry-parasite> ,
+                 </films/international#entry-rashomon> ,
+                 </films/international#entry-roma> ,
+                 </films/international#entry-the-lives-of-others> ,
+                 </films/international#entry-the-seventh-seal> .
+
+</films/international#entry-a-separation> a graphlist:SelectionEntry ;
+    graphlist:entity </film/a-separation#id> ;
+    graphlist:rationale "An Iranian film that won the Golden Bear at the Berlin International Film Festival and became the first Iranian film to win the Academy Award for Best Foreign Language Film."@en ;
+    graphlist:citation </films/international#citation-a-separation-1> .
+
+</films/international#citation-a-separation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Separation> ;
+    dcterms:title "A Separation - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-amelie> a graphlist:SelectionEntry ;
+    graphlist:entity </film/amelie#id> ;
+    graphlist:rationale "A 2001 French-language romantic comedy nominated for five Academy Awards, including Best Foreign Language Film."@en ;
+    graphlist:citation </films/international#citation-amelie-1> .
+
+</films/international#citation-amelie-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Am%C3%A9lie> ;
+    dcterms:title "Amélie - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-bicycle-thieves> a graphlist:SelectionEntry ;
+    graphlist:entity </film/bicycle-thieves#id> ;
+    graphlist:rationale "A 1948 Italian neorealist film, cited by Turner Classic Movies as one of the most influential films in cinema history."@en ;
+    graphlist:citation </films/international#citation-bicycle-thieves-1> .
+
+</films/international#citation-bicycle-thieves-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bicycle_Thieves> ;
+    dcterms:title "Bicycle Thieves - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-cinema-paradiso> a graphlist:SelectionEntry ;
+    graphlist:entity </film/cinema-paradiso#id> ;
+    graphlist:rationale "An Italian film that won the Academy Award for Best Foreign Language Film and the Grand Prix at the Cannes Film Festival."@en ;
+    graphlist:citation </films/international#citation-cinema-paradiso-1> .
+
+</films/international#citation-cinema-paradiso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cinema_Paradiso> ;
+    dcterms:title "Cinema Paradiso - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-crouching-tiger-hidden-dragon> a graphlist:SelectionEntry ;
+    graphlist:entity </film/crouching-tiger-hidden-dragon#id> ;
+    graphlist:rationale "A 2000 wuxia film directed by Ang Lee that won the Academy Award for Best Foreign Language Film and four BAFTAs."@en ;
+    graphlist:citation </films/international#citation-crouching-tiger-hidden-dragon-1> .
+
+</films/international#citation-crouching-tiger-hidden-dragon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon> ;
+    dcterms:title "Crouching Tiger, Hidden Dragon - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-pans-labyrinth> a graphlist:SelectionEntry ;
+    graphlist:entity </film/pans-labyrinth#id> ;
+    graphlist:rationale "A 2006 Spanish-language film that won three Academy Awards and three BAFTA Awards, including Best Film Not in the English Language."@en ;
+    graphlist:citation </films/international#citation-pans-labyrinth-1> .
+
+</films/international#citation-pans-labyrinth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pan's_Labyrinth> ;
+    dcterms:title "Pan's Labyrinth - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-parasite> a graphlist:SelectionEntry ;
+    graphlist:entity </film/parasite#id> ;
+    graphlist:rationale "A 2019 South Korean film directed by Bong Joon Ho, the first Korean film to win the Palme d'Or and the first non-English-language film to win the Academy Award for Best Picture."@en ;
+    graphlist:citation </films/international#citation-parasite-1> .
+
+</films/international#citation-parasite-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parasite_(2019_film)> ;
+    dcterms:title "Parasite (2019 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-rashomon> a graphlist:SelectionEntry ;
+    graphlist:entity </film/rashomon#id> ;
+    graphlist:rationale "A 1950 Japanese film that won the Golden Lion at the Venice International Film Festival and the Academy Award for Best Foreign Language Film."@en ;
+    graphlist:citation </films/international#citation-rashomon-1> .
+
+</films/international#citation-rashomon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rashomon> ;
+    dcterms:title "Rashomon - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-roma> a graphlist:SelectionEntry ;
+    graphlist:entity </film/roma#id> ;
+    graphlist:rationale "A 2018 historical drama written and directed by Alfonso Cuarón that won the Golden Lion at the 75th Venice International Film Festival."@en ;
+    graphlist:citation </films/international#citation-roma-1> .
+
+</films/international#citation-roma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roma_(2018_film)> ;
+    dcterms:title "Roma (2018 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-the-lives-of-others> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-lives-of-others#id> ;
+    graphlist:rationale "A 2006 German film that won the 2007 Academy Award for Best International Feature Film and the BAFTA Award for Best Film Not in the English Language."@en ;
+    graphlist:citation </films/international#citation-the-lives-of-others-1> .
+
+</films/international#citation-the-lives-of-others-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lives_of_Others> ;
+    dcterms:title "The Lives of Others - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/international#entry-the-seventh-seal> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-seventh-seal#id> ;
+    graphlist:rationale "A 1957 Swedish historical fantasy that won the Special Jury Prize at the 1957 Cannes Film Festival and established Bergman as a leading director of world cinema."@en ;
+    graphlist:citation </films/international#citation-the-seventh-seal-1> .
+
+</films/international#citation-the-seventh-seal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Seventh_Seal> ;
+    dcterms:title "The Seventh Seal - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

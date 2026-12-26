@@ -1,0 +1,3 @@
+</book/the-road#id> a schema:Book ;
+    schema:name "The Road"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1140295> .

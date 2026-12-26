@@ -1,0 +1,136 @@
+</films/science-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Science Fiction Films"@en ;
+    schema:description "Science fiction films that won major awards or were chosen for national film preservation."@en ;
+    graphlist:topic </films#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q471839> ;
+    skos:related </books/science-fiction#id> ;
+    graphlist:memberType schema:Movie .
+
+</films/science-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </films/science-fiction#id> ;
+    graphlist:inclusionCriteria "Feature-length science fiction films recognized years after release, with major awards (such as the Academy Awards or the Hugo Award) or selection for the National Film Registry documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-26"^^xsd:date ;
+    schema:lastReviewed "2026-12-26"^^xsd:date ;
+    graphlist:hasEntry </films/science-fiction#entry-2001-a-space-odyssey> ,
+                 </films/science-fiction#entry-alien> ,
+                 </films/science-fiction#entry-arrival> ,
+                 </films/science-fiction#entry-back-to-the-future> ,
+                 </films/science-fiction#entry-blade-runner> ,
+                 </films/science-fiction#entry-e-t-the-extra-terrestrial> ,
+                 </films/science-fiction#entry-metropolis> ,
+                 </films/science-fiction#entry-star-wars> ,
+                 </films/science-fiction#entry-terminator-2-judgment-day> ,
+                 </films/science-fiction#entry-the-day-the-earth-stood-still> ,
+                 </films/science-fiction#entry-the-matrix> .
+
+</films/science-fiction#entry-2001-a-space-odyssey> a graphlist:SelectionEntry ;
+    graphlist:entity </film/2001-a-space-odyssey#id> ;
+    graphlist:rationale "A 1968 science fiction epic directed by Stanley Kubrick, who won the Academy Award for its visual effects, selected for the National Film Registry in 1991."@en ;
+    graphlist:citation </films/science-fiction#citation-2001-a-space-odyssey-1> .
+
+</films/science-fiction#citation-2001-a-space-odyssey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey> ;
+    dcterms:title "2001: A Space Odyssey - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-alien> a graphlist:SelectionEntry ;
+    graphlist:entity </film/alien#id> ;
+    graphlist:rationale "A 1979 science fiction horror film directed by Ridley Scott that won the Academy Award for Best Visual Effects and a Hugo Award, and was selected for the National Film Registry in 2002."@en ;
+    graphlist:citation </films/science-fiction#citation-alien-1> .
+
+</films/science-fiction#citation-alien-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alien_(film)> ;
+    dcterms:title "Alien (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-arrival> a graphlist:SelectionEntry ;
+    graphlist:entity </film/arrival#id> ;
+    graphlist:rationale "A science fiction film that received eight nominations at the 89th Academy Awards, including Best Picture, and won Best Sound Editing."@en ;
+    graphlist:citation </films/science-fiction#citation-arrival-1> .
+
+</films/science-fiction#citation-arrival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arrival_(film)> ;
+    dcterms:title "Arrival (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-back-to-the-future> a graphlist:SelectionEntry ;
+    graphlist:entity </film/back-to-the-future#id> ;
+    graphlist:rationale "A 1985 science fiction film directed by Robert Zemeckis, selected for the National Film Registry in 2007."@en ;
+    graphlist:citation </films/science-fiction#citation-back-to-the-future-1> .
+
+</films/science-fiction#citation-back-to-the-future-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Back_to_the_Future> ;
+    dcterms:title "Back to the Future - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-blade-runner> a graphlist:SelectionEntry ;
+    graphlist:entity </film/blade-runner#id> ;
+    graphlist:rationale "A 1982 science fiction film directed by Ridley Scott, selected for preservation in the National Film Registry in 1993."@en ;
+    graphlist:citation </films/science-fiction#citation-blade-runner-1> .
+
+</films/science-fiction#citation-blade-runner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blade_Runner> ;
+    dcterms:title "Blade Runner - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-e-t-the-extra-terrestrial> a graphlist:SelectionEntry ;
+    graphlist:entity </film/e-t-the-extra-terrestrial#id> ;
+    graphlist:rationale "A 1982 science fiction film directed by Steven Spielberg that won four Academy Awards and was selected for the National Film Registry in 1994."@en ;
+    graphlist:citation </films/science-fiction#citation-e-t-the-extra-terrestrial-1> .
+
+</films/science-fiction#citation-e-t-the-extra-terrestrial-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial> ;
+    dcterms:title "E.T. the Extra-Terrestrial - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-metropolis> a graphlist:SelectionEntry ;
+    graphlist:entity </film/metropolis#id> ;
+    graphlist:rationale "A 1927 German expressionist silent film directed by Fritz Lang, among the first feature-length science fiction films and the first film inscribed on the Memory of the World International Register."@en ;
+    graphlist:citation </films/science-fiction#citation-metropolis-1> .
+
+</films/science-fiction#citation-metropolis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Metropolis_(1927_film)> ;
+    dcterms:title "Metropolis (1927 film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-star-wars> a graphlist:SelectionEntry ;
+    graphlist:entity </film/star-wars#id> ;
+    graphlist:rationale "A 1977 space opera written and directed by George Lucas, the first film in the franchise, which received six Academy Awards."@en ;
+    graphlist:citation </films/science-fiction#citation-star-wars-1> .
+
+</films/science-fiction#citation-star-wars-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Star_Wars_(film)> ;
+    dcterms:title "Star Wars (film) - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-terminator-2-judgment-day> a graphlist:SelectionEntry ;
+    graphlist:entity </film/terminator-2-judgment-day#id> ;
+    graphlist:rationale "A science fiction film seen as a major influence on visual effects, helping the move to computer-generated imagery, and selected for the National Film Registry in 2023."@en ;
+    graphlist:citation </films/science-fiction#citation-terminator-2-judgment-day-1> .
+
+</films/science-fiction#citation-terminator-2-judgment-day-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day> ;
+    dcterms:title "Terminator 2: Judgment Day - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-the-day-the-earth-stood-still> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-day-the-earth-stood-still#id> ;
+    graphlist:rationale "A science fiction film set in the Cold War, with a score by Bernard Herrmann, selected for the National Film Registry in 1995."@en ;
+    graphlist:citation </films/science-fiction#citation-the-day-the-earth-stood-still-1> .
+
+</films/science-fiction#citation-the-day-the-earth-stood-still-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still> ;
+    dcterms:title "The Day the Earth Stood Still - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .
+
+</films/science-fiction#entry-the-matrix> a graphlist:SelectionEntry ;
+    graphlist:entity </film/the-matrix#id> ;
+    graphlist:rationale "A 1999 science fiction action film by the Wachowskis that won four Academy Awards and was selected for the National Film Registry in 2012."@en ;
+    graphlist:citation </films/science-fiction#citation-the-matrix-1> .
+
+</films/science-fiction#citation-the-matrix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Matrix> ;
+    dcterms:title "The Matrix - Wikipedia" ;
+    graphlist:accessed "2026-12-26"^^xsd:date .

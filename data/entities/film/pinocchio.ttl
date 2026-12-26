@@ -1,0 +1,3 @@
+</film/pinocchio#id> a schema:Movie ;
+    schema:name "Pinocchio"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4341553> .

@@ -1,0 +1,4 @@
+</company/brf#id> a schema:Organization ;
+    schema:name "BRF"@en ;
+    schema:url <http://www.brf-br.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q899097> .

@@ -1,0 +1,3 @@
+</book/foundation#id> a schema:Book ;
+    schema:name "Foundation"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q753894> .

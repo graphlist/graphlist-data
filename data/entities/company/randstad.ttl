@@ -1,0 +1,4 @@
+</company/randstad#id> a schema:Organization ;
+    schema:name "Randstad"@en ;
+    schema:url <https://www.randstad.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q267840> .

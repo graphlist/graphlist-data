@@ -1,0 +1,104 @@
+</companies/cybersecurity#id> a graphlist:Category ;
+    skos:prefLabel "Cybersecurity Companies"@en ;
+    schema:description "Companies whose software and services protect networks, devices, cloud systems and user identities from attack."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software & IT services"@en ;
+    skos:closeMatch <http://data.europa.eu/cpv/cpv/48730000> , <http://data.europa.eu/cpv/cpv/48760000> ;
+    graphlist:memberType schema:Organization ;
+    skos:related </companies/ai#id> .
+
+</companies/cybersecurity#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/cybersecurity#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is protecting organizations from cyberattacks, with security products used across many countries and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    schema:lastReviewed "2026-12-10"^^xsd:date ;
+    graphlist:hasEntry </companies/cybersecurity#entry-check-point> ,
+                 </companies/cybersecurity#entry-crowdstrike> ,
+                 </companies/cybersecurity#entry-eset> ,
+                 </companies/cybersecurity#entry-fortinet> ,
+                 </companies/cybersecurity#entry-okta> ,
+                 </companies/cybersecurity#entry-palo-alto-networks> ,
+                 </companies/cybersecurity#entry-sentinelone> ,
+                 </companies/cybersecurity#entry-zscaler> .
+
+</companies/cybersecurity#entry-check-point> a graphlist:SelectionEntry ;
+    graphlist:entity </company/check-point#id> ;
+    graphlist:rationale "Its first product, FireWall-1, was built on stateful inspection, and it now sells network firewalls and security for cloud systems, devices and email."@en ;
+    graphlist:citation </companies/cybersecurity#citation-check-point-1> .
+
+</companies/cybersecurity#citation-check-point-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Check_Point> ;
+    dcterms:title "Check Point - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-crowdstrike> a graphlist:SelectionEntry ;
+    graphlist:entity </company/crowdstrike#id> ;
+    graphlist:rationale "Built its business on endpoint security, threat intelligence and cyberattack response, and joined the S&P 500 index in 2024."@en ;
+    graphlist:citation </companies/cybersecurity#citation-crowdstrike-1> .
+
+</companies/cybersecurity#citation-crowdstrike-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/CrowdStrike> ;
+    dcterms:title "CrowdStrike - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-eset> a graphlist:SelectionEntry ;
+    graphlist:entity </company/eset#id> ;
+    graphlist:rationale "Grew from the NOD antivirus software of 1987 into one of the largest cybersecurity companies headquartered in Europe, covering consumers and organizations."@en ;
+    graphlist:citation </companies/cybersecurity#citation-eset-1> .
+
+</companies/cybersecurity#citation-eset-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ESET> ;
+    dcterms:title "ESET - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-fortinet> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fortinet#id> ;
+    graphlist:rationale "Started with the FortiGate firewall, its main product, and added endpoint security, intrusion detection, wireless access points and sandboxing."@en ;
+    graphlist:citation </companies/cybersecurity#citation-fortinet-1> .
+
+</companies/cybersecurity#citation-fortinet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fortinet> ;
+    dcterms:title "Fortinet - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-okta> a graphlist:SelectionEntry ;
+    graphlist:entity </company/okta#id> ;
+    graphlist:rationale "Specializes in identity and access management: cloud software that controls how people sign in to the applications their companies use."@en ;
+    graphlist:citation </companies/cybersecurity#citation-okta-1> .
+
+</companies/cybersecurity#citation-okta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Okta,_Inc.> ;
+    dcterms:title "Okta, Inc. - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-palo-alto-networks> a graphlist:SelectionEntry ;
+    graphlist:entity </company/palo-alto-networks#id> ;
+    graphlist:rationale "Its firewall platform, extended to cloud security, serves over 70,000 organizations, and its Unit 42 team publishes threat research."@en ;
+    graphlist:citation </companies/cybersecurity#citation-palo-alto-networks-1> .
+
+</companies/cybersecurity#citation-palo-alto-networks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Palo_Alto_Networks> ;
+    dcterms:title "Palo Alto Networks - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-sentinelone> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sentinelone#id> ;
+    graphlist:rationale "Uses machine learning and behavioral AI to monitor personal computers, connected devices and cloud workloads for attacks."@en ;
+    graphlist:citation </companies/cybersecurity#citation-sentinelone-1> .
+
+</companies/cybersecurity#citation-sentinelone-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SentinelOne> ;
+    dcterms:title "SentinelOne - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .
+
+</companies/cybersecurity#entry-zscaler> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zscaler#id> ;
+    graphlist:rationale "A cloud security company whose services, delivered from the cloud, protect enterprise networks and the data that flows through them."@en ;
+    graphlist:citation </companies/cybersecurity#citation-zscaler-1> .
+
+</companies/cybersecurity#citation-zscaler-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zscaler> ;
+    dcterms:title "Zscaler - Wikipedia" ;
+    graphlist:accessed "2026-12-10"^^xsd:date .

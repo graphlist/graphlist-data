@@ -1,0 +1,5 @@
+</app/final-cut-pro#id> a schema:SoftwareApplication ;
+    schema:name "Final Cut Pro"@en ;
+    schema:url <http://www.apple.com/finalcutpro/> ;
+    schema:provider </company/apple#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q9587> .

@@ -1,0 +1,4 @@
+</company/spin-master#id> a schema:Organization ;
+    schema:name "Spin Master"@en ;
+    schema:url <https://www.spinmaster.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7577375> .

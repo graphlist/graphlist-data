@@ -1,0 +1,4 @@
+</company/ather-energy#id> a schema:Organization ;
+    schema:name "Ather Energy"@en ;
+    schema:url <https://www.atherenergy.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24946444> .

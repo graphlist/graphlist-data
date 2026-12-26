@@ -1,0 +1,3 @@
+</book/questionable-content#id> a schema:Book ;
+    schema:name "Questionable Content"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q474749> .

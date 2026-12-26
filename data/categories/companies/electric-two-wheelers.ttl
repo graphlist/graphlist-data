@@ -1,0 +1,70 @@
+</companies/electric-two-wheelers#id> a graphlist:Category ;
+    skos:prefLabel "Electric Scooter and Motorcycle Makers"@en ;
+    schema:description "Companies that make electric scooters, mopeds and motorcycles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:related </companies/electric-vehicles#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/electric-two-wheelers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/electric-two-wheelers#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is making electric scooters, mopeds or motorcycles, described as electric two-wheeler manufacturers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-19"^^xsd:date ;
+    schema:lastReviewed "2026-12-19"^^xsd:date ;
+    graphlist:hasEntry </companies/electric-two-wheelers#entry-ather-energy> ,
+                 </companies/electric-two-wheelers#entry-gogoro> ,
+                 </companies/electric-two-wheelers#entry-ola-electric> ,
+                 </companies/electric-two-wheelers#entry-yadea> ,
+                 </companies/electric-two-wheelers#entry-zero-motorcycles> .
+
+</companies/electric-two-wheelers#entry-ather-energy> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ather-energy#id> ;
+    graphlist:rationale "An Indian electric two-wheeler manufacturer headquartered in Bengaluru, founded by Tarun Mehta and Swapnil Jain in 2013, making electric scooters including the Ather 450 series."@en ;
+    graphlist:citation </companies/electric-two-wheelers#citation-ather-energy-1> .
+
+</companies/electric-two-wheelers#citation-ather-energy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ather_Energy> ;
+    dcterms:title "Ather Energy - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electric-two-wheelers#entry-gogoro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/gogoro#id> ;
+    graphlist:rationale "A Taiwanese company that developed a battery-swapping platform for urban electric two-wheel scooters and also makes its own electric scooters."@en ;
+    graphlist:citation </companies/electric-two-wheelers#citation-gogoro-1> .
+
+</companies/electric-two-wheelers#citation-gogoro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gogoro> ;
+    dcterms:title "Gogoro - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electric-two-wheelers#entry-ola-electric> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ola-electric#id> ;
+    graphlist:rationale "An Indian electric vehicle manufacturer headquartered in Bengaluru, founded in 2017 by Bhavish Aggarwal, that designs and manufactures electric two-wheelers."@en ;
+    graphlist:citation </companies/electric-two-wheelers#citation-ola-electric-1> .
+
+</companies/electric-two-wheelers#citation-ola-electric-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ola_Electric> ;
+    dcterms:title "Ola Electric - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electric-two-wheelers#entry-yadea> a graphlist:SelectionEntry ;
+    graphlist:entity </company/yadea#id> ;
+    graphlist:rationale "A Chinese manufacturer of electric bicycles, motorcycles and scooters headquartered in Wuxi, China."@en ;
+    graphlist:citation </companies/electric-two-wheelers#citation-yadea-1> .
+
+</companies/electric-two-wheelers#citation-yadea-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yadea> ;
+    dcterms:title "Yadea - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .
+
+</companies/electric-two-wheelers#entry-zero-motorcycles> a graphlist:SelectionEntry ;
+    graphlist:entity </company/zero-motorcycles#id> ;
+    graphlist:rationale "An American manufacturer of electric motorcycles, founded in 2006 by former NASA engineer Neal Saiki in Santa Cruz, California."@en ;
+    graphlist:citation </companies/electric-two-wheelers#citation-zero-motorcycles-1> .
+
+</companies/electric-two-wheelers#citation-zero-motorcycles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Zero_Motorcycles> ;
+    dcterms:title "Zero Motorcycles - Wikipedia" ;
+    graphlist:accessed "2026-12-19"^^xsd:date .

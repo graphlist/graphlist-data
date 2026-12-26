@@ -1,0 +1,92 @@
+</companies/it-services#id> a graphlist:Category ;
+    skos:prefLabel "IT Services Companies"@en ;
+    schema:description "Companies that build, run and advise on computer systems and software for other businesses and governments."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/technology#id> ;
+    graphlist:group "Software & IT services"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/6220> , <http://data.europa.eu/cpv/cpv/72220000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/it-services#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/it-services#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is information technology services, consulting and outsourcing for other organizations, among the largest in the world or their home country and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/it-services#entry-capgemini> ,
+                 </companies/it-services#entry-cognizant> ,
+                 </companies/it-services#entry-hcltech> ,
+                 </companies/it-services#entry-infosys> ,
+                 </companies/it-services#entry-ntt-data> ,
+                 </companies/it-services#entry-tcs> ,
+                 </companies/it-services#entry-wipro> .
+
+</companies/it-services#entry-capgemini> a graphlist:SelectionEntry ;
+    graphlist:entity </company/capgemini#id> ;
+    graphlist:rationale "A French information technology services and consulting company in Paris, established in 1974 by Serge Kampf as Sogeti, which acquired the engineering specialist Altran in 2019."@en ;
+    graphlist:citation </companies/it-services#citation-capgemini-1> .
+
+</companies/it-services#citation-capgemini-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Capgemini> ;
+    dcterms:title "Capgemini - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-cognizant> a graphlist:SelectionEntry ;
+    graphlist:entity </company/cognizant#id> ;
+    graphlist:rationale "An IT services and outsourcing company headquartered in Teaneck, New Jersey, founded in Chennai, India, in 1994 as an in-house technology unit of Dun & Bradstreet."@en ;
+    graphlist:citation </companies/it-services#citation-cognizant-1> .
+
+</companies/it-services#citation-cognizant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cognizant> ;
+    dcterms:title "Cognizant - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-hcltech> a graphlist:SelectionEntry ;
+    graphlist:entity </company/hcltech#id> ;
+    graphlist:rationale "An Indian technology company in Noida, spun out of HCL Group in 1991, with a presence in 60 countries and over 230,000 employees."@en ;
+    graphlist:citation </companies/it-services#citation-hcltech-1> .
+
+</companies/it-services#citation-hcltech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/HCLTech> ;
+    dcterms:title "HCLTech - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-infosys> a graphlist:SelectionEntry ;
+    graphlist:entity </company/infosys#id> ;
+    graphlist:rationale "An Indian technology company in Bengaluru, founded in 1981 by seven engineers, offering IT, business consulting and outsourcing services, and one of the Big Six Indian IT companies."@en ;
+    graphlist:citation </companies/it-services#citation-infosys-1> .
+
+</companies/it-services#citation-infosys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Infosys> ;
+    dcterms:title "Infosys - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-ntt-data> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ntt-data#id> ;
+    graphlist:rationale "A Japanese IT service and consulting company in Tokyo, spun off from NTT in 1988, and the largest of the IT services companies headquartered in Japan."@en ;
+    graphlist:citation </companies/it-services#citation-ntt-data-1> .
+
+</companies/it-services#citation-ntt-data-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/NTT_Data> ;
+    dcterms:title "NTT Data - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-tcs> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tcs#id> ;
+    graphlist:rationale "An Indian IT services and consulting company in Mumbai, part of the Tata Group, operating in 150 locations across 46 countries."@en ;
+    graphlist:citation </companies/it-services#citation-tcs-1> .
+
+</companies/it-services#citation-tcs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tata_Consultancy_Services> ;
+    dcterms:title "Tata Consultancy Services - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/it-services#entry-wipro> a graphlist:SelectionEntry ;
+    graphlist:entity </company/wipro#id> ;
+    graphlist:rationale "An Indian company in Bengaluru that provides information technology, consulting and business process services, and one of India's Big Six IT services companies."@en ;
+    graphlist:citation </companies/it-services#citation-wipro-1> .
+
+</companies/it-services#citation-wipro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wipro> ;
+    dcterms:title "Wipro - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

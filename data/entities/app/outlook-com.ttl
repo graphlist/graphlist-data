@@ -1,0 +1,5 @@
+</app/outlook-com#id> a schema:Service ;
+    schema:name "Outlook.com"@en ;
+    schema:url <https://outlook.live.com> ;
+    schema:provider </company/microsoft#id> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q219136> .

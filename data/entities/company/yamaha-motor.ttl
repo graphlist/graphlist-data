@@ -1,0 +1,4 @@
+</company/yamaha-motor#id> a schema:Organization ;
+    schema:name "Yamaha Motor"@en ;
+    schema:url <https://global.yamaha-motor.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q158888> .

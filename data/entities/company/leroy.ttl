@@ -1,0 +1,4 @@
+</company/leroy#id> a schema:Organization ;
+    schema:name "Lerøy Seafood Group"@en ;
+    schema:url <https://www.leroyseafood.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19379243> .

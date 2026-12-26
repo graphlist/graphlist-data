@@ -1,0 +1,147 @@
+</apps/social-media#id> a graphlist:Category ;
+    skos:prefLabel "Social Media Platforms"@en ;
+    schema:description "Social networks and platforms for sharing posts, photos and videos, including decentralized ones."@en ;
+    graphlist:topic </apps#id> ;
+    graphlist:group "Communication"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q3220391> ;
+    skos:related </apps/messaging#id> ;
+    graphlist:memberType schema:SoftwareApplication .
+
+</apps/social-media#selection> a graphlist:Selection ;
+    graphlist:forCategory </apps/social-media#id> ;
+    graphlist:inclusionCriteria "Social media and social networking platforms used in many countries, described as social networking or social media services in independent reference sources. Entries state facts only and do not rank or endorse platforms."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-21"^^xsd:date ;
+    schema:lastReviewed "2026-12-21"^^xsd:date ;
+    graphlist:hasEntry </apps/social-media#entry-bluesky> ,
+                 </apps/social-media#entry-facebook> ,
+                 </apps/social-media#entry-instagram> ,
+                 </apps/social-media#entry-linkedin> ,
+                 </apps/social-media#entry-mastodon> ,
+                 </apps/social-media#entry-pinterest> ,
+                 </apps/social-media#entry-reddit> ,
+                 </apps/social-media#entry-snapchat> ,
+                 </apps/social-media#entry-threads> ,
+                 </apps/social-media#entry-tiktok> ,
+                 </apps/social-media#entry-x> ,
+                 </apps/social-media#entry-youtube> .
+
+</apps/social-media#entry-bluesky> a graphlist:SelectionEntry ;
+    graphlist:entity </app/bluesky#id> ;
+    graphlist:rationale "An American microblogging social media service owned by Bluesky Social PBC and developed as a reference implementation of the AT Protocol."@en ;
+    graphlist:citation </apps/social-media#citation-bluesky-1> .
+
+</apps/social-media#citation-bluesky-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bluesky> ;
+    dcterms:title "Bluesky - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-facebook> a graphlist:SelectionEntry ;
+    graphlist:entity </app/facebook#id> ;
+    graphlist:rationale "A social networking service owned by Meta Platforms, founded in 2004 by Mark Zuckerberg with fellow Harvard College students."@en ;
+    graphlist:citation </apps/social-media#citation-facebook-1> .
+
+</apps/social-media#citation-facebook-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Facebook> ;
+    dcterms:title "Facebook - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-instagram> a graphlist:SelectionEntry ;
+    graphlist:entity </app/instagram#id> ;
+    graphlist:rationale "An American photo and short-form video sharing social networking service owned by Meta Platforms."@en ;
+    graphlist:citation </apps/social-media#citation-instagram-1> .
+
+</apps/social-media#citation-instagram-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Instagram> ;
+    dcterms:title "Instagram - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-linkedin> a graphlist:SelectionEntry ;
+    graphlist:entity </app/linkedin#id> ;
+    graphlist:rationale "An American business and employment-oriented social networking service owned by Microsoft, launched on May 5, 2003, by Reid Hoffman and Eric Ly."@en ;
+    graphlist:citation </apps/social-media#citation-linkedin-1> .
+
+</apps/social-media#citation-linkedin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/LinkedIn> ;
+    dcterms:title "LinkedIn - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-mastodon> a graphlist:SelectionEntry ;
+    graphlist:entity </app/mastodon#id> ;
+    graphlist:rationale "A free and open-source platform for decentralized social networking that runs as a federated network of independently managed servers, first released in 2016 by Eugen Rochko."@en ;
+    graphlist:citation </apps/social-media#citation-mastodon-1> .
+
+</apps/social-media#citation-mastodon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mastodon_(social_network)> ;
+    dcterms:title "Mastodon (social network) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-pinterest> a graphlist:SelectionEntry ;
+    graphlist:entity </app/pinterest#id> ;
+    graphlist:rationale "An American social media service for publishing and discovering information as digital pinboards, founded by Ben Silbermann, Paul Sciarra and Evan Sharp."@en ;
+    graphlist:citation </apps/social-media#citation-pinterest-1> .
+
+</apps/social-media#citation-pinterest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pinterest> ;
+    dcterms:title "Pinterest - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-reddit> a graphlist:SelectionEntry ;
+    graphlist:entity </app/reddit#id> ;
+    graphlist:rationale "An American social news website, forum and social media platform where users submit content that is voted up or down, organized into user-created communities."@en ;
+    graphlist:citation </apps/social-media#citation-reddit-1> .
+
+</apps/social-media#citation-reddit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Reddit> ;
+    dcterms:title "Reddit - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-snapchat> a graphlist:SelectionEntry ;
+    graphlist:entity </app/snapchat#id> ;
+    graphlist:rationale "An American multimedia social media and instant messaging app developed by Snap Inc., where pictures and messages are usually available only for a short time."@en ;
+    graphlist:citation </apps/social-media#citation-snapchat-1> .
+
+</apps/social-media#citation-snapchat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Snapchat> ;
+    dcterms:title "Snapchat - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-threads> a graphlist:SelectionEntry ;
+    graphlist:entity </app/threads#id> ;
+    graphlist:rationale "An American social media microblogging service operated by Meta Platforms under Instagram, launched in 2023."@en ;
+    graphlist:citation </apps/social-media#citation-threads-1> .
+
+</apps/social-media#citation-threads-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Threads_(social_network)> ;
+    dcterms:title "Threads (social network) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-tiktok> a graphlist:SelectionEntry ;
+    graphlist:entity </app/tiktok#id> ;
+    graphlist:rationale "A Chinese social networking service and short-form online video platform that hosts user-submitted videos, accessed through a mobile app or its website."@en ;
+    graphlist:citation </apps/social-media#citation-tiktok-1> .
+
+</apps/social-media#citation-tiktok-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/TikTok> ;
+    dcterms:title "TikTok - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-x> a graphlist:SelectionEntry ;
+    graphlist:entity </app/x#id> ;
+    graphlist:rationale "An American microblogging and social networking service, formerly known as Twitter, owned by X Corp., where users share short posts."@en ;
+    graphlist:citation </apps/social-media#citation-x-1> .
+
+</apps/social-media#citation-x-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/X_(social_network)> ;
+    dcterms:title "X (social network) - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .
+
+</apps/social-media#entry-youtube> a graphlist:SelectionEntry ;
+    graphlist:entity </app/youtube#id> ;
+    graphlist:rationale "An American online video-sharing platform owned by Google, founded on February 14, 2005, by Chad Hurley, Jawed Karim and Steve Chen."@en ;
+    graphlist:citation </apps/social-media#citation-youtube-1> .
+
+</apps/social-media#citation-youtube-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/YouTube> ;
+    dcterms:title "YouTube - Wikipedia" ;
+    graphlist:accessed "2026-12-21"^^xsd:date .

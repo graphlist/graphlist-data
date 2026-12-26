@@ -1,0 +1,4 @@
+</company/pirelli#id> a schema:Organization ;
+    schema:name "Pirelli"@en ;
+    schema:url <https://www.pirelli.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q207770> .

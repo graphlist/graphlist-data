@@ -1,0 +1,4 @@
+</company/metro#id> a schema:Organization ;
+    schema:name "Metro AG"@en ;
+    schema:url <https://www.metroag.de/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q169167> .

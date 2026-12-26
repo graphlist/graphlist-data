@@ -1,0 +1,4 @@
+</company/nucor#id> a schema:Organization ;
+    schema:name "Nucor"@en ;
+    schema:url <http://www.nucor.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1645081> .

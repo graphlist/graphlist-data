@@ -1,0 +1,4 @@
+</company/thai-union#id> a schema:Organization ;
+    schema:name "Thai Union Group"@en ;
+    schema:url <https://www.thaiunion.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7709167> .

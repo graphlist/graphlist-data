@@ -1,0 +1,4 @@
+</company/otis#id> a schema:Organization ;
+    schema:name "Otis"@en ;
+    schema:url <https://www.otis.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1134069> .

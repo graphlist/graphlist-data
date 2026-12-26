@@ -1,0 +1,4 @@
+</company/pentel#id> a schema:Organization ;
+    schema:name "Pentel"@en ;
+    schema:url <https://www.pentel.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q702754> .

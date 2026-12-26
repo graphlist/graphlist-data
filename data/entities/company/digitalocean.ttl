@@ -1,0 +1,4 @@
+</company/digitalocean#id> a schema:Organization ;
+    schema:name "DigitalOcean"@en ;
+    schema:url <https://www.digitalocean.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17052116> .

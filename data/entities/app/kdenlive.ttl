@@ -1,0 +1,4 @@
+</app/kdenlive#id> a schema:SoftwareApplication ;
+    schema:name "Kdenlive"@en ;
+    schema:url <https://www.kdenlive.org/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q572226> .

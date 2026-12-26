@@ -1,0 +1,102 @@
+</books/programming#id> a graphlist:Category ;
+    skos:prefLabel "Programming Books"@en ;
+    schema:description "Books that teach lasting programming skills, from first principles to building large systems."@en ;
+    graphlist:topic </books#id> ;
+    graphlist:group "Nonfiction"@en ;
+    graphlist:memberType schema:Book ;
+    skos:related </companies/ai#id> .
+
+</books/programming#selection> a graphlist:Selection ;
+    graphlist:forCategory </books/programming#id> ;
+    graphlist:inclusionCriteria "Books about programming or software engineering that are still widely recommended and taught many years after publication, and whose ideas do not depend on one passing tool."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-10-22"^^xsd:date ;
+    schema:lastReviewed "2026-12-12"^^xsd:date ;
+    graphlist:hasEntry </books/programming#entry-code-complete> ,
+                 </books/programming#entry-design-patterns> ,
+                 </books/programming#entry-designing-data-intensive-applications> ,
+                 </books/programming#entry-introduction-to-algorithms> ,
+                 </books/programming#entry-structure-and-interpretation-of-computer-programs> ,
+                 </books/programming#entry-the-c-programming-language> ,
+                 </books/programming#entry-the-mythical-man-month> ,
+                 </books/programming#entry-the-pragmatic-programmer> .
+
+</books/programming#entry-code-complete> a graphlist:SelectionEntry ;
+    graphlist:entity </book/code-complete#id> ;
+    graphlist:rationale "Steve McConnell's 1993 compendium of software construction techniques, from naming variables to deciding when to write a subroutine."@en ;
+    graphlist:citation </books/programming#citation-code-complete-1> .
+
+</books/programming#citation-code-complete-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Code_Complete> ;
+    dcterms:title "Code Complete - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-design-patterns> a graphlist:SelectionEntry ;
+    graphlist:entity </book/design-patterns#id> ;
+    graphlist:rationale "The 1994 \"Gang of Four\" book describing 23 classic design patterns, an important source for object-oriented design with over 500,000 copies sold."@en ;
+    graphlist:citation </books/programming#citation-design-patterns-1> .
+
+</books/programming#citation-design-patterns-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Design_Patterns> ;
+    dcterms:title "Design Patterns - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-designing-data-intensive-applications> a graphlist:SelectionEntry ;
+    graphlist:entity </book/designing-data-intensive-applications#id> ;
+    graphlist:rationale "Explains the trade-offs behind databases, replication and data streams clearly enough to guide real design decisions."@en ;
+    graphlist:citation </books/programming#citation-designing-data-intensive-applications-1> .
+
+</books/programming#citation-designing-data-intensive-applications-1> a graphlist:Citation ;
+    graphlist:source <https://dataintensive.net/> ;
+    dcterms:title "Designing Data-Intensive Applications (book website)" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-introduction-to-algorithms> a graphlist:SelectionEntry ;
+    graphlist:entity </book/introduction-to-algorithms#id> ;
+    graphlist:rationale "Known as CLRS, it is the leading algorithms text in universities, explaining each algorithm's design, mathematical properties and efficiency."@en ;
+    graphlist:citation </books/programming#citation-introduction-to-algorithms-1> .
+
+</books/programming#citation-introduction-to-algorithms-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Introduction_to_Algorithms> ;
+    dcterms:title "Introduction to Algorithms - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-structure-and-interpretation-of-computer-programs> a graphlist:SelectionEntry ;
+    graphlist:entity </book/structure-and-interpretation-of-computer-programs#id> ;
+    graphlist:rationale "The \"Wizard Book\" used for MIT's introductory computer science course from 1984 to 2007, teaching recursion, abstraction and modularity."@en ;
+    graphlist:citation </books/programming#citation-structure-and-interpretation-of-computer-programs-1> .
+
+</books/programming#citation-structure-and-interpretation-of-computer-programs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs> ;
+    dcterms:title "Structure and Interpretation of Computer Programs - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-the-c-programming-language> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-c-programming-language#id> ;
+    graphlist:rationale "Co-written by Dennis Ritchie, who designed C, it served for years as the language's de facto standard and is still widely read."@en ;
+    graphlist:citation </books/programming#citation-the-c-programming-language-1> .
+
+</books/programming#citation-the-c-programming-language-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_C_Programming_Language> ;
+    dcterms:title "The C Programming Language - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-the-mythical-man-month> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-mythical-man-month#id> ;
+    graphlist:rationale "Essays on why software projects run late, including the famous rule that adding people to a late project makes it later."@en ;
+    graphlist:citation </books/programming#citation-the-mythical-man-month-1> .
+
+</books/programming#citation-the-mythical-man-month-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Mythical_Man-Month> ;
+    dcterms:title "The Mythical Man-Month - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .
+
+</books/programming#entry-the-pragmatic-programmer> a graphlist:SelectionEntry ;
+    graphlist:entity </book/the-pragmatic-programmer#id> ;
+    graphlist:rationale "A collection of practical tips for working programmers that named or popularized ideas such as \"don't repeat yourself\" and rubber duck debugging."@en ;
+    graphlist:citation </books/programming#citation-the-pragmatic-programmer-1> .
+
+</books/programming#citation-the-pragmatic-programmer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Pragmatic_Programmer> ;
+    dcterms:title "The Pragmatic Programmer - Wikipedia" ;
+    graphlist:accessed "2026-12-12"^^xsd:date .

@@ -1,0 +1,4 @@
+</company/wm#id> a schema:Organization ;
+    schema:name "WM"@en ;
+    schema:url <https://www.wm.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2552219> .

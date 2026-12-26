@@ -1,0 +1,81 @@
+</companies/delivery#id> a graphlist:Category ;
+    skos:prefLabel "Courier and Parcel Delivery Companies"@en ;
+    schema:description "Companies that collect and deliver parcels and documents for businesses and people, across a country or around the world."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Logistics & delivery"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/5320> , <http://data.europa.eu/cpv/cpv/64120000> ;
+    graphlist:memberType schema:Organization .
+
+</companies/delivery#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/delivery#id> ;
+    graphlist:inclusionCriteria "Companies whose main business is courier, parcel or express delivery, among the largest in the world or in their home region and documented in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    schema:lastReviewed "2026-12-15"^^xsd:date ;
+    graphlist:hasEntry </companies/delivery#entry-dhl-group> ,
+                 </companies/delivery#entry-fedex> ,
+                 </companies/delivery#entry-inpost> ,
+                 </companies/delivery#entry-royal-mail> ,
+                 </companies/delivery#entry-sf-express> ,
+                 </companies/delivery#entry-ups> .
+
+</companies/delivery#entry-dhl-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/dhl-group#id> ;
+    graphlist:rationale "A German company in Bonn and one of the world's largest courier companies; its Deutsche Post division delivers 61 million letters a day in Germany."@en ;
+    graphlist:citation </companies/delivery#citation-dhl-group-1> .
+
+</companies/delivery#citation-dhl-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/DHL_Group> ;
+    dcterms:title "DHL Group - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/delivery#entry-fedex> a graphlist:SelectionEntry ;
+    graphlist:entity </company/fedex#id> ;
+    graphlist:rationale "An American company founded in 1971 as Federal Express, which began as an express delivery company in 1973 and now also offers freight, logistics and printing services."@en ;
+    graphlist:citation </companies/delivery#citation-fedex-1> .
+
+</companies/delivery#citation-fedex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/FedEx> ;
+    dcterms:title "FedEx - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/delivery#entry-inpost> a graphlist:SelectionEntry ;
+    graphlist:entity </company/inpost#id> ;
+    graphlist:rationale "A Polish logistics company in Kraków, founded in 2006, delivering through more than 20,000 parcel lockers and 18,000 pick-up and drop-off points."@en ;
+    graphlist:citation </companies/delivery#citation-inpost-1> .
+
+</companies/delivery#citation-inpost-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/InPost> ;
+    dcterms:title "InPost - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/delivery#entry-royal-mail> a graphlist:SelectionEntry ;
+    graphlist:entity </company/royal-mail#id> ;
+    graphlist:rationale "A British postal service and courier company that runs Royal Mail and Parcelforce Worldwide and delivers throughout the United Kingdom."@en ;
+    graphlist:citation </companies/delivery#citation-royal-mail-1> .
+
+</companies/delivery#citation-royal-mail-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Mail> ;
+    dcterms:title "Royal Mail - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/delivery#entry-sf-express> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sf-express#id> ;
+    graphlist:rationale "A Chinese delivery and logistics company based in Shenzhen and the largest courier in China, with its own fleet of cargo aircraft."@en ;
+    graphlist:citation </companies/delivery#citation-sf-express-1> .
+
+</companies/delivery#citation-sf-express-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SF_Express> ;
+    dcterms:title "SF Express - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .
+
+</companies/delivery#entry-ups> a graphlist:SelectionEntry ;
+    graphlist:entity </company/ups#id> ;
+    graphlist:rationale "An American company founded in 1907 and the largest courier company in the world by revenue, with about US$85 billion in revenue in 2020."@en ;
+    graphlist:citation </companies/delivery#citation-ups-1> .
+
+</companies/delivery#citation-ups-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/United_Parcel_Service> ;
+    dcterms:title "United Parcel Service - Wikipedia" ;
+    graphlist:accessed "2026-12-15"^^xsd:date .

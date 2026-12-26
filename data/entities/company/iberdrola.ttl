@@ -1,0 +1,4 @@
+</company/iberdrola#id> a schema:Organization ;
+    schema:name "Iberdrola"@en ;
+    schema:url <https://www.iberdrola.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1437502> .

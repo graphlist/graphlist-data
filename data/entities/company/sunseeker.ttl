@@ -1,0 +1,4 @@
+</company/sunseeker#id> a schema:Organization ;
+    schema:name "Sunseeker"@en ;
+    schema:url <http://www.sunseeker.com> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q658469> .

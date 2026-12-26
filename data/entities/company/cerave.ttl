@@ -1,0 +1,4 @@
+</company/cerave#id> a schema:Organization ;
+    schema:name "CeraVe"@en ;
+    schema:url <https://www.cerave.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23731275> .

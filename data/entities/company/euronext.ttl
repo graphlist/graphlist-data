@@ -1,0 +1,4 @@
+</company/euronext#id> a schema:Organization ;
+    schema:name "Euronext"@en ;
+    schema:url <https://www.euronext.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q842108> .

@@ -1,0 +1,4 @@
+</company/the-realreal#id> a schema:Organization ;
+    schema:name "The RealReal"@en ;
+    schema:url <http://www.therealreal.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65090792> .

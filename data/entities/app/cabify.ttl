@@ -1,0 +1,4 @@
+</app/cabify#id> a schema:Service ;
+    schema:name "Cabify"@en ;
+    schema:url <https://cabify.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26235033> .

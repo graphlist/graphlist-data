@@ -1,0 +1,4 @@
+</company/colliers#id> a schema:Organization ;
+    schema:name "Colliers"@en ;
+    schema:url <http://www.colliers.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5147194> .

@@ -1,0 +1,3 @@
+</book/the-great-railway-bazaar#id> a schema:Book ;
+    schema:name "The Great Railway Bazaar"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7737904> .

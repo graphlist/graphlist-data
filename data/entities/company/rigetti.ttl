@@ -1,0 +1,4 @@
+</company/rigetti#id> a schema:Organization ;
+    schema:name "Rigetti Computing"@en ;
+    schema:url <http://rigetti.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q38819634> .

@@ -1,0 +1,4 @@
+</company/moroccanoil#id> a schema:Organization ;
+    schema:name "Moroccanoil"@en ;
+    schema:url <https://www.moroccanoil.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23731014> .

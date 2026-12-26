@@ -1,0 +1,4 @@
+</company/heathrow-airport-holdings#id> a schema:Organization ;
+    schema:name "Heathrow Airport Holdings"@en ;
+    schema:url <https://heathrow.com/company> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q795363> .

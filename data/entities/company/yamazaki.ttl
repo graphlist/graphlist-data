@@ -1,0 +1,4 @@
+</company/yamazaki#id> a schema:Organization ;
+    schema:name "Yamazaki"@en ;
+    schema:url <https://www.suntory.com/factory/yamazaki/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1417541> .

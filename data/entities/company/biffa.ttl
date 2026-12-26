@@ -1,0 +1,4 @@
+</company/biffa#id> a schema:Organization ;
+    schema:name "Biffa"@en ;
+    schema:url <https://www.biffa.co.uk/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4904749> .

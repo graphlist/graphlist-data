@@ -1,0 +1,81 @@
+</companies/kitchen-appliances#id> a graphlist:Category ;
+    skos:prefLabel "Kitchen Appliance Brands"@en ;
+    schema:description "Brands that make mixers, blenders, cookers and other small appliances for home kitchens."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/consumer-and-retail#id> ;
+    graphlist:group "Home & kitchen"@en ;
+    skos:related </companies/home-appliances#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/kitchen-appliances#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/kitchen-appliances#id> ;
+    graphlist:inclusionCriteria "Brands that make small kitchen appliances sold in many countries, described as kitchen appliance makers or brands in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/kitchen-appliances#entry-breville> ,
+                 </companies/kitchen-appliances#entry-instant-pot> ,
+                 </companies/kitchen-appliances#entry-kenwood> ,
+                 </companies/kitchen-appliances#entry-kitchenaid> ,
+                 </companies/kitchen-appliances#entry-sharkninja> ,
+                 </companies/kitchen-appliances#entry-vitamix> .
+
+</companies/kitchen-appliances#entry-breville> a graphlist:SelectionEntry ;
+    graphlist:entity </company/breville#id> ;
+    graphlist:rationale "An Australian multinational manufacturer and marketer of home appliances, headquartered in Alexandria, New South Wales."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-breville-1> .
+
+</companies/kitchen-appliances#citation-breville-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Breville_Group> ;
+    dcterms:title "Breville Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/kitchen-appliances#entry-instant-pot> a graphlist:SelectionEntry ;
+    graphlist:entity </company/instant-pot#id> ;
+    graphlist:rationale "A brand of automated multicookers made by Instant Pot Brands and owned by the private equity firm Centre Lane Partners."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-instant-pot-1> .
+
+</companies/kitchen-appliances#citation-instant-pot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Instant_Pot> ;
+    dcterms:title "Instant Pot - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/kitchen-appliances#entry-kenwood> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kenwood#id> ;
+    graphlist:rationale "A British kitchen appliances maker in Havant, Hampshire, founded in 1947 by Kenneth Maynard Wood."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-kenwood-1> .
+
+</companies/kitchen-appliances#citation-kenwood-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kenwood_Limited> ;
+    dcterms:title "Kenwood Limited - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/kitchen-appliances#entry-kitchenaid> a graphlist:SelectionEntry ;
+    graphlist:entity </company/kitchenaid#id> ;
+    graphlist:rationale "An American home appliance brand owned by Whirlpool Corporation, started in 1919 by The Hobart Manufacturing Company to produce stand mixers."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-kitchenaid-1> .
+
+</companies/kitchen-appliances#citation-kitchenaid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KitchenAid> ;
+    dcterms:title "KitchenAid - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/kitchen-appliances#entry-sharkninja> a graphlist:SelectionEntry ;
+    graphlist:entity </company/sharkninja#id> ;
+    graphlist:rationale "An American product design and technology company in Needham, Massachusetts, founded in 1994, with a portfolio spanning 35 household sub-categories."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-sharkninja-1> .
+
+</companies/kitchen-appliances#citation-sharkninja-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SharkNinja> ;
+    dcterms:title "SharkNinja - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/kitchen-appliances#entry-vitamix> a graphlist:SelectionEntry ;
+    graphlist:entity </company/vitamix#id> ;
+    graphlist:rationale "An American company, founded in 1921, that makes commercial and residential blenders."@en ;
+    graphlist:citation </companies/kitchen-appliances#citation-vitamix-1> .
+
+</companies/kitchen-appliances#citation-vitamix-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vitamix> ;
+    dcterms:title "Vitamix - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

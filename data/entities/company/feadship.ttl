@@ -1,0 +1,4 @@
+</company/feadship#id> a schema:Organization ;
+    schema:name "Feadship"@en ;
+    schema:url <https://www.feadship.nl/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2688471> .

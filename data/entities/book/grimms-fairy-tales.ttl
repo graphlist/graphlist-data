@@ -1,0 +1,3 @@
+</book/grimms-fairy-tales#id> a schema:Book ;
+    schema:name "Grimms' Fairy Tales"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q163027> .

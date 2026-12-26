@@ -1,0 +1,4 @@
+</app/indrive#id> a schema:Service ;
+    schema:name "inDrive"@en ;
+    schema:url <https://indrive.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29960503> .

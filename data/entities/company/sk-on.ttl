@@ -1,0 +1,4 @@
+</company/sk-on#id> a schema:Organization ;
+    schema:name "SK On"@en ;
+    schema:url <https://www.skon.com/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131187782> .

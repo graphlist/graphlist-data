@@ -1,0 +1,3 @@
+</book/memoirs-of-hadrian#id> a schema:Book ;
+    schema:name "Memoirs of Hadrian"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1233795> .

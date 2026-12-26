@@ -1,0 +1,93 @@
+</companies/truck-makers#id> a graphlist:Category ;
+    skos:prefLabel "Truck Makers"@en ;
+    schema:description "Manufacturers of heavy trucks, buses and other commercial vehicles."@en ;
+    graphlist:topic </companies#id> ;
+    graphlist:sector </companies/transport-and-logistics#id> ;
+    graphlist:group "Automotive"@en ;
+    skos:closeMatch <http://data.europa.eu/ux2/nace2.1/2910> ;
+    skos:related </companies/car-makers#id> ;
+    graphlist:memberType schema:Organization .
+
+</companies/truck-makers#selection> a graphlist:Selection ;
+    graphlist:forCategory </companies/truck-makers#id> ;
+    graphlist:inclusionCriteria "Manufacturers of trucks and commercial vehicles sold in many countries, described as truck or commercial vehicle makers in independent reference sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-16"^^xsd:date ;
+    schema:lastReviewed "2026-12-16"^^xsd:date ;
+    graphlist:hasEntry </companies/truck-makers#entry-daimler-truck> ,
+                 </companies/truck-makers#entry-iveco> ,
+                 </companies/truck-makers#entry-paccar> ,
+                 </companies/truck-makers#entry-scania> ,
+                 </companies/truck-makers#entry-tata-motors> ,
+                 </companies/truck-makers#entry-traton> ,
+                 </companies/truck-makers#entry-volvo-group> .
+
+</companies/truck-makers#entry-daimler-truck> a graphlist:SelectionEntry ;
+    graphlist:entity </company/daimler-truck#id> ;
+    graphlist:rationale "A commercial vehicle manufacturer with over 35 main locations worldwide and approximately 100,000 employees."@en ;
+    graphlist:citation </companies/truck-makers#citation-daimler-truck-1> .
+
+</companies/truck-makers#citation-daimler-truck-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Daimler_Truck> ;
+    dcterms:title "Daimler Truck - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-iveco> a graphlist:SelectionEntry ;
+    graphlist:entity </company/iveco#id> ;
+    graphlist:rationale "The holding company of the Italian commercial vehicle maker Iveco, spun off from CNH Industrial on 1 January 2022."@en ;
+    graphlist:citation </companies/truck-makers#citation-iveco-1> .
+
+</companies/truck-makers#citation-iveco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Iveco> ;
+    dcterms:title "Iveco - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-paccar> a graphlist:SelectionEntry ;
+    graphlist:entity </company/paccar#id> ;
+    graphlist:rationale "An American maker of heavy-duty trucks in Bellevue, Washington, whose subsidiaries include Kenworth, Peterbilt and DAF Trucks."@en ;
+    graphlist:citation </companies/truck-makers#citation-paccar-1> .
+
+</companies/truck-makers#citation-paccar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Paccar> ;
+    dcterms:title "Paccar - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-scania> a graphlist:SelectionEntry ;
+    graphlist:entity </company/scania#id> ;
+    graphlist:rationale "A Swedish manufacturer of heavy trucks, buses and engines in Södertälje, which delivered 94,073 vehicles in 2025."@en ;
+    graphlist:citation </companies/truck-makers#citation-scania-1> .
+
+</companies/truck-makers#citation-scania-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Scania_AB> ;
+    dcterms:title "Scania AB - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-tata-motors> a graphlist:SelectionEntry ;
+    graphlist:entity </company/tata-motors#id> ;
+    graphlist:rationale "An Indian multinational commercial vehicle manufacturer in Mumbai and part of the Tata Group, created by a demerger that took effect in October 2025."@en ;
+    graphlist:citation </companies/truck-makers#citation-tata-motors-1> .
+
+</companies/truck-makers#citation-tata-motors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tata_Motors> ;
+    dcterms:title "Tata Motors - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-traton> a graphlist:SelectionEntry ;
+    graphlist:entity </company/traton#id> ;
+    graphlist:rationale "A subsidiary of the Volkswagen Group, formerly Volkswagen Truck & Bus, whose brands include Scania, MAN and International."@en ;
+    graphlist:citation </companies/truck-makers#citation-traton-1> .
+
+</companies/truck-makers#citation-traton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Traton> ;
+    dcterms:title "Traton - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .
+
+</companies/truck-makers#entry-volvo-group> a graphlist:SelectionEntry ;
+    graphlist:entity </company/volvo-group#id> ;
+    graphlist:rationale "A Swedish multinational manufacturing company founded in 1927 and listed on the Stockholm Stock Exchange since 1935."@en ;
+    graphlist:citation </companies/truck-makers#citation-volvo-group-1> .
+
+</companies/truck-makers#citation-volvo-group-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Volvo_Group> ;
+    dcterms:title "Volvo Group - Wikipedia" ;
+    graphlist:accessed "2026-12-16"^^xsd:date .

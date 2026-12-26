@@ -1,0 +1,4 @@
+</company/ana#id> a schema:Organization ;
+    schema:name "All Nippon Airways"@en ;
+    schema:url <https://www.ana.co.jp/> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q204284> .

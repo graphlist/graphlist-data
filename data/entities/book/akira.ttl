@@ -1,0 +1,3 @@
+</book/akira#id> a schema:Book ;
+    schema:name "Akira"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q91486> .
