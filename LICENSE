@@ -1,20 +1,44 @@
-Graphlist — Data Repository licensing
+Graphlist — licensing of this repository
 
 1. Data and vocabulary (data/, ontology/)
 
    Licensed under the Creative Commons Attribution 4.0 International
    License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-   Attribution text: "Data from graphlist.net, licensed CC BY 4.0"
-   (placeholder domain; final text set before public launch)
+   Credit: "Data from Graphlist, licensed CC BY 4.0", with a link to
+   https://graphlist.net where possible.
 
-   The license covers content authored for Graphlist. It does not extend to
+   The license covers content authored for Graphlist: the lists, their
+   inclusion criteria, reasons and descriptions. It does not extend to
    third-party material referenced by IRI, including source documents
-   and images, which remain under their own owners' terms.
+   and images, which remain under their own owners' terms. Facts copied
+   from Wikidata (facts/wikidata.json) are CC0, as published by Wikidata.
 
 2. Tooling and configuration (tools/, shapes/, schemas/, config/,
-   examples/, .github/)
+   examples/, vendor/, .github/)
 
-   License pending. To be chosen before this repository is made public
-   (see "Making the Data_Repository public" in the requirements).
-   Until then, all rights reserved.
+   MIT License
+
+   Copyright (c) 2026 Marius Pui
+
+   Permission is hereby granted, free of charge, to any person obtaining a
+   copy of this software and associated documentation files (the
+   "Software"), to deal in the Software without restriction, including
+   without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to
+   permit persons to whom the Software is furnished to do so, subject to
+   the following conditions:
+
+   The above copyright notice and this permission notice shall be included
+   in all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+   The Schema.org class hierarchy in vendor/ is derived from Schema.org
+   (https://schema.org), which is licensed CC BY-SA 3.0.
