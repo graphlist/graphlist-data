@@ -1,0 +1,4 @@
+# GitHub's language bar (Linguist) skips "data" languages such as Turtle by default,
+# so this repository showed as TypeScript although it is mostly RDF data.
+# Count the Turtle files, which hold the lists, picks, vocabulary and shapes.
+*.ttl linguist-detectable=true
