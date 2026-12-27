@@ -23,6 +23,7 @@ The data behind [Graphlist](https://graphlist.net): curated best-of lists, liste
 | `schemas/` | JSON Schemas for the validation reports |
 | `vendor/` | Pinned Schema.org class hierarchy, used only for validation |
 | `examples/sparql/` | Example queries shown on the SPARQL form |
+| `history/` | `entity-dates.json`: each thing file's last change date from before this repository was re-created on 2026-12-26, so page dates stay true. Generated; never edit by hand |
 | `tools/` | Loader, validator and maintenance commands (`@graphlist/tools`) |
 
 ## Setup
