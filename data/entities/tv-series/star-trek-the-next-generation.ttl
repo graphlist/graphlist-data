@@ -1,0 +1,3 @@
+</tv-series/star-trek-the-next-generation#id> a schema:TVSeries ;
+    schema:name "Star Trek: The Next Generation"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16290> .

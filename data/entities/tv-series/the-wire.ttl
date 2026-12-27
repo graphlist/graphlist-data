@@ -1,0 +1,3 @@
+</tv-series/the-wire#id> a schema:TVSeries ;
+    schema:name "The Wire"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q478360> .

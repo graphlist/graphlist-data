@@ -1,0 +1,147 @@
+</series/comedy#id> a graphlist:Category ;
+    skos:prefLabel "Comedy Series"@en ;
+    schema:description "Sitcoms and comedy series that won major television awards such as the Emmy for Outstanding Comedy Series or a BAFTA."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q9335576> ;
+    skos:related </films/comedy#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/comedy#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/comedy#id> ;
+    graphlist:inclusionCriteria "Television comedy series and sitcoms recognized after their first seasons, with major awards (such as the Primetime Emmy for Outstanding Comedy Series, the Golden Globe or the British Academy Television Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/comedy#entry-30-rock> ,
+                 </series/comedy#entry-abbott-elementary> ,
+                 </series/comedy#entry-arrested-development> ,
+                 </series/comedy#entry-cheers> ,
+                 </series/comedy#entry-fawlty-towers> ,
+                 </series/comedy#entry-fleabag> ,
+                 </series/comedy#entry-frasier> ,
+                 </series/comedy#entry-hacks> ,
+                 </series/comedy#entry-ted-lasso> ,
+                 </series/comedy#entry-the-mary-tyler-moore-show> ,
+                 </series/comedy#entry-the-office> ,
+                 </series/comedy#entry-veep> .
+
+</series/comedy#entry-30-rock> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/30-rock#id> ;
+    graphlist:rationale "A satirical sitcom created by Tina Fey that won the Primetime Emmy Award for Outstanding Comedy Series in 2007, 2008 and 2009."@en ;
+    graphlist:citation </series/comedy#citation-30-rock-1> .
+
+</series/comedy#citation-30-rock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/30_Rock> ;
+    dcterms:title "30 Rock - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-abbott-elementary> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/abbott-elementary#id> ;
+    graphlist:rationale "A mockumentary sitcom created by Quinta Brunson for ABC, which won the Golden Globe Award for Best Television Series – Musical or Comedy in 2023."@en ;
+    graphlist:citation </series/comedy#citation-abbott-elementary-1> .
+
+</series/comedy#citation-abbott-elementary-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Abbott_Elementary> ;
+    dcterms:title "Abbott Elementary - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-arrested-development> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/arrested-development#id> ;
+    graphlist:rationale "A satirical sitcom created by Mitchell Hurwitz about the dysfunctional Bluth family, which won six Primetime Emmy Awards and a Golden Globe Award."@en ;
+    graphlist:citation </series/comedy#citation-arrested-development-1> .
+
+</series/comedy#citation-arrested-development-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arrested_Development> ;
+    dcterms:title "Arrested Development - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-cheers> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/cheers#id> ;
+    graphlist:rationale "A sitcom that aired on NBC for eleven seasons, nominated for Outstanding Comedy Series in every season, which earned 28 Primetime Emmy Awards from a record of 117 nominations."@en ;
+    graphlist:citation </series/comedy#citation-cheers-1> .
+
+</series/comedy#citation-cheers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cheers> ;
+    dcterms:title "Cheers - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-fawlty-towers> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/fawlty-towers#id> ;
+    graphlist:rationale "A British sitcom written by John Cleese and Connie Booth, which won the British Academy Television Award for Best Scripted Comedy in 1976 and 1980."@en ;
+    graphlist:citation </series/comedy#citation-fawlty-towers-1> .
+
+</series/comedy#citation-fawlty-towers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fawlty_Towers> ;
+    dcterms:title "Fawlty Towers - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-fleabag> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/fleabag#id> ;
+    graphlist:rationale "A British tragicomedy created and written by Phoebe Waller-Bridge, whose second series won the Primetime Emmy Awards for Outstanding Comedy Series, Outstanding Lead Actress and Outstanding Writing."@en ;
+    graphlist:citation </series/comedy#citation-fleabag-1> .
+
+</series/comedy#citation-fleabag-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fleabag> ;
+    dcterms:title "Fleabag - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-frasier> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/frasier#id> ;
+    graphlist:rationale "A sitcom broadcast on NBC for eleven seasons, which won 37 Primetime Emmy Awards and the Emmy for Outstanding Comedy Series for five consecutive years."@en ;
+    graphlist:citation </series/comedy#citation-frasier-1> .
+
+</series/comedy#citation-frasier-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Frasier> ;
+    dcterms:title "Frasier - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-hacks> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/hacks#id> ;
+    graphlist:rationale "A comedy drama created by Lucia Aniello, Paul W. Downs and Jen Statsky that won the Primetime Emmy Award for Outstanding Comedy Series for its third season."@en ;
+    graphlist:citation </series/comedy#citation-hacks-1> .
+
+</series/comedy#citation-hacks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hacks_(TV_series)> ;
+    dcterms:title "Hacks (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-ted-lasso> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/ted-lasso#id> ;
+    graphlist:rationale "A sports comedy-drama whose first season received 20 Primetime Emmy nominations, the most for a first-season comedy, and which won Outstanding Comedy Series in 2021."@en ;
+    graphlist:citation </series/comedy#citation-ted-lasso-1> .
+
+</series/comedy#citation-ted-lasso-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ted_Lasso> ;
+    dcterms:title "Ted Lasso - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-the-mary-tyler-moore-show> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-mary-tyler-moore-show#id> ;
+    graphlist:rationale "A sitcom created by James L. Brooks and Allan Burns, which earned 29 Primetime Emmy Awards, including Outstanding Comedy Series three years in a row."@en ;
+    graphlist:citation </series/comedy#citation-the-mary-tyler-moore-show-1> .
+
+</series/comedy#citation-the-mary-tyler-moore-show-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Mary_Tyler_Moore_Show> ;
+    dcterms:title "The Mary Tyler Moore Show - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-the-office> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-office#id> ;
+    graphlist:rationale "A mockumentary sitcom adapted for NBC by Greg Daniels from the BBC series, which won a Peabody Award in 2006 and the Primetime Emmy for Outstanding Comedy Series."@en ;
+    graphlist:citation </series/comedy#citation-the-office-1> .
+
+</series/comedy#citation-the-office-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Office_(American_TV_series)> ;
+    dcterms:title "The Office (American TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/comedy#entry-veep> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/veep#id> ;
+    graphlist:rationale "A political satire created by Armando Iannucci for HBO, which won the Primetime Emmy Award for Outstanding Comedy Series for its fourth, fifth and sixth seasons."@en ;
+    graphlist:citation </series/comedy#citation-veep-1> .
+
+</series/comedy#citation-veep-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Veep> ;
+    dcterms:title "Veep - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

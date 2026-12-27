@@ -1,0 +1,3 @@
+</tv-series/game-of-thrones#id> a schema:TVSeries ;
+    schema:name "Game of Thrones"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q23572> .

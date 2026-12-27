@@ -1,0 +1,3 @@
+</tv-series/better-call-saul#id> a schema:TVSeries ;
+    schema:name "Better Call Saul"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14925221> .

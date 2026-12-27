@@ -1,0 +1,3 @@
+</tv-series/squid-game#id> a schema:TVSeries ;
+    schema:name "Squid Game"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106582931> .

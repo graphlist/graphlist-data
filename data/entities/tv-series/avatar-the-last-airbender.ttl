@@ -1,0 +1,3 @@
+</tv-series/avatar-the-last-airbender#id> a schema:TVSeries ;
+    schema:name "Avatar: The Last Airbender"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11572> .

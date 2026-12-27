@@ -1,0 +1,3 @@
+</tv-series/the-last-dance#id> a schema:TVSeries ;
+    schema:name "The Last Dance"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q85807688> .

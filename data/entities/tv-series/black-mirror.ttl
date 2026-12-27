@@ -1,0 +1,3 @@
+</tv-series/black-mirror#id> a schema:TVSeries ;
+    schema:name "Black Mirror"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q558112> .

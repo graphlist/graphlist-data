@@ -1,0 +1,3 @@
+</tv-series/baby-reindeer#id> a schema:TVSeries ;
+    schema:name "Baby Reindeer"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q115516641> .

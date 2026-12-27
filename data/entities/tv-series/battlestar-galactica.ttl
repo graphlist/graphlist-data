@@ -1,0 +1,3 @@
+</tv-series/battlestar-galactica#id> a schema:TVSeries ;
+    schema:name "Battlestar Galactica"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q237072> .

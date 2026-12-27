@@ -1,0 +1,3 @@
+</tv-series/adventure-time#id> a schema:TVSeries ;
+    schema:name "Adventure Time"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53093> .

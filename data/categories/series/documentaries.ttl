@@ -1,0 +1,103 @@
+</series/documentaries#id> a graphlist:Category ;
+    skos:prefLabel "Documentary Series"@en ;
+    schema:description "Documentary and nature series that won major awards such as the Emmy, the Peabody or the BAFTA."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "Documentary and nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q133731271> ;
+    skos:related </films/documentaries#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/documentaries#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/documentaries#id> ;
+    graphlist:inclusionCriteria "Documentary and nonfiction television series recognized after release, with major awards (such as the Primetime Emmy, the Peabody Award or the British Academy Television Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/documentaries#entry-cosmos-a-personal-voyage> ,
+                 </series/documentaries#entry-eyes-on-the-prize> ,
+                 </series/documentaries#entry-making-a-murderer> ,
+                 </series/documentaries#entry-planet-earth> ,
+                 </series/documentaries#entry-the-blue-planet> ,
+                 </series/documentaries#entry-the-civil-war> ,
+                 </series/documentaries#entry-the-last-dance> ,
+                 </series/documentaries#entry-wild-wild-country> .
+
+</series/documentaries#entry-cosmos-a-personal-voyage> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/cosmos-a-personal-voyage#id> ;
+    graphlist:rationale "A 1980 science documentary series presented by Carl Sagan, first broadcast by PBS, which won two Emmys and a Peabody Award."@en ;
+    graphlist:citation </series/documentaries#citation-cosmos-a-personal-voyage-1> .
+
+</series/documentaries#citation-cosmos-a-personal-voyage-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cosmos:_A_Personal_Voyage> ;
+    dcterms:title "Cosmos: A Personal Voyage - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-eyes-on-the-prize> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/eyes-on-the-prize#id> ;
+    graphlist:rationale "A documentary series about the civil rights movement in the United States, aired on PBS, which won a number of Emmy Awards and Peabody Awards and was nominated for an Academy Award."@en ;
+    graphlist:citation </series/documentaries#citation-eyes-on-the-prize-1> .
+
+</series/documentaries#citation-eyes-on-the-prize-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eyes_on_the_Prize> ;
+    dcterms:title "Eyes on the Prize - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-making-a-murderer> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/making-a-murderer#id> ;
+    graphlist:rationale "A true crime documentary series written and directed by Laura Ricciardi and Moira Demos for Netflix, which won four Primetime Emmy Awards in 2016."@en ;
+    graphlist:citation </series/documentaries#citation-making-a-murderer-1> .
+
+</series/documentaries#citation-making-a-murderer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Making_a_Murderer> ;
+    dcterms:title "Making a Murderer - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-planet-earth> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/planet-earth#id> ;
+    graphlist:rationale "A 2006 nature documentary series from the BBC Natural History Unit, the first filmed in high definition, which received four Emmy Awards and a Peabody Award."@en ;
+    graphlist:citation </series/documentaries#citation-planet-earth-1> .
+
+</series/documentaries#citation-planet-earth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)> ;
+    dcterms:title "Planet Earth (2006 TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-the-blue-planet> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-blue-planet#id> ;
+    graphlist:rationale "A British nature documentary series on the natural history of the oceans, from the BBC Natural History Unit, which won a number of Emmy and BAFTA TV awards."@en ;
+    graphlist:citation </series/documentaries#citation-the-blue-planet-1> .
+
+</series/documentaries#citation-the-blue-planet-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Blue_Planet> ;
+    dcterms:title "The Blue Planet - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-the-civil-war> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-civil-war#id> ;
+    graphlist:rationale "A 1990 documentary miniseries created by Ken Burns about the American Civil War, the first broadcast to air on PBS for five consecutive nights, awarded more than 40 major honors."@en ;
+    graphlist:citation </series/documentaries#citation-the-civil-war-1> .
+
+</series/documentaries#citation-the-civil-war-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)> ;
+    dcterms:title "The Civil War (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-the-last-dance> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-last-dance#id> ;
+    graphlist:rationale "A 2020 sports documentary miniseries about Michael Jordan’s career, which won the Primetime Emmy Award for Outstanding Documentary or Nonfiction Series."@en ;
+    graphlist:citation </series/documentaries#citation-the-last-dance-1> .
+
+</series/documentaries#citation-the-last-dance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Last_Dance_(miniseries)> ;
+    dcterms:title "The Last Dance (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/documentaries#entry-wild-wild-country> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/wild-wild-country#id> ;
+    graphlist:rationale "A Netflix documentary series about the Rajneeshpuram community in Oregon, which premiered at the Sundance Film Festival and won the Primetime Emmy Award for Outstanding Documentary or Nonfiction Series."@en ;
+    graphlist:citation </series/documentaries#citation-wild-wild-country-1> .
+
+</series/documentaries#citation-wild-wild-country-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wild_Wild_Country> ;
+    dcterms:title "Wild Wild Country - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

@@ -1,0 +1,3 @@
+</tv-series/i-may-destroy-you#id> a schema:TVSeries ;
+    schema:name "I May Destroy You"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96079649> .

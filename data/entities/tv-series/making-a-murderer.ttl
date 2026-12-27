@@ -1,0 +1,3 @@
+</tv-series/making-a-murderer#id> a schema:TVSeries ;
+    schema:name "Making a Murderer"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21784198> .

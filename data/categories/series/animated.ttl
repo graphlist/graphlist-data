@@ -1,0 +1,147 @@
+</series/animated#id> a graphlist:Category ;
+    skos:prefLabel "Animated Series"@en ;
+    schema:description "Animated series, for adults and families, that won major awards such as the Emmy for Outstanding Animated Program, the Annie or the Peabody."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "Animation"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q117467246> ;
+    skos:related </films/animated#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/animated#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/animated#id> ;
+    graphlist:inclusionCriteria "Animated television series recognized after their first seasons, with major awards (such as the Primetime Emmy for Outstanding Animated Program, the Annie Award or the Peabody Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/animated#entry-adventure-time> ,
+                 </series/animated#entry-arcane> ,
+                 </series/animated#entry-archer> ,
+                 </series/animated#entry-avatar-the-last-airbender> ,
+                 </series/animated#entry-batman-the-animated-series> ,
+                 </series/animated#entry-bojack-horseman> ,
+                 </series/animated#entry-futurama> ,
+                 </series/animated#entry-king-of-the-hill> ,
+                 </series/animated#entry-over-the-garden-wall> ,
+                 </series/animated#entry-rick-and-morty> ,
+                 </series/animated#entry-south-park> ,
+                 </series/animated#entry-the-simpsons> .
+
+</series/animated#entry-adventure-time> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/adventure-time#id> ;
+    graphlist:rationale "An animated fantasy series created by Pendleton Ward for Cartoon Network, which won eight Primetime Emmy Awards, a Peabody Award and three Annie Awards."@en ;
+    graphlist:citation </series/animated#citation-adventure-time-1> .
+
+</series/animated#citation-adventure-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adventure_Time> ;
+    dcterms:title "Adventure Time - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-arcane> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/arcane#id> ;
+    graphlist:rationale "An animated steampunk series produced by the French studio Fortiche for Netflix, which won two Primetime Emmy Awards for Outstanding Animated Program."@en ;
+    graphlist:citation </series/animated#citation-arcane-1> .
+
+</series/animated#citation-arcane-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arcane_(TV_series)> ;
+    dcterms:title "Arcane (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-archer> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/archer#id> ;
+    graphlist:rationale "An adult animated sitcom created by Adam Reed for FX about a secret agent, which won four Primetime Emmy Awards and four Critics Choice Awards."@en ;
+    graphlist:citation </series/animated#citation-archer-1> .
+
+</series/animated#citation-archer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Archer_(2009_TV_series)> ;
+    dcterms:title "Archer (2009 TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-avatar-the-last-airbender> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/avatar-the-last-airbender#id> ;
+    graphlist:rationale "An animated fantasy action series created by Michael Dante DiMartino and Bryan Konietzko for Nickelodeon, which won five Annie Awards, a Primetime Emmy Award and a Peabody Award."@en ;
+    graphlist:citation </series/animated#citation-avatar-the-last-airbender-1> .
+
+</series/animated#citation-avatar-the-last-airbender-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender> ;
+    dcterms:title "Avatar: The Last Airbender - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-batman-the-animated-series> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/batman-the-animated-series#id> ;
+    graphlist:rationale "An animated superhero series developed by Bruce Timm and Eric Radomski, which won the Primetime Emmy Award for Outstanding Animated Programming."@en ;
+    graphlist:citation </series/animated#citation-batman-the-animated-series-1> .
+
+</series/animated#citation-batman-the-animated-series-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Batman:_The_Animated_Series> ;
+    dcterms:title "Batman: The Animated Series - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-bojack-horseman> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/bojack-horseman#id> ;
+    graphlist:rationale "An adult animated tragicomedy created by Raphael Bob-Waksberg, which received four Critics’ Choice Television Awards for Best Animated Series and three Annie Awards."@en ;
+    graphlist:citation </series/animated#citation-bojack-horseman-1> .
+
+</series/animated#citation-bojack-horseman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/BoJack_Horseman> ;
+    dcterms:title "BoJack Horseman - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-futurama> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/futurama#id> ;
+    graphlist:rationale "An animated science fiction sitcom created by Matt Groening, which won nine Annie Awards and six Emmy Awards."@en ;
+    graphlist:citation </series/animated#citation-futurama-1> .
+
+</series/animated#citation-futurama-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Futurama> ;
+    dcterms:title "Futurama - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-king-of-the-hill> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/king-of-the-hill#id> ;
+    graphlist:rationale "An animated sitcom created by Mike Judge and Greg Daniels, which aired on Fox from 1997 to 2009 and won two Emmy Awards."@en ;
+    graphlist:citation </series/animated#citation-king-of-the-hill-1> .
+
+</series/animated#citation-king-of-the-hill-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/King_of_the_Hill> ;
+    dcterms:title "King of the Hill - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-over-the-garden-wall> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/over-the-garden-wall#id> ;
+    graphlist:rationale "An animated dark fantasy miniseries created by Patrick McHale, the first miniseries on Cartoon Network, which won an Emmy Award for Outstanding Animated Program in 2015."@en ;
+    graphlist:citation </series/animated#citation-over-the-garden-wall-1> .
+
+</series/animated#citation-over-the-garden-wall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Over_the_Garden_Wall> ;
+    dcterms:title "Over the Garden Wall - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-rick-and-morty> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/rick-and-morty#id> ;
+    graphlist:rationale "An adult animated science fiction sitcom created by Justin Roiland and Dan Harmon, which won the Primetime Emmy Award for Outstanding Animated Program in 2018 and 2020."@en ;
+    graphlist:citation </series/animated#citation-rick-and-morty-1> .
+
+</series/animated#citation-rick-and-morty-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rick_and_Morty> ;
+    dcterms:title "Rick and Morty - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-south-park> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/south-park#id> ;
+    graphlist:rationale "An animated sitcom created by Trey Parker and Matt Stone for Comedy Central, which has received six Primetime Emmy Awards and a Peabody Award."@en ;
+    graphlist:citation </series/animated#citation-south-park-1> .
+
+</series/animated#citation-south-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/South_Park> ;
+    dcterms:title "South Park - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/animated#entry-the-simpsons> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-simpsons#id> ;
+    graphlist:rationale "An animated sitcom created by Matt Groening for Fox, which has won 37 Primetime Emmy Awards, 34 Annie Awards and 2 Peabody Awards."@en ;
+    graphlist:citation </series/animated#citation-the-simpsons-1> .
+
+</series/animated#citation-the-simpsons-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Simpsons> ;
+    dcterms:title "The Simpsons - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

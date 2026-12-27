@@ -1,0 +1,3 @@
+</tv-series/sherlock#id> a schema:TVSeries ;
+    schema:name "Sherlock"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q192837> .

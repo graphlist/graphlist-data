@@ -1,0 +1,3 @@
+</tv-series/jonathan-strange-and-mr-norrell#id> a schema:TVSeries ;
+    schema:name "Jonathan Strange & Mr Norrell"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16995459> .

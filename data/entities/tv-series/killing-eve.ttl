@@ -1,0 +1,3 @@
+</tv-series/killing-eve#id> a schema:TVSeries ;
+    schema:name "Killing Eve"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q39049904> .

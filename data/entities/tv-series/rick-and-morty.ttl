@@ -1,0 +1,3 @@
+</tv-series/rick-and-morty#id> a schema:TVSeries ;
+    schema:name "Rick and Morty"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15659308> .

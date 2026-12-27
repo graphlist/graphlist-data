@@ -1,0 +1,3 @@
+</tv-series/archer#id> a schema:TVSeries ;
+    schema:name "Archer"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q632670> .

@@ -1,0 +1,3 @@
+</tv-series/over-the-garden-wall#id> a schema:TVSeries ;
+    schema:name "Over the Garden Wall"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17065414> .

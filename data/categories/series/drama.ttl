@@ -1,0 +1,136 @@
+</series/drama#id> a graphlist:Category ;
+    skos:prefLabel "Drama Series"@en ;
+    schema:description "Drama series that won major television awards such as the Emmy for Outstanding Drama Series, the Peabody or the Golden Globe."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1366112> ;
+    skos:related </films/drama#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/drama#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/drama#id> ;
+    graphlist:inclusionCriteria "Television drama series recognized after their first seasons, with major awards (such as the Primetime Emmy for Outstanding Drama Series, the Golden Globe or the Peabody Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/drama#entry-downton-abbey> ,
+                 </series/drama#entry-er> ,
+                 </series/drama#entry-friday-night-lights> ,
+                 </series/drama#entry-hill-street-blues> ,
+                 </series/drama#entry-mad-men> ,
+                 </series/drama#entry-shogun> ,
+                 </series/drama#entry-six-feet-under> ,
+                 </series/drama#entry-succession> ,
+                 </series/drama#entry-the-crown> ,
+                 </series/drama#entry-the-pitt> ,
+                 </series/drama#entry-the-west-wing> .
+
+</series/drama#entry-downton-abbey> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/downton-abbey#id> ;
+    graphlist:rationale "A British historical drama created by Julian Fellowes, which won a Golden Globe Award for Best Miniseries or Television Film and a Primetime Emmy Award for Outstanding Miniseries or Movie."@en ;
+    graphlist:citation </series/drama#citation-downton-abbey-1> .
+
+</series/drama#citation-downton-abbey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Downton_Abbey> ;
+    dcterms:title "Downton Abbey - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-er> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/er#id> ;
+    graphlist:rationale "A medical drama created by Michael Crichton that aired on NBC for 15 seasons and won the Peabody Award and the Primetime Emmy Award for Outstanding Drama Series."@en ;
+    graphlist:citation </series/drama#citation-er-1> .
+
+</series/drama#citation-er-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ER_(TV_series)> ;
+    dcterms:title "ER (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-friday-night-lights> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/friday-night-lights#id> ;
+    graphlist:rationale "A sports drama about a high school football team in rural West Texas, awarded a Peabody Award, a Humanitas Prize and a Television Critics Association Award."@en ;
+    graphlist:citation </series/drama#citation-friday-night-lights-1> .
+
+</series/drama#citation-friday-night-lights-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Friday_Night_Lights_(TV_series)> ;
+    dcterms:title "Friday Night Lights (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-hill-street-blues> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/hill-street-blues#id> ;
+    graphlist:rationale "A police procedural that aired on NBC from 1981 to 1987 and won 26 Emmy Awards, including four consecutive wins for Outstanding Drama Series."@en ;
+    graphlist:citation </series/drama#citation-hill-street-blues-1> .
+
+</series/drama#citation-hill-street-blues-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hill_Street_Blues> ;
+    dcterms:title "Hill Street Blues - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-mad-men> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/mad-men#id> ;
+    graphlist:rationale "A period drama created by Matthew Weiner for AMC, the first basic cable series to receive the Emmy Award for Outstanding Drama Series, which it won each year of its first four seasons."@en ;
+    graphlist:citation </series/drama#citation-mad-men-1> .
+
+</series/drama#citation-mad-men-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mad_Men> ;
+    dcterms:title "Mad Men - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-shogun> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/shogun#id> ;
+    graphlist:rationale "A historical drama based on the novel by James Clavell, which in 2024 became the first Japanese-language series to win the Primetime Emmy Award for Outstanding Drama Series."@en ;
+    graphlist:citation </series/drama#citation-shogun-1> .
+
+</series/drama#citation-shogun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)> ;
+    dcterms:title "Shōgun (2024 TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-six-feet-under> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/six-feet-under#id> ;
+    graphlist:rationale "A drama created by Alan Ball for HBO about a family who run a funeral home in Los Angeles, whose awards include nine Emmy Awards, three Golden Globe Awards and a Peabody Award."@en ;
+    graphlist:citation </series/drama#citation-six-feet-under-1> .
+
+</series/drama#citation-six-feet-under-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Six_Feet_Under_(TV_series)> ;
+    dcterms:title "Six Feet Under (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-succession> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/succession#id> ;
+    graphlist:rationale "A satirical comedy-drama created by Jesse Armstrong for HBO, with three wins each for the Golden Globe for Best Television Series – Drama and the Primetime Emmy for Outstanding Drama Series."@en ;
+    graphlist:citation </series/drama#citation-succession-1> .
+
+</series/drama#citation-succession-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Succession_(TV_series)> ;
+    dcterms:title "Succession (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-the-crown> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-crown#id> ;
+    graphlist:rationale "A historical drama about the reign of Queen Elizabeth II, created by Peter Morgan for Netflix, which won a Primetime Emmy Award for Outstanding Drama Series and two Golden Globe Awards."@en ;
+    graphlist:citation </series/drama#citation-the-crown-1> .
+
+</series/drama#citation-the-crown-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Crown_(TV_series)> ;
+    dcterms:title "The Crown (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-the-pitt> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-pitt#id> ;
+    graphlist:rationale "A medical drama set in a Pittsburgh emergency department, with each episode in real time, which won the Primetime Emmy Award for Outstanding Drama Series twice."@en ;
+    graphlist:citation </series/drama#citation-the-pitt-1> .
+
+</series/drama#citation-the-pitt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Pitt> ;
+    dcterms:title "The Pitt - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/drama#entry-the-west-wing> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-west-wing#id> ;
+    graphlist:rationale "A political drama created by Aaron Sorkin for NBC, which received two Peabody Awards, three Golden Globe Awards and 26 Primetime Emmy Awards, including four consecutive wins for Outstanding Drama Series."@en ;
+    graphlist:citation </series/drama#citation-the-west-wing-1> .
+
+</series/drama#citation-the-west-wing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_West_Wing> ;
+    dcterms:title "The West Wing - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

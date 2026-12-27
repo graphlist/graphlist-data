@@ -1,0 +1,3 @@
+</tv-series/king-of-the-hill#id> a schema:TVSeries ;
+    schema:name "King of the Hill"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1135966> .

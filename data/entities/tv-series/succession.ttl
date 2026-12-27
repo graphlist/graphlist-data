@@ -1,0 +1,3 @@
+</tv-series/succession#id> a schema:TVSeries ;
+    schema:name "Succession"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30599007> .

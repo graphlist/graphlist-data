@@ -1,0 +1,3 @@
+</tv-series/olive-kitteridge#id> a schema:TVSeries ;
+    schema:name "Olive Kitteridge"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18601923> .
