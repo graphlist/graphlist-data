@@ -1,7 +1,7 @@
 {
   "title": "Graphlist: curated best-of lists as open data",
   "upload_type": "dataset",
-  "description": "<p>The data behind <a href=\"https://graphlist.net\">Graphlist</a>: curated best-of lists (companies, books, apps, films), each with 5 to 12 picks listed A–Z, never ranked. Every pick has a reason and a cited source. The lists form an open knowledge graph in RDF (Turtle), described with Schema.org, with the Graphlist vocabulary and SHACL shapes.</p><p>Also available on the website as one file (Turtle and JSON-LD), per page as RDF, and through a SPARQL endpoint: https://graphlist.net/dataset.</p><p>Data and vocabulary: CC BY 4.0 (credit: \"Data from Graphlist, licensed CC BY 4.0\"). Tools: MIT. Facts copied from Wikidata: CC0.</p>",
+  "description": "<p>The data behind <a href=\"https://graphlist.net\">Graphlist</a>: curated best-of lists (companies, books, apps, films, TV series and video games), each with 5 to 12 picks listed A–Z, never ranked. Every pick has a reason and a cited source. The lists form an open knowledge graph in RDF (Turtle), described with Schema.org, with the Graphlist vocabulary and SHACL shapes.</p><p>Also available on the website as one file (Turtle and JSON-LD), per page as RDF, and through a SPARQL endpoint: https://graphlist.net/dataset.</p><p>Data and vocabulary: CC BY 4.0 (credit: \"Data from Graphlist, licensed CC BY 4.0\"). Tools: MIT. Facts copied from Wikidata: CC0.</p>",
   "creators": [
     { "name": "Graphlist" }
   ],
