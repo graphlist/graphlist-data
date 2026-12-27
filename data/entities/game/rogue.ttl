@@ -1,0 +1,3 @@
+</game/rogue#id> a schema:VideoGame ;
+    schema:name "Rogue"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2140407> .

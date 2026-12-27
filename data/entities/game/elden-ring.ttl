@@ -1,0 +1,3 @@
+</game/elden-ring#id> a schema:VideoGame ;
+    schema:name "Elden Ring"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q64826862> .

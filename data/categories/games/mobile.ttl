@@ -1,0 +1,68 @@
+</games/mobile#id> a graphlist:Category ;
+    skos:prefLabel "Mobile Games"@en ;
+    schema:description "Games for phones and tablets that won major awards or changed how people play."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By platform and play"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/mobile#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/mobile#id> ;
+    graphlist:inclusionCriteria "Video games made for phones and tablets widely recognized after release, with major awards or a documented first for the genre, recorded in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/mobile#entry-angry-birds> ,
+                 </games/mobile#entry-florence> ,
+                 </games/mobile#entry-genshin-impact> ,
+                 </games/mobile#entry-monument-valley> ,
+                 </games/mobile#entry-pokemon-go> .
+
+</games/mobile#entry-angry-birds> a graphlist:SelectionEntry ;
+    graphlist:entity </game/angry-birds#id> ;
+    graphlist:rationale "A 2009 puzzle video game developed by Rovio Entertainment and published by Chillingo, which won multiple awards."@en ;
+    graphlist:citation </games/mobile#citation-angry-birds-1> .
+
+</games/mobile#citation-angry-birds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Angry_Birds_(video_game)> ;
+    dcterms:title "Angry Birds (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/mobile#entry-florence> a graphlist:SelectionEntry ;
+    graphlist:entity </game/florence#id> ;
+    graphlist:rationale "A story-driven minigame compilation by the Australian studio Mountains, released in 2018 for iOS and Android, which received critical acclaim for its art style, music and narrative structure."@en ;
+    graphlist:citation </games/mobile#citation-florence-1> .
+
+</games/mobile#citation-florence-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Florence_(video_game)> ;
+    dcterms:title "Florence (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/mobile#entry-genshin-impact> a graphlist:SelectionEntry ;
+    graphlist:entity </game/genshin-impact#id> ;
+    graphlist:rationale "A 2020 action role-playing video game developed and published by miHoYo, which won Best Mobile Game at the Game Awards 2021."@en ;
+    graphlist:citation </games/mobile#citation-genshin-impact-1> .
+
+</games/mobile#citation-genshin-impact-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Genshin_Impact> ;
+    dcterms:title "Genshin Impact - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/mobile#entry-monument-valley> a graphlist:SelectionEntry ;
+    graphlist:entity </game/monument-valley#id> ;
+    graphlist:rationale "A 2014 puzzle and indie game by Ustwo Games, which won a 2014 Apple Design Award and was named Apple's best iPad game of 2014."@en ;
+    graphlist:citation </games/mobile#citation-monument-valley-1> .
+
+</games/mobile#citation-monument-valley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monument_Valley_(video_game)> ;
+    dcterms:title "Monument Valley (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/mobile#entry-pokemon-go> a graphlist:SelectionEntry ;
+    graphlist:entity </game/pokemon-go#id> ;
+    graphlist:rationale "A 2016 augmented reality mobile game developed by Niantic, credited with popularizing location-based and AR technology."@en ;
+    graphlist:citation </games/mobile#citation-pokemon-go-1> .
+
+</games/mobile#citation-pokemon-go-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go> ;
+    dcterms:title "Pokémon Go - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

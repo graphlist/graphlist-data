@@ -1,0 +1,3 @@
+</game/spelunky#id> a schema:VideoGame ;
+    schema:name "Spelunky"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2700296> .

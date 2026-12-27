@@ -1,0 +1,70 @@
+</games/horror#id> a graphlist:Category ;
+    skos:prefLabel "Horror Games"@en ;
+    schema:description "Survival horror games that won major awards or lasting critical recognition."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q11338014> ;
+    skos:related </films/horror#id> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/horror#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/horror#id> ;
+    graphlist:inclusionCriteria "Video games in the horror genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/horror#entry-alien-isolation> ,
+                 </games/horror#entry-amnesia-the-dark-descent> ,
+                 </games/horror#entry-dead-space> ,
+                 </games/horror#entry-resident-evil-4> ,
+                 </games/horror#entry-silent-hill-2> .
+
+</games/horror#entry-alien-isolation> a graphlist:SelectionEntry ;
+    graphlist:entity </game/alien-isolation#id> ;
+    graphlist:rationale "A 2014 survival horror game developed by Creative Assembly and published by Sega, which won Best Audio at the 2015 Game Developers Choice Awards and Audio Achievement at the 11th British Academy Games Awards."@en ;
+    graphlist:citation </games/horror#citation-alien-isolation-1> .
+
+</games/horror#citation-alien-isolation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alien:_Isolation> ;
+    dcterms:title "Alien: Isolation - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/horror#entry-amnesia-the-dark-descent> a graphlist:SelectionEntry ;
+    graphlist:entity </game/amnesia-the-dark-descent#id> ;
+    graphlist:rationale "A 2010 survival horror adventure game developed and published by the Swedish studio Frictional Games, which won a number of awards."@en ;
+    graphlist:citation </games/horror#citation-amnesia-the-dark-descent-1> .
+
+</games/horror#citation-amnesia-the-dark-descent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amnesia:_The_Dark_Descent> ;
+    dcterms:title "Amnesia: The Dark Descent - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/horror#entry-dead-space> a graphlist:SelectionEntry ;
+    graphlist:entity </game/dead-space#id> ;
+    graphlist:rationale "A 2008 survival horror game developed by EA Redwood Shores and published by Electronic Arts, which won multiple industry awards."@en ;
+    graphlist:citation </games/horror#citation-dead-space-1> .
+
+</games/horror#citation-dead-space-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dead_Space_(2008_video_game)> ;
+    dcterms:title "Dead Space (2008 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/horror#entry-resident-evil-4> a graphlist:SelectionEntry ;
+    graphlist:entity </game/resident-evil-4#id> ;
+    graphlist:rationale "A 2005 survival horror game developed and published by Capcom for the GameCube, which won multiple Game of the Year awards."@en ;
+    graphlist:citation </games/horror#citation-resident-evil-4-1> .
+
+</games/horror#citation-resident-evil-4-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Resident_Evil_4> ;
+    dcterms:title "Resident Evil 4 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/horror#entry-silent-hill-2> a graphlist:SelectionEntry ;
+    graphlist:entity </game/silent-hill-2#id> ;
+    graphlist:rationale "A 2001 survival horror video game developed by Konami's Team Silent, regarded as a key example of video games as an art form."@en ;
+    graphlist:citation </games/horror#citation-silent-hill-2-1> .
+
+</games/horror#citation-silent-hill-2-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Silent_Hill_2> ;
+    dcterms:title "Silent Hill 2 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

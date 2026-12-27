@@ -1,0 +1,3 @@
+</game/goldeneye-007#id> a schema:VideoGame ;
+    schema:name "GoldenEye 007"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q369086> .

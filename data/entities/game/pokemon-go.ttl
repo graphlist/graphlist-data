@@ -1,0 +1,3 @@
+</game/pokemon-go#id> a schema:VideoGame ;
+    schema:name "Pokémon Go"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20966579> .

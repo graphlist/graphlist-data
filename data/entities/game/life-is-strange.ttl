@@ -1,0 +1,3 @@
+</game/life-is-strange#id> a schema:VideoGame ;
+    schema:name "Life Is Strange"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18536861> .

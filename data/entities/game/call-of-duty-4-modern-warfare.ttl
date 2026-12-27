@@ -1,0 +1,3 @@
+</game/call-of-duty-4-modern-warfare#id> a schema:VideoGame ;
+    schema:name "Call of Duty 4: Modern Warfare"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q76255> .

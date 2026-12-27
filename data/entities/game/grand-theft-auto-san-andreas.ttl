@@ -1,0 +1,3 @@
+</game/grand-theft-auto-san-andreas#id> a schema:VideoGame ;
+    schema:name "Grand Theft Auto: San Andreas"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q83265> .

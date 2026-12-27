@@ -1,0 +1,3 @@
+</game/limbo#id> a schema:VideoGame ;
+    schema:name "Limbo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1339030> .

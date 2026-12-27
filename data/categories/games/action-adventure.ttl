@@ -1,0 +1,135 @@
+</games/action-adventure#id> a graphlist:Category ;
+    skos:prefLabel "Action-Adventure Games"@en ;
+    schema:description "Action-adventure games that won major awards such as Game of the Year, from Zelda classics to recent open worlds."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q343568> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/action-adventure#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/action-adventure#id> ;
+    graphlist:inclusionCriteria "Video games in the action-adventure genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/action-adventure#entry-batman-arkham-city> ,
+                 </games/action-adventure#entry-god-of-war> ,
+                 </games/action-adventure#entry-grand-theft-auto-v> ,
+                 </games/action-adventure#entry-it-takes-two> ,
+                 </games/action-adventure#entry-metroid-prime> ,
+                 </games/action-adventure#entry-red-dead-redemption-2> ,
+                 </games/action-adventure#entry-sekiro-shadows-die-twice> ,
+                 </games/action-adventure#entry-shadow-of-the-colossus> ,
+                 </games/action-adventure#entry-the-legend-of-zelda-breath-of-the-wild> ,
+                 </games/action-adventure#entry-the-legend-of-zelda-ocarina-of-time> ,
+                 </games/action-adventure#entry-uncharted-2-among-thieves> .
+
+</games/action-adventure#entry-batman-arkham-city> a graphlist:SelectionEntry ;
+    graphlist:entity </game/batman-arkham-city#id> ;
+    graphlist:rationale "A 2011 action-adventure game developed by Rocksteady Studios and published by Warner Bros., which received several awards from media outlets, including Game of the Year."@en ;
+    graphlist:citation </games/action-adventure#citation-batman-arkham-city-1> .
+
+</games/action-adventure#citation-batman-arkham-city-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Batman:_Arkham_City> ;
+    dcterms:title "Batman: Arkham City - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-god-of-war> a graphlist:SelectionEntry ;
+    graphlist:entity </game/god-of-war#id> ;
+    graphlist:rationale "A 2018 action-adventure game developed by Santa Monica Studio and published by Sony Interactive Entertainment, named Game of the Year by numerous media outlets and award shows."@en ;
+    graphlist:citation </games/action-adventure#citation-god-of-war-1> .
+
+</games/action-adventure#citation-god-of-war-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)> ;
+    dcterms:title "God of War (2018 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-grand-theft-auto-v> a graphlist:SelectionEntry ;
+    graphlist:entity </game/grand-theft-auto-v#id> ;
+    graphlist:rationale "A 2013 action-adventure game developed by Rockstar North and published by Rockstar Games, which received year-end Game of the Year awards from several gaming publications."@en ;
+    graphlist:citation </games/action-adventure#citation-grand-theft-auto-v-1> .
+
+</games/action-adventure#citation-grand-theft-auto-v-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grand_Theft_Auto_V> ;
+    dcterms:title "Grand Theft Auto V - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-it-takes-two> a graphlist:SelectionEntry ;
+    graphlist:entity </game/it-takes-two#id> ;
+    graphlist:rationale "A 2021 cooperative action-adventure game developed by Hazelight Studios, which won Game of the Year at The Game Awards 2021 and the 25th Annual D.I.C.E. Awards."@en ;
+    graphlist:citation </games/action-adventure#citation-it-takes-two-1> .
+
+</games/action-adventure#citation-it-takes-two-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)> ;
+    dcterms:title "It Takes Two (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-metroid-prime> a graphlist:SelectionEntry ;
+    graphlist:entity </game/metroid-prime#id> ;
+    graphlist:rationale "A 2002 action-adventure game developed by Retro Studios and published by Nintendo for the GameCube, which won a number of Game of the Year awards."@en ;
+    graphlist:citation </games/action-adventure#citation-metroid-prime-1> .
+
+</games/action-adventure#citation-metroid-prime-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Metroid_Prime> ;
+    dcterms:title "Metroid Prime - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-red-dead-redemption-2> a graphlist:SelectionEntry ;
+    graphlist:entity </game/red-dead-redemption-2#id> ;
+    graphlist:rationale "A 2018 action-adventure game developed and published by Rockstar Games, which won more than 175 Game of the Year awards."@en ;
+    graphlist:citation </games/action-adventure#citation-red-dead-redemption-2-1> .
+
+</games/action-adventure#citation-red-dead-redemption-2-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Red_Dead_Redemption_2> ;
+    dcterms:title "Red Dead Redemption 2 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-sekiro-shadows-die-twice> a graphlist:SelectionEntry ;
+    graphlist:entity </game/sekiro-shadows-die-twice#id> ;
+    graphlist:rationale "A 2019 action-adventure game developed by FromSoftware, which won the Game Award for Game of the Year."@en ;
+    graphlist:citation </games/action-adventure#citation-sekiro-shadows-die-twice-1> .
+
+</games/action-adventure#citation-sekiro-shadows-die-twice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice> ;
+    dcterms:title "Sekiro: Shadows Die Twice - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-shadow-of-the-colossus> a graphlist:SelectionEntry ;
+    graphlist:entity </game/shadow-of-the-colossus#id> ;
+    graphlist:rationale "A 2005 action-adventure game developed and published by Sony Computer Entertainment for the PlayStation 2, which won several awards for its audio, design and overall quality."@en ;
+    graphlist:citation </games/action-adventure#citation-shadow-of-the-colossus-1> .
+
+</games/action-adventure#citation-shadow-of-the-colossus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Shadow_of_the_Colossus> ;
+    dcterms:title "Shadow of the Colossus - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-the-legend-of-zelda-breath-of-the-wild> a graphlist:SelectionEntry ;
+    graphlist:entity </game/the-legend-of-zelda-breath-of-the-wild#id> ;
+    graphlist:rationale "A 2017 action-adventure game developed by Nintendo EPD for the Wii U and Nintendo Switch, which won Game of the Year at the 2017 Game Awards and the 21st Annual D.I.C.E. Awards."@en ;
+    graphlist:citation </games/action-adventure#citation-the-legend-of-zelda-breath-of-the-wild-1> .
+
+</games/action-adventure#citation-the-legend-of-zelda-breath-of-the-wild-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild> ;
+    dcterms:title "The Legend of Zelda: Breath of the Wild - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-the-legend-of-zelda-ocarina-of-time> a graphlist:SelectionEntry ;
+    graphlist:entity </game/the-legend-of-zelda-ocarina-of-time#id> ;
+    graphlist:rationale "A 1998 action-adventure game developed by Nintendo EAD for the Nintendo 64, which received numerous Game of the Year accolades."@en ;
+    graphlist:citation </games/action-adventure#citation-the-legend-of-zelda-ocarina-of-time-1> .
+
+</games/action-adventure#citation-the-legend-of-zelda-ocarina-of-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time> ;
+    dcterms:title "The Legend of Zelda: Ocarina of Time - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/action-adventure#entry-uncharted-2-among-thieves> a graphlist:SelectionEntry ;
+    graphlist:entity </game/uncharted-2-among-thieves#id> ;
+    graphlist:rationale "A 2009 action-adventure game developed by Naughty Dog for the PlayStation 3, which received Game of the Year accolades from numerous publications and award events."@en ;
+    graphlist:citation </games/action-adventure#citation-uncharted-2-among-thieves-1> .
+
+</games/action-adventure#citation-uncharted-2-among-thieves-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uncharted_2:_Among_Thieves> ;
+    dcterms:title "Uncharted 2: Among Thieves - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

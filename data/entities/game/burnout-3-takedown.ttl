@@ -1,0 +1,3 @@
+</game/burnout-3-takedown#id> a schema:VideoGame ;
+    schema:name "Burnout 3: Takedown"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2079604> .

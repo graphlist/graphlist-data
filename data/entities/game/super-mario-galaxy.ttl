@@ -1,0 +1,3 @@
+</game/super-mario-galaxy#id> a schema:VideoGame ;
+    schema:name "Super Mario Galaxy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q170489> .

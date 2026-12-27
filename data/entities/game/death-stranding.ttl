@@ -1,0 +1,3 @@
+</game/death-stranding#id> a schema:VideoGame ;
+    schema:name "Death Stranding"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24666782> .

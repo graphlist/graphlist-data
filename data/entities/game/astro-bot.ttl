@@ -1,0 +1,3 @@
+</game/astro-bot#id> a schema:VideoGame ;
+    schema:name "Astro Bot"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q126199700> .

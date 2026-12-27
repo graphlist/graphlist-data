@@ -1,0 +1,3 @@
+</game/amnesia-the-dark-descent#id> a schema:VideoGame ;
+    schema:name "Amnesia: The Dark Descent"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22986> .

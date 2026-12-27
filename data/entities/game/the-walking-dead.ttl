@@ -1,0 +1,3 @@
+</game/the-walking-dead#id> a schema:VideoGame ;
+    schema:name "The Walking Dead"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q939588> .

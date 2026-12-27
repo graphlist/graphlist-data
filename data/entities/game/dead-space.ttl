@@ -1,0 +1,3 @@
+</game/dead-space#id> a schema:VideoGame ;
+    schema:name "Dead Space"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q729074> .

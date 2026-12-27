@@ -1,0 +1,102 @@
+</games/role-playing#id> a graphlist:Category ;
+    skos:prefLabel "Role-Playing Games"@en ;
+    schema:description "Role-playing games that won major awards such as Game of the Year, from classic Japanese RPGs to recent award winners."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q744038> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/role-playing#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/role-playing#id> ;
+    graphlist:inclusionCriteria "Video games in the role-playing genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/role-playing#entry-baldurs-gate-3> ,
+                 </games/role-playing#entry-disco-elysium> ,
+                 </games/role-playing#entry-dragon-age-origins> ,
+                 </games/role-playing#entry-elden-ring> ,
+                 </games/role-playing#entry-fallout-3> ,
+                 </games/role-playing#entry-final-fantasy-vii> ,
+                 </games/role-playing#entry-mass-effect-2> ,
+                 </games/role-playing#entry-the-witcher-3-wild-hunt> .
+
+</games/role-playing#entry-baldurs-gate-3> a graphlist:SelectionEntry ;
+    graphlist:entity </game/baldurs-gate-3#id> ;
+    graphlist:rationale "A role-playing video game by Larian Studios, the first title to win Game of the Year at all five major video game awards ceremonies."@en ;
+    graphlist:citation </games/role-playing#citation-baldurs-gate-3-1> .
+
+</games/role-playing#citation-baldurs-gate-3-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baldur's_Gate_3> ;
+    dcterms:title "Baldur's Gate 3 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-disco-elysium> a graphlist:SelectionEntry ;
+    graphlist:entity </game/disco-elysium#id> ;
+    graphlist:rationale "A 2019 role-playing video game by ZA/UM, which won Best Independent Game, Best Narrative and Best Role Playing Game at the Game Awards 2019."@en ;
+    graphlist:citation </games/role-playing#citation-disco-elysium-1> .
+
+</games/role-playing#citation-disco-elysium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Disco_Elysium> ;
+    dcterms:title "Disco Elysium - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-dragon-age-origins> a graphlist:SelectionEntry ;
+    graphlist:entity </game/dragon-age-origins#id> ;
+    graphlist:rationale "A 2009 role-playing video game developed by BioWare and published by Electronic Arts, which won year-end Game of the Year and Best Role-playing awards from several gaming publications."@en ;
+    graphlist:citation </games/role-playing#citation-dragon-age-origins-1> .
+
+</games/role-playing#citation-dragon-age-origins-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dragon_Age:_Origins> ;
+    dcterms:title "Dragon Age: Origins - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-elden-ring> a graphlist:SelectionEntry ;
+    graphlist:entity </game/elden-ring#id> ;
+    graphlist:rationale "A 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment, which won several Game of the Year awards."@en ;
+    graphlist:citation </games/role-playing#citation-elden-ring-1> .
+
+</games/role-playing#citation-elden-ring-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Elden_Ring> ;
+    dcterms:title "Elden Ring - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-fallout-3> a graphlist:SelectionEntry ;
+    graphlist:entity </game/fallout-3#id> ;
+    graphlist:rationale "A 2008 action role-playing game developed by Bethesda Game Studios and published by Bethesda Softworks, which received a number of Game of the Year awards."@en ;
+    graphlist:citation </games/role-playing#citation-fallout-3-1> .
+
+</games/role-playing#citation-fallout-3-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fallout_3> ;
+    dcterms:title "Fallout 3 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-final-fantasy-vii> a graphlist:SelectionEntry ;
+    graphlist:entity </game/final-fantasy-vii#id> ;
+    graphlist:rationale "A 1997 role-playing video game developed and published by Square for the PlayStation, which won numerous Game of the Year awards and is credited with popularizing Japanese role-playing games worldwide."@en ;
+    graphlist:citation </games/role-playing#citation-final-fantasy-vii-1> .
+
+</games/role-playing#citation-final-fantasy-vii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Final_Fantasy_VII> ;
+    dcterms:title "Final Fantasy VII - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-mass-effect-2> a graphlist:SelectionEntry ;
+    graphlist:entity </game/mass-effect-2#id> ;
+    graphlist:rationale "A 2010 action role-playing game developed by BioWare, which won Game of the Year at the 14th Annual Interactive Achievement Awards and Best Game at the 7th British Academy Games Awards."@en ;
+    graphlist:citation </games/role-playing#citation-mass-effect-2-1> .
+
+</games/role-playing#citation-mass-effect-2-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mass_Effect_2> ;
+    dcterms:title "Mass Effect 2 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/role-playing#entry-the-witcher-3-wild-hunt> a graphlist:SelectionEntry ;
+    graphlist:entity </game/the-witcher-3-wild-hunt#id> ;
+    graphlist:rationale "A 2015 action role-playing game developed and published by CD Projekt, which holds more than 200 game of the year awards."@en ;
+    graphlist:citation </games/role-playing#citation-the-witcher-3-wild-hunt-1> .
+
+</games/role-playing#citation-the-witcher-3-wild-hunt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt> ;
+    dcterms:title "The Witcher 3: Wild Hunt - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

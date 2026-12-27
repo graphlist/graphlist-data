@@ -1,0 +1,3 @@
+</game/kingdom-hearts#id> a schema:VideoGame ;
+    schema:name "Kingdom Hearts"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q225912> .

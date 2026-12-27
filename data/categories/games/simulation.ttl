@@ -1,0 +1,68 @@
+</games/simulation#id> a graphlist:Category ;
+    skos:prefLabel "Simulation and Building Games"@en ;
+    schema:description "Life, city-building, farming and flight simulations that won major awards."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/simulation#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/simulation#id> ;
+    graphlist:inclusionCriteria "Video games that simulate life, building, farming or flight widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/simulation#entry-microsoft-flight-simulator> ,
+                 </games/simulation#entry-minecraft> ,
+                 </games/simulation#entry-simcity> ,
+                 </games/simulation#entry-stardew-valley> ,
+                 </games/simulation#entry-the-sims> .
+
+</games/simulation#entry-microsoft-flight-simulator> a graphlist:SelectionEntry ;
+    graphlist:entity </game/microsoft-flight-simulator#id> ;
+    graphlist:rationale "A 2020 flight simulation video game developed by Asobo Studio, which won Best Sim/Strategy Game at The Game Awards 2020 and Strategy/Simulation Game of the Year at the 24th Annual D.I.C.E. Awards."@en ;
+    graphlist:citation </games/simulation#citation-microsoft-flight-simulator-1> .
+
+</games/simulation#citation-microsoft-flight-simulator-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_(2020_video_game)> ;
+    dcterms:title "Microsoft Flight Simulator (2020 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/simulation#entry-minecraft> a graphlist:SelectionEntry ;
+    graphlist:entity </game/minecraft#id> ;
+    graphlist:rationale "A sandbox video game developed and published by the Swedish company Mojang Studios, which has won several awards."@en ;
+    graphlist:citation </games/simulation#citation-minecraft-1> .
+
+</games/simulation#citation-minecraft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Minecraft> ;
+    dcterms:title "Minecraft - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/simulation#entry-simcity> a graphlist:SelectionEntry ;
+    graphlist:entity </game/simcity#id> ;
+    graphlist:rationale "A city-building simulation video game developed by Will Wright and released from 1989 to 1991, which received numerous awards from news publishers and industry associations."@en ;
+    graphlist:citation </games/simulation#citation-simcity-1> .
+
+</games/simulation#citation-simcity-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/SimCity_(1989_video_game)> ;
+    dcterms:title "SimCity (1989 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/simulation#entry-stardew-valley> a graphlist:SelectionEntry ;
+    graphlist:entity </game/stardew-valley#id> ;
+    graphlist:rationale "A 2016 farm life simulation video game developed by Eric Barone, which won the Breakthrough Award at the Golden Joystick Awards."@en ;
+    graphlist:citation </games/simulation#citation-stardew-valley-1> .
+
+</games/simulation#citation-stardew-valley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stardew_Valley> ;
+    dcterms:title "Stardew Valley - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/simulation#entry-the-sims> a graphlist:SelectionEntry ;
+    graphlist:entity </game/the-sims#id> ;
+    graphlist:rationale "A 2000 social simulation video game developed by Maxis and published by Electronic Arts, which won several Game of the Year awards."@en ;
+    graphlist:citation </games/simulation#citation-the-sims-1> .
+
+</games/simulation#citation-the-sims-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Sims_(video_game)> ;
+    dcterms:title "The Sims (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

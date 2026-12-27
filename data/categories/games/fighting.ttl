@@ -1,0 +1,68 @@
+</games/fighting#id> a graphlist:Category ;
+    skos:prefLabel "Fighting Games"@en ;
+    schema:description "Fighting games that won major awards or shaped the genre, from Street Fighter II to Soulcalibur."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/fighting#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/fighting#id> ;
+    graphlist:inclusionCriteria "Video games in the fighting genre widely recognized after release, with major awards or a documented first for the genre, recorded in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/fighting#entry-injustice-gods-among-us> ,
+                 </games/fighting#entry-soulcalibur> ,
+                 </games/fighting#entry-street-fighter-ii> ,
+                 </games/fighting#entry-super-smash-bros-melee> ,
+                 </games/fighting#entry-virtua-fighter> .
+
+</games/fighting#entry-injustice-gods-among-us> a graphlist:SelectionEntry ;
+    graphlist:entity </game/injustice-gods-among-us#id> ;
+    graphlist:rationale "A 2013 fighting game developed by NetherRealm Studios and published by Warner Bros., which won several awards for Best Fighting Game in 2013."@en ;
+    graphlist:citation </games/fighting#citation-injustice-gods-among-us-1> .
+
+</games/fighting#citation-injustice-gods-among-us-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Injustice:_Gods_Among_Us> ;
+    dcterms:title "Injustice: Gods Among Us - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/fighting#entry-soulcalibur> a graphlist:SelectionEntry ;
+    graphlist:entity </game/soulcalibur#id> ;
+    graphlist:rationale "A 1998 fighting game developed and published by Namco, which won the majority of Game of the Year awards in its respective year."@en ;
+    graphlist:citation </games/fighting#citation-soulcalibur-1> .
+
+</games/fighting#citation-soulcalibur-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Soulcalibur_(video_game)> ;
+    dcterms:title "Soulcalibur (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/fighting#entry-street-fighter-ii> a graphlist:SelectionEntry ;
+    graphlist:entity </game/street-fighter-ii#id> ;
+    graphlist:rationale "A 1991 fighting game developed and published by Capcom for arcades, credited with popularizing the fighting game genre during the 1990s."@en ;
+    graphlist:citation </games/fighting#citation-street-fighter-ii-1> .
+
+</games/fighting#citation-street-fighter-ii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Street_Fighter_II> ;
+    dcterms:title "Street Fighter II - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/fighting#entry-super-smash-bros-melee> a graphlist:SelectionEntry ;
+    graphlist:entity </game/super-smash-bros-melee#id> ;
+    graphlist:rationale "A 2001 crossover fighting game developed by HAL Laboratory and published by Nintendo for the GameCube, which earned several awards and acknowledgments from various publications."@en ;
+    graphlist:citation </games/fighting#citation-super-smash-bros-melee-1> .
+
+</games/fighting#citation-super-smash-bros-melee-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee> ;
+    dcterms:title "Super Smash Bros. Melee - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/fighting#entry-virtua-fighter> a graphlist:SelectionEntry ;
+    graphlist:entity </game/virtua-fighter#id> ;
+    graphlist:rationale "A 1993 fighting game developed and published by Sega for arcades, the first arcade fighting game to feature fully 3D polygon graphics."@en ;
+    graphlist:citation </games/fighting#citation-virtua-fighter-1> .
+
+</games/fighting#citation-virtua-fighter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Virtua_Fighter_(video_game)> ;
+    dcterms:title "Virtua Fighter (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

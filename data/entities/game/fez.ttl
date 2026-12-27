@@ -1,0 +1,3 @@
+</game/fez#id> a schema:VideoGame ;
+    schema:name "Fez"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2581523> .

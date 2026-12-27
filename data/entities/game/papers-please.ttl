@@ -1,0 +1,3 @@
+</game/papers-please#id> a schema:VideoGame ;
+    schema:name "Papers, Please"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14565978> .

@@ -1,0 +1,68 @@
+</games/platformers#id> a graphlist:Category ;
+    skos:prefLabel "Platformers"@en ;
+    schema:description "Platform games that won major awards, from Super Mario to independent hits."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/platformers#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/platformers#id> ;
+    graphlist:inclusionCriteria "Video games in the platform genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/platformers#entry-astro-bot> ,
+                 </games/platformers#entry-limbo> ,
+                 </games/platformers#entry-super-mario-galaxy> ,
+                 </games/platformers#entry-super-mario-odyssey> ,
+                 </games/platformers#entry-super-meat-boy> .
+
+</games/platformers#entry-astro-bot> a graphlist:SelectionEntry ;
+    graphlist:entity </game/astro-bot#id> ;
+    graphlist:rationale "A 2024 platform game developed by Team Asobi, which won Game of the Year at the Game Awards 2024, the 21st British Academy Games Awards and the 28th Annual D.I.C.E. Awards."@en ;
+    graphlist:citation </games/platformers#citation-astro-bot-1> .
+
+</games/platformers#citation-astro-bot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Astro_Bot> ;
+    dcterms:title "Astro Bot - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/platformers#entry-limbo> a graphlist:SelectionEntry ;
+    graphlist:entity </game/limbo#id> ;
+    graphlist:rationale "A puzzle-platform video game developed by independent studio Playdead, which won several awards from industry groups after its release."@en ;
+    graphlist:citation </games/platformers#citation-limbo-1> .
+
+</games/platformers#citation-limbo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Limbo_(video_game)> ;
+    dcterms:title "Limbo (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/platformers#entry-super-mario-galaxy> a graphlist:SelectionEntry ;
+    graphlist:entity </game/super-mario-galaxy#id> ;
+    graphlist:rationale "A 2007 platform game developed and published by Nintendo for the Wii, the first Nintendo title to win the BAFTA Award for Best Game."@en ;
+    graphlist:citation </games/platformers#citation-super-mario-galaxy-1> .
+
+</games/platformers#citation-super-mario-galaxy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Super_Mario_Galaxy> ;
+    dcterms:title "Super Mario Galaxy - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/platformers#entry-super-mario-odyssey> a graphlist:SelectionEntry ;
+    graphlist:entity </game/super-mario-odyssey#id> ;
+    graphlist:rationale "A 2017 platform game developed and published by Nintendo for the Nintendo Switch, which won several awards."@en ;
+    graphlist:citation </games/platformers#citation-super-mario-odyssey-1> .
+
+</games/platformers#citation-super-mario-odyssey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Super_Mario_Odyssey> ;
+    dcterms:title "Super Mario Odyssey - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/platformers#entry-super-meat-boy> a graphlist:SelectionEntry ;
+    graphlist:entity </game/super-meat-boy#id> ;
+    graphlist:rationale "A 2010 platformer game developed and published by the American indie studio Team Meat, which won several awards."@en ;
+    graphlist:citation </games/platformers#citation-super-meat-boy-1> .
+
+</games/platformers#citation-super-meat-boy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Super_Meat_Boy> ;
+    dcterms:title "Super Meat Boy - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

@@ -1,0 +1,3 @@
+</game/horizon-zero-dawn#id> a schema:VideoGame ;
+    schema:name "Horizon Zero Dawn"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20155528> .

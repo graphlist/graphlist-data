@@ -1,0 +1,3 @@
+</game/company-of-heroes#id> a schema:VideoGame ;
+    schema:name "Company of Heroes"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q500851> .

@@ -1,0 +1,3 @@
+</game/tetris#id> a schema:VideoGame ;
+    schema:name "Tetris"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71910> .

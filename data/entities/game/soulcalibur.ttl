@@ -1,0 +1,3 @@
+</game/soulcalibur#id> a schema:VideoGame ;
+    schema:name "Soulcalibur"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1060715> .

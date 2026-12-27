@@ -1,0 +1,102 @@
+</games/indie#id> a graphlist:Category ;
+    skos:prefLabel "Indie Games"@en ;
+    schema:description "Independent games that won major awards, from festival prize winners to Game of the Year."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Indie and narrative"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q2762504> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/indie#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/indie#id> ;
+    graphlist:inclusionCriteria "Video games made by independent developers widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/indie#entry-balatro> ,
+                 </games/indie#entry-cuphead> ,
+                 </games/indie#entry-hades> ,
+                 </games/indie#entry-inside> ,
+                 </games/indie#entry-journey> ,
+                 </games/indie#entry-outer-wilds> ,
+                 </games/indie#entry-papers-please> ,
+                 </games/indie#entry-vampire-survivors> .
+
+</games/indie#entry-balatro> a graphlist:SelectionEntry ;
+    graphlist:entity </game/balatro#id> ;
+    graphlist:rationale "A 2024 poker-themed roguelike deck-building game by solo developer LocalThunk, named Game of the Year at the 25th Game Developers Choice Awards."@en ;
+    graphlist:citation </games/indie#citation-balatro-1> .
+
+</games/indie#citation-balatro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Balatro> ;
+    dcterms:title "Balatro - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-cuphead> a graphlist:SelectionEntry ;
+    graphlist:entity </game/cuphead#id> ;
+    graphlist:rationale "A 2017 run and gun game developed and published independently by Studio MDHR, whose awards include a trio of Game Awards and D.I.C.E. Awards, as well as a British Academy Games Award."@en ;
+    graphlist:citation </games/indie#citation-cuphead-1> .
+
+</games/indie#citation-cuphead-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cuphead> ;
+    dcterms:title "Cuphead - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-hades> a graphlist:SelectionEntry ;
+    graphlist:entity </game/hades#id> ;
+    graphlist:rationale "A 2020 roguelike action role-playing game developed and published by Supergiant Games, named game of the year by several award ceremonies and media publications."@en ;
+    graphlist:citation </games/indie#citation-hades-1> .
+
+</games/indie#citation-hades-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hades_(video_game)> ;
+    dcterms:title "Hades (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-inside> a graphlist:SelectionEntry ;
+    graphlist:entity </game/inside#id> ;
+    graphlist:rationale "A 2016 puzzle-platform horror game developed and published by Playdead, which won several independent awards for technical achievement."@en ;
+    graphlist:citation </games/indie#citation-inside-1> .
+
+</games/indie#citation-inside-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Inside_(video_game)> ;
+    dcterms:title "Inside (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-journey> a graphlist:SelectionEntry ;
+    graphlist:entity </game/journey#id> ;
+    graphlist:rationale "An adventure game developed by Thatgamecompany for the PlayStation 3, which won several game of the year awards and was nominated for a Grammy Award for its score."@en ;
+    graphlist:citation </games/indie#citation-journey-1> .
+
+</games/indie#citation-journey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Journey_(2012_video_game)> ;
+    dcterms:title "Journey (2012 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-outer-wilds> a graphlist:SelectionEntry ;
+    graphlist:entity </game/outer-wilds#id> ;
+    graphlist:rationale "A 2019 action-adventure game developed by Mobius Digital; as an independent project it won the Seumas McNally Grand Prize at the 2015 Independent Games Festival, and it later won Best Game at the 16th British Academy Games Awards."@en ;
+    graphlist:citation </games/indie#citation-outer-wilds-1> .
+
+</games/indie#citation-outer-wilds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Outer_Wilds> ;
+    dcterms:title "Outer Wilds - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-papers-please> a graphlist:SelectionEntry ;
+    graphlist:entity </game/papers-please#id> ;
+    graphlist:rationale "A 2013 puzzle simulation video game by Lucas Pope, which earned awards and nominations from the Independent Games Festival, the Game Developers Choice Awards and the BAFTA Video Games Awards."@en ;
+    graphlist:citation </games/indie#citation-papers-please-1> .
+
+</games/indie#citation-papers-please-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Papers,_Please> ;
+    dcterms:title "Papers, Please - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/indie#entry-vampire-survivors> a graphlist:SelectionEntry ;
+    graphlist:entity </game/vampire-survivors#id> ;
+    graphlist:rationale "A 2022 independent roguelike shoot 'em up video game developed and published by poncle, which won Game Design and Best Game at the British Academy Games Awards."@en ;
+    graphlist:citation </games/indie#citation-vampire-survivors-1> .
+
+</games/indie#citation-vampire-survivors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vampire_Survivors> ;
+    dcterms:title "Vampire Survivors - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

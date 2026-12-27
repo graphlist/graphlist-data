@@ -1,0 +1,3 @@
+</game/disco-elysium#id> a schema:VideoGame ;
+    schema:name "Disco Elysium"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q71693825> .

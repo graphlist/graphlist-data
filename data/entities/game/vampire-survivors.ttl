@@ -1,0 +1,3 @@
+</game/vampire-survivors#id> a schema:VideoGame ;
+    schema:name "Vampire Survivors"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110726215> .

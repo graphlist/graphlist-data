@@ -1,0 +1,3 @@
+</game/dragon-age-origins#id> a schema:VideoGame ;
+    schema:name "Dragon Age: Origins"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q735926> .

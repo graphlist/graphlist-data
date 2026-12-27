@@ -26,6 +26,7 @@
     "book": ["https://schema.org/Book"],
     "film": ["https://schema.org/Movie"],
     "tv-series": ["https://schema.org/TVSeries"],
+    "game": ["https://schema.org/VideoGame"],
     "course": ["https://schema.org/Course"],
     "university": ["https://schema.org/CollegeOrUniversity", "https://schema.org/School"],
     "place": ["https://schema.org/Place"],
@@ -41,6 +42,7 @@
       "book": ["P50", "P577", "P407", "P495", "P136", "P166", "P648"],
       "film": ["P57", "P577", "P495", "P364", "P136", "P2047", "P166", "P345", "P6127"],
       "tv-series": ["P170", "P580", "P582", "P577", "P449", "P495", "P364", "P136", "P2437", "P1113", "P166", "P345"],
+      "game": ["P178", "P123", "P577", "P400", "P136", "P404", "P852", "P908", "P166", "P11688", "P1733"],
       "app": ["P178", "P127", "P571", "P400", "P306", "P275", "P3861", "P3418", "P154"],
       "person": []
     },

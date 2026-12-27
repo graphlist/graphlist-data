@@ -1,0 +1,69 @@
+</games/puzzle#id> a graphlist:Category ;
+    skos:prefLabel "Puzzle Games"@en ;
+    schema:description "Puzzle games honored by halls of fame, festivals and design awards, from Tetris to modern indie puzzles."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q54767> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/puzzle#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/puzzle#id> ;
+    graphlist:inclusionCriteria "Video games in the puzzle genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/puzzle#entry-braid> ,
+                 </games/puzzle#entry-fez> ,
+                 </games/puzzle#entry-monument-valley> ,
+                 </games/puzzle#entry-return-of-the-obra-dinn> ,
+                 </games/puzzle#entry-tetris> .
+
+</games/puzzle#entry-braid> a graphlist:SelectionEntry ;
+    graphlist:entity </game/braid#id> ;
+    graphlist:rationale "An indie puzzle-platform video game developed by Number None, whose preliminary version won the Innovation in Game Design award at the 2006 Independent Games Festival."@en ;
+    graphlist:citation </games/puzzle#citation-braid-1> .
+
+</games/puzzle#citation-braid-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Braid_(video_game)> ;
+    dcterms:title "Braid (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/puzzle#entry-fez> a graphlist:SelectionEntry ;
+    graphlist:entity </game/fez#id> ;
+    graphlist:rationale "A 2012 indie puzzle-platform game developed by Polytron Corporation, which won awards including the Seumas McNally Grand Prize."@en ;
+    graphlist:citation </games/puzzle#citation-fez-1> .
+
+</games/puzzle#citation-fez-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fez_(video_game)> ;
+    dcterms:title "Fez (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/puzzle#entry-monument-valley> a graphlist:SelectionEntry ;
+    graphlist:entity </game/monument-valley#id> ;
+    graphlist:rationale "A 2014 puzzle and indie game by Ustwo Games, which won a 2014 Apple Design Award and was named Apple's best iPad game of 2014."@en ;
+    graphlist:citation </games/puzzle#citation-monument-valley-1> .
+
+</games/puzzle#citation-monument-valley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monument_Valley_(video_game)> ;
+    dcterms:title "Monument Valley (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/puzzle#entry-return-of-the-obra-dinn> a graphlist:SelectionEntry ;
+    graphlist:entity </game/return-of-the-obra-dinn#id> ;
+    graphlist:rationale "A 2018 adventure and puzzle video game created by Lucas Pope, which won several awards, including the Seumas McNally Grand Prize."@en ;
+    graphlist:citation </games/puzzle#citation-return-of-the-obra-dinn-1> .
+
+</games/puzzle#citation-return-of-the-obra-dinn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn> ;
+    dcterms:title "Return of the Obra Dinn - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/puzzle#entry-tetris> a graphlist:SelectionEntry ;
+    graphlist:entity </game/tetris#id> ;
+    graphlist:rationale "A puzzle video game created by Alexey Pajitnov in the mid-1980s, among the inaugural class inducted into the World Video Game Hall of Fame in 2015."@en ;
+    graphlist:citation </games/puzzle#citation-tetris-1> .
+
+</games/puzzle#citation-tetris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tetris> ;
+    dcterms:title "Tetris - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

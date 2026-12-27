@@ -1,0 +1,80 @@
+</games/shooters#id> a graphlist:Category ;
+    skos:prefLabel "Shooters"@en ;
+    schema:description "First-person shooters that won major awards or were chosen for preservation, from Doom to Half-Life 2."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q185029> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/shooters#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/shooters#id> ;
+    graphlist:inclusionCriteria "Video games in the shooter genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/shooters#entry-call-of-duty-4-modern-warfare> ,
+                 </games/shooters#entry-doom> ,
+                 </games/shooters#entry-goldeneye-007> ,
+                 </games/shooters#entry-half-life> ,
+                 </games/shooters#entry-half-life-2> ,
+                 </games/shooters#entry-wolfenstein-3d> .
+
+</games/shooters#entry-call-of-duty-4-modern-warfare> a graphlist:SelectionEntry ;
+    graphlist:entity </game/call-of-duty-4-modern-warfare#id> ;
+    graphlist:rationale "A 2007 first-person shooter developed by Infinity Ward and published by Activision, which won numerous Game of the Year titles."@en ;
+    graphlist:citation </games/shooters#citation-call-of-duty-4-modern-warfare-1> .
+
+</games/shooters#citation-call-of-duty-4-modern-warfare-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Call_of_Duty_4:_Modern_Warfare> ;
+    dcterms:title "Call of Duty 4: Modern Warfare - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/shooters#entry-doom> a graphlist:SelectionEntry ;
+    graphlist:entity </game/doom#id> ;
+    graphlist:rationale "A 1993 first-person shooter developed and published by id Software, included in the first ten video games selected for preservation by the Library of Congress in 2007."@en ;
+    graphlist:citation </games/shooters#citation-doom-1> .
+
+</games/shooters#citation-doom-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Doom_(1993_video_game)> ;
+    dcterms:title "Doom (1993 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/shooters#entry-goldeneye-007> a graphlist:SelectionEntry ;
+    graphlist:entity </game/goldeneye-007#id> ;
+    graphlist:rationale "A 1997 first-person shooter developed by Rare and published by Nintendo for the Nintendo 64, which received the BAFTA Interactive Entertainment Award in 1998 and four awards from the Academy of Interactive Arts & Sciences."@en ;
+    graphlist:citation </games/shooters#citation-goldeneye-007-1> .
+
+</games/shooters#citation-goldeneye-007-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/GoldenEye_007> ;
+    dcterms:title "GoldenEye 007 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/shooters#entry-half-life> a graphlist:SelectionEntry ;
+    graphlist:entity </game/half-life#id> ;
+    graphlist:rationale "A 1998 first-person shooter developed by Valve Corporation, which won more than 50 PC Game of the Year awards."@en ;
+    graphlist:citation </games/shooters#citation-half-life-1> .
+
+</games/shooters#citation-half-life-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Half-Life_(video_game)> ;
+    dcterms:title "Half-Life (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/shooters#entry-half-life-2> a graphlist:SelectionEntry ;
+    graphlist:entity </game/half-life-2#id> ;
+    graphlist:rationale "A 2004 first-person shooter developed and published by Valve Corporation, which won 39 Game of the Year awards."@en ;
+    graphlist:citation </games/shooters#citation-half-life-2-1> .
+
+</games/shooters#citation-half-life-2-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Half-Life_2> ;
+    dcterms:title "Half-Life 2 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/shooters#entry-wolfenstein-3d> a graphlist:SelectionEntry ;
+    graphlist:entity </game/wolfenstein-3d#id> ;
+    graphlist:rationale "A 1992 first-person shooter developed by id Software and published by Apogee Software, which garnered numerous awards."@en ;
+    graphlist:citation </games/shooters#citation-wolfenstein-3d-1> .
+
+</games/shooters#citation-wolfenstein-3d-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wolfenstein_3D> ;
+    dcterms:title "Wolfenstein 3D - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
