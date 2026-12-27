@@ -1,0 +1,3 @@
+</game/wolfenstein-3d#id> a schema:VideoGame ;
+    schema:name "Wolfenstein 3D"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18940> .

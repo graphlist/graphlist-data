@@ -103313,6 +103313,8214 @@
       "retrieved": "2026-12-26",
       "wikidata": "Q318428"
     },
+    "game/age-of-empires-ii": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "368"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q2283",
+            "label": "Microsoft"
+          },
+          {
+            "id": "Q45700",
+            "label": "Konami"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q208189",
+            "label": "real-time strategy"
+          },
+          {
+            "id": "Q11084095",
+            "label": "historical video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111313728",
+            "label": "D.I.C.E. Award for Strategy Game of the Year"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q308913"
+          },
+          {
+            "id": "Q1956256",
+            "label": "Hidden Path Entertainment"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q10680"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1999-09-27"
+          },
+          {
+            "time": "2001-11-02"
+          },
+          {
+            "time": "2002-02-14"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ]
+      },
+      "label": "Age of Empires II: The Age of Kings",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q34852"
+    },
+    "game/alien-isolation": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "68903"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q122741"
+          },
+          {
+            "id": "Q863618",
+            "label": "Feral Interactive"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q333967",
+            "label": "survival horror"
+          },
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q133248557",
+            "label": "retrofuturistic video game"
+          },
+          {
+            "id": "Q30680823",
+            "label": "immersive sim"
+          },
+          {
+            "id": "Q858523",
+            "label": "stealth game"
+          },
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q139304815",
+            "label": "science fiction horror video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111354159",
+            "label": "PC Gamer Game of the Year"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "214490"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q611508",
+            "label": "Creative Assembly"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q48493"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014-10-07"
+          },
+          {
+            "time": "2015-09-29"
+          },
+          {
+            "time": "2015-10-28"
+          },
+          {
+            "time": "2019-12-05"
+          },
+          {
+            "time": "2021-12-16"
+          },
+          {
+            "time": "2015-06-11"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Alien: Isolation",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q15613717"
+    },
+    "game/amnesia-the-dark-descent": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "48288"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q580866",
+            "label": "THQ"
+          },
+          {
+            "id": "Q1441169",
+            "label": "Frictional Games"
+          },
+          {
+            "id": "Q4434012",
+            "label": "Softclub"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q604725",
+            "label": "psychological horror fiction"
+          },
+          {
+            "id": "Q333967",
+            "label": "survival horror"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "57300"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1441169",
+            "label": "Frictional Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010-09-08"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ]
+      },
+      "label": "Amnesia: The Dark Descent",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q22986"
+    },
+    "game/astro-bot": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "230088"
+          },
+          {
+            "value": "230090"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q18594",
+            "label": "Sony Interactive Entertainment"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q50808928",
+            "label": "The Game Awards – Best Family Game"
+          },
+          {
+            "id": "Q104117222",
+            "label": "The Game Awards − Best Game Direction"
+          },
+          {
+            "id": "Q104117241",
+            "label": "The Game Awards − Best Action/Adventure"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q56033669",
+            "label": "D.I.C.E. Award for Game of the Year"
+          },
+          {
+            "id": "Q110556328",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Design"
+          },
+          {
+            "id": "Q110553669",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Animation"
+          },
+          {
+            "id": "Q110554820",
+            "label": "D.I.C.E. Award for Outstanding Technical Achievement"
+          },
+          {
+            "id": "Q96255601",
+            "label": "D.I.C.E. Award for Family Game of the Year"
+          },
+          {
+            "id": "Q102304047",
+            "label": "Golden Joystick Awards − Best Audio"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q137859234",
+            "label": "Tin Pan Alley Award for Best Music in a Game"
+          },
+          {
+            "id": "Q50808900",
+            "label": "Central Park Children’s Zoo Award for Best Kids Game"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q116980731",
+            "label": "British Academy Games Award for Animation"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          },
+          {
+            "id": "Q116922536",
+            "label": "British Academy Games Award for Family"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q60586729",
+            "label": "Game Developers Choice Award - Best Audio"
+          },
+          {
+            "id": "Q60586763",
+            "label": "Game Developers Choice Award - Best Technology"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q107198400"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q63184502"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2024-09-06"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q126199700"
+    },
+    "game/balatro": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "217980"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q116904012",
+            "label": "Playstack"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q85797695",
+            "label": "roguelike deck-building game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q109687496",
+            "label": "Golden Joystick Awards − Breakthrough Award"
+          },
+          {
+            "id": "Q103387296",
+            "label": "Apple Arcade Game of the Year"
+          },
+          {
+            "id": "Q104117249",
+            "label": "The Game Awards − Best Debut Game"
+          },
+          {
+            "id": "Q104117232",
+            "label": "The Game Awards − Best Indie"
+          },
+          {
+            "id": "Q50808923",
+            "label": "The Game Awards – Best Mobile/Handheld Game"
+          },
+          {
+            "id": "Q137393354",
+            "label": "Indie Game Award for Game of the Year"
+          },
+          {
+            "id": "Q137394322",
+            "label": "Indie Game Award for Gameplay Design"
+          },
+          {
+            "id": "Q112406532",
+            "label": "Apple Design Award for Delight and Fun"
+          },
+          {
+            "id": "Q50808956",
+            "label": "D.I.C.E. Award for Mobile Game of the Year"
+          },
+          {
+            "id": "Q96255510",
+            "label": "D.I.C.E. Award for Outstanding Achievement for an Independent Game"
+          },
+          {
+            "id": "Q110554968",
+            "label": "D.I.C.E. Award for Strategy/Simulation Game of the Year"
+          },
+          {
+            "id": "Q96255019",
+            "label": "Golden Joystick Awards − Best Indie Game"
+          },
+          {
+            "id": "Q19650347",
+            "label": "British Academy Games Award for Debut Game"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q60586733",
+            "label": "Game Developers Choice Award - Best Debut"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q60586740",
+            "label": "Game Developers Choice Award - Innovation Award"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          },
+          {
+            "id": "Q142097263",
+            "label": "Vidya Gaem Awards – Best New IP"
+          },
+          {
+            "id": "Q136817537",
+            "label": "Golden Joystick Awards − Still Playing Award - Mobile"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "2379780"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q125503065",
+            "label": "LocalThunk"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q64350339"
+          },
+          {
+            "id": "Q20965967"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2024-02-20"
+          },
+          {
+            "time": "2024-03-01"
+          },
+          {
+            "time": "2024-09-26"
+          },
+          {
+            "time": "2026-02-25"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Balatro",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q124357469"
+    },
+    "game/baldurs-gate-3": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "150689"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q4042609",
+            "label": "Larian Studios"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q29915107",
+            "label": "Golden Joystick Awards − Ultimate Game of the Year"
+          },
+          {
+            "id": "Q104117227",
+            "label": "The Game Awards − Best Performance"
+          },
+          {
+            "id": "Q104117233",
+            "label": "The Game Awards − Best Community Support"
+          },
+          {
+            "id": "Q104117243",
+            "label": "The Game Awards − Best Role Playing"
+          },
+          {
+            "id": "Q104117248",
+            "label": "The Game Awards − Best Multiplayer"
+          },
+          {
+            "id": "Q104117256",
+            "label": "The Game Awards − Player's Voice"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q125470214",
+            "label": "Hugo Award for Best Game or Interactive Work"
+          },
+          {
+            "id": "Q110582780",
+            "label": "Steam Award for Game of the Year"
+          },
+          {
+            "id": "Q110583757",
+            "label": "Steam Award for Outstanding Story-Rich Game"
+          },
+          {
+            "id": "Q84950421",
+            "label": "Pégase Award for best international game"
+          },
+          {
+            "id": "Q105275320",
+            "label": "Steam Award for Labor of Love"
+          },
+          {
+            "id": "Q56033669",
+            "label": "D.I.C.E. Award for Game of the Year"
+          },
+          {
+            "id": "Q96255662",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Direction"
+          },
+          {
+            "id": "Q110556328",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Design"
+          },
+          {
+            "id": "Q110554799",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Story"
+          },
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          },
+          {
+            "id": "Q102304013",
+            "label": "Golden Joystick Awards − Best Storytelling"
+          },
+          {
+            "id": "Q102304098",
+            "label": "Golden Joystick Awards − Best Visual Design"
+          },
+          {
+            "id": "Q109687490",
+            "label": "Golden Joystick Awards − Best Game Community"
+          },
+          {
+            "id": "Q136817990",
+            "label": "Golden Joystick Awards − Best Supporting Performer"
+          },
+          {
+            "id": "Q97362369",
+            "label": "Golden Joystick Awards − PC Game of the Year"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q137859002",
+            "label": "Herman Melville Award for Best Writing in a Game"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q62756963",
+            "label": "British Academy Games Award for Narrative"
+          },
+          {
+            "id": "Q111945911",
+            "label": "British Academy Games Award for Performer in a Supporting Role"
+          },
+          {
+            "id": "Q117231174",
+            "label": "EE Game of the Year Award"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q60586760",
+            "label": "Game Developers Choice Award - Best Narrative"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1086940"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q4042609",
+            "label": "Larian Studios"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2023-08-03"
+          },
+          {
+            "time": "2023-09-06"
+          },
+          {
+            "time": "2023-09-21"
+          },
+          {
+            "time": "2023-12-08"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q64441774"
+    },
+    "game/batman-arkham-city": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "55403"
+          },
+          {
+            "value": "53360"
+          },
+          {
+            "value": "56174"
+          },
+          {
+            "value": "68726"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q2319420",
+            "label": "Warner Bros. Games"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q401831",
+            "label": "beat 'em up"
+          },
+          {
+            "id": "Q858523",
+            "label": "stealth game"
+          },
+          {
+            "id": "Q270948",
+            "label": "action game"
+          },
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q132546394",
+            "label": "British Academy Games Award for Action Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "200260"
+          },
+          {
+            "value": "57400"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q2307159",
+            "label": "Rocksteady Studios"
+          },
+          {
+            "id": "Q14239494",
+            "label": "WB Games Montréal"
+          },
+          {
+            "id": "Q863618",
+            "label": "Feral Interactive"
+          },
+          {
+            "id": "Q6072534",
+            "label": "Iron Galaxy Studios"
+          },
+          {
+            "id": "Q7935221",
+            "label": "Virtuos"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q13361286"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2011-10-18"
+          },
+          {
+            "time": "2011-11-15"
+          },
+          {
+            "time": "2011-10-21"
+          },
+          {
+            "time": "2011-11-23"
+          },
+          {
+            "time": "2011-10-19"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Batman: Arkham City",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q288811"
+    },
+    "game/braid": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "35529"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q62591185",
+            "label": "puzzle-platformer"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q79791383",
+            "label": "Independent Games Festival Award - Excellence in Design"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "26800"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1154944",
+            "label": "Jonathan Blow"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q170325",
+            "label": "PlayStation Portable"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q48263"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2008-08-06"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Braid",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q897376"
+    },
+    "game/call-of-duty-4-modern-warfare": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "31074"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q200491"
+          },
+          {
+            "id": "Q207784",
+            "label": "Square Enix"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q97362369",
+            "label": "Golden Joystick Awards − PC Game of the Year"
+          },
+          {
+            "id": "Q135188673",
+            "label": "British Academy Games Award for  GAME Award"
+          },
+          {
+            "id": "Q133264882",
+            "label": "British Academy Games Award for Gameplay"
+          },
+          {
+            "id": "Q135092297",
+            "label": "British Academy Games Award for Story and Character"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "7940"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q731482",
+            "label": "Infinity Ward"
+          },
+          {
+            "id": "Q738135",
+            "label": "Aspyr"
+          },
+          {
+            "id": "Q382543",
+            "label": "Treyarch"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2007-11-05"
+          },
+          {
+            "time": "2007-11-07"
+          },
+          {
+            "time": "2007-11-09"
+          },
+          {
+            "time": "2007-12-27"
+          },
+          {
+            "time": "2009-09-10"
+          },
+          {
+            "time": "2008-09-26"
+          },
+          {
+            "time": "2011-01-28"
+          },
+          {
+            "time": "2009-11-10"
+          },
+          {
+            "time": "2016-11-04"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Call of Duty 4: Modern Warfare",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q76255"
+    },
+    "game/civilization-iv": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "19710"
+          },
+          {
+            "value": "19784"
+          },
+          {
+            "value": "33622"
+          },
+          {
+            "value": "42772"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q94937",
+            "label": "2K"
+          },
+          {
+            "id": "Q738135",
+            "label": "Aspyr"
+          },
+          {
+            "id": "Q77202",
+            "label": "1C Company"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2176159",
+            "label": "turn-based strategy video game"
+          },
+          {
+            "id": "Q603555",
+            "label": "4X"
+          },
+          {
+            "id": "Q3139142",
+            "label": "grand strategy wargame"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111313728",
+            "label": "D.I.C.E. Award for Strategy Game of the Year"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "3900"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q959759",
+            "label": "Firaxis Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q3297989",
+            "label": "multiplayer online game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2005-10-25"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q2377"
+    },
+    "game/command-and-conquer": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "338"
+          },
+          {
+            "value": "45091"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q1481820",
+            "label": "Virgin Interactive"
+          },
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q208189",
+            "label": "real-time strategy"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "2229830"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q267949",
+            "label": "Westwood Studios"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q170325",
+            "label": "PlayStation Portable"
+          },
+          {
+            "id": "Q10677"
+          },
+          {
+            "id": "Q170434",
+            "label": "DOS"
+          },
+          {
+            "id": "Q184839",
+            "label": "Nintendo 64"
+          },
+          {
+            "id": "Q200912"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1995-08-31"
+          },
+          {
+            "time": "1999-06-29"
+          },
+          {
+            "time": "1999-07-30"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Command & Conquer",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q868523"
+    },
+    "game/company-of-heroes": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "24117"
+          },
+          {
+            "value": "44737"
+          },
+          {
+            "value": "24114"
+          },
+          {
+            "value": "25809"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q580866",
+            "label": "THQ"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q472055",
+            "label": "strategy video game"
+          },
+          {
+            "id": "Q270948",
+            "label": "action game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111313728",
+            "label": "D.I.C.E. Award for Strategy Game of the Year"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "4560"
+          },
+          {
+            "value": "228200"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1518612"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2006-09-12"
+          },
+          {
+            "time": "2006-09-11"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Company of Heroes",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q500851"
+    },
+    "game/cuphead": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "96620"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q105450826",
+            "label": "Studio MDHR"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          },
+          {
+            "id": "Q60480500",
+            "label": "run and gun"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q102304098",
+            "label": "Golden Joystick Awards − Best Visual Design"
+          },
+          {
+            "id": "Q104117224",
+            "label": "The Game Awards − Best Art Direction"
+          },
+          {
+            "id": "Q104117232",
+            "label": "The Game Awards − Best Indie"
+          },
+          {
+            "id": "Q104117249",
+            "label": "The Game Awards − Best Debut Game"
+          },
+          {
+            "id": "Q110583159",
+            "label": "Steam Award for Best Soundtrack"
+          },
+          {
+            "id": "Q118904444",
+            "label": "Steam Award for Even Better Than I Expected"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q142097263",
+            "label": "Vidya Gaem Awards – Best New IP"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "268910"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q105450826",
+            "label": "Studio MDHR"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q5014725"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q5252671",
+            "label": "two-player video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017-09-29"
+          },
+          {
+            "time": "2018-10-19"
+          },
+          {
+            "time": "2019-04-18"
+          },
+          {
+            "time": "2020-07-28"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "Cuphead",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18149495"
+    },
+    "game/dead-space": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "37332"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          },
+          {
+            "id": "Q604725",
+            "label": "psychological horror fiction"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "17470"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1576335",
+            "label": "Visceral Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2008-10-13"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q729074"
+    },
+    "game/disco-elysium": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "136046"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q20529838",
+            "label": "ZA/UM"
+          },
+          {
+            "id": "Q7577190",
+            "label": "Spike Chunsoft"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q133884291",
+            "label": "neo-noir video game"
+          },
+          {
+            "id": "Q60616125",
+            "label": "political video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111354159",
+            "label": "PC Gamer Game of the Year"
+          },
+          {
+            "id": "Q104117223",
+            "label": "The Game Awards − Best Narrative"
+          },
+          {
+            "id": "Q104117232",
+            "label": "The Game Awards − Best Indie"
+          },
+          {
+            "id": "Q104117243",
+            "label": "The Game Awards − Best Role Playing"
+          },
+          {
+            "id": "Q104117249",
+            "label": "The Game Awards − Best Debut Game"
+          },
+          {
+            "id": "Q103384992",
+            "label": "Mac Game of the Year"
+          },
+          {
+            "id": "Q110970085",
+            "label": "Matthew Crump Cultural Innovation Award"
+          },
+          {
+            "id": "Q110970133",
+            "label": "SXSW Gaming Award for Excellence in Narrative"
+          },
+          {
+            "id": "Q19650347",
+            "label": "British Academy Games Award for Debut Game"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q62756963",
+            "label": "British Academy Games Award for Narrative"
+          },
+          {
+            "id": "Q60586760",
+            "label": "Game Developers Choice Award - Best Narrative"
+          },
+          {
+            "id": "Q60586733",
+            "label": "Game Developers Choice Award - Best Debut"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q20529838",
+            "label": "ZA/UM"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-10-15"
+          },
+          {
+            "time": "2020-04-27"
+          },
+          {
+            "time": "2021-03-30"
+          },
+          {
+            "time": "2021-10-12"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q71693825"
+    },
+    "game/doom": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "1068"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q930354",
+            "label": "Atari, Inc."
+          },
+          {
+            "id": "Q200491"
+          },
+          {
+            "id": "Q207922",
+            "label": "Atari"
+          },
+          {
+            "id": "Q122741"
+          },
+          {
+            "id": "Q1403157",
+            "label": "WMS Industries"
+          },
+          {
+            "id": "Q1408498",
+            "label": "Ocean Software"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          },
+          {
+            "id": "Q11338014",
+            "label": "horror video game"
+          },
+          {
+            "id": "Q15613992",
+            "label": "arcade"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q29096385",
+            "label": "International Video Game Hall of Fame"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q204474"
+          },
+          {
+            "id": "Q1058704",
+            "label": "Nerve Software"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q188642"
+          },
+          {
+            "id": "Q1353312",
+            "label": "RiscPC"
+          },
+          {
+            "id": "Q229429",
+            "label": "3DO"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q132020"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q183259",
+            "label": "Super Nintendo Entertainment System"
+          },
+          {
+            "id": "Q10676"
+          },
+          {
+            "id": "Q10677"
+          },
+          {
+            "id": "Q471094",
+            "label": "Amiga 1200"
+          },
+          {
+            "id": "Q170434",
+            "label": "DOS"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q200912"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q650601",
+            "label": "Atari Jaguar"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q627611",
+            "label": "IRIX"
+          },
+          {
+            "id": "Q14646",
+            "label": "Solaris"
+          },
+          {
+            "id": "Q1063978"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q47604"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q183505",
+            "label": "NEC PC-9800 series"
+          },
+          {
+            "id": "Q41357",
+            "label": "Acorn Archimedes"
+          },
+          {
+            "id": "Q113245462",
+            "label": "Flipper Zero"
+          },
+          {
+            "id": "Q831367",
+            "label": "NeXTSTEP"
+          },
+          {
+            "id": "Q189794"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1993-12-10"
+          },
+          {
+            "time": "1993"
+          },
+          {
+            "time": "1994-11-14"
+          },
+          {
+            "time": "1994-11-21"
+          },
+          {
+            "time": "1994"
+          },
+          {
+            "time": "1994-11-28"
+          },
+          {
+            "time": "1994-12-03"
+          },
+          {
+            "time": "1995-09-01"
+          },
+          {
+            "time": "1995-10-26"
+          },
+          {
+            "time": "1995-11-16"
+          },
+          {
+            "time": "1995-12"
+          },
+          {
+            "time": "1996-03-01"
+          },
+          {
+            "time": "1996-04-19"
+          },
+          {
+            "time": "1996-04-26"
+          },
+          {
+            "time": "1996-08-20"
+          },
+          {
+            "time": "1996"
+          },
+          {
+            "time": "1997-03-31"
+          },
+          {
+            "time": "1997-07-11"
+          },
+          {
+            "time": "1997"
+          },
+          {
+            "time": "2001-10-28"
+          },
+          {
+            "time": "2001-11-16"
+          },
+          {
+            "time": "2006-09-27"
+          },
+          {
+            "time": "2006-09-28"
+          },
+          {
+            "time": "2012-01-18"
+          },
+          {
+            "time": "1995-04-30"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q189784"
+    },
+    "game/dragon-age-origins": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "43297"
+          },
+          {
+            "value": "43298"
+          },
+          {
+            "value": "44484"
+          },
+          {
+            "value": "48889"
+          },
+          {
+            "value": "79783"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q85341917",
+            "label": "LGBT-themed video game"
+          },
+          {
+            "id": "Q85422949",
+            "label": "video game with LGBT character"
+          },
+          {
+            "id": "Q111184276",
+            "label": "dark fantasy video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "47810"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q219758",
+            "label": "Bioware"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2009-11-03"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Dragon Age: Origins",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q735926"
+    },
+    "game/elden-ring": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "174989"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q1194689",
+            "label": "Bandai Namco Entertainment"
+          },
+          {
+            "id": "Q2414469",
+            "label": "FromSoftware"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1422746",
+            "label": "action role-playing game"
+          },
+          {
+            "id": "Q105475134",
+            "label": "soulslike"
+          },
+          {
+            "id": "Q111184276",
+            "label": "dark fantasy video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q68094302",
+            "label": "The Game Awards − Most Anticipated Game"
+          },
+          {
+            "id": "Q108301437",
+            "label": "Gamescom Award − Best Action Adventure Game"
+          },
+          {
+            "id": "Q108301446",
+            "label": "Gamescom Award − Best RPG"
+          },
+          {
+            "id": "Q108301456",
+            "label": "Gamescom Award − Best Sony PlayStation Game"
+          },
+          {
+            "id": "Q108301459",
+            "label": "Gamescom Award − Best of gamescom"
+          },
+          {
+            "id": "Q108529975",
+            "label": "Gamescom Award − Most Wanted"
+          },
+          {
+            "id": "Q68093583",
+            "label": "Golden Joystick Awards − Most Wanted Game"
+          },
+          {
+            "id": "Q141545438",
+            "label": "German Computer Game Award – Best International Game"
+          },
+          {
+            "id": "Q109687485",
+            "label": "Golden Joystick Awards − Best Multiplayer Game"
+          },
+          {
+            "id": "Q102304098",
+            "label": "Golden Joystick Awards − Best Visual Design"
+          },
+          {
+            "id": "Q109687498",
+            "label": "Golden Joystick Awards − Critics' Choice Award"
+          },
+          {
+            "id": "Q29915107",
+            "label": "Golden Joystick Awards − Ultimate Game of the Year"
+          },
+          {
+            "id": "Q104117224",
+            "label": "The Game Awards − Best Art Direction"
+          },
+          {
+            "id": "Q104117243",
+            "label": "The Game Awards − Best Role Playing"
+          },
+          {
+            "id": "Q104117222",
+            "label": "The Game Awards − Best Game Direction"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q110582780",
+            "label": "Steam Award for Game of the Year"
+          },
+          {
+            "id": "Q110583143",
+            "label": "Steam Award for Best Game You Suck At"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q137847346",
+            "label": "Statue of Liberty Award for Best World"
+          },
+          {
+            "id": "Q56033669",
+            "label": "D.I.C.E. Award for Game of the Year"
+          },
+          {
+            "id": "Q96255662",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Direction"
+          },
+          {
+            "id": "Q110556328",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Design"
+          },
+          {
+            "id": "Q110554820",
+            "label": "D.I.C.E. Award for Outstanding Technical Achievement"
+          },
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          },
+          {
+            "id": "Q84950421",
+            "label": "Pégase Award for best international game"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q48977340",
+            "label": "Game Developers Choice Award - Best Visual Art"
+          },
+          {
+            "id": "Q19650442",
+            "label": "British Academy Games Award for Multiplayer"
+          },
+          {
+            "id": "Q111328727",
+            "label": "British Academy Games Award for New Intellectual Property"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          },
+          {
+            "id": "Q142097261",
+            "label": "Vidya Gaem Awards – Best Soundtrack"
+          },
+          {
+            "id": "Q142097263",
+            "label": "Vidya Gaem Awards – Best New IP"
+          },
+          {
+            "id": "Q105275320",
+            "label": "Steam Award for Labor of Love"
+          },
+          {
+            "id": "Q142180930",
+            "label": "Vidya Gaem Awards – Best Representation of Women"
+          },
+          {
+            "id": "Q142180934",
+            "label": "Vidya Gaem Awards – Most Anticipated Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1245620"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q2414469",
+            "label": "FromSoftware"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2022-02-25"
+          },
+          {
+            "time": "2026-08-28"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q64826862"
+    },
+    "game/fallout-3": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "37167"
+          },
+          {
+            "value": "37165"
+          },
+          {
+            "value": "37254"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q684425",
+            "label": "Bethesda Softworks"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1422746",
+            "label": "action role-playing game"
+          },
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          },
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q85422949",
+            "label": "video game with LGBT character"
+          },
+          {
+            "id": "Q115101598",
+            "label": "post-apocalyptic video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q29915107",
+            "label": "Golden Joystick Awards − Ultimate Game of the Year"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q60586760",
+            "label": "Game Developers Choice Award - Best Narrative"
+          },
+          {
+            "id": "Q97362369",
+            "label": "Golden Joystick Awards − PC Game of the Year"
+          },
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          },
+          {
+            "id": "Q141545469",
+            "label": "Game Critics Award for Best of Show"
+          },
+          {
+            "id": "Q141545473",
+            "label": "Game Critics Award for Best Role Playing Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "22300"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q3300783",
+            "label": "Bethesda Game Studios"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q13361286"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2008-10-28"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q221164"
+    },
+    "game/fez": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "55694"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q7835553",
+            "label": "Trapdoor"
+          },
+          {
+            "id": "Q73801",
+            "label": "Xbox Game Studios"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q62591185",
+            "label": "puzzle-platformer"
+          },
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          },
+          {
+            "id": "Q54767",
+            "label": "puzzle video game"
+          },
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          },
+          {
+            "id": "Q132886776",
+            "label": "Metroidbrainia"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16218137",
+            "label": "Independent Games Festival Award - Seumas McNally Grand Prize"
+          },
+          {
+            "id": "Q142180928",
+            "label": "Vidya Gaem Awards – Most Pretentious Indie Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "224760"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q7227120",
+            "label": "Polytron Corporation"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q48493"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2012-04-13"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864328",
+            "label": "Everyone"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915512",
+            "label": "PEGI 3"
+          }
+        ]
+      },
+      "label": "Fez",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q2581523"
+    },
+    "game/final-fantasy-vii": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "858"
+          },
+          {
+            "value": "60690"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q739552",
+            "label": "Square"
+          },
+          {
+            "id": "Q207784",
+            "label": "Square Enix"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q54323360",
+            "label": "cyberpunk video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q106155029",
+            "label": "Japan Game Awards Annual Work Category Grand Prize"
+          },
+          {
+            "id": "Q109318392",
+            "label": "Origins Award for Best Roleplaying Computer Game"
+          },
+          {
+            "id": "Q111317670",
+            "label": "D.I.C.E. Award for Adventure Game of the Year (console)"
+          },
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "39140"
+          },
+          {
+            "value": "3837340"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q739552",
+            "label": "Square"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q10677"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q13361286"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1997-01-31"
+          },
+          {
+            "time": "1997-09-07"
+          },
+          {
+            "time": "1997-11-14"
+          },
+          {
+            "time": "1998-06-25"
+          },
+          {
+            "time": "2013-05-16"
+          },
+          {
+            "time": "2015-08-19"
+          },
+          {
+            "time": "2015-12-05"
+          },
+          {
+            "time": "2016-07-07"
+          },
+          {
+            "time": "2019-03-26"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Final Fantasy VII",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q214232"
+    },
+    "game/firewatch": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "76982"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q7131061",
+            "label": "Panic"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          },
+          {
+            "id": "Q60617825",
+            "label": "mystery video game"
+          },
+          {
+            "id": "Q33183362",
+            "label": "walking simulator"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q19650347",
+            "label": "British Academy Games Award for Debut Game"
+          },
+          {
+            "id": "Q19650475",
+            "label": "British Academy Games Award for Performer"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "383870"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q26822168",
+            "label": "Campo Santo"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2016-02-09"
+          },
+          {
+            "time": "2016-09-21"
+          },
+          {
+            "time": "2018-12-17"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Firewatch",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q19627426"
+    },
+    "game/god-of-war": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "107419"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q18594",
+            "label": "Sony Interactive Entertainment"
+          },
+          {
+            "id": "Q112220007",
+            "label": "PlayStation PC LLC"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q95471726",
+            "label": "International Film Music Critics Association Award for Best Original Score for a Video Game or Interactive Media"
+          },
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q104117222",
+            "label": "The Game Awards − Best Game Direction"
+          },
+          {
+            "id": "Q104117241",
+            "label": "The Game Awards − Best Action/Adventure"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q62756963",
+            "label": "British Academy Games Award for Narrative"
+          },
+          {
+            "id": "Q19650475",
+            "label": "British Academy Games Award for Performer"
+          },
+          {
+            "id": "Q110583757",
+            "label": "Steam Award for Outstanding Story-Rich Game"
+          },
+          {
+            "id": "Q141545438",
+            "label": "German Computer Game Award – Best International Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1593500"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q656710",
+            "label": "Santa Monica Studio"
+          },
+          {
+            "id": "Q109234150",
+            "label": "Jetpack Interactive"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q63184502"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2018-04-20"
+          },
+          {
+            "time": "2022-01-14"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18345138"
+    },
+    "game/goldeneye-007": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "3528"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q642707",
+            "label": "Rare Ltd."
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q184839",
+            "label": "Nintendo 64"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1997-08-23"
+          },
+          {
+            "time": "1997-08-25"
+          },
+          {
+            "time": "1997-11-07"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q369086"
+    },
+    "game/grand-theft-auto-v": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "62275"
+          },
+          {
+            "value": "67519"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q94912"
+          },
+          {
+            "id": "Q94933",
+            "label": "Take-Two Interactive"
+          },
+          {
+            "id": "Q4434012",
+            "label": "Softclub"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          },
+          {
+            "id": "Q1610017",
+            "label": "simulation video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q29915107",
+            "label": "Golden Joystick Awards − Ultimate Game of the Year"
+          },
+          {
+            "id": "Q111292553",
+            "label": "Titanium Award for Game of the year"
+          },
+          {
+            "id": "Q30594677",
+            "label": "British Academy Games Award for British Game"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q19650442",
+            "label": "British Academy Games Award for Multiplayer"
+          },
+          {
+            "id": "Q56043889",
+            "label": "The Game Awards − Best Remaster"
+          },
+          {
+            "id": "Q97362369",
+            "label": "Golden Joystick Awards − PC Game of the Year"
+          },
+          {
+            "id": "Q118904759",
+            "label": "Steam Award for Whoooaaaaaaa, dude!"
+          },
+          {
+            "id": "Q118904957",
+            "label": "Steam Award for Game Within A Game Award"
+          },
+          {
+            "id": "Q105275320",
+            "label": "Steam Award for Labor of Love"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "271590"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q94893"
+          },
+          {
+            "id": "Q959329"
+          },
+          {
+            "id": "Q1750959"
+          },
+          {
+            "id": "Q1989672"
+          },
+          {
+            "id": "Q1542578"
+          },
+          {
+            "id": "Q2083043",
+            "label": "Rockstar London"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q719798",
+            "label": "player versus player"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2013-09-17"
+          },
+          {
+            "time": "2013-10-10"
+          },
+          {
+            "time": "2014-11-18"
+          },
+          {
+            "time": "2015-04-15"
+          },
+          {
+            "time": "2022-03-15"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Grand Theft Auto V",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q17452"
+    },
+    "game/hades": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "122190"
+          },
+          {
+            "value": "177783"
+          },
+          {
+            "value": "252106"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q7643396",
+            "label": "Supergiant Games"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1422746",
+            "label": "action role-playing game"
+          },
+          {
+            "id": "Q105098453",
+            "label": "roguelite"
+          },
+          {
+            "id": "Q1143132",
+            "label": "roguelike"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q96255019",
+            "label": "Golden Joystick Awards − Best Indie Game"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q104117232",
+            "label": "The Game Awards − Best Indie"
+          },
+          {
+            "id": "Q104117238",
+            "label": "The Game Awards − Best Action"
+          },
+          {
+            "id": "Q125470214",
+            "label": "Hugo Award for Best Game or Interactive Work"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q84950423",
+            "label": "Pégase Award for best international indie game"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q62756963",
+            "label": "British Academy Games Award for Narrative"
+          },
+          {
+            "id": "Q111945911",
+            "label": "British Academy Games Award for Performer in a Supporting Role"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          },
+          {
+            "id": "Q142097263",
+            "label": "Vidya Gaem Awards – Best New IP"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1145360"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q7643396",
+            "label": "Supergiant Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2020-09-17"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q59756366"
+    },
+    "game/half-life": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "155"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q494614"
+          },
+          {
+            "id": "Q193559",
+            "label": "Valve Corporation"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "70"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q193559",
+            "label": "Valve Corporation"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q10680"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1998-11-19"
+          },
+          {
+            "time": "2001-11-11"
+          },
+          {
+            "time": "2013-02-14"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Half-Life",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q279744"
+    },
+    "game/half-life-2": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "15564"
+          },
+          {
+            "value": "15653"
+          },
+          {
+            "value": "16822"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q193559",
+            "label": "Valve Corporation"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          },
+          {
+            "id": "Q115101598",
+            "label": "post-apocalyptic video game"
+          },
+          {
+            "id": "Q129722891",
+            "label": "science fiction horror"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q97362369",
+            "label": "Golden Joystick Awards − PC Game of the Year"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q132546394",
+            "label": "British Academy Games Award for Action Game"
+          },
+          {
+            "id": "Q116980731",
+            "label": "British Academy Games Award for Animation"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          },
+          {
+            "id": "Q19650442",
+            "label": "British Academy Games Award for Multiplayer"
+          },
+          {
+            "id": "Q132556366",
+            "label": "British Academy Games Award for PC"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "220"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q193559",
+            "label": "Valve Corporation"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q132020"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2004-11-16"
+          },
+          {
+            "time": "2005-11-15"
+          },
+          {
+            "time": "2005-11-18"
+          },
+          {
+            "time": "2013-05-09"
+          },
+          {
+            "time": "2010-05-26"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Half-Life 2",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q193581"
+    },
+    "game/inside": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "79643"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q3137798",
+            "label": "Playdead"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q54767",
+            "label": "puzzle video game"
+          },
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          },
+          {
+            "id": "Q1223895",
+            "label": "side-scrolling video game"
+          },
+          {
+            "id": "Q62591185",
+            "label": "puzzle-platformer"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q104117224",
+            "label": "The Game Awards − Best Art Direction"
+          },
+          {
+            "id": "Q104117232",
+            "label": "The Game Awards − Best Indie"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q62756963",
+            "label": "British Academy Games Award for Narrative"
+          },
+          {
+            "id": "Q111328727",
+            "label": "British Academy Games Award for New Intellectual Property"
+          },
+          {
+            "id": "Q112526294"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "304430"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q3137798",
+            "label": "Playdead"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2016-06-29"
+          },
+          {
+            "time": "2016-07-07"
+          },
+          {
+            "time": "2016-08-23"
+          },
+          {
+            "time": "2017-12-15"
+          },
+          {
+            "time": "2018-06-28"
+          },
+          {
+            "time": "2020-06-23"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "INSIDE",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q22019785"
+    },
+    "game/it-takes-two": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "161320"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q109687485",
+            "label": "Golden Joystick Awards − Best Multiplayer Game"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q104117248",
+            "label": "The Game Awards − Best Multiplayer"
+          },
+          {
+            "id": "Q50808928",
+            "label": "The Game Awards – Best Family Game"
+          },
+          {
+            "id": "Q110582982",
+            "label": "Steam Award for Better with Friends"
+          },
+          {
+            "id": "Q56033669",
+            "label": "D.I.C.E. Award for Game of the Year"
+          },
+          {
+            "id": "Q110556328",
+            "label": "D.I.C.E. Award for Outstanding Achievement in Game Design"
+          },
+          {
+            "id": "Q112570706",
+            "label": "CCXP Awards"
+          },
+          {
+            "id": "Q19650442",
+            "label": "British Academy Games Award for Multiplayer"
+          },
+          {
+            "id": "Q111328727",
+            "label": "British Academy Games Award for New Intellectual Property"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1426210"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q60354586"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2021-03-26"
+          },
+          {
+            "time": "2022-11-04"
+          },
+          {
+            "time": "2026-10-15"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q105038239"
+    },
+    "game/journey": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "55167"
+          },
+          {
+            "value": "75102"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q18594",
+            "label": "Sony Interactive Entertainment"
+          },
+          {
+            "id": "Q38805988"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q3739535",
+            "label": "art game"
+          },
+          {
+            "id": "Q33183362",
+            "label": "walking simulator"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q609310"
+          },
+          {
+            "id": "Q4769234",
+            "label": "Annie Award for Best Animated Video Game"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q131674971",
+            "label": "Golden Geek Award for Most Innovative Game"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q19650442",
+            "label": "British Academy Games Award for Multiplayer"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "638230"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q286780"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2012-03-13"
+          },
+          {
+            "time": "2012-03-14"
+          },
+          {
+            "time": "2012-03-15"
+          },
+          {
+            "time": "2015-07-21"
+          },
+          {
+            "time": "2015-07-23"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864328",
+            "label": "Everyone"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "Journey",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q677274"
+    },
+    "game/life-is-strange": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "70950"
+          },
+          {
+            "value": "74074"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q207784",
+            "label": "Square Enix"
+          },
+          {
+            "id": "Q863618",
+            "label": "Feral Interactive"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2628513",
+            "label": "graphic adventure game"
+          },
+          {
+            "id": "Q85341917",
+            "label": "LGBT-themed video game"
+          },
+          {
+            "id": "Q85422949",
+            "label": "video game with LGBT character"
+          },
+          {
+            "id": "Q1635956",
+            "label": "interactive film"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q60586716",
+            "label": "Game Developers Choice Award - Audience Award"
+          },
+          {
+            "id": "Q104117229",
+            "label": "The Game Awards − Games for Impact"
+          },
+          {
+            "id": "Q103384992",
+            "label": "Mac Game of the Year"
+          },
+          {
+            "id": "Q135221665",
+            "label": "British Academy Games Award for Story"
+          },
+          {
+            "id": "Q120195819",
+            "label": "International Mobile Gaming Award for People's Choice Award"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "319630"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q3036861",
+            "label": "Don’t Nod"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q48493"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2015-01-30"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Life Is Strange",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18536861"
+    },
+    "game/limbo": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "47457"
+          },
+          {
+            "value": "55653"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q73801",
+            "label": "Xbox Game Studios"
+          },
+          {
+            "id": "Q3137798",
+            "label": "Playdead"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q62591185",
+            "label": "puzzle-platformer"
+          },
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          },
+          {
+            "id": "Q1223895",
+            "label": "side-scrolling video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q4769234",
+            "label": "Annie Award for Best Animated Video Game"
+          },
+          {
+            "id": "Q138912283"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "48000"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q3137798",
+            "label": "Playdead"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q19610114"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010-07-21"
+          },
+          {
+            "time": "2011-08-02"
+          },
+          {
+            "time": "2011-07-19"
+          },
+          {
+            "time": "2011-07-20"
+          },
+          {
+            "time": "2011-12-21"
+          },
+          {
+            "time": "2013-06-04"
+          },
+          {
+            "time": "2013-07-03"
+          },
+          {
+            "time": "2014-06-23"
+          },
+          {
+            "time": "2014-12-05"
+          },
+          {
+            "time": "2015-02-11"
+          },
+          {
+            "time": "2015-02-24"
+          },
+          {
+            "time": "2018-06-28"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          },
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Limbo",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1339030"
+    },
+    "game/mass-effect-2": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "44900"
+          },
+          {
+            "value": "45024"
+          },
+          {
+            "value": "44901"
+          },
+          {
+            "value": "50427"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          },
+          {
+            "id": "Q85341917",
+            "label": "LGBT-themed video game"
+          },
+          {
+            "id": "Q85422949",
+            "label": "video game with LGBT character"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          },
+          {
+            "id": "Q107542373",
+            "label": "space opera video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "24980"
+          },
+          {
+            "value": "2362420"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q219758",
+            "label": "Bioware"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010-01-26"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Mass Effect 2",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q725057"
+    },
+    "game/metroid-prime": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "7783"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q132551627",
+            "label": "British Academy Games Award for GameCube"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q531167",
+            "label": "Retro Studios"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q182172",
+            "label": "Nintendo GameCube"
+          },
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2003-02-28"
+          },
+          {
+            "time": "2002-11-18"
+          },
+          {
+            "time": "2002-12-15"
+          },
+          {
+            "time": "2003-03-21"
+          },
+          {
+            "time": "2003-04-03"
+          },
+          {
+            "time": "2009-02-19"
+          },
+          {
+            "time": "2009-08-24"
+          },
+          {
+            "time": "2009-10-15"
+          },
+          {
+            "time": "2009-09-04"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Metroid Prime",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1765733"
+    },
+    "game/microsoft-flight-simulator": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "149407"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q73801",
+            "label": "Xbox Game Studios"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q4740553",
+            "label": "flight simulation video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554968",
+            "label": "D.I.C.E. Award for Strategy/Simulation Game of the Year"
+          },
+          {
+            "id": "Q104117245",
+            "label": "The Game Awards − Best Sim/Strategy"
+          },
+          {
+            "id": "Q84950390",
+            "label": "Pégase Award for best video game"
+          },
+          {
+            "id": "Q84950407",
+            "label": "Pégase Award for best artistic design"
+          },
+          {
+            "id": "Q84950418",
+            "label": "Pégase Award for best game as a service"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1250410"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q2866735",
+            "label": "Asobo Studio"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2020-08-18"
+          },
+          {
+            "time": "2021-07-27"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864328",
+            "label": "Everyone"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915512",
+            "label": "PEGI 3"
+          }
+        ]
+      },
+      "label": "Microsoft Flight Simulator",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q69523972"
+    },
+    "game/minecraft": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "48604"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q73801",
+            "label": "Xbox Game Studios"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q21030988",
+            "label": "survival game"
+          },
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q25397095",
+            "label": "sandbox game"
+          },
+          {
+            "id": "Q133287150",
+            "label": "retro-style video game"
+          },
+          {
+            "id": "Q1036289",
+            "label": "construction and management simulation"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16218137",
+            "label": "Independent Games Festival Award - Seumas McNally Grand Prize"
+          },
+          {
+            "id": "Q74374539",
+            "label": "Independent Games Festival Audience Award"
+          },
+          {
+            "id": "Q136817534",
+            "label": "Golden Joystick Awards − Still Playing Award - PC and Console"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1129295",
+            "label": "Mojang Studios"
+          },
+          {
+            "id": "Q2283",
+            "label": "Microsoft"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q4885200",
+            "label": "Windows Phone"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q79531",
+            "label": "ChromeOS"
+          },
+          {
+            "id": "Q1391641",
+            "label": "Ouya"
+          },
+          {
+            "id": "Q143298"
+          },
+          {
+            "id": "Q193321",
+            "label": "Java virtual machine"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q17679679"
+          },
+          {
+            "id": "Q20965967"
+          },
+          {
+            "id": "Q64350339"
+          },
+          {
+            "id": "Q15089879"
+          },
+          {
+            "id": "Q270285",
+            "label": "Apple TV"
+          },
+          {
+            "id": "Q203597",
+            "label": "Nintendo 3DS"
+          },
+          {
+            "id": "Q16980",
+            "label": "ARM architecture"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2011-11-18"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "Minecraft",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q49740"
+    },
+    "game/monument-valley": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "69816"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q55442854",
+            "label": "ustwo Games"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q54767",
+            "label": "puzzle video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q103384530",
+            "label": "iPad Game of the Year"
+          },
+          {
+            "id": "Q112526294"
+          },
+          {
+            "id": "Q120195442",
+            "label": "International Mobile Gaming Award for Grand Prix"
+          },
+          {
+            "id": "Q30594677",
+            "label": "British Academy Games Award for British Game"
+          },
+          {
+            "id": "Q135318612",
+            "label": "British Academy Games Award for Mobile & Handheld"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1927720"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q55442854",
+            "label": "ustwo Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q4885200",
+            "label": "Windows Phone"
+          },
+          {
+            "id": "Q64350339"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014-04-03"
+          },
+          {
+            "time": "2014"
+          }
+        ]
+      },
+      "label": "Monument Valley",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q15553298"
+    },
+    "game/outer-wilds": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "127776"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q38805988"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q27670585",
+            "label": "science fiction video game"
+          },
+          {
+            "id": "Q132886776",
+            "label": "Metroidbrainia"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16218137",
+            "label": "Independent Games Festival Award - Seumas McNally Grand Prize"
+          },
+          {
+            "id": "Q79791383",
+            "label": "Independent Games Festival Award - Excellence in Design"
+          },
+          {
+            "id": "Q96255019",
+            "label": "Golden Joystick Awards − Best Indie Game"
+          },
+          {
+            "id": "Q84950423",
+            "label": "Pégase Award for best international indie game"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q111328727",
+            "label": "British Academy Games Award for New Intellectual Property"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "753640"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q69427151",
+            "label": "Mobius Digital"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q63184502"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-05-28"
+          },
+          {
+            "time": "2019-05-29"
+          },
+          {
+            "time": "2019-10-15"
+          },
+          {
+            "time": "2022-09-15"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "Outer Wilds",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q19631660"
+    },
+    "game/papers-please": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "62666"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q33326497",
+            "label": "3909"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          },
+          {
+            "id": "Q1610017",
+            "label": "simulation video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16218137",
+            "label": "Independent Games Festival Award - Seumas McNally Grand Prize"
+          },
+          {
+            "id": "Q110970085",
+            "label": "Matthew Crump Cultural Innovation Award"
+          },
+          {
+            "id": "Q96313100",
+            "label": "Independent Games Festival Award - Excellence in Narrative"
+          },
+          {
+            "id": "Q79791383",
+            "label": "Independent Games Festival Award - Excellence in Design"
+          },
+          {
+            "id": "Q135092313",
+            "label": "British Academy Games Award for Strategy and Simulation"
+          },
+          {
+            "id": "Q120196606",
+            "label": "International Mobile Gaming Award for Best Meaningful Play"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "239030"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q15732499",
+            "label": "Lucas Pope"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2013-08-08"
+          },
+          {
+            "time": "2014-02-12"
+          },
+          {
+            "time": "2014-12-12"
+          },
+          {
+            "time": "2017-12-12"
+          }
+        ]
+      },
+      "label": "Papers, Please",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q14565978"
+    },
+    "game/red-dead-redemption-2": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "115902"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q94912"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q111292553",
+            "label": "Titanium Award for Game of the year"
+          },
+          {
+            "id": "Q104117223",
+            "label": "The Game Awards − Best Narrative"
+          },
+          {
+            "id": "Q104117225",
+            "label": "The Game Awards − Best Score and Music"
+          },
+          {
+            "id": "Q104117226",
+            "label": "The Game Awards − Best Audio Design"
+          },
+          {
+            "id": "Q106155648",
+            "label": "Japan Game Awards Annual Work Category Global Award Overseas Work Category"
+          },
+          {
+            "id": "Q110582780",
+            "label": "Steam Award for Game of the Year"
+          },
+          {
+            "id": "Q110583757",
+            "label": "Steam Award for Outstanding Story-Rich Game"
+          },
+          {
+            "id": "Q105275320",
+            "label": "Steam Award for Labor of Love"
+          },
+          {
+            "id": "Q141545439",
+            "label": "German Computer Game Award – Best International Game World"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1174180"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q959329"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2018-10-26"
+          },
+          {
+            "time": "2019-11-05"
+          },
+          {
+            "time": "2019-12-05"
+          },
+          {
+            "time": "2019-11-19"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Red Dead Redemption 2",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q27438121"
+    },
+    "game/resident-evil-4": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "16373"
+          },
+          {
+            "value": "52872"
+          },
+          {
+            "value": "44852"
+          },
+          {
+            "value": "22496"
+          },
+          {
+            "value": "22494"
+          },
+          {
+            "value": "20075"
+          },
+          {
+            "value": "42794"
+          },
+          {
+            "value": "65323"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q14428",
+            "label": "Capcom"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          },
+          {
+            "id": "Q333967",
+            "label": "survival horror"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "254700"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q14428",
+            "label": "Capcom"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10680"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q170325",
+            "label": "PlayStation Portable"
+          },
+          {
+            "id": "Q182172",
+            "label": "Nintendo GameCube"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q184372",
+            "label": "Zeebo"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2005-01-11"
+          },
+          {
+            "time": "2005-10-25"
+          },
+          {
+            "time": "2014-02-28"
+          },
+          {
+            "time": "2007-05-31"
+          },
+          {
+            "time": "2007-06-19"
+          },
+          {
+            "time": "2007-07-05"
+          },
+          {
+            "time": "2007-06-29"
+          },
+          {
+            "time": "2005-01-27"
+          },
+          {
+            "time": "2005-03-18"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Resident Evil 4",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q275950"
+    },
+    "game/return-of-the-obra-dinn": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "115348"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q15732499",
+            "label": "Lucas Pope"
+          },
+          {
+            "id": "Q33326497",
+            "label": "3909"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q54767",
+            "label": "puzzle video game"
+          },
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          },
+          {
+            "id": "Q60617825",
+            "label": "mystery video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q104117224",
+            "label": "The Game Awards − Best Art Direction"
+          },
+          {
+            "id": "Q16218137",
+            "label": "Independent Games Festival Award - Seumas McNally Grand Prize"
+          },
+          {
+            "id": "Q96313100",
+            "label": "Independent Games Festival Award - Excellence in Narrative"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "653530"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q15732499",
+            "label": "Lucas Pope"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2018-10-18"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Return of the Obra Dinn",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q48987695"
+    },
+    "game/sekiro-shadows-die-twice": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "113492"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q200491"
+          },
+          {
+            "id": "Q2414469",
+            "label": "FromSoftware"
+          },
+          {
+            "id": "Q122583224",
+            "label": "Cubejoy"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q105475134",
+            "label": "soulslike"
+          },
+          {
+            "id": "Q111184276",
+            "label": "dark fantasy video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q104117241",
+            "label": "The Game Awards − Best Action/Adventure"
+          },
+          {
+            "id": "Q110582780",
+            "label": "Steam Award for Game of the Year"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          },
+          {
+            "id": "Q142097263",
+            "label": "Vidya Gaem Awards – Best New IP"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "814380"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q2414469",
+            "label": "FromSoftware"
+          },
+          {
+            "id": "Q78941498",
+            "label": "Yoshitaka Suzuki"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-03-22"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "Sekiro: Shadows Die Twice",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q54906424"
+    },
+    "game/shadow-of-the-colossus": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "19875"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q18594",
+            "label": "Sony Interactive Entertainment"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q133190943",
+            "label": "British Academy Games Award for Action and Adventure"
+          },
+          {
+            "id": "Q62757821",
+            "label": "British Academy Games Award for Artistic Achievement"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q932631",
+            "label": "Team Ico"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q10680"
+          },
+          {
+            "id": "Q10683"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2005-10-18"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Shadow of the Colossus",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q846051"
+    },
+    "game/silent-hill-2": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "5870"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q45700",
+            "label": "Konami"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q604725",
+            "label": "psychological horror fiction"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q598181",
+            "label": "Team Silent"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q132020"
+          },
+          {
+            "id": "Q10680"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2001-09-25"
+          },
+          {
+            "time": "2001-09-27"
+          },
+          {
+            "time": "2001-11-23"
+          },
+          {
+            "time": "2001-12-18"
+          },
+          {
+            "time": "2002-02-22"
+          },
+          {
+            "time": "2002-10-04"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "label": "Silent Hill 2",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q752835"
+    },
+    "game/simcity": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "848"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q995863",
+            "label": "Broderbund"
+          },
+          {
+            "id": "Q220317",
+            "label": "Maxis"
+          },
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          },
+          {
+            "id": "Q7643562",
+            "label": "Superior Software"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q588289",
+            "label": "city-building game"
+          },
+          {
+            "id": "Q1036289",
+            "label": "construction and management simulation"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q109317855",
+            "label": "Origins Award for Best Military or Strategy Computer Game"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q220317",
+            "label": "Maxis"
+          },
+          {
+            "id": "Q170420",
+            "label": "Nintendo Entertainment Analysis & Development"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q41357",
+            "label": "Acorn Archimedes"
+          },
+          {
+            "id": "Q342163",
+            "label": "Acorn Electron"
+          },
+          {
+            "id": "Q100047"
+          },
+          {
+            "id": "Q478829",
+            "label": "Amstrad CPC"
+          },
+          {
+            "id": "Q627302"
+          },
+          {
+            "id": "Q749976",
+            "label": "BBC Micro"
+          },
+          {
+            "id": "Q955368",
+            "label": "CDTV"
+          },
+          {
+            "id": "Q1153036",
+            "label": "DESQview"
+          },
+          {
+            "id": "Q531896",
+            "label": "FM Towns"
+          },
+          {
+            "id": "Q17517",
+            "label": "mobile phone"
+          },
+          {
+            "id": "Q183505",
+            "label": "NEC PC-9800 series"
+          },
+          {
+            "id": "Q13931",
+            "label": "OLPC XO-1"
+          },
+          {
+            "id": "Q821067",
+            "label": "Virtual Console"
+          },
+          {
+            "id": "Q23882",
+            "label": "ZX Spectrum"
+          },
+          {
+            "id": "Q170434",
+            "label": "DOS"
+          },
+          {
+            "id": "Q99775",
+            "label": "Commodore 64"
+          },
+          {
+            "id": "Q183259",
+            "label": "Super Nintendo Entertainment System"
+          },
+          {
+            "id": "Q193321",
+            "label": "Java virtual machine"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q200647",
+            "label": "EPOC"
+          },
+          {
+            "id": "Q14094",
+            "label": "IPod touch"
+          },
+          {
+            "id": "Q189794"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q43627",
+            "label": "Mac operating system"
+          },
+          {
+            "id": "Q483318",
+            "label": "Symbian"
+          },
+          {
+            "id": "Q6368",
+            "label": "web browser"
+          },
+          {
+            "id": "Q11368",
+            "label": "Unix"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q178481",
+            "label": "X Window System"
+          },
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          },
+          {
+            "id": "Q274582",
+            "label": "Palm OS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1989-10-03"
+          },
+          {
+            "time": "2006-11-19"
+          },
+          {
+            "time": "2006-12-08"
+          },
+          {
+            "time": "2006-12-26"
+          },
+          {
+            "time": "1991-04-26"
+          },
+          {
+            "time": "1991-08"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q7798922"
+    },
+    "game/starcraft": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "378"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          },
+          {
+            "id": "Q178824",
+            "label": "Blizzard Entertainment"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q208189",
+            "label": "real-time strategy"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q109318407",
+            "label": "Origins Award for Best Strategy Computer Game"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q178824",
+            "label": "Blizzard Entertainment"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q184839",
+            "label": "Nintendo 64"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1998-03-31"
+          },
+          {
+            "time": "2000"
+          },
+          {
+            "time": "2000-06-12"
+          },
+          {
+            "time": "2001-05-25"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q165929"
+    },
+    "game/stardew-valley": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "80992"
+          },
+          {
+            "value": "118051"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q137650268",
+            "label": "ConcernedApe LLC"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q124694932",
+            "label": "farm life sim"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q118904176",
+            "label": "Steam Award for The World Is Grim Enough Let's Just All Get Along"
+          },
+          {
+            "id": "Q2627776",
+            "label": "Golden Joystick Awards"
+          },
+          {
+            "id": "Q28407532",
+            "label": "The Steam Awards"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "413150"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q137650268",
+            "label": "ConcernedApe LLC"
+          },
+          {
+            "id": "Q44914560",
+            "label": "Eric Barone"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q122761124"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q16980",
+            "label": "ARM architecture"
+          },
+          {
+            "id": "Q270285",
+            "label": "Apple TV"
+          },
+          {
+            "id": "Q79531",
+            "label": "ChromeOS"
+          },
+          {
+            "id": "Q193321",
+            "label": "Java virtual machine"
+          },
+          {
+            "id": "Q203597",
+            "label": "Nintendo 3DS"
+          },
+          {
+            "id": "Q1391641",
+            "label": "Ouya"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q4885200",
+            "label": "Windows Phone"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q143298"
+          },
+          {
+            "id": "Q15089879"
+          },
+          {
+            "id": "Q17679679"
+          },
+          {
+            "id": "Q20965967"
+          },
+          {
+            "id": "Q64350339"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2016-02-26"
+          },
+          {
+            "time": "2016-07-29"
+          },
+          {
+            "time": "2016-12-13"
+          },
+          {
+            "time": "2016-12-14"
+          },
+          {
+            "time": "2017-04-11"
+          },
+          {
+            "time": "2017-04-13"
+          },
+          {
+            "time": "2017-10-05"
+          },
+          {
+            "time": "2018-05-22"
+          },
+          {
+            "time": "2018-05-24"
+          },
+          {
+            "time": "2018-10-24"
+          },
+          {
+            "time": "2019-03-13"
+          },
+          {
+            "time": "2026-03-06"
+          },
+          {
+            "time": "2025-12-25"
+          },
+          {
+            "time": "2019-03-14"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Stardew Valley",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q23013817"
+    },
+    "game/super-mario-galaxy": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "31282"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q116790461",
+            "label": "3D platform game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q170420",
+            "label": "Nintendo Entertainment Analysis & Development"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q19610114"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2007-11-01"
+          },
+          {
+            "time": "2007-11-12"
+          },
+          {
+            "time": "2007-11-16"
+          },
+          {
+            "time": "2007-11-29"
+          },
+          {
+            "time": "2018-03-22"
+          },
+          {
+            "time": "2015-12-24"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864328",
+            "label": "Everyone"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915512",
+            "label": "PEGI 3"
+          }
+        ]
+      },
+      "label": "Super Mario Galaxy",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q170489"
+    },
+    "game/super-mario-odyssey": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "96127"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q116790461",
+            "label": "3D platform game"
+          },
+          {
+            "id": "Q104819482",
+            "label": "collect-a-thon platformer"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q50808928",
+            "label": "The Game Awards – Best Family Game"
+          },
+          {
+            "id": "Q50808900",
+            "label": "Central Park Children’s Zoo Award for Best Kids Game"
+          },
+          {
+            "id": "Q116922536",
+            "label": "British Academy Games Award for Family"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q19610114"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017-10-27"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "Super Mario Odyssey",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q28234671"
+    },
+    "game/super-meat-boy": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "48877"
+          },
+          {
+            "value": "55649"
+          },
+          {
+            "value": "55650"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q73801",
+            "label": "Xbox Game Studios"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q828322",
+            "label": "platform game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "40800"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q3048116",
+            "label": "Edmund McMillen"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010-10-20"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1784048"
+    },
+    "game/tetris": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "1630"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q54767",
+            "label": "puzzle video game"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q92600",
+            "label": "Alexey Pajitnov"
+          },
+          {
+            "id": "Q822879",
+            "label": "Vladimir Pokhilko"
+          },
+          {
+            "id": "Q1136981",
+            "label": "Vadim Gerasimov"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q188642"
+          },
+          {
+            "id": "Q478833",
+            "label": "Amstrad PCW"
+          },
+          {
+            "id": "Q23882",
+            "label": "ZX Spectrum"
+          },
+          {
+            "id": "Q342163",
+            "label": "Acorn Electron"
+          },
+          {
+            "id": "Q100047"
+          },
+          {
+            "id": "Q172742",
+            "label": "Nintendo Entertainment System"
+          },
+          {
+            "id": "Q183505",
+            "label": "NEC PC-9800 series"
+          },
+          {
+            "id": "Q1048035"
+          },
+          {
+            "id": "Q10676"
+          },
+          {
+            "id": "Q43627",
+            "label": "Mac operating system"
+          },
+          {
+            "id": "Q1023103",
+            "label": "Philips CD-i"
+          },
+          {
+            "id": "Q853547",
+            "label": "MSX"
+          },
+          {
+            "id": "Q1282269",
+            "label": "Apple IIGS"
+          },
+          {
+            "id": "Q478829",
+            "label": "Amstrad CPC"
+          },
+          {
+            "id": "Q99775",
+            "label": "Commodore 64"
+          },
+          {
+            "id": "Q186437",
+            "label": "Game Boy"
+          },
+          {
+            "id": "Q3095025",
+            "label": "MOTO Gamme"
+          },
+          {
+            "id": "Q627302"
+          },
+          {
+            "id": "Q753619",
+            "label": "Atari Falcon"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1985"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q71910"
+    },
+    "game/the-legend-of-zelda-breath-of-the-wild": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "84595"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q115101598",
+            "label": "post-apocalyptic video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q68094302",
+            "label": "The Game Awards − Most Anticipated Game"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q104117222",
+            "label": "The Game Awards − Best Game Direction"
+          },
+          {
+            "id": "Q104117241",
+            "label": "The Game Awards − Best Action/Adventure"
+          },
+          {
+            "id": "Q106154739",
+            "label": "Japan Game Awards Minister of Economy, Trade and Industry Award"
+          },
+          {
+            "id": "Q29915107",
+            "label": "Golden Joystick Awards − Ultimate Game of the Year"
+          },
+          {
+            "id": "Q111292553",
+            "label": "Titanium Award for Game of the year"
+          },
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q60586736",
+            "label": "Game Developers Choice Award - Best Design"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q134527866",
+            "label": "British Academy Games Award for Game Innovation"
+          },
+          {
+            "id": "Q141545438",
+            "label": "German Computer Game Award – Best International Game"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q20972825",
+            "label": "Nintendo Entertainment Planning & Development"
+          },
+          {
+            "id": "Q1239326",
+            "label": "Monolith Soft Inc."
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017-03-03"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "The Legend of Zelda: Breath of the Wild",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q17185964"
+    },
+    "game/the-legend-of-zelda-ocarina-of-time": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "3549"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q56033669",
+            "label": "D.I.C.E. Award for Game of the Year"
+          },
+          {
+            "id": "Q370865",
+            "label": "BAFTA Interactive Entertainment Awards"
+          },
+          {
+            "id": "Q111317670",
+            "label": "D.I.C.E. Award for Adventure Game of the Year (console)"
+          },
+          {
+            "id": "Q110554820",
+            "label": "D.I.C.E. Award for Outstanding Technical Achievement"
+          },
+          {
+            "id": "Q110554935",
+            "label": "D.I.C.E. Award - Role-Playing Game of the Year"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q170420",
+            "label": "Nintendo Entertainment Analysis & Development"
+          },
+          {
+            "id": "Q8093",
+            "label": "Nintendo"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q184839",
+            "label": "Nintendo 64"
+          },
+          {
+            "id": "Q182172",
+            "label": "Nintendo GameCube"
+          },
+          {
+            "id": "Q8079",
+            "label": "Wii"
+          },
+          {
+            "id": "Q821067",
+            "label": "Virtual Console"
+          },
+          {
+            "id": "Q203597",
+            "label": "Nintendo 3DS"
+          },
+          {
+            "id": "Q285025",
+            "label": "iQue Player"
+          },
+          {
+            "id": "Q56942",
+            "label": "Wii U"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1998-11-21"
+          },
+          {
+            "time": "1998-11-23"
+          },
+          {
+            "time": "1998-12-11"
+          },
+          {
+            "time": "1998-12-18"
+          },
+          {
+            "time": "2002-11-28"
+          },
+          {
+            "time": "2003-02-18"
+          },
+          {
+            "time": "2003-05-03"
+          },
+          {
+            "time": "2003-11"
+          },
+          {
+            "time": "2007-02-23"
+          },
+          {
+            "time": "2007-02-26"
+          },
+          {
+            "time": "2007-02-27"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864329",
+            "label": "Everyone 10+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "The Legend of Zelda: Ocarina of Time",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q213911"
+    },
+    "game/the-sims": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "860"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q173941",
+            "label": "Electronic Arts"
+          },
+          {
+            "id": "Q738135",
+            "label": "Aspyr"
+          },
+          {
+            "id": "Q7833615",
+            "label": "Findev"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1199309",
+            "label": "life simulation game"
+          },
+          {
+            "id": "Q85422949",
+            "label": "video game with LGBT character"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q109687499",
+            "label": "Golden Joystick Awards − Hall of Fame"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "3314060"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q220317",
+            "label": "Maxis"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q132020"
+          },
+          {
+            "id": "Q10680"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2000-02-04"
+          },
+          {
+            "time": "2000-02-11"
+          },
+          {
+            "time": "2000-07-18"
+          },
+          {
+            "time": "2000-04-07"
+          },
+          {
+            "time": "2003-03-12"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915514",
+            "label": "PEGI 7"
+          }
+        ]
+      },
+      "label": "The Sims",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q184816"
+    },
+    "game/the-walking-dead": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "55762"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q1383563",
+            "label": "Telltale Games"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2628513",
+            "label": "graphic adventure game"
+          },
+          {
+            "id": "Q5383567",
+            "label": "episodic video game"
+          },
+          {
+            "id": "Q123198231",
+            "label": "zombie apocalyptic video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q120195442",
+            "label": "International Mobile Gaming Award for Grand Prix"
+          },
+          {
+            "id": "Q120196559",
+            "label": "International Mobile Gaming Award for Excellence in Storytelling"
+          },
+          {
+            "id": "Q135318612",
+            "label": "British Academy Games Award for Mobile & Handheld"
+          },
+          {
+            "id": "Q135221665",
+            "label": "British Academy Games Award for Story"
+          },
+          {
+            "id": "Q118905115",
+            "label": "Steam Award for I'm Not Crying, There's Something In My Eye"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "207610"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1383563",
+            "label": "Telltale Games"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q188808",
+            "label": "PlayStation Vita"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q170325",
+            "label": "PlayStation Portable"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          },
+          {
+            "id": "Q64350339"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2012-04-24"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "The Walking Dead: Season One",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q939588"
+    },
+    "game/the-witcher-3-wild-hunt": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "73001"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q1172164",
+            "label": "CD Projekt RED"
+          },
+          {
+            "id": "Q1023212",
+            "label": "cdp.pl"
+          },
+          {
+            "id": "Q309996",
+            "label": "Namco"
+          },
+          {
+            "id": "Q2319420",
+            "label": "Warner Bros. Games"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1422746",
+            "label": "action role-playing game"
+          },
+          {
+            "id": "Q42409239",
+            "label": "fantasy video game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q68094302",
+            "label": "The Game Awards − Most Anticipated Game"
+          },
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q111292553",
+            "label": "Titanium Award for Game of the year"
+          },
+          {
+            "id": "Q102304098",
+            "label": "Golden Joystick Awards − Best Visual Design"
+          },
+          {
+            "id": "Q78762377",
+            "label": "The Game Awards − Game of the Year"
+          },
+          {
+            "id": "Q104117243",
+            "label": "The Game Awards − Best Role Playing"
+          },
+          {
+            "id": "Q110970133",
+            "label": "SXSW Gaming Award for Excellence in Narrative"
+          },
+          {
+            "id": "Q111326181",
+            "label": "Big Apple Award for Best Game of the Year"
+          },
+          {
+            "id": "Q118903950",
+            "label": "Steam Award for Choices Matter"
+          },
+          {
+            "id": "Q110583821",
+            "label": "Steam Award for Best Environment"
+          },
+          {
+            "id": "Q141545438",
+            "label": "German Computer Game Award – Best International Game"
+          },
+          {
+            "id": "Q141545439",
+            "label": "German Computer Game Award – Best International Game World"
+          },
+          {
+            "id": "Q141545440",
+            "label": "German Computer Game Award – Audience Award"
+          },
+          {
+            "id": "Q141957981",
+            "label": "Vidya Gaem Awards – Least Worst Award"
+          },
+          {
+            "id": "Q104117231",
+            "label": "The Game Awards − Best Ongoing"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "292030"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q1172164",
+            "label": "CD Projekt RED"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q122761124"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2015-05-19"
+          },
+          {
+            "time": "2015-10-15"
+          },
+          {
+            "time": "2021"
+          },
+          {
+            "time": "2021-01-28"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915517",
+            "label": "PEGI 18"
+          }
+        ]
+      },
+      "label": "The Witcher 3: Wild Hunt",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q4267401"
+    },
+    "game/uncharted-2-among-thieves": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "42918"
+          },
+          {
+            "value": "46260"
+          },
+          {
+            "value": "42929"
+          },
+          {
+            "value": "48636"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q18594",
+            "label": "Sony Interactive Entertainment"
+          },
+          {
+            "id": "Q54150925",
+            "label": "Sony Computer Entertainment America"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343568",
+            "label": "action-adventure game"
+          },
+          {
+            "id": "Q116790461",
+            "label": "3D platform game"
+          },
+          {
+            "id": "Q380266",
+            "label": "third-person shooter"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q24956138",
+            "label": "Game Developers Choice Award - Game of the Year"
+          },
+          {
+            "id": "Q110554860",
+            "label": "D.I.C.E. Award for Adventure Game of the Year"
+          },
+          {
+            "id": "Q132546394",
+            "label": "British Academy Games Award for Action Game"
+          },
+          {
+            "id": "Q116948016",
+            "label": "British Academy Games Award for Music"
+          },
+          {
+            "id": "Q135221665",
+            "label": "British Academy Games Award for Story"
+          },
+          {
+            "id": "Q117101316",
+            "label": "British Academy Games Award for Audio Achievement"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q720871",
+            "label": "Naughty Dog"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q10683"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q6895044",
+            "label": "multiplayer video game"
+          },
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2009-10-13"
+          },
+          {
+            "time": "2009-10-15"
+          },
+          {
+            "time": "2009-10-16"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915516",
+            "label": "PEGI 16"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q17146"
+    },
+    "game/vampire-survivors": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "178788"
+          },
+          {
+            "value": "232005"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q110726236"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q744038",
+            "label": "role-playing video game"
+          },
+          {
+            "id": "Q105098453",
+            "label": "roguelite"
+          },
+          {
+            "id": "Q122791012",
+            "label": "bullet heaven"
+          },
+          {
+            "id": "Q1050023",
+            "label": "casual game"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q110554842",
+            "label": "D.I.C.E. Award for Action Game of the Year"
+          },
+          {
+            "id": "Q109687496",
+            "label": "Golden Joystick Awards − Breakthrough Award"
+          },
+          {
+            "id": "Q137847456",
+            "label": "Off Broadway Award for Best Indie Game"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          },
+          {
+            "id": "Q19650349",
+            "label": "British Academy Games Award for Game Design"
+          },
+          {
+            "id": "Q116922481",
+            "label": "British Academy Games Award for Evolving Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "1794680"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q110726236"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q6368",
+            "label": "web browser"
+          },
+          {
+            "id": "Q14116",
+            "label": "macOS"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q98973368",
+            "label": "Xbox Series X and Series S"
+          },
+          {
+            "id": "Q63184502"
+          },
+          {
+            "id": "Q5014725"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          },
+          {
+            "id": "Q1758804",
+            "label": "co-op mode"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2021-12-17"
+          },
+          {
+            "time": "2022-10-20"
+          },
+          {
+            "time": "2024-08-29"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q110726215"
+    },
+    "game/what-remains-of-edith-finch": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "87459"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q38805988"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q23916",
+            "label": "adventure video game"
+          },
+          {
+            "id": "Q33183362",
+            "label": "walking simulator"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q104117223",
+            "label": "The Game Awards − Best Narrative"
+          },
+          {
+            "id": "Q110970133",
+            "label": "SXSW Gaming Award for Excellence in Narrative"
+          },
+          {
+            "id": "Q16969671",
+            "label": "British Academy Games Award for Best Game"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "501300"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q16994105",
+            "label": "Giant Sparrow"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q5014725"
+          },
+          {
+            "id": "Q13361286"
+          },
+          {
+            "id": "Q19610114"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q64350339"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017-04-25"
+          },
+          {
+            "time": "2021-08-16"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864330",
+            "label": "Teen"
+          }
+        ]
+      },
+      "label": "What Remains of Edith Finch",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q28451186"
+    },
+    "game/wolfenstein-3d": {
+      "facts": {
+        "P11688": [
+          {
+            "value": "306"
+          },
+          {
+            "value": "40324"
+          }
+        ],
+        "P123": [
+          {
+            "id": "Q229459",
+            "label": "3D Realms"
+          },
+          {
+            "id": "Q3781101",
+            "label": "Imagineer"
+          },
+          {
+            "id": "Q2858431",
+            "label": "Apogee Software"
+          },
+          {
+            "id": "Q628249",
+            "label": "Interplay Entertainment"
+          },
+          {
+            "id": "Q193559",
+            "label": "Valve Corporation"
+          },
+          {
+            "id": "Q200491"
+          },
+          {
+            "id": "Q3273897",
+            "label": "MacPlay"
+          },
+          {
+            "id": "Q4043674",
+            "label": "Manaccom"
+          },
+          {
+            "id": "Q684425",
+            "label": "Bethesda Softworks"
+          },
+          {
+            "id": "Q204474"
+          },
+          {
+            "id": "Q207922",
+            "label": "Atari"
+          },
+          {
+            "id": "Q795397",
+            "label": "BAM! Entertainment"
+          },
+          {
+            "id": "Q3512266",
+            "label": "Electronic Arts Victor"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q185029",
+            "label": "first-person shooter"
+          }
+        ],
+        "P1733": [
+          {
+            "value": "2270"
+          }
+        ],
+        "P178": [
+          {
+            "id": "Q204474"
+          },
+          {
+            "id": "Q1062986",
+            "label": "Raven Software"
+          },
+          {
+            "id": "Q1058704",
+            "label": "Nerve Software"
+          },
+          {
+            "id": "Q628249",
+            "label": "Interplay Entertainment"
+          }
+        ],
+        "P400": [
+          {
+            "id": "Q188642"
+          },
+          {
+            "id": "Q183259",
+            "label": "Super Nintendo Entertainment System"
+          },
+          {
+            "id": "Q650601",
+            "label": "Atari Jaguar"
+          },
+          {
+            "id": "Q627302"
+          },
+          {
+            "id": "Q380526",
+            "label": "AmigaOS"
+          },
+          {
+            "id": "Q229429",
+            "label": "3DO"
+          },
+          {
+            "id": "Q29758",
+            "label": "Pocket PC"
+          },
+          {
+            "id": "Q48263"
+          },
+          {
+            "id": "Q10683"
+          },
+          {
+            "id": "Q1406",
+            "label": "Microsoft Windows"
+          },
+          {
+            "id": "Q41357",
+            "label": "Acorn Archimedes"
+          },
+          {
+            "id": "Q47604"
+          },
+          {
+            "id": "Q1282269",
+            "label": "Apple IIGS"
+          },
+          {
+            "id": "Q471094",
+            "label": "Amiga 1200"
+          },
+          {
+            "id": "Q48493"
+          },
+          {
+            "id": "Q202712",
+            "label": "IBM Personal Computer"
+          },
+          {
+            "id": "Q201652",
+            "label": "Apple II series"
+          },
+          {
+            "id": "Q1574899",
+            "label": "Atari TOS"
+          },
+          {
+            "id": "Q646795",
+            "label": "MorphOS"
+          },
+          {
+            "id": "Q13522376",
+            "label": "Classic Mac OS"
+          },
+          {
+            "id": "Q183505",
+            "label": "NEC PC-9800 series"
+          },
+          {
+            "id": "Q1202514",
+            "label": "RISC OS"
+          },
+          {
+            "id": "Q132020"
+          },
+          {
+            "id": "Q388",
+            "label": "Linux"
+          },
+          {
+            "id": "Q94",
+            "label": "Android"
+          }
+        ],
+        "P404": [
+          {
+            "id": "Q208850",
+            "label": "single-player video game"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1992-05-05"
+          },
+          {
+            "time": "1995-12-15"
+          },
+          {
+            "time": "1995-10-19"
+          },
+          {
+            "time": "1994-02-10"
+          },
+          {
+            "time": "1994-03"
+          },
+          {
+            "time": "1994"
+          }
+        ],
+        "P852": [
+          {
+            "id": "Q14864331",
+            "label": "Mature 17+"
+          }
+        ],
+        "P908": [
+          {
+            "id": "Q14915515",
+            "label": "PEGI 12"
+          }
+        ]
+      },
+      "label": "Wolfenstein 3D",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18940"
+    },
     "tv-series/24": {
       "facts": {
         "P1113": [

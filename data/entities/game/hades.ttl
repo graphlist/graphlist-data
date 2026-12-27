@@ -1,0 +1,3 @@
+</game/hades#id> a schema:VideoGame ;
+    schema:name "Hades"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q59756366> .

@@ -1,0 +1,3 @@
+</game/alien-isolation#id> a schema:VideoGame ;
+    schema:name "Alien: Isolation"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15613717> .

@@ -1,0 +1,3 @@
+</game/journey#id> a schema:VideoGame ;
+    schema:name "Journey"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q677274> .

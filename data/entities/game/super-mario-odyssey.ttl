@@ -1,0 +1,3 @@
+</game/super-mario-odyssey#id> a schema:VideoGame ;
+    schema:name "Super Mario Odyssey"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28234671> .

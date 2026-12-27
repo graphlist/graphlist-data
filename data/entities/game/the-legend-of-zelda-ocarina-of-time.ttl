@@ -1,0 +1,3 @@
+</game/the-legend-of-zelda-ocarina-of-time#id> a schema:VideoGame ;
+    schema:name "The Legend of Zelda: Ocarina of Time"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q213911> .

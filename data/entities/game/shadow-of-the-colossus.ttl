@@ -1,0 +1,3 @@
+</game/shadow-of-the-colossus#id> a schema:VideoGame ;
+    schema:name "Shadow of the Colossus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q846051> .

@@ -1,0 +1,3 @@
+</game/sekiro-shadows-die-twice#id> a schema:VideoGame ;
+    schema:name "Sekiro: Shadows Die Twice"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54906424> .

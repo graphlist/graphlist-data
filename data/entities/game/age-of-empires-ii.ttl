@@ -1,0 +1,3 @@
+</game/age-of-empires-ii#id> a schema:VideoGame ;
+    schema:name "Age of Empires II"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34852> .

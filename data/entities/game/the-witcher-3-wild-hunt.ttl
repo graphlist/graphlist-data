@@ -1,0 +1,3 @@
+</game/the-witcher-3-wild-hunt#id> a schema:VideoGame ;
+    schema:name "The Witcher 3: Wild Hunt"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4267401> .

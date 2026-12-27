@@ -1,0 +1,3 @@
+</games#id> a graphlist:Topic ;
+    skos:prefLabel "Games"@en ;
+    schema:description "The best video games of every kind, grouped by genre and form."@en .

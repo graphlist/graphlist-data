@@ -1,0 +1,3 @@
+</game/monument-valley#id> a schema:VideoGame ;
+    schema:name "Monument Valley"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15553298> .

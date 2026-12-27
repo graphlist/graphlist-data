@@ -1,0 +1,3 @@
+</game/fallout-3#id> a schema:VideoGame ;
+    schema:name "Fallout 3"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q221164> .

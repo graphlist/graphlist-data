@@ -1,0 +1,68 @@
+</games/strategy#id> a graphlist:Category ;
+    skos:prefLabel "Strategy Games"@en ;
+    schema:description "Real-time and turn-based strategy games recognized with major awards or for shaping their genre."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/strategy#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/strategy#id> ;
+    graphlist:inclusionCriteria "Video games in the strategy genre, real-time or turn-based, widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/strategy#entry-age-of-empires-ii> ,
+                 </games/strategy#entry-civilization-iv> ,
+                 </games/strategy#entry-command-and-conquer> ,
+                 </games/strategy#entry-company-of-heroes> ,
+                 </games/strategy#entry-starcraft> .
+
+</games/strategy#entry-age-of-empires-ii> a graphlist:SelectionEntry ;
+    graphlist:entity </game/age-of-empires-ii#id> ;
+    graphlist:rationale "A real-time strategy video game developed by Ensemble Studios and published by Microsoft, which won multiple awards and had a significant impact on future games in its genre."@en ;
+    graphlist:citation </games/strategy#citation-age-of-empires-ii-1> .
+
+</games/strategy#citation-age-of-empires-ii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Age_of_Empires_II> ;
+    dcterms:title "Age of Empires II - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/strategy#entry-civilization-iv> a graphlist:SelectionEntry ;
+    graphlist:entity </game/civilization-iv#id> ;
+    graphlist:rationale "A 2005 turn-based strategy video game developed by Firaxis Games, which won several Game of the Year awards; its title song, \"Baba Yetu\", was the first piece of video game music to win a Grammy Award."@en ;
+    graphlist:citation </games/strategy#citation-civilization-iv-1> .
+
+</games/strategy#citation-civilization-iv-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Civilization_IV> ;
+    dcterms:title "Civilization IV - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/strategy#entry-command-and-conquer> a graphlist:SelectionEntry ;
+    graphlist:entity </game/command-and-conquer#id> ;
+    graphlist:rationale "A real-time strategy video game developed and published by Westwood Studios in 1995, which was a commercial and critical success and won numerous awards."@en ;
+    graphlist:citation </games/strategy#citation-command-and-conquer-1> .
+
+</games/strategy#citation-command-and-conquer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Command_%26_Conquer_(1995_video_game)> ;
+    dcterms:title "Command & Conquer (1995 video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/strategy#entry-company-of-heroes> a graphlist:SelectionEntry ;
+    graphlist:entity </game/company-of-heroes#id> ;
+    graphlist:rationale "A 2006 real-time strategy video game developed by Relic Entertainment and published by THQ, which won multiple awards for the best strategy game of the year."@en ;
+    graphlist:citation </games/strategy#citation-company-of-heroes-1> .
+
+</games/strategy#citation-company-of-heroes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Company_of_Heroes_(video_game)> ;
+    dcterms:title "Company of Heroes (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/strategy#entry-starcraft> a graphlist:SelectionEntry ;
+    graphlist:entity </game/starcraft#id> ;
+    graphlist:rationale "A real-time strategy video game developed and published by Blizzard Entertainment, praised for pioneering the use of unique factions in RTS gameplay."@en ;
+    graphlist:citation </games/strategy#citation-starcraft-1> .
+
+</games/strategy#citation-starcraft-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/StarCraft_(video_game)> ;
+    dcterms:title "StarCraft (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
