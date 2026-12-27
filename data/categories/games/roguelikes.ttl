@@ -1,0 +1,91 @@
+</games/roguelikes#id> a graphlist:Category ;
+    skos:prefLabel "Roguelikes"@en ;
+    schema:description "Roguelike games, from the original Rogue to award-winning modern runs."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1143132> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/roguelikes#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/roguelikes#id> ;
+    graphlist:inclusionCriteria "Video games in the roguelike and roguelite genre widely recognized after release, with major awards or a documented first for the genre, recorded in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/roguelikes#entry-balatro> ,
+                 </games/roguelikes#entry-hades> ,
+                 </games/roguelikes#entry-inscryption> ,
+                 </games/roguelikes#entry-returnal> ,
+                 </games/roguelikes#entry-rogue> ,
+                 </games/roguelikes#entry-spelunky> ,
+                 </games/roguelikes#entry-the-binding-of-isaac> .
+
+</games/roguelikes#entry-balatro> a graphlist:SelectionEntry ;
+    graphlist:entity </game/balatro#id> ;
+    graphlist:rationale "A 2024 poker-themed roguelike deck-building game by solo developer LocalThunk, named Game of the Year at the 25th Game Developers Choice Awards."@en ;
+    graphlist:citation </games/roguelikes#citation-balatro-1> .
+
+</games/roguelikes#citation-balatro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Balatro> ;
+    dcterms:title "Balatro - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-hades> a graphlist:SelectionEntry ;
+    graphlist:entity </game/hades#id> ;
+    graphlist:rationale "A 2020 roguelike action role-playing game developed and published by Supergiant Games, named game of the year by several award ceremonies and media publications."@en ;
+    graphlist:citation </games/roguelikes#citation-hades-1> .
+
+</games/roguelikes#citation-hades-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hades_(video_game)> ;
+    dcterms:title "Hades (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-inscryption> a graphlist:SelectionEntry ;
+    graphlist:entity </game/inscryption#id> ;
+    graphlist:rationale "A 2021 roguelike deck-building game developed by Daniel Mullins Games and published by Devolver Digital, which won several Game of the Year awards."@en ;
+    graphlist:citation </games/roguelikes#citation-inscryption-1> .
+
+</games/roguelikes#citation-inscryption-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Inscryption> ;
+    dcterms:title "Inscryption - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-returnal> a graphlist:SelectionEntry ;
+    graphlist:entity </game/returnal#id> ;
+    graphlist:rationale "A 2021 third-person shooter developed by Housemarque for the PlayStation 5, which won Best Game at the 18th British Academy Games Awards."@en ;
+    graphlist:citation </games/roguelikes#citation-returnal-1> .
+
+</games/roguelikes#citation-returnal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Returnal> ;
+    dcterms:title "Returnal - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-rogue> a graphlist:SelectionEntry ;
+    graphlist:entity </game/rogue#id> ;
+    graphlist:rationale "A dungeon crawling video game by Michael Toy and Glenn Wichman that led to the naming of the roguelike genre."@en ;
+    graphlist:citation </games/roguelikes#citation-rogue-1> .
+
+</games/roguelikes#citation-rogue-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rogue_(video_game)> ;
+    dcterms:title "Rogue (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-spelunky> a graphlist:SelectionEntry ;
+    graphlist:entity </game/spelunky#id> ;
+    graphlist:rationale "A 2008 platform video game by independent developer Derek Yu, one of the first games to combine concepts from roguelikes with real-time side-scrolling platformer elements."@en ;
+    graphlist:citation </games/roguelikes#citation-spelunky-1> .
+
+</games/roguelikes#citation-spelunky-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spelunky> ;
+    dcterms:title "Spelunky - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/roguelikes#entry-the-binding-of-isaac> a graphlist:SelectionEntry ;
+    graphlist:entity </game/the-binding-of-isaac#id> ;
+    graphlist:rationale "A 2011 roguelike action-adventure game by independent developers Edmund McMillen and Florian Weis, credited with renewing interest in the roguelike genre."@en ;
+    graphlist:citation </games/roguelikes#citation-the-binding-of-isaac-1> .
+
+</games/roguelikes#citation-the-binding-of-isaac-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)> ;
+    dcterms:title "The Binding of Isaac (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

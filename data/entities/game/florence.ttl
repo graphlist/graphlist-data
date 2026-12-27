@@ -1,0 +1,3 @@
+</game/florence#id> a schema:VideoGame ;
+    schema:name "Florence"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q51844095> .

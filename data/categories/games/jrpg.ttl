@@ -1,0 +1,69 @@
+</games/jrpg#id> a graphlist:Category ;
+    skos:prefLabel "Japanese Role-Playing Games"@en ;
+    schema:description "Japanese role-playing games that won major awards, from Chrono Trigger to Metaphor: ReFantazio."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:related </games/role-playing#id> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/jrpg#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/jrpg#id> ;
+    graphlist:inclusionCriteria "Video games in the Japanese role-playing genre widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/jrpg#entry-chrono-trigger> ,
+                 </games/jrpg#entry-final-fantasy-vii> ,
+                 </games/jrpg#entry-final-fantasy-x> ,
+                 </games/jrpg#entry-kingdom-hearts> ,
+                 </games/jrpg#entry-metaphor-refantazio> .
+
+</games/jrpg#entry-chrono-trigger> a graphlist:SelectionEntry ;
+    graphlist:entity </game/chrono-trigger#id> ;
+    graphlist:rationale "A 1995 role-playing video game developed and published by Square for the Super Nintendo Entertainment System, which received multiple accolades from gaming publications."@en ;
+    graphlist:citation </games/jrpg#citation-chrono-trigger-1> .
+
+</games/jrpg#citation-chrono-trigger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chrono_Trigger> ;
+    dcterms:title "Chrono Trigger - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/jrpg#entry-final-fantasy-vii> a graphlist:SelectionEntry ;
+    graphlist:entity </game/final-fantasy-vii#id> ;
+    graphlist:rationale "A 1997 role-playing video game by Square for the PlayStation, credited with popularizing Japanese role-playing games worldwide."@en ;
+    graphlist:citation </games/jrpg#citation-final-fantasy-vii-1> .
+
+</games/jrpg#citation-final-fantasy-vii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Final_Fantasy_VII> ;
+    dcterms:title "Final Fantasy VII - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/jrpg#entry-final-fantasy-x> a graphlist:SelectionEntry ;
+    graphlist:entity </game/final-fantasy-x#id> ;
+    graphlist:rationale "A 2001 role-playing video game developed and published by Square for PlayStation 2, the first in the Final Fantasy series to feature fully three-dimensional areas and voice acting."@en ;
+    graphlist:citation </games/jrpg#citation-final-fantasy-x-1> .
+
+</games/jrpg#citation-final-fantasy-x-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Final_Fantasy_X> ;
+    dcterms:title "Final Fantasy X - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/jrpg#entry-kingdom-hearts> a graphlist:SelectionEntry ;
+    graphlist:entity </game/kingdom-hearts#id> ;
+    graphlist:rationale "A 2002 action role-playing game developed and published by Square for the PlayStation 2, a collaboration with The Walt Disney Company that received numerous year-end game awards."@en ;
+    graphlist:citation </games/jrpg#citation-kingdom-hearts-1> .
+
+</games/jrpg#citation-kingdom-hearts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)> ;
+    dcterms:title "Kingdom Hearts (video game) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/jrpg#entry-metaphor-refantazio> a graphlist:SelectionEntry ;
+    graphlist:entity </game/metaphor-refantazio#id> ;
+    graphlist:rationale "A 2024 role-playing video game developed by Studio Zero, which won Best Role-Playing Game at The Game Awards 2024 and the Grand Prize at the 2025 Japan Game Awards."@en ;
+    graphlist:citation </games/jrpg#citation-metaphor-refantazio-1> .
+
+</games/jrpg#citation-metaphor-refantazio-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Metaphor:_ReFantazio> ;
+    dcterms:title "Metaphor: ReFantazio - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

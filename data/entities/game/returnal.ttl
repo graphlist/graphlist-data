@@ -1,0 +1,3 @@
+</game/returnal#id> a schema:VideoGame ;
+    schema:name "Returnal"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96240947> .

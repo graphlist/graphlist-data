@@ -1,0 +1,3 @@
+</game/chrono-trigger#id> a schema:VideoGame ;
+    schema:name "Chrono Trigger"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q761815> .

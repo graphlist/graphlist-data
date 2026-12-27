@@ -1,0 +1,79 @@
+</games/open-world#id> a graphlist:Category ;
+    skos:prefLabel "Open-World Games"@en ;
+    schema:description "Open-world games that won major awards, from Grand Theft Auto III to Death Stranding."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    graphlist:memberType schema:VideoGame .
+
+</games/open-world#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/open-world#id> ;
+    graphlist:inclusionCriteria "Video games with an open world widely recognized after release, with major awards (such as Game of the Year at The Game Awards, the D.I.C.E. Awards or the BAFTA Games Awards) or comparable recognition documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/open-world#entry-death-stranding> ,
+                 </games/open-world#entry-grand-theft-auto-iii> ,
+                 </games/open-world#entry-grand-theft-auto-san-andreas> ,
+                 </games/open-world#entry-horizon-zero-dawn> ,
+                 </games/open-world#entry-middle-earth-shadow-of-mordor> ,
+                 </games/open-world#entry-red-dead-redemption> .
+
+</games/open-world#entry-death-stranding> a graphlist:SelectionEntry ;
+    graphlist:entity </game/death-stranding#id> ;
+    graphlist:rationale "A 2019 action-adventure game developed by Kojima Productions and directed by Hideo Kojima, which won the most GOTY awards of any game in 2019."@en ;
+    graphlist:citation </games/open-world#citation-death-stranding-1> .
+
+</games/open-world#citation-death-stranding-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Death_Stranding> ;
+    dcterms:title "Death Stranding - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/open-world#entry-grand-theft-auto-iii> a graphlist:SelectionEntry ;
+    graphlist:entity </game/grand-theft-auto-iii#id> ;
+    graphlist:rationale "A 2001 action-adventure game developed by DMA Design and published by Rockstar Games, whose development turned Grand Theft Auto into a fully 3D world for the first time."@en ;
+    graphlist:citation </games/open-world#citation-grand-theft-auto-iii-1> .
+
+</games/open-world#citation-grand-theft-auto-iii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grand_Theft_Auto_III> ;
+    dcterms:title "Grand Theft Auto III - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/open-world#entry-grand-theft-auto-san-andreas> a graphlist:SelectionEntry ;
+    graphlist:entity </game/grand-theft-auto-san-andreas#id> ;
+    graphlist:rationale "A 2004 action-adventure game developed by Rockstar North and published by Rockstar Games, which received year-end accolades from several gaming publications."@en ;
+    graphlist:citation </games/open-world#citation-grand-theft-auto-san-andreas-1> .
+
+</games/open-world#citation-grand-theft-auto-san-andreas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas> ;
+    dcterms:title "Grand Theft Auto: San Andreas - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/open-world#entry-horizon-zero-dawn> a graphlist:SelectionEntry ;
+    graphlist:entity </game/horizon-zero-dawn#id> ;
+    graphlist:rationale "A 2017 action role-playing game developed by Guerrilla Games, its first open-world game, which won numerous awards including one British Academy Games Award and two D.I.C.E. Awards."@en ;
+    graphlist:citation </games/open-world#citation-horizon-zero-dawn-1> .
+
+</games/open-world#citation-horizon-zero-dawn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Horizon_Zero_Dawn> ;
+    dcterms:title "Horizon Zero Dawn - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/open-world#entry-middle-earth-shadow-of-mordor> a graphlist:SelectionEntry ;
+    graphlist:entity </game/middle-earth-shadow-of-mordor#id> ;
+    graphlist:rationale "A 2014 action-adventure game developed by Monolith Productions and published by Warner Bros., which won several awards from video gaming publications, including Game of the Year."@en ;
+    graphlist:citation </games/open-world#citation-middle-earth-shadow-of-mordor-1> .
+
+</games/open-world#citation-middle-earth-shadow-of-mordor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor> ;
+    dcterms:title "Middle-earth: Shadow of Mordor - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/open-world#entry-red-dead-redemption> a graphlist:SelectionEntry ;
+    graphlist:entity </game/red-dead-redemption#id> ;
+    graphlist:rationale "A 2010 action-adventure game developed by Rockstar San Diego and published by Rockstar Games, which won Game of the Year awards from several gaming publications."@en ;
+    graphlist:citation </games/open-world#citation-red-dead-redemption-1> .
+
+</games/open-world#citation-red-dead-redemption-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Red_Dead_Redemption> ;
+    dcterms:title "Red Dead Redemption - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

@@ -1,0 +1,3 @@
+</game/the-binding-of-isaac#id> a schema:VideoGame ;
+    schema:name "The Binding of Isaac"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1041427> .

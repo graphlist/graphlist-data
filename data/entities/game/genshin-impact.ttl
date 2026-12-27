@@ -1,0 +1,3 @@
+</game/genshin-impact#id> a schema:VideoGame ;
+    schema:name "Genshin Impact"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65059474> .

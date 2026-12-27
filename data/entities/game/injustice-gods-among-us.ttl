@@ -1,0 +1,3 @@
+</game/injustice-gods-among-us#id> a schema:VideoGame ;
+    schema:name "Injustice: Gods Among Us"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q619427> .

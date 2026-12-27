@@ -1,0 +1,3 @@
+</game/outrun#id> a schema:VideoGame ;
+    schema:name "Out Run"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1142287> .

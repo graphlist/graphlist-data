@@ -1,0 +1,3 @@
+</game/virtua-fighter#id> a schema:VideoGame ;
+    schema:name "Virtua Fighter"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1060660> .

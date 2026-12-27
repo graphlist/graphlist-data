@@ -1,0 +1,69 @@
+</games/racing#id> a graphlist:Category ;
+    skos:prefLabel "Racing Games"@en ;
+    schema:description "Racing games that won major awards or created a subgenre, from kart racers to open-world racing."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q860750> ;
+    graphlist:memberType schema:VideoGame .
+
+</games/racing#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/racing#id> ;
+    graphlist:inclusionCriteria "Video games in the racing genre widely recognized after release, with major awards or a documented first for the genre, recorded in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </games/racing#entry-burnout-3-takedown> ,
+                 </games/racing#entry-forza-horizon-5> ,
+                 </games/racing#entry-mario-kart-8> ,
+                 </games/racing#entry-outrun> ,
+                 </games/racing#entry-super-mario-kart> .
+
+</games/racing#entry-burnout-3-takedown> a graphlist:SelectionEntry ;
+    graphlist:entity </game/burnout-3-takedown#id> ;
+    graphlist:rationale "A 2004 racing video game developed by Criterion Games and published by Electronic Arts, which won numerous awards, including three from the British Academy Games Awards."@en ;
+    graphlist:citation </games/racing#citation-burnout-3-takedown-1> .
+
+</games/racing#citation-burnout-3-takedown-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Burnout_3:_Takedown> ;
+    dcterms:title "Burnout 3: Takedown - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/racing#entry-forza-horizon-5> a graphlist:SelectionEntry ;
+    graphlist:entity </game/forza-horizon-5#id> ;
+    graphlist:rationale "A 2021 racing game developed by Playground Games, which won three jury-voted awards at the Game Awards 2021 and Racing Game of the Year at the 25th Annual D.I.C.E. Awards."@en ;
+    graphlist:citation </games/racing#citation-forza-horizon-5-1> .
+
+</games/racing#citation-forza-horizon-5-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Forza_Horizon_5> ;
+    dcterms:title "Forza Horizon 5 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/racing#entry-mario-kart-8> a graphlist:SelectionEntry ;
+    graphlist:entity </game/mario-kart-8#id> ;
+    graphlist:rationale "A 2014 kart racing game developed and published by Nintendo for the Wii U, which won several awards."@en ;
+    graphlist:citation </games/racing#citation-mario-kart-8-1> .
+
+</games/racing#citation-mario-kart-8-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mario_Kart_8> ;
+    dcterms:title "Mario Kart 8 - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/racing#entry-outrun> a graphlist:SelectionEntry ;
+    graphlist:entity </game/outrun#id> ;
+    graphlist:rationale "A 1986 racing video game developed and published by Sega for arcades, cited as an influence upon numerous games and giving its name to a subgenre of synthwave."@en ;
+    graphlist:citation </games/racing#citation-outrun-1> .
+
+</games/racing#citation-outrun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Out_Run> ;
+    dcterms:title "Out Run - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</games/racing#entry-super-mario-kart> a graphlist:SelectionEntry ;
+    graphlist:entity </game/super-mario-kart#id> ;
+    graphlist:rationale "A 1992 kart racing game developed and published by Nintendo for the Super Nintendo Entertainment System, credited with creating the kart-racing subgenre of video games."@en ;
+    graphlist:citation </games/racing#citation-super-mario-kart-1> .
+
+</games/racing#citation-super-mario-kart-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Super_Mario_Kart> ;
+    dcterms:title "Super Mario Kart - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

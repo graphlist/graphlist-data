@@ -1,0 +1,3 @@
+</game/red-dead-redemption#id> a schema:VideoGame ;
+    schema:name "Red Dead Redemption"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q548203> .
