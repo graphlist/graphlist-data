@@ -1,0 +1,3 @@
+</tv-series/lupin#id> a schema:TVSeries ;
+    schema:name "Lupin"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q104082429> .

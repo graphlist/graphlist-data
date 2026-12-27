@@ -1,0 +1,3 @@
+</tv-series/the-handmaids-tale#id> a schema:TVSeries ;
+    schema:name "The Handmaid's Tale"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q25207350> .

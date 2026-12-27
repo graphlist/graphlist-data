@@ -1,0 +1,3 @@
+</tv-series/doctor-who#id> a schema:TVSeries ;
+    schema:name "Doctor Who"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34316> .

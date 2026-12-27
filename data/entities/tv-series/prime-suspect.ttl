@@ -1,0 +1,3 @@
+</tv-series/prime-suspect#id> a schema:TVSeries ;
+    schema:name "Prime Suspect"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1518758> .

@@ -1,0 +1,3 @@
+</tv-series/sacred-games#id> a schema:TVSeries ;
+    schema:name "Sacred Games"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q48727094> .

@@ -1,0 +1,3 @@
+</tv-series/the-killing#id> a schema:TVSeries ;
+    schema:name "The Killing"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q956446> .

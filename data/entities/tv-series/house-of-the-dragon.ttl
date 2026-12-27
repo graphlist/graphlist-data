@@ -1,0 +1,3 @@
+</tv-series/house-of-the-dragon#id> a schema:TVSeries ;
+    schema:name "House of the Dragon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q72930269> .

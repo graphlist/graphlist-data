@@ -1,0 +1,136 @@
+</series/thrillers#id> a graphlist:Category ;
+    skos:prefLabel "Thriller and Mystery Series"@en ;
+    schema:description "Spy, political and mystery thrillers that won major television awards such as the Emmy, the Golden Globe or the BAFTA."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q67175872> ;
+    skos:related </films/thrillers#id> , </series/crime#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/thrillers#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/thrillers#id> ;
+    graphlist:inclusionCriteria "Television thriller and mystery series recognized after their first seasons, with major awards (such as the Primetime Emmy, the Golden Globe, the British Academy Television Award or the International Emmy) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/thrillers#entry-24> ,
+                 </series/thrillers#entry-bodyguard> ,
+                 </series/thrillers#entry-homeland> ,
+                 </series/thrillers#entry-killing-eve> ,
+                 </series/thrillers#entry-mr-robot> ,
+                 </series/thrillers#entry-ozark> ,
+                 </series/thrillers#entry-sherlock> ,
+                 </series/thrillers#entry-the-americans> ,
+                 </series/thrillers#entry-the-killing> ,
+                 </series/thrillers#entry-the-night-manager> ,
+                 </series/thrillers#entry-twin-peaks> .
+
+</series/thrillers#entry-24> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/24#id> ;
+    graphlist:rationale "A counterterrorism thriller starring Kiefer Sutherland as Jack Bauer, which won Best Drama Series at the 2004 Golden Globe Awards and Outstanding Drama Series at the 2006 Primetime Emmy Awards."@en ;
+    graphlist:citation </series/thrillers#citation-24-1> .
+
+</series/thrillers#citation-24-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/24_(TV_series)> ;
+    dcterms:title "24 (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-bodyguard> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/bodyguard#id> ;
+    graphlist:rationale "A British political thriller created by Jed Mercurio, nominated for the Golden Globe and the Primetime Emmy for best drama series, with Richard Madden winning the Golden Globe for Best Actor."@en ;
+    graphlist:citation </series/thrillers#citation-bodyguard-1> .
+
+</series/thrillers#citation-bodyguard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bodyguard_(British_TV_series)> ;
+    dcterms:title "Bodyguard (British TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-homeland> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/homeland#id> ;
+    graphlist:rationale "An espionage thriller based on the Israeli series Prisoners of War, which won the Golden Globe for Best Television Series – Drama in 2011 and 2012 and the 2012 Primetime Emmy for Outstanding Drama Series."@en ;
+    graphlist:citation </series/thrillers#citation-homeland-1> .
+
+</series/thrillers#citation-homeland-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Homeland_(TV_series)> ;
+    dcterms:title "Homeland (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-killing-eve> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/killing-eve#id> ;
+    graphlist:rationale "A British spy thriller about an intelligence investigator and an assassin, which won the British Academy Television Award for Best Drama Series, with Primetime Emmy and Golden Globe wins for its leads."@en ;
+    graphlist:citation </series/thrillers#citation-killing-eve-1> .
+
+</series/thrillers#citation-killing-eve-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Killing_Eve> ;
+    dcterms:title "Killing Eve - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-mr-robot> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/mr-robot#id> ;
+    graphlist:rationale "A psychological techno-thriller created by Sam Esmail for USA Network, which received two Golden Globe Awards, three Primetime Emmy Awards and a Peabody Award."@en ;
+    graphlist:citation </series/thrillers#citation-mr-robot-1> .
+
+</series/thrillers#citation-mr-robot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mr._Robot> ;
+    dcterms:title "Mr. Robot - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-ozark> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/ozark#id> ;
+    graphlist:rationale "A crime drama created by Bill Dubuque and Mark Williams for Netflix, which received 45 Primetime Emmy Award nominations, including three for Outstanding Drama Series."@en ;
+    graphlist:citation </series/thrillers#citation-ozark-1> .
+
+</series/thrillers#citation-ozark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ozark_(TV_series)> ;
+    dcterms:title "Ozark (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-sherlock> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/sherlock#id> ;
+    graphlist:rationale "A British mystery drama created by Steven Moffat and Mark Gatiss, which won three categories at the 66th Primetime Emmy Awards and received a Peabody Award in 2011."@en ;
+    graphlist:citation </series/thrillers#citation-sherlock-1> .
+
+</series/thrillers#citation-sherlock-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sherlock_(TV_series)> ;
+    dcterms:title "Sherlock (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-the-americans> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-americans#id> ;
+    graphlist:rationale "A period spy drama created by Joe Weisberg for FX, whose final season received the Golden Globe Award for Best Television Series – Drama, and which received two Peabody Awards."@en ;
+    graphlist:citation </series/thrillers#citation-the-americans-1> .
+
+</series/thrillers#citation-the-americans-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Americans> ;
+    dcterms:title "The Americans - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-the-killing> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-killing#id> ;
+    graphlist:rationale "A Danish police procedural created by Søren Sveistrup for DR, an international success that received numerous awards, including a BAFTA Award and an International Emmy."@en ;
+    graphlist:citation </series/thrillers#citation-the-killing-1> .
+
+</series/thrillers#citation-the-killing-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Killing_(Danish_TV_series)> ;
+    dcterms:title "The Killing (Danish TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-the-night-manager> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-night-manager#id> ;
+    graphlist:rationale "A British spy thriller based on the novel by John le Carré, which won eleven awards, including two Primetime Emmy Awards and three Golden Globe Awards."@en ;
+    graphlist:citation </series/thrillers#citation-the-night-manager-1> .
+
+</series/thrillers#citation-the-night-manager-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Night_Manager_(British_TV_series)> ;
+    dcterms:title "The Night Manager (British TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/thrillers#entry-twin-peaks> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/twin-peaks#id> ;
+    graphlist:rationale "A surrealist mystery-horror drama created by David Lynch and Mark Frost, which earned a Golden Globe Award and nominations for 27 Primetime Emmy Awards, winning two."@en ;
+    graphlist:citation </series/thrillers#citation-twin-peaks-1> .
+
+</series/thrillers#citation-twin-peaks-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Twin_Peaks> ;
+    dcterms:title "Twin Peaks - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

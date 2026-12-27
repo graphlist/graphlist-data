@@ -1,0 +1,3 @@
+</tv-series/lonesome-dove#id> a schema:TVSeries ;
+    schema:name "Lonesome Dove"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2547946> .

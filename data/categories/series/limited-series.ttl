@@ -1,0 +1,146 @@
+</series/limited-series#id> a graphlist:Category ;
+    skos:prefLabel "Limited Series and Miniseries"@en ;
+    schema:description "Miniseries and limited series that won major awards such as the Emmy for Outstanding Limited Series, the Golden Globe or the BAFTA."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By form and origin"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1259759> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/limited-series#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/limited-series#id> ;
+    graphlist:inclusionCriteria "Miniseries and limited series, told in one planned run, recognized with major awards (such as the Primetime Emmy for Outstanding Limited Series, the Golden Globe or the British Academy Television Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/limited-series#entry-adolescence> ,
+                 </series/limited-series#entry-angels-in-america> ,
+                 </series/limited-series#entry-baby-reindeer> ,
+                 </series/limited-series#entry-band-of-brothers> ,
+                 </series/limited-series#entry-big-little-lies> ,
+                 </series/limited-series#entry-chernobyl> ,
+                 </series/limited-series#entry-i-may-destroy-you> ,
+                 </series/limited-series#entry-john-adams> ,
+                 </series/limited-series#entry-lonesome-dove> ,
+                 </series/limited-series#entry-olive-kitteridge> ,
+                 </series/limited-series#entry-roots> ,
+                 </series/limited-series#entry-the-queens-gambit> .
+
+</series/limited-series#entry-adolescence> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/adolescence#id> ;
+    graphlist:rationale "A psychological crime drama created by Jack Thorne and Stephen Graham, which won nine Primetime Emmy Awards, including Outstanding Limited or Anthology Series."@en ;
+    graphlist:citation </series/limited-series#citation-adolescence-1> .
+
+</series/limited-series#citation-adolescence-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Adolescence_(TV_series)> ;
+    dcterms:title "Adolescence (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-angels-in-america> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/angels-in-america#id> ;
+    graphlist:rationale "A 2003 miniseries directed by Mike Nichols from the play by Tony Kushner, the first program in Emmy history to sweep every major eligible category, winning all four acting categories."@en ;
+    graphlist:citation </series/limited-series#citation-angels-in-america-1> .
+
+</series/limited-series#citation-angels-in-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Angels_in_America_(miniseries)> ;
+    dcterms:title "Angels in America (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-baby-reindeer> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/baby-reindeer#id> ;
+    graphlist:rationale "A British miniseries created by and starring Richard Gadd, which won six Primetime Emmy Awards, including Outstanding Limited or Anthology Series, and two Golden Globes."@en ;
+    graphlist:citation </series/limited-series#citation-baby-reindeer-1> .
+
+</series/limited-series#citation-baby-reindeer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baby_Reindeer> ;
+    dcterms:title "Baby Reindeer - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-band-of-brothers> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/band-of-brothers#id> ;
+    graphlist:rationale "A 2001 war drama miniseries based on the book by Stephen E. Ambrose, which won the Primetime Emmy Award for Outstanding Miniseries."@en ;
+    graphlist:citation </series/limited-series#citation-band-of-brothers-1> .
+
+</series/limited-series#citation-band-of-brothers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)> ;
+    dcterms:title "Band of Brothers (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-big-little-lies> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/big-little-lies#id> ;
+    graphlist:rationale "A drama based on the novel by Liane Moriarty, whose first season won 8 Primetime Emmy Awards, including Outstanding Limited Series, and the Golden Globe for Best Miniseries or Television Film."@en ;
+    graphlist:citation </series/limited-series#citation-big-little-lies-1> .
+
+</series/limited-series#citation-big-little-lies-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Big_Little_Lies_(TV_series)> ;
+    dcterms:title "Big Little Lies (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-chernobyl> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/chernobyl#id> ;
+    graphlist:rationale "A 2019 historical drama miniseries created by Craig Mazin, which won the Primetime Emmy for Outstanding Limited Series, the Golden Globe for Best Miniseries and the BAFTA TV Award for best miniseries."@en ;
+    graphlist:citation </series/limited-series#citation-chernobyl-1> .
+
+</series/limited-series#citation-chernobyl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chernobyl_(miniseries)> ;
+    dcterms:title "Chernobyl (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-i-may-destroy-you> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/i-may-destroy-you#id> ;
+    graphlist:rationale "A British drama created by Michaela Coel, which won the BAFTA TV Award for Best Mini-Series and a Primetime Emmy for Outstanding Writing for Coel."@en ;
+    graphlist:citation </series/limited-series#citation-i-may-destroy-you-1> .
+
+</series/limited-series#citation-i-may-destroy-you-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I_May_Destroy_You> ;
+    dcterms:title "I May Destroy You - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-john-adams> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/john-adams#id> ;
+    graphlist:rationale "A 2008 miniseries about the life of John Adams, broadcast by HBO in seven parts, which won four Golden Globe awards and thirteen Emmy awards, more than any other miniseries."@en ;
+    graphlist:citation </series/limited-series#citation-john-adams-1> .
+
+</series/limited-series#citation-john-adams-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/John_Adams_(miniseries)> ;
+    dcterms:title "John Adams (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-lonesome-dove> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/lonesome-dove#id> ;
+    graphlist:rationale "A 1989 Western miniseries adapted from the novel by Larry McMurtry, which won seven Emmy Awards and two Golden Globes, including Best Miniseries."@en ;
+    graphlist:citation </series/limited-series#citation-lonesome-dove-1> .
+
+</series/limited-series#citation-lonesome-dove-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lonesome_Dove_(miniseries)> ;
+    dcterms:title "Lonesome Dove (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-olive-kitteridge> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/olive-kitteridge#id> ;
+    graphlist:rationale "An HBO miniseries based on the novel by Elizabeth Strout, which won eight Primetime Emmy Awards, including Outstanding Limited Series."@en ;
+    graphlist:citation </series/limited-series#citation-olive-kitteridge-1> .
+
+</series/limited-series#citation-olive-kitteridge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Olive_Kitteridge_(miniseries)> ;
+    dcterms:title "Olive Kitteridge (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-roots> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/roots#id> ;
+    graphlist:rationale "A 1977 miniseries based on the novel by Alex Haley, which received 37 Primetime Emmy Award nominations and won nine, and also won a Golden Globe and a Peabody Award."@en ;
+    graphlist:citation </series/limited-series#citation-roots-1> .
+
+</series/limited-series#citation-roots-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roots_(1977_miniseries)> ;
+    dcterms:title "Roots (1977 miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/limited-series#entry-the-queens-gambit> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-queens-gambit#id> ;
+    graphlist:rationale "A 2020 period drama miniseries based on the novel by Walter Tevis, which won eleven Primetime Emmy Awards, the first show on a streaming service to win Outstanding Limited or Anthology Series."@en ;
+    graphlist:citation </series/limited-series#citation-the-queens-gambit-1> .
+
+</series/limited-series#citation-the-queens-gambit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Queen's_Gambit_(miniseries)> ;
+    dcterms:title "The Queen's Gambit (miniseries) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

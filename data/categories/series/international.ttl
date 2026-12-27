@@ -1,0 +1,102 @@
+</series/international#id> a graphlist:Category ;
+    skos:prefLabel "International Series"@en ;
+    schema:description "Series not in English that won major awards such as the International Emmy, or a first for their country."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By form and origin"@en ;
+    skos:related </films/international#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/international#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/international#id> ;
+    graphlist:inclusionCriteria "Television series made mainly in a language other than English, recognized with major awards (such as the International Emmy or the Primetime Emmy) or a documented first, in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/international#entry-babylon-berlin> ,
+                 </series/international#entry-call-my-agent> ,
+                 </series/international#entry-crash-landing-on-you> ,
+                 </series/international#entry-lupin> ,
+                 </series/international#entry-money-heist> ,
+                 </series/international#entry-sacred-games> ,
+                 </series/international#entry-squid-game> ,
+                 </series/international#entry-the-returned> .
+
+</series/international#entry-babylon-berlin> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/babylon-berlin#id> ;
+    graphlist:rationale "A German neo-noir series created by Tom Tykwer, Achim von Borries and Hendrik Handloegten, which won the Bambi Award, four German Television Awards and the Rose d’Or."@en ;
+    graphlist:citation </series/international#citation-babylon-berlin-1> .
+
+</series/international#citation-babylon-berlin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Babylon_Berlin> ;
+    dcterms:title "Babylon Berlin - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-call-my-agent> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/call-my-agent#id> ;
+    graphlist:rationale "A French comedy-drama about talent agents and their real celebrity clients, which won Best Comedy Series at the 49th International Emmy Awards."@en ;
+    graphlist:citation </series/international#citation-call-my-agent-1> .
+
+</series/international#citation-call-my-agent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Call_My_Agent!> ;
+    dcterms:title "Call My Agent! - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-crash-landing-on-you> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/crash-landing-on-you#id> ;
+    graphlist:rationale "A 2019 South Korean romantic comedy written by Park Ji-eun, which received numerous accolades, including the Grand Prize for Hyun Bin at the 7th APAN Star Awards."@en ;
+    graphlist:citation </series/international#citation-crash-landing-on-you-1> .
+
+</series/international#citation-crash-landing-on-you-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Crash_Landing_on_You> ;
+    dcterms:title "Crash Landing on You - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-lupin> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/lupin#id> ;
+    graphlist:rationale "A French mystery thriller created by George Kay and François Uzan, which won a Critics’ Choice Award for Best Foreign Language Series."@en ;
+    graphlist:citation </series/international#citation-lupin-1> .
+
+</series/international#citation-lupin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lupin_(French_TV_series)> ;
+    dcterms:title "Lupin (French TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-money-heist> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/money-heist#id> ;
+    graphlist:rationale "A Spanish heist crime drama created by Álex Pina, which received the International Emmy Award for Best Drama Series at the 46th International Emmy Awards."@en ;
+    graphlist:citation </series/international#citation-money-heist-1> .
+
+</series/international#citation-money-heist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Money_Heist> ;
+    dcterms:title "Money Heist - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-sacred-games> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/sacred-games#id> ;
+    graphlist:rationale "An Indian Hindi-language crime thriller based on the novel by Vikram Chandra, which was India’s first Netflix original series."@en ;
+    graphlist:citation </series/international#citation-sacred-games-1> .
+
+</series/international#citation-sacred-games-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)> ;
+    dcterms:title "Sacred Games (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-squid-game> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/squid-game#id> ;
+    graphlist:rationale "A South Korean survival thriller created by Hwang Dong-hyuk for Netflix, which received six Primetime Emmy Awards and one Golden Globe."@en ;
+    graphlist:citation </series/international#citation-squid-game-1> .
+
+</series/international#citation-squid-game-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Squid_Game> ;
+    dcterms:title "Squid Game - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/international#entry-the-returned> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-returned#id> ;
+    graphlist:rationale "A French supernatural drama created by Fabrice Gobert for Canal+, whose first season won an International Emmy for Best Drama Series in 2013."@en ;
+    graphlist:citation </series/international#citation-the-returned-1> .
+
+</series/international#citation-the-returned-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Returned_(French_TV_series)> ;
+    dcterms:title "The Returned (French TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

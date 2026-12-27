@@ -1,0 +1,3 @@
+</tv-series/frasier#id> a schema:TVSeries ;
+    schema:name "Frasier"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q209282> .

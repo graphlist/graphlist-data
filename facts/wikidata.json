@@ -28741,6 +28741,9 @@
             "qualifiers": {
               "P249": [
                 "AVID"
+              ],
+              "P582": [
+                "2023-11-07"
               ]
             }
           }
@@ -28752,7 +28755,7 @@
         ]
       },
       "label": "Avid Technology",
-      "retrieved": "2026-12-21",
+      "retrieved": "2026-12-27",
       "wikidata": "Q385452"
     },
     "company/avis-budget-group": {
@@ -32023,11 +32026,14 @@
         "P571": [
           {
             "time": "1886-11-15"
+          },
+          {
+            "time": "1886"
           }
         ]
       },
       "label": "Robert Bosch",
-      "retrieved": "2026-12-16",
+      "retrieved": "2026-12-27",
       "wikidata": "Q234021"
     },
     "company/bose": {
@@ -63268,8 +63274,8 @@
           }
         ]
       },
-      "label": "Moody's Investors Service",
-      "retrieved": "2026-12-19",
+      "label": "Moody's Ratings",
+      "retrieved": "2026-12-27",
       "wikidata": "Q4159021"
     },
     "company/morgan-stanley": {
@@ -64004,15 +64010,6 @@
                 "MTU"
               ]
             }
-          },
-          {
-            "id": "Q1188840",
-            "label": "Nagoya Stock Exchange",
-            "qualifiers": {
-              "P249": [
-                "8306"
-              ]
-            }
           }
         ],
         "P571": [
@@ -64022,7 +64019,7 @@
         ]
       },
       "label": "Mitsubishi UFJ Financial Group",
-      "retrieved": "2026-12-15",
+      "retrieved": "2026-12-27",
       "wikidata": "Q1542175"
     },
     "company/muller": {
@@ -80606,15 +80603,6 @@
             }
           },
           {
-            "id": "Q1188840",
-            "label": "Nagoya Stock Exchange",
-            "qualifiers": {
-              "P249": [
-                "5802"
-              ]
-            }
-          },
-          {
             "id": "Q5507703",
             "label": "Fukuoka Stock Exchange",
             "qualifiers": {
@@ -80631,7 +80619,7 @@
         ]
       },
       "label": "Sumitomo Electric Industries",
-      "retrieved": "2026-12-19",
+      "retrieved": "2026-12-27",
       "wikidata": "Q1814247"
     },
     "company/sun-hung-kai": {
@@ -103324,6 +103312,8099 @@
       },
       "retrieved": "2026-12-26",
       "wikidata": "Q318428"
+    },
+    "tv-series/24": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "192"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q56320653",
+            "label": "espionage television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q707120",
+            "label": "Joel Surnow"
+          },
+          {
+            "id": "Q526756",
+            "label": "Robert Cochran"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "8"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0285331"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2001-11-06"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2010-05-24"
+          }
+        ]
+      },
+      "label": "24",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q56194"
+    },
+    "tv-series/30-rock": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "138"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q138603206",
+            "label": "satirical television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q14540",
+            "label": "Tina Fey"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0496424"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2006-10-11"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2013-01-31"
+          }
+        ]
+      },
+      "label": "30 Rock",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q189350"
+    },
+    "tv-series/abbott-elementary": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "93"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7696995",
+            "label": "comedy television program"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q596294",
+            "label": "Golden Globe Award for Best Television Series – Musical or Comedy"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q59522684",
+            "label": "Quinta Brunson"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt14218830"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q169889",
+            "label": "American Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2021-12-07"
+          }
+        ]
+      },
+      "label": "Abbott Elementary",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q107072019"
+    },
+    "tv-series/adolescence": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "4"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q113485322",
+            "label": "crime drama film"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28445763",
+            "label": "Primetime Emmy Award for Outstanding Short Form Nonfiction or Reality Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q6115483",
+            "label": "Jack Thorne"
+          },
+          {
+            "id": "Q442547",
+            "label": "Stephen Graham"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt31806037"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2025-03-13"
+          }
+        ]
+      },
+      "label": "Adolescence",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q127774333"
+    },
+    "tv-series/adventure-time": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "278"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q104123273",
+            "label": "post-apocalyptic television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q566905",
+            "label": "Annie Award"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3246742",
+            "label": "Pendleton Ward"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "10"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1305826"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q9176",
+            "label": "Korean"
+          },
+          {
+            "id": "Q188",
+            "label": "German"
+          },
+          {
+            "id": "Q1860",
+            "label": "English"
+          },
+          {
+            "id": "Q9027",
+            "label": "Swedish"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q18878",
+            "label": "Nicktoons"
+          },
+          {
+            "id": "Q708290",
+            "label": "Cartoon Network"
+          },
+          {
+            "id": "Q1183935",
+            "label": "Cartoon Network"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2010-04-05"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2018-09-03"
+          }
+        ]
+      },
+      "label": "Adventure Time",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q53093"
+    },
+    "tv-series/andor": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "24"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q468478",
+            "label": "space opera"
+          },
+          {
+            "id": "Q24925",
+            "label": "science fiction"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q353117",
+            "label": "Tony Gilroy"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt9253284"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q54958752"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2022-09-21"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2025-05-13"
+          }
+        ]
+      },
+      "label": "Andor",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q60462338"
+    },
+    "tv-series/angels-in-america": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "6"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          },
+          {
+            "id": "Q1259759",
+            "label": "miniseries"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q704433",
+            "label": "Tony Kushner"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0318997"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2003"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2003-12-07"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2003-12-14"
+          }
+        ]
+      },
+      "label": "Angels in America",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q937342"
+    },
+    "tv-series/arcane": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "18"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q223685",
+            "label": "steampunk"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q115212614",
+            "label": "The Game Awards − Best Adaptation"
+          },
+          {
+            "id": "Q136514410",
+            "label": "Golden Joystick Awards − Best Game Adaptation"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q131288940",
+            "label": "Christian Linke"
+          },
+          {
+            "id": "Q131289091",
+            "label": "Alex Yee"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt11126994"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          },
+          {
+            "id": "Q28136991",
+            "label": "Tencent Video"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          },
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2021-11-06"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2024-11-23"
+          }
+        ]
+      },
+      "label": "Arcane",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q85518571"
+    },
+    "tv-series/archer": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "145"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q4394441",
+            "label": "Adam Reed"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "14"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1486217"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2010-01-14"
+          },
+          {
+            "time": "2009-09-17"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2023-12-17"
+          }
+        ]
+      },
+      "label": "Archer",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q632670"
+    },
+    "tv-series/arrested-development": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "68"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1277961",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Comedy Series"
+          },
+          {
+            "id": "Q2110156",
+            "label": "Primetime Emmy Award for Outstanding Comedy Series"
+          },
+          {
+            "id": "Q3045762",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Comedy Series"
+          },
+          {
+            "id": "Q7243510",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Comedy Series"
+          },
+          {
+            "id": "Q7243495",
+            "label": "Primetime Emmy Award for Outstanding Casting for a Comedy Series"
+          },
+          {
+            "id": "Q55664167",
+            "label": "TCA Award for Outstanding Achievement in Comedy"
+          },
+          {
+            "id": "Q3473891",
+            "label": "Satellite Award for Best Television Series – Musical or Comedy"
+          },
+          {
+            "id": "Q7669620",
+            "label": "TCA Award for Outstanding New Program"
+          },
+          {
+            "id": "Q3473897",
+            "label": "Satellite Award for Best Actor – Television Series Musical or Comedy"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q4992236",
+            "label": "Mitchell Hurwitz"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0367279"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          },
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2003-11-02"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-03-15"
+          }
+        ]
+      },
+      "label": "Arrested Development",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q11598"
+    },
+    "tv-series/avatar-the-last-airbender": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "61"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q1273568",
+            "label": "children's television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q6363475",
+            "label": "Kids' Choice Award for Favorite Cartoon"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q135498",
+            "label": "Genesis Award"
+          },
+          {
+            "id": "Q108551615",
+            "label": "Annie Award for Best Animated Television Production for Children"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q85178",
+            "label": "Michael Dante DiMartino"
+          },
+          {
+            "id": "Q85175",
+            "label": "Bryan Konietzko"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0417299"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q154958",
+            "label": "Nickelodeon"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2005-02-21"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2008-07-19"
+          }
+        ]
+      },
+      "label": "Avatar: The Last Airbender",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q11572"
+    },
+    "tv-series/baby-reindeer": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "7"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q130232",
+            "label": "drama film"
+          },
+          {
+            "id": "Q182015",
+            "label": "thriller"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q28136502",
+            "label": "Richard Gadd"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt13649112"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2024-04-11"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2024-04-11"
+          }
+        ]
+      },
+      "label": "Baby Reindeer",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q115516641"
+    },
+    "tv-series/babylon-berlin": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "48"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q7168625",
+            "label": "historical drama"
+          },
+          {
+            "id": "Q542475",
+            "label": "period drama film"
+          },
+          {
+            "id": "Q5937792",
+            "label": "crime fiction"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q812332",
+            "label": "Bavarian TV Awards"
+          },
+          {
+            "id": "Q78047868",
+            "label": "European Film Academy Achievement in Fiction Series Award"
+          },
+          {
+            "id": "Q873842",
+            "label": "Romy"
+          },
+          {
+            "id": "Q78049090",
+            "label": "Best drama series"
+          },
+          {
+            "id": "Q472379",
+            "label": "Grimme-Preis"
+          },
+          {
+            "id": "Q78050582",
+            "label": "Magnolia Award for Best Foreign TV Series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt4378376"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q188",
+            "label": "German"
+          },
+          {
+            "id": "Q7737",
+            "label": "Russian"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q27842247",
+            "label": "Sky One (Germany)"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2017-10-13"
+          }
+        ]
+      },
+      "label": "Babylon Berlin",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q22998408"
+    },
+    "tv-series/band-of-brothers": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "10"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q102245189",
+            "label": "war television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q20267837",
+            "label": "historical television series"
+          },
+          {
+            "id": "Q1259759",
+            "label": "miniseries"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q265435",
+            "label": "Golden Globe Award for Best Limited or Anthology Series or Television Film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q2263",
+            "label": "Tom Hanks"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0185906"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2001-09-09"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2001-11-04"
+          }
+        ]
+      },
+      "label": "Band of Brothers",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q208048"
+    },
+    "tv-series/batman-the-animated-series": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "162"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2421031",
+            "label": "neo-noir"
+          },
+          {
+            "id": "Q141622854",
+            "label": "superhero television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1273568",
+            "label": "children's television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q337926",
+            "label": "Primetime Emmy Award for Outstanding Animated Program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q369717",
+            "label": "Bruce Timm"
+          },
+          {
+            "id": "Q313048",
+            "label": "Bob Kane"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0103359"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q626178",
+            "label": "Fox Kids"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1992-09-05"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1995-12-22"
+          }
+        ]
+      },
+      "label": "Batman: The Animated Series",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q673517"
+    },
+    "tv-series/battlestar-galactica": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "75"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q430910",
+            "label": "Hugo Award for Best Dramatic Presentation, Short Form"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q549942",
+            "label": "Ronald D. Moore"
+          },
+          {
+            "id": "Q604524",
+            "label": "Glen A. Larson"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0407362"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q276542",
+            "label": "Syfy"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2003-12-08"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2009-03-20"
+          }
+        ]
+      },
+      "label": "Battlestar Galactica",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q237072"
+    },
+    "tv-series/better-call-saul": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "63"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q643873",
+            "label": "legal drama"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q21010853",
+            "label": "drama fiction"
+          },
+          {
+            "id": "Q80930",
+            "label": "tragedy"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q4500",
+            "label": "Vince Gilligan"
+          },
+          {
+            "id": "Q7174311",
+            "label": "Peter Gould"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3032476"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q294660",
+            "label": "AMC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-02-08"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2022-08-15"
+          }
+        ]
+      },
+      "label": "Better Call Saul",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q14925221"
+    },
+    "tv-series/big-little-lies": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "14"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q101898470",
+            "label": "mystery television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q504720",
+            "label": "David E. Kelley"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3920596"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2017-02-19"
+          }
+        ]
+      },
+      "label": "Big Little Lies",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q19873404"
+    },
+    "tv-series/black-mirror": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "34"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q23653",
+            "label": "anthology series"
+          },
+          {
+            "id": "Q101071244",
+            "label": "dystopian television series"
+          },
+          {
+            "id": "Q138603206",
+            "label": "satirical television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7243506",
+            "label": "Primetime Emmy Award for Outstanding Television Movie"
+          },
+          {
+            "id": "Q3403230"
+          },
+          {
+            "id": "Q24887148",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Limited Series or Movie"
+          },
+          {
+            "id": "Q16254850",
+            "label": "Primetime Emmy Award for Outstanding Sound Editing for a Limited or Anthology Series, Movie or Special"
+          },
+          {
+            "id": "Q30644355",
+            "label": "Primetime Emmy Award for Outstanding Interactive Program"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q2960837",
+            "label": "Charlie Brooker"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2085059"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q501070",
+            "label": "Channel 4"
+          },
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2011-12-04"
+          }
+        ]
+      },
+      "label": "Black Mirror",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q558112"
+    },
+    "tv-series/bodyguard": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "6"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7493974"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2018-08-26"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2018-09-23"
+          }
+        ]
+      },
+      "label": "Bodyguard",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q39070168"
+    },
+    "tv-series/bojack-horseman": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "77"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q4765080",
+            "label": "animated sitcom"
+          },
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q138600175",
+            "label": "adult animated television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q16199525",
+            "label": "Raphael Bob-Waksberg"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3398228"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017-12-08"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-08-22"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-01-31"
+          }
+        ]
+      },
+      "label": "BoJack Horseman",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q17733404"
+    },
+    "tv-series/breaking-bad": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "62"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q20652466",
+            "label": "black comedy television series"
+          },
+          {
+            "id": "Q78528852",
+            "label": "contemporary Western film"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q3473898",
+            "label": "Satellite Award for Best Actor – Television Series Drama"
+          },
+          {
+            "id": "Q989439",
+            "label": "Primetime Emmy Award for Outstanding Lead Actor in a Drama Series"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q7243511",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Drama Series"
+          },
+          {
+            "id": "Q13476486",
+            "label": "TCA Award for Individual Achievement in Drama"
+          },
+          {
+            "id": "Q3025728",
+            "label": "Satellite Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q1286639",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series"
+          },
+          {
+            "id": "Q7669614",
+            "label": "TCA Award for Outstanding Achievement in Drama"
+          },
+          {
+            "id": "Q1285780",
+            "label": "Saturn Award for Best Syndicated/Cable Television Series"
+          },
+          {
+            "id": "Q5280674",
+            "label": "Directors Guild of America Award for Outstanding Directing – Drama Series"
+          },
+          {
+            "id": "Q8038466",
+            "label": "Writers Guild of America Award for Television: Dramatic Series"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q1285504",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series"
+          },
+          {
+            "id": "Q2414252",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series"
+          },
+          {
+            "id": "Q3002949",
+            "label": "Critics' Choice Television Award for Best Drama Series"
+          },
+          {
+            "id": "Q3002956",
+            "label": "Critics' Choice Television Award for Best Actor in a Drama Series"
+          },
+          {
+            "id": "Q3473896",
+            "label": "Satellite Award for Best Supporting Actor – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q7669624",
+            "label": "TCA Award for Program of the Year"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          },
+          {
+            "id": "Q3123491",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Drama Series"
+          },
+          {
+            "id": "Q2530270",
+            "label": "Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q4500",
+            "label": "Vince Gilligan"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0903747"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q294660",
+            "label": "AMC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2008-01-20"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2013-09-29"
+          }
+        ]
+      },
+      "label": "Breaking Bad",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1079"
+    },
+    "tv-series/buffy-the-vampire-slayer": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "144"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q20220309",
+            "label": "horror television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          },
+          {
+            "id": "Q101893835",
+            "label": "vampire television program"
+          },
+          {
+            "id": "Q101761418",
+            "label": "werewolf television program"
+          },
+          {
+            "id": "Q101860688",
+            "label": "paranormal television program"
+          },
+          {
+            "id": "Q1711400",
+            "label": "youth series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q430910",
+            "label": "Hugo Award for Best Dramatic Presentation, Short Form"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q298025",
+            "label": "Joss Whedon"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0118276"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q844972",
+            "label": "The WB"
+          },
+          {
+            "id": "Q206272",
+            "label": "UPN"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1997-03-10"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2003-05-20"
+          }
+        ]
+      },
+      "label": "Buffy the Vampire Slayer",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q183513"
+    },
+    "tv-series/call-my-agent": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "24"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q346102",
+            "label": "Dominique Besnehard"
+          },
+          {
+            "id": "Q22248434",
+            "label": "Fanny Herrero"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt4277922"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q150",
+            "label": "French"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q525894",
+            "label": "France 2"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-10-14"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-11-04"
+          }
+        ]
+      },
+      "label": "Call My Agent!",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q21008333"
+    },
+    "tv-series/cheers": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "275"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3050241",
+            "label": "James Burrows"
+          },
+          {
+            "id": "Q21470098",
+            "label": "Glen Charles"
+          },
+          {
+            "id": "Q21470101",
+            "label": "Les Charles"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "11"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0083399"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1982-09-30"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1993-05-20"
+          }
+        ]
+      },
+      "label": "Cheers",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q732063"
+    },
+    "tv-series/chernobyl": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "5"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7168625",
+            "label": "historical drama"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q20714679",
+            "label": "Primetime Emmy Award for Outstanding Limited Miniseries"
+          },
+          {
+            "id": "Q3403229",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Limited Series, Movie, or Dramatic Special"
+          },
+          {
+            "id": "Q3403230"
+          },
+          {
+            "id": "Q15465624",
+            "label": "Critics' Choice Television Award for Best Movie/Miniseries Supporting Actor"
+          },
+          {
+            "id": "Q265435",
+            "label": "Golden Globe Award for Best Limited or Anthology Series or Television Film"
+          },
+          {
+            "id": "Q911797",
+            "label": "Golden Globe Award for Best Supporting Actor – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q17986500",
+            "label": "Primetime Emmy Award for Outstanding Cinematography for a Miniseries or Movie"
+          },
+          {
+            "id": "Q17009259",
+            "label": "Primetime Emmy Award for Outstanding Music Composition for a Miniseries, Movie, or a Special"
+          },
+          {
+            "id": "Q24887148",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Limited Series or Movie"
+          },
+          {
+            "id": "Q16254850",
+            "label": "Primetime Emmy Award for Outstanding Sound Editing for a Limited or Anthology Series, Movie or Special"
+          },
+          {
+            "id": "Q17985610",
+            "label": "Primetime Emmy Award for Outstanding Art Direction for a Period Series, Miniseries or a Movie"
+          },
+          {
+            "id": "Q24902182",
+            "label": "Primetime Emmy Award for Outstanding Sound Mixing for a Limited Series or Movie"
+          },
+          {
+            "id": "Q7243513",
+            "label": "Primetime Emmy Award for Outstanding Special Visual Effects"
+          },
+          {
+            "id": "Q7426018",
+            "label": "Satellite Award for Best Miniseries or Television Film"
+          },
+          {
+            "id": "Q3473894",
+            "label": "Satellite Award for Best Actor – Miniseries or Television Film"
+          },
+          {
+            "id": "Q2925698",
+            "label": "British Academy Television Award for Best Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q1138605",
+            "label": "Craig Mazin"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7366338"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          },
+          {
+            "id": "Q3510971",
+            "label": "Sky Atlantic"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          },
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-05-06"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2019-05-06"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-06-03"
+          }
+        ]
+      },
+      "label": "Chernobyl",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q48741246"
+    },
+    "tv-series/columbo": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "69"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3430982",
+            "label": "Richard Levinson"
+          },
+          {
+            "id": "Q2448001",
+            "label": "William Link"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "10"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1466074"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          },
+          {
+            "id": "Q169889",
+            "label": "American Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1968-02-20"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2003-01-30"
+          }
+        ]
+      },
+      "label": "Columbo",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q371207"
+    },
+    "tv-series/cosmos-a-personal-voyage": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "13"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7603925",
+            "label": "documentary television program"
+          },
+          {
+            "id": "Q995600",
+            "label": "popularisation of science"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q410",
+            "label": "Carl Sagan"
+          },
+          {
+            "id": "Q27167",
+            "label": "Ann Druyan"
+          },
+          {
+            "id": "Q3370330",
+            "label": "Steven Soter"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0081846"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q215616",
+            "label": "PBS"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1980-09-28"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1980-12-21"
+          }
+        ]
+      },
+      "label": "Cosmos: A Personal Voyage",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q866368"
+    },
+    "tv-series/crash-landing-on-you": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "16"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q860626",
+            "label": "romantic comedy"
+          },
+          {
+            "id": "Q25372",
+            "label": "drama"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt10850932"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q9176",
+            "label": "Korean"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q333424",
+            "label": "tvN"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q884",
+            "label": "South Korea"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2019-12-14"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-02-16"
+          }
+        ]
+      },
+      "label": "Crash Landing on You",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q65258113"
+    },
+    "tv-series/doctor-who": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "892"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q104767031",
+            "label": "time-travel fiction"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2925698",
+            "label": "British Academy Television Award for Best Drama Series"
+          },
+          {
+            "id": "Q1291196",
+            "label": "Saturn Award for Best Television Presentation"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q430910",
+            "label": "Hugo Award for Best Dramatic Presentation, Short Form"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q736114",
+            "label": "Donald Wilson"
+          },
+          {
+            "id": "Q1945715",
+            "label": "C. E. Webber"
+          },
+          {
+            "id": "Q1280214",
+            "label": "Sydney Newman"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "41"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q7979",
+            "label": "British English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1963-11-23"
+          }
+        ]
+      },
+      "label": "Doctor Who",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q34316"
+    },
+    "tv-series/downton-abbey": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "52"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7168625",
+            "label": "historical drama"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q20267837",
+            "label": "historical television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2414873",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q336018",
+            "label": "Julian Fellowes"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1606375"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q220072",
+            "label": "ITV"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2010-09-26"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2015-12-25"
+          }
+        ]
+      },
+      "label": "Downton Abbey",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q83071"
+    },
+    "tv-series/er": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "331"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1786567",
+            "label": "medical drama"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q20890445",
+            "label": "Zilveren Televizier-Tulp"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q172140",
+            "label": "Michael Crichton"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "15"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0108757"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1994-09-19"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2009-04-02"
+          }
+        ]
+      },
+      "label": "ER",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q207375"
+    },
+    "tv-series/eyes-on-the-prize": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "14"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7603925",
+            "label": "documentary television program"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0092999"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q215616",
+            "label": "PBS"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1987"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1987-01-21"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1990-03-05"
+          }
+        ]
+      },
+      "label": "Eyes on the Prize",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1385782"
+    },
+    "tv-series/fargo": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "51"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q590103",
+            "label": "psychological thriller"
+          },
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q7045396",
+            "label": "Noah Hawley"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2802850"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-04-15"
+          }
+        ]
+      },
+      "label": "Fargo",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q15931555"
+    },
+    "tv-series/fawlty-towers": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "12"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q25014",
+            "label": "John Cleese"
+          },
+          {
+            "id": "Q255335",
+            "label": "Connie Booth"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0072500"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q216108",
+            "label": "BBC Two"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1975-09-19"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1979-10-25"
+          }
+        ]
+      },
+      "label": "Fawlty Towers",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q212731"
+    },
+    "tv-series/firefly": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "14"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q4235011",
+            "label": "space Western"
+          },
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q468478",
+            "label": "space opera"
+          },
+          {
+            "id": "Q66914288",
+            "label": "space adventure film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q298025",
+            "label": "Joss Whedon"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0303461"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2002-09-20"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2003-08-19"
+          }
+        ]
+      },
+      "label": "Firefly",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q11622"
+    },
+    "tv-series/fleabag": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "12"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2110156",
+            "label": "Primetime Emmy Award for Outstanding Comedy Series"
+          },
+          {
+            "id": "Q3045762",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Comedy Series"
+          },
+          {
+            "id": "Q1277961",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Comedy Series"
+          },
+          {
+            "id": "Q13634257",
+            "label": "British Academy Television Award for Best Female Comedy Performance"
+          },
+          {
+            "id": "Q1287335",
+            "label": "Primetime Emmy Award for Outstanding Lead Actress in a Comedy Series"
+          },
+          {
+            "id": "Q7243495",
+            "label": "Primetime Emmy Award for Outstanding Casting for a Comedy Series"
+          },
+          {
+            "id": "Q7243510",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Comedy Series"
+          },
+          {
+            "id": "Q3473891",
+            "label": "Satellite Award for Best Television Series – Musical or Comedy"
+          },
+          {
+            "id": "Q29156708",
+            "label": "Satellite Award for Best Actress – Television Series Musical or Comedy"
+          },
+          {
+            "id": "Q3473882",
+            "label": "Satellite Award for Best Supporting Actress – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q596294",
+            "label": "Golden Globe Award for Best Television Series – Musical or Comedy"
+          },
+          {
+            "id": "Q1255210",
+            "label": "Golden Globe Award for Best Actress – Television Series Musical or Comedy"
+          },
+          {
+            "id": "Q5105252",
+            "label": "Chortle Awards"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q16224046",
+            "label": "Phoebe Waller-Bridge"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt5687612"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q687427",
+            "label": "BBC Three"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2016-07-21"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-04-08"
+          }
+        ]
+      },
+      "label": "Fleabag",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q16868648"
+    },
+    "tv-series/frasier": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "264"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q2295429",
+            "label": "David Angell"
+          },
+          {
+            "id": "Q7173206",
+            "label": "Peter Casey"
+          },
+          {
+            "id": "Q5236447",
+            "label": "David Lee"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "11"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0106004"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1993-09-16"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2004-05-13"
+          }
+        ]
+      },
+      "label": "Frasier",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q209282"
+    },
+    "tv-series/friday-night-lights": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "76"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q183141",
+            "label": "Peter Berg"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0758745"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2006-10-03"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2011-02-09"
+          }
+        ]
+      },
+      "label": "Friday Night Lights",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q4507"
+    },
+    "tv-series/futurama": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "151"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q761469",
+            "label": "science fiction comedy"
+          },
+          {
+            "id": "Q138600175",
+            "label": "adult animated television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q4769230",
+            "label": "Annie Award for Best General Audience Animated Television Production"
+          },
+          {
+            "id": "Q337926",
+            "label": "Primetime Emmy Award for Outstanding Animated Program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q43994",
+            "label": "Matt Groening"
+          },
+          {
+            "id": "Q455743",
+            "label": "David X. Cohen"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "11"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0149460"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          },
+          {
+            "id": "Q131439",
+            "label": "Comedy Central"
+          },
+          {
+            "id": "Q1630304"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1999-03-28"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2025-07-29"
+          }
+        ]
+      },
+      "label": "Futurama",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q73622"
+    },
+    "tv-series/game-of-thrones": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "73"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7243505",
+            "label": "Primetime Emmy Award for Outstanding Main Title Design"
+          },
+          {
+            "id": "Q1286639",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series"
+          },
+          {
+            "id": "Q7243513",
+            "label": "Primetime Emmy Award for Outstanding Special Visual Effects"
+          },
+          {
+            "id": "Q2558222",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Television Series"
+          },
+          {
+            "id": "Q7243504",
+            "label": "Primetime Emmy Award for Outstanding Costumes for a Series"
+          },
+          {
+            "id": "Q7669614",
+            "label": "TCA Award for Outstanding Achievement in Drama"
+          },
+          {
+            "id": "Q7669624",
+            "label": "TCA Award for Program of the Year"
+          },
+          {
+            "id": "Q3002949",
+            "label": "Critics' Choice Television Award for Best Drama Series"
+          },
+          {
+            "id": "Q7669620",
+            "label": "TCA Award for Outstanding New Program"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          },
+          {
+            "id": "Q430910",
+            "label": "Hugo Award for Best Dramatic Presentation, Short Form"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q1151388",
+            "label": "D. B. Weiss"
+          },
+          {
+            "id": "Q503997",
+            "label": "David Benioff"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "8"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0944947"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2011-04-17"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-05-19"
+          }
+        ]
+      },
+      "label": "Game of Thrones",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q23572"
+    },
+    "tv-series/hacks": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "47"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q27988184",
+            "label": "Lucia Aniello"
+          },
+          {
+            "id": "Q19560381",
+            "label": "Paul W. Downs"
+          },
+          {
+            "id": "Q23761812",
+            "label": "Jen Statsky"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt11815682"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q65359104"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2021-05-13"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2026-05-28"
+          }
+        ]
+      },
+      "label": "Hacks",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q106819328"
+    },
+    "tv-series/happy-valley": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "18"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q23011198",
+            "label": "Golden Nymph for Best European Drama TV Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q7405323",
+            "label": "Sally Wainwright"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3428912"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-04-29"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2023-02-05"
+          }
+        ]
+      },
+      "label": "Happy Valley",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q16993664"
+    },
+    "tv-series/hill-street-blues": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "146"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2321734",
+            "label": "police procedural"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q1350541",
+            "label": "Steven Bochco"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0081873"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1981-01-15"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1987-05-12"
+          }
+        ]
+      },
+      "label": "Hill Street Blues",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1247241"
+    },
+    "tv-series/homeland": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "96"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q56320653",
+            "label": "espionage television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q2410088",
+            "label": "Howard Gordon"
+          },
+          {
+            "id": "Q433763",
+            "label": "Alex Gansa"
+          },
+          {
+            "id": "Q5559656",
+            "label": "Gideon Raff"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "8"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1796960"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23589",
+            "label": "Showtime"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2011-10-02"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-04-26"
+          }
+        ]
+      },
+      "label": "Homeland",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q23594"
+    },
+    "tv-series/house-of-the-dragon": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "26"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q181677",
+            "label": "George R. R. Martin"
+          },
+          {
+            "id": "Q106720695",
+            "label": "Ryan Condal"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt11198330"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2022-08-21"
+          }
+        ]
+      },
+      "label": "House of the Dragon",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q72930269"
+    },
+    "tv-series/i-may-destroy-you": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "12"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt11204260"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          },
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2020-06-07"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-07-14"
+          }
+        ]
+      },
+      "label": "I May Destroy You",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q96079649"
+    },
+    "tv-series/john-adams": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "7"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q20267837",
+            "label": "historical television series"
+          },
+          {
+            "id": "Q369747",
+            "label": "war film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q295912",
+            "label": "Tom Hooper"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0472027"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2008-03-16"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2008-04-20"
+          }
+        ]
+      },
+      "label": "John Adams",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1516431"
+    },
+    "tv-series/jonathan-strange-and-mr-norrell": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "7"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2548418"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q9531",
+            "label": "BBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-05-17"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2015-06-28"
+          }
+        ]
+      },
+      "label": "Jonathan Strange & Mr Norrell",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q16995459"
+    },
+    "tv-series/killing-eve": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "32"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          },
+          {
+            "id": "Q130232",
+            "label": "drama film"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q60748350",
+            "label": "Gotham Independent Film Award for Breakthrough Series – Long Form"
+          },
+          {
+            "id": "Q7669620",
+            "label": "TCA Award for Outstanding New Program"
+          },
+          {
+            "id": "Q2925698",
+            "label": "British Academy Television Award for Best Drama Series"
+          },
+          {
+            "id": "Q2925697",
+            "label": "British Academy Television Award for Best Actress"
+          },
+          {
+            "id": "Q2925695",
+            "label": "British Academy Television Award for Best Supporting Actress"
+          },
+          {
+            "id": "Q3002945",
+            "label": "Critics' Choice Television Award for Best Drama Actress"
+          },
+          {
+            "id": "Q1257501",
+            "label": "Golden Globe Award for Best Actress – Television Series Drama"
+          },
+          {
+            "id": "Q989445",
+            "label": "Primetime Emmy Award for Outstanding Lead Actress in a Drama Series"
+          },
+          {
+            "id": "Q2414873",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q16224046",
+            "label": "Phoebe Waller-Bridge"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7016936"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q2876747",
+            "label": "BBC America"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          },
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2018-04-08"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2018-04-08"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2022-04-10"
+          }
+        ]
+      },
+      "label": "Killing Eve",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q39049904"
+    },
+    "tv-series/king-of-the-hill": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "259"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q157443",
+            "label": "comedy film"
+          },
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q4765080",
+            "label": "animated sitcom"
+          },
+          {
+            "id": "Q2561438",
+            "label": "slice of life"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q337926",
+            "label": "Primetime Emmy Award for Outstanding Animated Program"
+          },
+          {
+            "id": "Q3131545",
+            "label": "Primetime Emmy Award for Outstanding Voice-Over Performance"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q434585",
+            "label": "Mike Judge"
+          },
+          {
+            "id": "Q1544904",
+            "label": "Greg Daniels"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "15"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0118375"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          },
+          {
+            "id": "Q379052",
+            "label": "Adult Swim"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1997-01-12"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2010-05-06"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1135966"
+    },
+    "tv-series/lonesome-dove": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "4"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7988576",
+            "label": "Westerns on television"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q1368884",
+            "label": "Simon Wincer"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0096639"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q43380",
+            "label": "CBS"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1989-02-05"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1989-02-08"
+          }
+        ]
+      },
+      "label": "Lonesome Dove",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q2547946"
+    },
+    "tv-series/lupin": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "25"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q101898470",
+            "label": "mystery television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q104722853",
+            "label": "George Kay"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2531336"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q150",
+            "label": "French"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2021-01-08"
+          }
+        ]
+      },
+      "label": "Lupin",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q104082429"
+    },
+    "tv-series/mad-men": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "92"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q924283",
+            "label": "Matthew Weiner"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0804503"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q294660",
+            "label": "AMC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2007-07-19"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2015-05-17"
+          }
+        ]
+      },
+      "label": "Mad Men",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q223977"
+    },
+    "tv-series/making-a-murderer": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "20"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q93204",
+            "label": "documentary film"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q142855593",
+            "label": "ARTAS Award for Outstanding Digital Reality Series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt5189670"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-12-18"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2018-10-19"
+          }
+        ]
+      },
+      "label": "Making a Murderer",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q21784198"
+    },
+    "tv-series/merlin": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "65"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1199099"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2008-09-20"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2012-12-24"
+          }
+        ]
+      },
+      "label": "Merlin",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1176076"
+    },
+    "tv-series/money-heist": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "41"
+          },
+          {
+            "value": "48"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q20652466",
+            "label": "black comedy television series"
+          },
+          {
+            "id": "Q663106",
+            "label": "buddy film"
+          },
+          {
+            "id": "Q4984974",
+            "label": "buddy cop film"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q3990883",
+            "label": "action thriller"
+          },
+          {
+            "id": "Q84270297",
+            "label": "romance television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q16146879",
+            "label": "International Emmy Award for best drama series"
+          },
+          {
+            "id": "Q2781969",
+            "label": "Iris Awards"
+          },
+          {
+            "id": "Q15728786",
+            "label": "Feroz Awards"
+          },
+          {
+            "id": "Q20751556",
+            "label": "Fénix Award of Iberoamerican Cinema"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q47493874",
+            "label": "Álex Pina"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt6468322"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1321",
+            "label": "Spanish"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q571833",
+            "label": "Antena 3"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2017-05-02"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2021-12-03"
+          }
+        ]
+      },
+      "label": "Money Heist",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q29647346"
+    },
+    "tv-series/mr-robot": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "45"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q590103",
+            "label": "psychological thriller"
+          },
+          {
+            "id": "Q580850",
+            "label": "techno-thriller"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q911797",
+            "label": "Golden Globe Award for Best Supporting Actor – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q3473896",
+            "label": "Satellite Award for Best Supporting Actor – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q8038470",
+            "label": "Writers Guild of America Award for Television: New Series"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q989439",
+            "label": "Primetime Emmy Award for Outstanding Lead Actor in a Drama Series"
+          },
+          {
+            "id": "Q7243508",
+            "label": "Primetime Emmy Award for Outstanding Music Composition for a Series (Original Dramatic Score)"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q20685410",
+            "label": "Sam Esmail"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt4158110"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q248713"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-06-24"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-12-22"
+          }
+        ]
+      },
+      "label": "Mr. Robot",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18844729"
+    },
+    "tv-series/olive-kitteridge": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "4"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1259759",
+            "label": "miniseries"
+          },
+          {
+            "id": "Q130232",
+            "label": "drama film"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q20714679",
+            "label": "Primetime Emmy Award for Outstanding Limited Miniseries"
+          },
+          {
+            "id": "Q989447",
+            "label": "Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie"
+          },
+          {
+            "id": "Q989453",
+            "label": "Primetime Emmy Award for Outstanding Lead Actor in a Miniseries or a Movie"
+          },
+          {
+            "id": "Q3403229",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Limited Series, Movie, or Dramatic Special"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q258525",
+            "label": "Lisa Cholodenko"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3012698"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014-11-02"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-11-02"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2014-11-03"
+          }
+        ]
+      },
+      "label": "Olive Kitteridge",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18601923"
+    },
+    "tv-series/over-the-garden-wall": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "10"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q132311",
+            "label": "fantasy"
+          },
+          {
+            "id": "Q7168625",
+            "label": "historical drama"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q794912",
+            "label": "dark fantasy"
+          },
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q101898470",
+            "label": "mystery television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q337926",
+            "label": "Primetime Emmy Award for Outstanding Animated Program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q17386526",
+            "label": "Patrick McHale"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3718778"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q708290",
+            "label": "Cartoon Network"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014-11-07"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-11-03"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-12-01"
+          }
+        ]
+      },
+      "label": "Over the Garden Wall",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q17065414"
+    },
+    "tv-series/ozark": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "44"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q583972",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q27663421",
+            "label": "Bill Dubuque"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt5071412"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2017-07-21"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2022-04-29"
+          }
+        ]
+      },
+      "label": "Ozark",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q25205293"
+    },
+    "tv-series/planet-earth": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "11"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7603925",
+            "label": "documentary television program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q9531",
+            "label": "BBC"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0795176"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q9531",
+            "label": "BBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2006-03-05"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2006-12-10"
+          }
+        ]
+      },
+      "label": "Planet Earth",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q377165"
+    },
+    "tv-series/prime-suspect": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "14"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q2321734",
+            "label": "police procedural"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q4018958",
+            "label": "Lynda La Plante"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0098898"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q220072",
+            "label": "ITV"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1991"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2006-10-22"
+          }
+        ]
+      },
+      "label": "Prime Suspect",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1518758"
+    },
+    "tv-series/rick-and-morty": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "71"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7502282",
+            "label": "Shorty Awards"
+          },
+          {
+            "id": "Q463702",
+            "label": "American Cinema Editors"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q6318075",
+            "label": "Justin Roiland"
+          },
+          {
+            "id": "Q2150289",
+            "label": "Dan Harmon"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "8"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2861424"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q379052",
+            "label": "Adult Swim"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2013-12-02"
+          }
+        ]
+      },
+      "label": "Rick and Morty",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q15659308"
+    },
+    "tv-series/roots": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "8"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q1259759",
+            "label": "miniseries"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q5280674",
+            "label": "Directors Guild of America Award for Outstanding Directing – Drama Series"
+          },
+          {
+            "id": "Q20714679",
+            "label": "Primetime Emmy Award for Outstanding Limited Miniseries"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q7243508",
+            "label": "Primetime Emmy Award for Outstanding Music Composition for a Series (Original Dramatic Score)"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0075572"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q169889",
+            "label": "American Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1977-01-23"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1977-01-30"
+          }
+        ]
+      },
+      "label": "Roots",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1247168"
+    },
+    "tv-series/sacred-games": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "16"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt6077448"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1568",
+            "label": "Hindi"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q668",
+            "label": "India"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2018-07-06"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-08-15"
+          }
+        ]
+      },
+      "label": "Sacred Games",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q48727094"
+    },
+    "tv-series/severance": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "19"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q590103",
+            "label": "psychological thriller"
+          },
+          {
+            "id": "Q130232",
+            "label": "drama film"
+          },
+          {
+            "id": "Q1200678",
+            "label": "mystery film"
+          },
+          {
+            "id": "Q471839",
+            "label": "science fiction film"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          },
+          {
+            "id": "Q358998",
+            "label": "utopian and dystopian fiction"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7243505",
+            "label": "Primetime Emmy Award for Outstanding Main Title Design"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q112675318",
+            "label": "Dan Erickson"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt11280740"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q62446736",
+            "label": "Apple TV"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2022-02-18"
+          }
+        ]
+      },
+      "label": "Severance",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q101096725"
+    },
+    "tv-series/sherlock": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "13"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q56878968",
+            "label": "detective television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2925698",
+            "label": "British Academy Television Award for Best Drama Series"
+          },
+          {
+            "id": "Q2925700",
+            "label": "British Academy Television Award for Best Supporting Actor"
+          },
+          {
+            "id": "Q989453",
+            "label": "Primetime Emmy Award for Outstanding Lead Actor in a Miniseries or a Movie"
+          },
+          {
+            "id": "Q3403230"
+          },
+          {
+            "id": "Q945887",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actor in a Miniseries or a Movie"
+          },
+          {
+            "id": "Q17986500",
+            "label": "Primetime Emmy Award for Outstanding Cinematography for a Miniseries or Movie"
+          },
+          {
+            "id": "Q7669617",
+            "label": "TCA Award for Outstanding Achievement in Movies, Miniseries and Specials"
+          },
+          {
+            "id": "Q7426020",
+            "label": "Satellite Award for Best Miniseries"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q3002953",
+            "label": "Critics' Choice Television Award for Best Movie/Miniseries Actor"
+          },
+          {
+            "id": "Q3002947",
+            "label": "Critics' Choice Television Award for Best Movie/Miniseries"
+          },
+          {
+            "id": "Q17009259",
+            "label": "Primetime Emmy Award for Outstanding Music Composition for a Miniseries, Movie, or a Special"
+          },
+          {
+            "id": "Q24887148",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Limited Series or Movie"
+          },
+          {
+            "id": "Q16254850",
+            "label": "Primetime Emmy Award for Outstanding Sound Editing for a Limited or Anthology Series, Movie or Special"
+          },
+          {
+            "id": "Q7243506",
+            "label": "Primetime Emmy Award for Outstanding Television Movie"
+          },
+          {
+            "id": "Q7243513",
+            "label": "Primetime Emmy Award for Outstanding Special Visual Effects"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q461003",
+            "label": "Steven Moffat"
+          },
+          {
+            "id": "Q560286",
+            "label": "Mark Gatiss"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1475582"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2010-07-25"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2017-01-15"
+          }
+        ]
+      },
+      "label": "Sherlock",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q192837"
+    },
+    "tv-series/shogun": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "10"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q20267837",
+            "label": "historical television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2558222",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Stunt Ensemble in a Television Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q105246243",
+            "label": "Rachel Kondo"
+          },
+          {
+            "id": "Q28857169",
+            "label": "Justin Marks"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2788316"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          },
+          {
+            "id": "Q5287",
+            "label": "Japanese"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          },
+          {
+            "id": "Q1630304"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          },
+          {
+            "id": "Q16",
+            "label": "Canada"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2024-02-27"
+          }
+        ]
+      },
+      "label": "Shōgun",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q56276181"
+    },
+    "tv-series/six-feet-under": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "63"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          },
+          {
+            "id": "Q20652466",
+            "label": "black comedy television series"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q1752144",
+            "label": "Alan Ball"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0248654"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2001-06-03"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2005-08-21"
+          }
+        ]
+      },
+      "label": "Six Feet Under",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q216919"
+    },
+    "tv-series/south-park": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "344"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q1092460",
+            "label": "surreal humour"
+          },
+          {
+            "id": "Q135309453",
+            "label": "raunchy comedy television program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q44414",
+            "label": "Trey Parker"
+          },
+          {
+            "id": "Q44410",
+            "label": "Matt Stone"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "29"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0121955"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q131439",
+            "label": "Comedy Central"
+          },
+          {
+            "id": "Q1432501",
+            "label": "Paramount Comedy"
+          },
+          {
+            "id": "Q7486543",
+            "label": "Canal+ Polska"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1997-08-13"
+          }
+        ]
+      },
+      "retrieved": "2026-12-27",
+      "wikidata": "Q16538"
+    },
+    "tv-series/squid-game": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "22"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q343782",
+            "label": "action television series"
+          },
+          {
+            "id": "Q101898470",
+            "label": "mystery television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q15898171",
+            "label": "survival film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3143548",
+            "label": "Hwang Dong-hyeok"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt10919420"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q9176",
+            "label": "Korean"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q884",
+            "label": "South Korea"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2021-09-17"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2025-06-27"
+          }
+        ]
+      },
+      "label": "Squid Game",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q106582931"
+    },
+    "tv-series/star-trek-the-next-generation": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "178"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          },
+          {
+            "id": "Q56064758",
+            "label": "adventure television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q191716",
+            "label": "Gene Roddenberry"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0092455"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q1572845",
+            "label": "broadcast syndication"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1987-09-28"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1994-05-23"
+          }
+        ]
+      },
+      "label": "Star Trek: The Next Generation",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q16290"
+    },
+    "tv-series/succession": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "39"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q859369",
+            "label": "comedy drama"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q3123491",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Drama Series"
+          },
+          {
+            "id": "Q5280674",
+            "label": "Directors Guild of America Award for Outstanding Directing – Drama Series"
+          },
+          {
+            "id": "Q16985329",
+            "label": "British Academy Television Award for Best International Programme"
+          },
+          {
+            "id": "Q7243507",
+            "label": "Primetime Emmy Award for Outstanding Original Main Title Theme Music"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q1257493",
+            "label": "Golden Globe Award for Best Actor – Television Series Drama"
+          },
+          {
+            "id": "Q3025728",
+            "label": "Satellite Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q3473896",
+            "label": "Satellite Award for Best Supporting Actor – Series, Miniseries or Television Film"
+          },
+          {
+            "id": "Q112570706",
+            "label": "CCXP Awards"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3048171",
+            "label": "Jesse Armstrong"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7660850"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2018-06-03"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2023-05-28"
+          }
+        ]
+      },
+      "label": "Succession",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q30599007"
+    },
+    "tv-series/ted-lasso": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "44"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q14539",
+            "label": "Jason Sudeikis"
+          },
+          {
+            "id": "Q25936118",
+            "label": "Brendan Hunt"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt10986410"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          },
+          {
+            "id": "Q7979",
+            "label": "British English"
+          },
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q62446736",
+            "label": "Apple TV"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          },
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2020-08-14"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2023-05-31"
+          }
+        ]
+      },
+      "label": "Ted Lasso",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q96407897"
+    },
+    "tv-series/the-americans": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "75"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q56320653",
+            "label": "espionage television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q6212937",
+            "label": "Joe Weisberg"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2149175"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          },
+          {
+            "id": "Q7737",
+            "label": "Russian"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014-02-05"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2013-01-30"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2018-05-30"
+          }
+        ]
+      },
+      "label": "The Americans",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q498438"
+    },
+    "tv-series/the-blue-planet": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "8"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1760864",
+            "label": "nature documentary"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q9531",
+            "label": "BBC"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0296310"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2001-09-12"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2001-10-31"
+          }
+        ]
+      },
+      "label": "The Blue Planet",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q1646474"
+    },
+    "tv-series/the-civil-war": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "9"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q93204",
+            "label": "documentary film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q616886",
+            "label": "Ken Burns"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0098769"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q215616",
+            "label": "PBS"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1990"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1990-09-23"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1990"
+          }
+        ]
+      },
+      "label": "The Civil War",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q672443"
+    },
+    "tv-series/the-crown": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "60"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q20267837",
+            "label": "historical television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q948122",
+            "label": "Peter Morgan"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt4786824"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          },
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2016-11-04"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2023-12-14"
+          }
+        ]
+      },
+      "label": "The Crown",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q20707362"
+    },
+    "tv-series/the-expanse": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "62"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q468478",
+            "label": "space opera"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q140472311",
+            "label": "science fiction television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q430910",
+            "label": "Hugo Award for Best Dramatic Presentation, Short Form"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q615343",
+            "label": "Mark Fergus"
+          },
+          {
+            "id": "Q3128755",
+            "label": "Hawk Ostby"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt3230854"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q276542",
+            "label": "Syfy"
+          },
+          {
+            "id": "Q4740856",
+            "label": "Amazon Prime Video"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2015-12-14"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2022-01-14"
+          }
+        ]
+      },
+      "label": "The Expanse",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q18389644"
+    },
+    "tv-series/the-handmaids-tale": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "66"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q15062348",
+            "label": "dystopian fiction"
+          },
+          {
+            "id": "Q85133165",
+            "label": "LGBT-related television series"
+          },
+          {
+            "id": "Q101863750",
+            "label": "post-apocalyptic television program"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q30609671",
+            "label": "Bruce Miller"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt5834204"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q1630304"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2017-04-26"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2025-05-27"
+          }
+        ]
+      },
+      "label": "The Handmaid's Tale",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q25207350"
+    },
+    "tv-series/the-killing": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "40"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q56878968",
+            "label": "detective television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q7429985",
+            "label": "Nordic noir"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q2380228",
+            "label": "Søren Sveistrup"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0826760"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q9035",
+            "label": "Danish"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q1155356",
+            "label": "DR1"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q35",
+            "label": "Denmark"
+          },
+          {
+            "id": "Q20",
+            "label": "Norway"
+          },
+          {
+            "id": "Q34",
+            "label": "Sweden"
+          },
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2007-01-07"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2012-11-25"
+          }
+        ]
+      },
+      "label": "The Killing",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q956446"
+    },
+    "tv-series/the-last-dance": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "10"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7603925",
+            "label": "documentary television program"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt8420184"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q217776",
+            "label": "ESPN"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2020-04-19"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-05-17"
+          }
+        ]
+      },
+      "label": "The Last Dance",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q85807688"
+    },
+    "tv-series/the-mary-tyler-moore-show": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "168"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q95125",
+            "label": "James L. Brooks"
+          },
+          {
+            "id": "Q4730499",
+            "label": "Allan Burns"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0065314"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q43380",
+            "label": "CBS"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1970-09-19"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1977-03-09"
+          }
+        ]
+      },
+      "label": "The Mary Tyler Moore Show",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q615944"
+    },
+    "tv-series/the-night-manager": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "12"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q56320653",
+            "label": "espionage television series"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1399664"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q191472",
+            "label": "BBC One"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2016-02-21"
+          }
+        ]
+      },
+      "label": "The Night Manager",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q19865538"
+    },
+    "tv-series/the-office": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "204"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q459435",
+            "label": "mockumentary"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "9"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0386676"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2005-03-24"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2013-05-16"
+          }
+        ]
+      },
+      "label": "The Office",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q23831"
+    },
+    "tv-series/the-pitt": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "30"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1786567",
+            "label": "medical drama"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7243497",
+            "label": "Primetime Emmy Award for Outstanding Casting for a Drama Series"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q7273991",
+            "label": "R. Scott Gemmill"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt31938062"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q65359104"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2025-01-09"
+          }
+        ]
+      },
+      "label": "The Pitt",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q131431817"
+    },
+    "tv-series/the-queens-gambit": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "7"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q102430221",
+            "label": "coming-of-age television program"
+          },
+          {
+            "id": "Q1339864",
+            "label": "sport film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q557208",
+            "label": "Scott Frank"
+          },
+          {
+            "id": "Q2837770",
+            "label": "Allan Scott"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt10048342"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2020-10-23"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2020-10-23"
+          }
+        ]
+      },
+      "label": "The Queen's Gambit",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q85808226"
+    },
+    "tv-series/the-returned": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "16"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q101860688",
+            "label": "paranormal television program"
+          },
+          {
+            "id": "Q20220309",
+            "label": "horror television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q3063873",
+            "label": "Fabrice Gobert"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "2"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2521668"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q150",
+            "label": "French"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q1032540",
+            "label": "Canal+"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2012-11-26"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2015-10-19"
+          }
+        ]
+      },
+      "label": "The Returned",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q3853767"
+    },
+    "tv-series/the-shield": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "88"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q2321734",
+            "label": "police procedural"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q151809",
+            "label": "Shawn Ryan"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0286486"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2002-03-12"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2008-11-25"
+          }
+        ]
+      },
+      "label": "The Shield",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q265152"
+    },
+    "tv-series/the-simpsons": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "814"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q4765080",
+            "label": "animated sitcom"
+          },
+          {
+            "id": "Q53094",
+            "label": "black comedy"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q135498",
+            "label": "Genesis Award"
+          },
+          {
+            "id": "Q17010296",
+            "label": "Primetime Emmy Award for Outstanding Character Voice-Over Performance"
+          },
+          {
+            "id": "Q337926",
+            "label": "Primetime Emmy Award for Outstanding Animated Program"
+          },
+          {
+            "id": "Q6363475",
+            "label": "Kids' Choice Award for Favorite Cartoon"
+          },
+          {
+            "id": "Q6363478",
+            "label": "Kids' Choice Award for Favorite TV Show"
+          },
+          {
+            "id": "Q7243509",
+            "label": "Primetime Emmy Award for Outstanding Original Music and Lyrics"
+          },
+          {
+            "id": "Q7669628",
+            "label": "TCA Heritage Award"
+          },
+          {
+            "id": "Q8038463",
+            "label": "Writers Guild of America Award for Television: Animation"
+          },
+          {
+            "id": "Q55664167",
+            "label": "TCA Award for Outstanding Achievement in Comedy"
+          },
+          {
+            "id": "Q3131545",
+            "label": "Primetime Emmy Award for Outstanding Voice-Over Performance"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q17011073",
+            "label": "Teen Choice Award for Choice Animated Show"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q43994",
+            "label": "Matt Groening"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "38"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0096697"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q166419",
+            "label": "Fox Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1989-12-17"
+          }
+        ]
+      },
+      "label": "The Simpsons",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q886"
+    },
+    "tv-series/the-sopranos": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "86"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7669620",
+            "label": "TCA Award for Outstanding New Program"
+          },
+          {
+            "id": "Q7669614",
+            "label": "TCA Award for Outstanding Achievement in Drama"
+          },
+          {
+            "id": "Q583972",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Drama Series"
+          },
+          {
+            "id": "Q5280674",
+            "label": "Directors Guild of America Award for Outstanding Directing – Drama Series"
+          },
+          {
+            "id": "Q5175208",
+            "label": "Costume Designers Guild Award for Best Costume Design – Contemporary TV Series"
+          },
+          {
+            "id": "Q3123491",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Drama Series"
+          },
+          {
+            "id": "Q7669624",
+            "label": "TCA Award for Program of the Year"
+          },
+          {
+            "id": "Q7669628",
+            "label": "TCA Heritage Award"
+          },
+          {
+            "id": "Q989445",
+            "label": "Primetime Emmy Award for Outstanding Lead Actress in a Drama Series"
+          },
+          {
+            "id": "Q989439",
+            "label": "Primetime Emmy Award for Outstanding Lead Actor in a Drama Series"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q8038466",
+            "label": "Writers Guild of America Award for Television: Dramatic Series"
+          },
+          {
+            "id": "Q13476486",
+            "label": "TCA Award for Individual Achievement in Drama"
+          },
+          {
+            "id": "Q1286639",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series"
+          },
+          {
+            "id": "Q1285504",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series"
+          },
+          {
+            "id": "Q1257501",
+            "label": "Golden Globe Award for Best Actress – Television Series Drama"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q2530270",
+            "label": "Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series"
+          },
+          {
+            "id": "Q2414873",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series"
+          },
+          {
+            "id": "Q2414252",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series"
+          },
+          {
+            "id": "Q2350896",
+            "label": "Satellite Award for Best Actress – Television Series Drama"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q381982",
+            "label": "David Chase"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0141842"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1999-01-10"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2007-06-10"
+          }
+        ]
+      },
+      "label": "The Sopranos",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q23628"
+    },
+    "tv-series/the-west-wing": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "154"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q7210294",
+            "label": "political drama"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q7669628",
+            "label": "TCA Heritage Award"
+          },
+          {
+            "id": "Q1286639",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actor in a Drama Series"
+          },
+          {
+            "id": "Q989445",
+            "label": "Primetime Emmy Award for Outstanding Lead Actress in a Drama Series"
+          },
+          {
+            "id": "Q583972",
+            "label": "Primetime Emmy Award for Outstanding Directing for a Drama Series"
+          },
+          {
+            "id": "Q989438",
+            "label": "Primetime Emmy Award for Outstanding Drama Series"
+          },
+          {
+            "id": "Q5280674",
+            "label": "Directors Guild of America Award for Outstanding Directing – Drama Series"
+          },
+          {
+            "id": "Q1285504",
+            "label": "Primetime Emmy Award for Outstanding Supporting Actress in a Drama Series"
+          },
+          {
+            "id": "Q2530270",
+            "label": "Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series"
+          },
+          {
+            "id": "Q2414873",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Drama Series"
+          },
+          {
+            "id": "Q2414252",
+            "label": "Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series"
+          },
+          {
+            "id": "Q7669614",
+            "label": "TCA Award for Outstanding Achievement in Drama"
+          },
+          {
+            "id": "Q2350896",
+            "label": "Satellite Award for Best Actress – Television Series Drama"
+          },
+          {
+            "id": "Q7243502",
+            "label": "Primetime Emmy Award for Outstanding Cinematography for a Single-Camera Series"
+          },
+          {
+            "id": "Q7243497",
+            "label": "Primetime Emmy Award for Outstanding Casting for a Drama Series"
+          },
+          {
+            "id": "Q3025728",
+            "label": "Satellite Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q7243507",
+            "label": "Primetime Emmy Award for Outstanding Original Main Title Theme Music"
+          },
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q3123491",
+            "label": "Primetime Emmy Award for Outstanding Writing for a Drama Series"
+          },
+          {
+            "id": "Q3473898",
+            "label": "Satellite Award for Best Actor – Television Series Drama"
+          },
+          {
+            "id": "Q7669624",
+            "label": "TCA Award for Program of the Year"
+          },
+          {
+            "id": "Q7669620",
+            "label": "TCA Award for Outstanding New Program"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q299194",
+            "label": "Aaron Sorkin"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0200276"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q13974",
+            "label": "NBC"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1999-09-22"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2006-05-14"
+          }
+        ]
+      },
+      "label": "The West Wing",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q3577037"
+    },
+    "tv-series/the-wire": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "60"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q11396323",
+            "label": "police television drama"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q720435",
+            "label": "David Simon"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "5"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0306414"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2002-06-02"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2008-03-09"
+          }
+        ]
+      },
+      "label": "The Wire",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q478360"
+    },
+    "tv-series/true-detective": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "30"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q2421031",
+            "label": "neo-noir"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q11396323",
+            "label": "police television drama"
+          },
+          {
+            "id": "Q23653",
+            "label": "anthology series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q7024302",
+            "label": "Nic Pizzolatto"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "4"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt2356777"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2014-01-12"
+          }
+        ]
+      },
+      "label": "True Detective",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q7847400"
+    },
+    "tv-series/twin-peaks": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "48"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q1366112",
+            "label": "drama television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q20220309",
+            "label": "horror television series"
+          },
+          {
+            "id": "Q9335577",
+            "label": "crime television series"
+          },
+          {
+            "id": "Q138829387",
+            "label": "surrealist television series"
+          },
+          {
+            "id": "Q101898470",
+            "label": "mystery television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q838121",
+            "label": "Peabody Awards"
+          },
+          {
+            "id": "Q1255198",
+            "label": "Golden Globe Award for Best Television Series – Drama"
+          },
+          {
+            "id": "Q7669624",
+            "label": "TCA Award for Program of the Year"
+          },
+          {
+            "id": "Q7243504",
+            "label": "Primetime Emmy Award for Outstanding Costumes for a Series"
+          },
+          {
+            "id": "Q7243511",
+            "label": "Primetime Emmy Award for Outstanding Single-Camera Picture Editing for a Drama Series"
+          },
+          {
+            "id": "Q7669614",
+            "label": "TCA Award for Outstanding Achievement in Drama"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q778585",
+            "label": "Mark Frost"
+          },
+          {
+            "id": "Q2071",
+            "label": "David Lynch"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt0098936"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q169889",
+            "label": "American Broadcasting Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "1990-04-08"
+          }
+        ],
+        "P582": [
+          {
+            "time": "1991-06-10"
+          }
+        ]
+      },
+      "label": "Twin Peaks",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q2085"
+    },
+    "tv-series/veep": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "65"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q2110156",
+            "label": "Primetime Emmy Award for Outstanding Comedy Series"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q646929",
+            "label": "Armando Iannucci"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "7"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt1759761"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q23633",
+            "label": "HBO"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2012-04-22"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2019-05-12"
+          }
+        ]
+      },
+      "label": "Veep",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q74801"
+    },
+    "tv-series/wednesday": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "16"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q98526245",
+            "label": "fantasy television series"
+          },
+          {
+            "id": "Q67175872",
+            "label": "thriller television series"
+          },
+          {
+            "id": "Q1711400",
+            "label": "youth series"
+          },
+          {
+            "id": "Q9335576",
+            "label": "comedy television series"
+          },
+          {
+            "id": "Q108466999",
+            "label": "comedy horror film"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q622651",
+            "label": "Alfred Gough"
+          },
+          {
+            "id": "Q1074029",
+            "label": "Miles Millar"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "3"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt13443470"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2022-11-23"
+          }
+        ]
+      },
+      "label": "Wednesday",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q105553568"
+    },
+    "tv-series/what-we-do-in-the-shadows": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "61"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q170238",
+            "label": "sitcom"
+          },
+          {
+            "id": "Q224700",
+            "label": "comedy horror"
+          },
+          {
+            "id": "Q16575965",
+            "label": "horror fiction"
+          },
+          {
+            "id": "Q459435",
+            "label": "mockumentary"
+          }
+        ],
+        "P170": [
+          {
+            "id": "Q439315",
+            "label": "Jemaine Clement"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "6"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7908628"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q651228",
+            "label": "FX"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2019-03-27"
+          }
+        ],
+        "P582": [
+          {
+            "time": "2024-12-16"
+          }
+        ]
+      },
+      "label": "What We Do in the Shadows",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q55637582"
+    },
+    "tv-series/wild-wild-country": {
+      "facts": {
+        "P1113": [
+          {
+            "value": "6"
+          }
+        ],
+        "P136": [
+          {
+            "id": "Q7603925",
+            "label": "documentary television program"
+          }
+        ],
+        "P2437": [
+          {
+            "value": "1"
+          }
+        ],
+        "P345": [
+          {
+            "value": "tt7768848"
+          }
+        ],
+        "P364": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P449": [
+          {
+            "id": "Q907311",
+            "label": "Netflix"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P580": [
+          {
+            "time": "2018-03-16"
+          }
+        ]
+      },
+      "label": "Wild Wild Country",
+      "retrieved": "2026-12-27",
+      "wikidata": "Q50822507"
     }
   }
 }

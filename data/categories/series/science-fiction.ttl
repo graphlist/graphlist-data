@@ -1,0 +1,114 @@
+</series/science-fiction#id> a graphlist:Category ;
+    skos:prefLabel "Science Fiction Series"@en ;
+    schema:description "Science fiction series that won major awards such as the Hugo, the Peabody or the Emmy."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q140472311> ;
+    skos:related </films/science-fiction#id> , </books/science-fiction#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/science-fiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/science-fiction#id> ;
+    graphlist:inclusionCriteria "Television science fiction series recognized after their first seasons, with major awards (such as the Hugo Award, the Peabody Award or the Primetime Emmy) or a documented record, in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/science-fiction#entry-andor> ,
+                 </series/science-fiction#entry-battlestar-galactica> ,
+                 </series/science-fiction#entry-black-mirror> ,
+                 </series/science-fiction#entry-doctor-who> ,
+                 </series/science-fiction#entry-firefly> ,
+                 </series/science-fiction#entry-severance> ,
+                 </series/science-fiction#entry-star-trek-the-next-generation> ,
+                 </series/science-fiction#entry-the-expanse> ,
+                 </series/science-fiction#entry-the-handmaids-tale> .
+
+</series/science-fiction#entry-andor> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/andor#id> ;
+    graphlist:rationale "A Star Wars series created by Tony Gilroy for Disney+, which won the 2022 and 2025 Peabody Award and five Primetime Emmy Awards in 2025 for its second season."@en ;
+    graphlist:citation </series/science-fiction#citation-andor-1> .
+
+</series/science-fiction#citation-andor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Andor> ;
+    dcterms:title "Andor - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-battlestar-galactica> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/battlestar-galactica#id> ;
+    graphlist:rationale "A military science fiction series that received a Peabody Award, the Television Critics Association’s Program of the Year Award and three Emmy wins."@en ;
+    graphlist:citation </series/science-fiction#citation-battlestar-galactica-1> .
+
+</series/science-fiction#citation-battlestar-galactica-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)> ;
+    dcterms:title "Battlestar Galactica (2004 TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-black-mirror> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/black-mirror#id> ;
+    graphlist:rationale "A British anthology series created by Charlie Brooker, set mostly in near-future dystopias, which won the Primetime Emmy Award for Outstanding Television Movie three times consecutively."@en ;
+    graphlist:citation </series/science-fiction#citation-black-mirror-1> .
+
+</series/science-fiction#citation-black-mirror-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Black_Mirror> ;
+    dcterms:title "Black Mirror - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-doctor-who> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/doctor-who#id> ;
+    graphlist:rationale "A British science fiction series first broadcast by the BBC in 1963, listed in Guinness World Records as the longest-running science-fiction television series in the world."@en ;
+    graphlist:citation </series/science-fiction#citation-doctor-who-1> .
+
+</series/science-fiction#citation-doctor-who-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Doctor_Who> ;
+    dcterms:title "Doctor Who - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-firefly> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/firefly#id> ;
+    graphlist:rationale "A 2002 space Western drama created by Joss Whedon, which won a Primetime Emmy Award in 2003 for Outstanding Special Visual Effects for a Series."@en ;
+    graphlist:citation </series/science-fiction#citation-firefly-1> .
+
+</series/science-fiction#citation-firefly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Firefly_(TV_series)> ;
+    dcterms:title "Firefly (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-severance> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/severance#id> ;
+    graphlist:rationale "A science fiction psychological thriller created by Dan Erickson and directed mainly by Ben Stiller, with 41 Primetime Emmy Award nominations and acting wins for Britt Lower and Tramell Tillman."@en ;
+    graphlist:citation </series/science-fiction#citation-severance-1> .
+
+</series/science-fiction#citation-severance-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Severance_(TV_series)> ;
+    dcterms:title "Severance (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-star-trek-the-next-generation> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/star-trek-the-next-generation#id> ;
+    graphlist:rationale "A science fiction series created by Gene Roddenberry that aired from 1987 to 1994, which received 19 Emmy Awards, two Hugo Awards and one Peabody Award."@en ;
+    graphlist:citation </series/science-fiction#citation-star-trek-the-next-generation-1> .
+
+</series/science-fiction#citation-star-trek-the-next-generation-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation> ;
+    dcterms:title "Star Trek: The Next Generation - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-the-expanse> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-expanse#id> ;
+    graphlist:rationale "A science fiction series developed by Mark Fergus and Hawk Ostby from the novels of the same name, which received three Hugo Awards for Best Dramatic Presentation."@en ;
+    graphlist:citation </series/science-fiction#citation-the-expanse-1> .
+
+</series/science-fiction#citation-the-expanse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Expanse_(TV_series)> ;
+    dcterms:title "The Expanse (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/science-fiction#entry-the-handmaids-tale> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-handmaids-tale#id> ;
+    graphlist:rationale "A dystopian series based on the novel by Margaret Atwood, the first series on a streaming service to win an Emmy for Outstanding Series, with eight Primetime Emmy Awards for its first season."@en ;
+    graphlist:citation </series/science-fiction#citation-the-handmaids-tale-1> .
+
+</series/science-fiction#citation-the-handmaids-tale-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)> ;
+    dcterms:title "The Handmaid's Tale (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

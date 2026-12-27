@@ -1,0 +1,125 @@
+</series/crime#id> a graphlist:Category ;
+    skos:prefLabel "Crime Series"@en ;
+    schema:description "Crime dramas and police series that won major television awards such as the Emmy, the BAFTA, the Golden Globe or the Peabody."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q9335577> ;
+    skos:related </films/crime#id> , </series/thrillers#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/crime#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/crime#id> ;
+    graphlist:inclusionCriteria "Television crime series recognized after their first seasons, with major awards (such as the Primetime Emmy, the British Academy Television Award, the Golden Globe or the Peabody Award) or lasting critical standing documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/crime#entry-better-call-saul> ,
+                 </series/crime#entry-breaking-bad> ,
+                 </series/crime#entry-columbo> ,
+                 </series/crime#entry-fargo> ,
+                 </series/crime#entry-happy-valley> ,
+                 </series/crime#entry-prime-suspect> ,
+                 </series/crime#entry-the-shield> ,
+                 </series/crime#entry-the-sopranos> ,
+                 </series/crime#entry-the-wire> ,
+                 </series/crime#entry-true-detective> .
+
+</series/crime#entry-better-call-saul> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/better-call-saul#id> ;
+    graphlist:rationale "A neo-noir legal crime drama created by Vince Gilligan and Peter Gould for AMC, a prequel to Breaking Bad, which received 53 Primetime Emmy Award nominations and 2 Peabody Award nominations."@en ;
+    graphlist:citation </series/crime#citation-better-call-saul-1> .
+
+</series/crime#citation-better-call-saul-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Better_Call_Saul> ;
+    dcterms:title "Better Call Saul - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-breaking-bad> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/breaking-bad#id> ;
+    graphlist:rationale "A crime drama created by Vince Gilligan for AMC, set in Albuquerque, which received 16 Primetime Emmy Awards, 2 Golden Globe Awards, 2 Peabody Awards and a British Academy Television Award."@en ;
+    graphlist:citation </series/crime#citation-breaking-bad-1> .
+
+</series/crime#citation-breaking-bad-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Breaking_Bad> ;
+    dcterms:title "Breaking Bad - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-columbo> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/columbo#id> ;
+    graphlist:rationale "A crime drama starring Peter Falk as a Los Angeles homicide detective, which received 68 award nominations and won 22, including four Primetime Emmy Awards for Falk."@en ;
+    graphlist:citation </series/crime#citation-columbo-1> .
+
+</series/crime#citation-columbo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbo> ;
+    dcterms:title "Columbo - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-fargo> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/fargo#id> ;
+    graphlist:rationale "A black comedy crime drama created by Noah Hawley for FX from the 1996 film, which won seven Primetime Emmy Awards, including Outstanding Limited Series for its first season."@en ;
+    graphlist:citation </series/crime#citation-fargo-1> .
+
+</series/crime#citation-fargo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fargo_(TV_series)> ;
+    dcterms:title "Fargo (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-happy-valley> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/happy-valley#id> ;
+    graphlist:rationale "A crime drama written and created by Sally Wainwright, set in West Yorkshire, which won the 2015 BAFTA Award for Best Drama Series and another BAFTA for its second series."@en ;
+    graphlist:citation </series/crime#citation-happy-valley-1> .
+
+</series/crime#citation-happy-valley-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Happy_Valley_(TV_series)> ;
+    dcterms:title "Happy Valley (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-prime-suspect> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/prime-suspect#id> ;
+    graphlist:rationale "A British police procedural starring Helen Mirren, who won three consecutive British Academy Television Awards for Best Actress and two Primetime Emmy Awards for the role."@en ;
+    graphlist:citation </series/crime#citation-prime-suspect-1> .
+
+</series/crime#citation-prime-suspect-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prime_Suspect> ;
+    dcterms:title "Prime Suspect - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-the-shield> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-shield#id> ;
+    graphlist:rationale "A crime drama created by Shawn Ryan for FX, which won the Golden Globe for Best Television Series – Drama in 2003, with Michael Chiklis winning the Emmy for Outstanding Lead Actor."@en ;
+    graphlist:citation </series/crime#citation-the-shield-1> .
+
+</series/crime#citation-the-shield-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Shield> ;
+    dcterms:title "The Shield - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-the-sopranos> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-sopranos#id> ;
+    graphlist:rationale "A crime drama created by David Chase for HBO about a New Jersey Mafia boss, which won Peabody Awards for its first two seasons, 21 Primetime Emmy Awards and 5 Golden Globe Awards."@en ;
+    graphlist:citation </series/crime#citation-the-sopranos-1> .
+
+</series/crime#citation-the-sopranos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Sopranos> ;
+    dcterms:title "The Sopranos - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-the-wire> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/the-wire#id> ;
+    graphlist:rationale "A crime drama created by former police reporter David Simon for HBO, praised for its exploration of society, politics and urban life, which gained a cult following after its 2002 to 2008 run."@en ;
+    graphlist:citation </series/crime#citation-the-wire-1> .
+
+</series/crime#citation-the-wire-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Wire> ;
+    dcterms:title "The Wire - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/crime#entry-true-detective> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/true-detective#id> ;
+    graphlist:rationale "An anthology crime drama created by Nic Pizzolatto for HBO, each season a self-contained story, whose acclaimed first season received numerous awards for its acting, cinematography, writing and direction."@en ;
+    graphlist:citation </series/crime#citation-true-detective-1> .
+
+</series/crime#citation-true-detective-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/True_Detective> ;
+    dcterms:title "True Detective - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

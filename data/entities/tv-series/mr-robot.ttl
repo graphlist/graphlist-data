@@ -1,0 +1,3 @@
+</tv-series/mr-robot#id> a schema:TVSeries ;
+    schema:name "Mr. Robot"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18844729> .

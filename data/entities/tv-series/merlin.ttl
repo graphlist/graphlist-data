@@ -1,0 +1,3 @@
+</tv-series/merlin#id> a schema:TVSeries ;
+    schema:name "Merlin"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1176076> .

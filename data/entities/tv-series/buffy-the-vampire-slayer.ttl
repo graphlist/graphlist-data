@@ -1,0 +1,3 @@
+</tv-series/buffy-the-vampire-slayer#id> a schema:TVSeries ;
+    schema:name "Buffy the Vampire Slayer"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183513> .

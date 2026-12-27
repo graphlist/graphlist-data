@@ -1,0 +1,92 @@
+</series/fantasy#id> a graphlist:Category ;
+    skos:prefLabel "Fantasy Series"@en ;
+    schema:description "Fantasy series that won major awards such as the Emmy, the Hugo, the Golden Globe or the BAFTA."@en ;
+    graphlist:topic </series#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q98526245> ;
+    skos:related </books/fantasy#id> ;
+    graphlist:memberType schema:TVSeries .
+
+</series/fantasy#selection> a graphlist:Selection ;
+    graphlist:forCategory </series/fantasy#id> ;
+    graphlist:inclusionCriteria "Television fantasy series recognized after their first seasons, with major awards (such as the Primetime Emmy, the Hugo Award, the Golden Globe or the British Academy Television Award) documented in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-27"^^xsd:date ;
+    schema:lastReviewed "2026-12-27"^^xsd:date ;
+    graphlist:hasEntry </series/fantasy#entry-buffy-the-vampire-slayer> ,
+                 </series/fantasy#entry-game-of-thrones> ,
+                 </series/fantasy#entry-house-of-the-dragon> ,
+                 </series/fantasy#entry-jonathan-strange-and-mr-norrell> ,
+                 </series/fantasy#entry-merlin> ,
+                 </series/fantasy#entry-wednesday> ,
+                 </series/fantasy#entry-what-we-do-in-the-shadows> .
+
+</series/fantasy#entry-buffy-the-vampire-slayer> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/buffy-the-vampire-slayer#id> ;
+    graphlist:rationale "A supernatural drama created by Joss Whedon, nominated for the American Film Institute Award for Drama Series of the Year, which won the Television Critics Association Heritage Award in 2003."@en ;
+    graphlist:citation </series/fantasy#citation-buffy-the-vampire-slayer-1> .
+
+</series/fantasy#citation-buffy-the-vampire-slayer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer> ;
+    dcterms:title "Buffy the Vampire Slayer - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-game-of-thrones> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/game-of-thrones#id> ;
+    graphlist:rationale "A fantasy drama adapted from George R. R. Martin’s novels, which received 59 Primetime Emmy Awards, the most by a drama series, including Outstanding Drama Series four times, and three Hugo Awards."@en ;
+    graphlist:citation </series/fantasy#citation-game-of-thrones-1> .
+
+</series/fantasy#citation-game-of-thrones-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Game_of_Thrones> ;
+    dcterms:title "Game of Thrones - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-house-of-the-dragon> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/house-of-the-dragon#id> ;
+    graphlist:rationale "A fantasy drama set in the world of Game of Thrones, which won a Golden Globe Award for Best Television Series – Drama and three British Academy Television Craft Awards."@en ;
+    graphlist:citation </series/fantasy#citation-house-of-the-dragon-1> .
+
+</series/fantasy#citation-house-of-the-dragon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/House_of_the_Dragon> ;
+    dcterms:title "House of the Dragon - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-jonathan-strange-and-mr-norrell> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/jonathan-strange-and-mr-norrell#id> ;
+    graphlist:rationale "A seven-part British historical fantasy adapted by Peter Harness from the novel by Susanna Clarke, nominated for four BAFTA awards."@en ;
+    graphlist:citation </series/fantasy#citation-jonathan-strange-and-mr-norrell-1> .
+
+</series/fantasy#citation-jonathan-strange-and-mr-norrell-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jonathan_Strange_%26_Mr_Norrell_(TV_series)> ;
+    dcterms:title "Jonathan Strange & Mr Norrell (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-merlin> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/merlin#id> ;
+    graphlist:rationale "A British fantasy-adventure drama loosely based on the Arthurian legends, broadcast on BBC One for five series, which won the 2011 British Academy Television Award for best visual effects."@en ;
+    graphlist:citation </series/fantasy#citation-merlin-1> .
+
+</series/fantasy#citation-merlin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Merlin_(2008_TV_series)> ;
+    dcterms:title "Merlin (2008 TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-wednesday> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/wednesday#id> ;
+    graphlist:rationale "A supernatural mystery comedy created by Alfred Gough and Miles Millar, starring Jenna Ortega as Wednesday Addams, which won four Primetime Emmy Awards."@en ;
+    graphlist:citation </series/fantasy#citation-wednesday-1> .
+
+</series/fantasy#citation-wednesday-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wednesday_(TV_series)> ;
+    dcterms:title "Wednesday (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .
+
+</series/fantasy#entry-what-we-do-in-the-shadows> a graphlist:SelectionEntry ;
+    graphlist:entity </tv-series/what-we-do-in-the-shadows#id> ;
+    graphlist:rationale "A comedy horror mockumentary about four vampire roommates on Staten Island, created by Jemaine Clement, which received 35 Emmy Award nominations."@en ;
+    graphlist:citation </series/fantasy#citation-what-we-do-in-the-shadows-1> .
+
+</series/fantasy#citation-what-we-do-in-the-shadows-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/What_We_Do_in_the_Shadows_(TV_series)> ;
+    dcterms:title "What We Do in the Shadows (TV series) - Wikipedia" ;
+    graphlist:accessed "2026-12-27"^^xsd:date .

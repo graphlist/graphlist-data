@@ -1,0 +1,3 @@
+</tv-series/crash-landing-on-you#id> a schema:TVSeries ;
+    schema:name "Crash Landing on You"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65258113> .

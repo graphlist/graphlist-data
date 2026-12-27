@@ -1,0 +1,3 @@
+</tv-series/true-detective#id> a schema:TVSeries ;
+    schema:name "True Detective"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7847400> .

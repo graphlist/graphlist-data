@@ -170,7 +170,7 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
     const cache = JSON.parse(await readFile(repoPath('tools/test/fixtures/facts.json'), 'utf8')) as FactsCache;
     expect(cache.schemaVersion).toBe(1);
     for (const [path, t] of Object.entries(cache.things)) {
-      expect(path).toMatch(/^[a-z]+\/[a-z0-9-]+$/);
+      expect(path).toMatch(/^[a-z]+(?:-[a-z]+)*\/[a-z0-9-]+$/); // {type}/{slug}; a type may have a hyphen ("tv-series")
       expect(t.wikidata).toMatch(/^Q99\d+$/); // fictional items only
       expect(Object.keys(t.facts).every((p) => /^P\d+$/.test(p))).toBe(true);
       expect(t.facts.P154 ?? t.facts.P648).toBeUndefined(); // no images: fixture builds stay offline
@@ -182,7 +182,7 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
     expect(cache.schemaVersion).toBe(1);
     expect(Object.keys(cache.things).length).toBeGreaterThan(0);
     for (const [path, t] of Object.entries(cache.things)) {
-      expect(path).toMatch(/^[a-z]+\/[a-z0-9-]+$/);
+      expect(path).toMatch(/^[a-z]+(?:-[a-z]+)*\/[a-z0-9-]+$/); // {type}/{slug}; a type may have a hyphen ("tv-series")
       expect(t.wikidata).toMatch(/^Q\d+$/);
       expect(t.retrieved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }

@@ -1,0 +1,3 @@
+</tv-series/firefly#id> a schema:TVSeries ;
+    schema:name "Firefly"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11622> .

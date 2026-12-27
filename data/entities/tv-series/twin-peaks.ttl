@@ -1,0 +1,3 @@
+</tv-series/twin-peaks#id> a schema:TVSeries ;
+    schema:name "Twin Peaks"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2085> .

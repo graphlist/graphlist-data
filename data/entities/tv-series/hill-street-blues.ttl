@@ -1,0 +1,3 @@
+</tv-series/hill-street-blues#id> a schema:TVSeries ;
+    schema:name "Hill Street Blues"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1247241> .

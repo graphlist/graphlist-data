@@ -1,0 +1,3 @@
+</tv-series/eyes-on-the-prize#id> a schema:TVSeries ;
+    schema:name "Eyes on the Prize"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1385782> .

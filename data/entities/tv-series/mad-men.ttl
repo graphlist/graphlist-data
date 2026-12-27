@@ -1,0 +1,3 @@
+</tv-series/mad-men#id> a schema:TVSeries ;
+    schema:name "Mad Men"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q223977> .

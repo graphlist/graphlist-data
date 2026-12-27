@@ -1,0 +1,3 @@
+</tv-series/andor#id> a schema:TVSeries ;
+    schema:name "Andor"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60462338> .

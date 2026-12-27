@@ -1,0 +1,3 @@
+</tv-series/batman-the-animated-series#id> a schema:TVSeries ;
+    schema:name "Batman: The Animated Series"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q673517> .

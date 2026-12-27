@@ -1,0 +1,3 @@
+</tv-series/call-my-agent#id> a schema:TVSeries ;
+    schema:name "Call My Agent!"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21008333> .

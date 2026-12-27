@@ -1,0 +1,3 @@
+</tv-series/fleabag#id> a schema:TVSeries ;
+    schema:name "Fleabag"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16868648> .

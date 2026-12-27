@@ -1,0 +1,3 @@
+</tv-series/john-adams#id> a schema:TVSeries ;
+    schema:name "John Adams"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1516431> .
