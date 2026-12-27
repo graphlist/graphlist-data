@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFile } from 'node:fs/promises';
 import { DataFactory } from 'n3';
-import { extractFacts, fetchFacts, formatTime, serializeCache, stableJson, thingsWithWikidata, type FactsCache } from '../src/facts.ts';
+import { englishLabel, extractFacts, fetchFacts, formatTime, serializeCache, stableJson, thingsWithWikidata, type FactsCache } from '../src/facts.ts';
 import { USER_AGENT, type Fetch } from '../src/http.ts';
 import { config, repoPath } from './helpers.ts';
 
@@ -186,5 +186,14 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
       expect(t.wikidata).toMatch(/^Q\d+$/);
       expect(t.retrieved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
+  });
+});
+
+describe('English names of linked items (en, else mul)', () => {
+  it('uses the en label, and the language-neutral mul label when en is missing (Nintendo Switch on Wikidata)', () => {
+    expect(englishLabel({ labels: { en: { value: 'Wii U' } } })).toBe('Wii U');
+    expect(englishLabel({ labels: { mul: { value: 'Nintendo Switch' } } })).toBe('Nintendo Switch');
+    expect(englishLabel({ labels: { en: { value: 'A' }, mul: { value: 'B' } } })).toBe('A');
+    expect(englishLabel({ labels: {} })).toBeUndefined();
   });
 });
