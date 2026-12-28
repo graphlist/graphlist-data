@@ -1,0 +1,3 @@
+</board-game/sky-team#id> a schema:Game ;
+    schema:name "Sky Team"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q123424021> .

@@ -1,0 +1,84 @@
+</games/card-games#id> a graphlist:Category ;
+    skos:prefLabel "Card Games"@en ;
+    schema:description "Card games that won the Spiel des Jahres, the Deutscher Spiele Preis or the Golden Geek Awards."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Board and tabletop"@en ;
+    graphlist:memberType schema:Game .
+
+</games/card-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/card-games#id> ;
+    graphlist:inclusionCriteria "Board, card and tabletop games played mainly with cards that won major game awards (such as the Spiel des Jahres, the Kennerspiel des Jahres, the Deutscher Spiele Preis, the As d'Or or the Golden Geek Awards), as stated in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </games/card-games#entry-6-nimmt> ,
+                 </games/card-games#entry-dominion> ,
+                 </games/card-games#entry-hanabi> ,
+                 </games/card-games#entry-race-for-the-galaxy> ,
+                 </games/card-games#entry-splendor> ,
+                 </games/card-games#entry-the-crew-the-quest-for-planet-nine> .
+
+</games/card-games#entry-6-nimmt> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/6-nimmt#id> ;
+    graphlist:rationale "A card game for 2–10 players designed by Wolfgang Kramer in 1994, which received the Deutscher Spiele Preis award in 1994."@en ;
+    graphlist:citation </games/card-games#citation-6-nimmt-1> .
+
+</games/card-games#citation-6-nimmt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/6_nimmt!> ;
+    dcterms:title "6 nimmt! - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#entry-dominion> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/dominion#id> ;
+    graphlist:rationale "A card game created by Donald X. Vaccarino, which won the Spiel des Jahres and the Deutscher Spiele Preis awards the year after its 2008 release."@en ;
+    graphlist:citation </games/card-games#citation-dominion-1> .
+
+</games/card-games#citation-dominion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dominion_(card_game)> ;
+    dcterms:title "Dominion (card game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#entry-hanabi> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/hanabi#id> ;
+    graphlist:rationale "A cooperative card game created by the French game designer Antoine Bauza, which won the Spiel des Jahres in 2013."@en ;
+    graphlist:citation </games/card-games#citation-hanabi-1> .
+
+</games/card-games#citation-hanabi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hanabi_(card_game)> ;
+    dcterms:title "Hanabi (card game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#entry-race-for-the-galaxy> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/race-for-the-galaxy#id> ;
+    graphlist:rationale "A card game designed by Thomas Lehmann, which won BoardGameGeek's Golden Geek Award for Best Card Game in 2008."@en ;
+    graphlist:citation </games/card-games#citation-race-for-the-galaxy-1> .
+
+</games/card-games#citation-race-for-the-galaxy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Race_for_the_Galaxy> ;
+    dcterms:title "Race for the Galaxy - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#entry-splendor> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/splendor#id> ;
+    graphlist:rationale "A game that received numerous awards, including winner of the Golden Geek Best Family Board Game."@en ;
+    graphlist:citation </games/card-games#citation-splendor-1> .
+
+</games/card-games#citation-splendor-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Splendor_(game)> ;
+    dcterms:title "Splendor (game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#entry-the-crew-the-quest-for-planet-nine> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/the-crew-the-quest-for-planet-nine#id> ;
+    graphlist:rationale "A trick-taking cooperative card game for 2–5 players designed by Thomas Sing, which won the Kennerspiel des Jahres in 2020."@en ;
+    graphlist:citation </games/card-games#citation-the-crew-the-quest-for-planet-nine-1> , </games/card-games#citation-the-crew-the-quest-for-planet-nine-2> .
+
+</games/card-games#citation-the-crew-the-quest-for-planet-nine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Crew_(card_game)> ;
+    dcterms:title "The Crew (card game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/card-games#citation-the-crew-the-quest-for-planet-nine-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

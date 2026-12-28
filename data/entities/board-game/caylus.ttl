@@ -1,0 +1,3 @@
+</board-game/caylus#id> a schema:Game ;
+    schema:name "Caylus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q932940> .

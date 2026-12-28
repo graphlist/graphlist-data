@@ -12593,6 +12593,1947 @@
       "retrieved": "2026-12-27",
       "wikidata": "Q94979732"
     },
+    "board-game/6-nimmt": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q471190",
+            "label": "Amigo Spiele"
+          },
+          {
+            "id": "Q124882805",
+            "label": "Lifestyle Boardgames"
+          },
+          {
+            "id": "Q2191171",
+            "label": "Gigamic"
+          },
+          {
+            "id": "Q2866722",
+            "label": "Asmodee"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "10"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "432"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1994"
+          }
+        ]
+      },
+      "label": "Take 5",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q258972"
+    },
+    "board-game/7-wonders": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q3427285",
+            "label": "Repos Production"
+          },
+          {
+            "id": "Q54935403",
+            "label": "ADC Blackfire Entertainment"
+          },
+          {
+            "id": "Q17621852",
+            "label": "Asterion Press"
+          },
+          {
+            "id": "Q20049710",
+            "label": "Galápagos Jogos"
+          },
+          {
+            "id": "Q3138899",
+            "label": "Hobby Japan"
+          },
+          {
+            "id": "Q85986663",
+            "label": "Korea Boardgames"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q124882805",
+            "label": "Lifestyle Boardgames"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q27983243",
+            "label": "Kennerspiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q1936140",
+            "label": "MinD-Spielepreis"
+          },
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          },
+          {
+            "id": "Q113354473",
+            "label": "As d'Or Prix du Jury"
+          },
+          {
+            "id": "Q124005114",
+            "label": "Golden Geek Award for Best Card Game"
+          },
+          {
+            "id": "Q123995938",
+            "label": "Golden Geek Award for Best Family Board Game"
+          },
+          {
+            "id": "Q2715691",
+            "label": "Gouden Ludo"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "7"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "30"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "68448"
+          },
+          {
+            "value": "316377"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010"
+          }
+        ]
+      },
+      "label": "7 Wonders",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q17276"
+    },
+    "board-game/agricola": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q44570218",
+            "label": "Spiel des Jahres – Sonderpreis Komplexes Spiel"
+          },
+          {
+            "id": "Q1494645",
+            "label": "Nederlandse Spellenprijs"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q5954262",
+            "label": "Juego del Año"
+          },
+          {
+            "id": "Q45126250",
+            "label": "Jogo do Ano"
+          },
+          {
+            "id": "Q113354473",
+            "label": "As d'Or Prix du Jury"
+          },
+          {
+            "id": "Q123998149",
+            "label": "Golden Geek Award for Board Game of the Year"
+          },
+          {
+            "id": "Q123991575",
+            "label": "Golden Geek Award for Best Gamers' Board Game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "1"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "31260"
+          },
+          {
+            "value": "200680"
+          }
+        ],
+        "P287": [
+          {
+            "id": "Q71274",
+            "label": "Uwe Rosenberg"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2007"
+          }
+        ]
+      },
+      "label": "Agricola",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q396644"
+    },
+    "board-game/azul": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q64265963",
+            "label": "Next Move"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q1936140",
+            "label": "MinD-Spielepreis"
+          },
+          {
+            "id": "Q720006",
+            "label": "As d'Or Jeu de l'Année"
+          },
+          {
+            "id": "Q135481648",
+            "label": "Nederlandse Spellenprijs - best family game"
+          },
+          {
+            "id": "Q135509957",
+            "label": "Gouden Ludo - best family game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "230802"
+          }
+        ],
+        "P287": [
+          {
+            "id": "Q74468",
+            "label": "Michael Kiesling"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2017"
+          }
+        ]
+      },
+      "label": "Azul",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q44367843"
+    },
+    "board-game/camel-up": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q2067299",
+            "label": "Pegasus Spiele"
+          },
+          {
+            "id": "Q1297640",
+            "label": "Eggertspiele"
+          },
+          {
+            "id": "Q67804907",
+            "label": "Albi"
+          },
+          {
+            "id": "Q51846376",
+            "label": "Ediciones MasQueOca"
+          },
+          {
+            "id": "Q3138899",
+            "label": "Hobby Japan"
+          },
+          {
+            "id": "Q4198514",
+            "label": "Hobby World"
+          },
+          {
+            "id": "Q85986663",
+            "label": "Korea Boardgames"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q669558",
+            "label": "Piatnik & Söhne"
+          },
+          {
+            "id": "Q3574322",
+            "label": "Z-Man Games"
+          },
+          {
+            "id": "Q277303",
+            "label": "999 Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "8"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "20"
+          },
+          {
+            "unit": "Q7727",
+            "value": "30"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "153938"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014"
+          }
+        ]
+      },
+      "label": "Camel Up",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q17622491"
+    },
+    "board-game/carcassonne": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q819465",
+            "label": "Hans im Glück"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q1916782",
+            "label": "Meeples' Choice Award"
+          },
+          {
+            "id": "Q20487772",
+            "label": "Vuoden Peli"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "6"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "822"
+          }
+        ],
+        "P287": [
+          {
+            "id": "Q66734",
+            "label": "Klaus-Jürgen Wrede"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2000"
+          }
+        ]
+      },
+      "label": "Carcassonne",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q17262"
+    },
+    "board-game/cascadia": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q881194",
+            "label": "Franckh-Kosmos"
+          },
+          {
+            "id": "Q125601246",
+            "label": "White Goblin Games"
+          },
+          {
+            "id": "Q125680931",
+            "label": "CrowD Games"
+          },
+          {
+            "id": "Q118811076",
+            "label": "VSI Terra Publica"
+          },
+          {
+            "id": "Q126908283",
+            "label": "Lucky Duck Games"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q135481648",
+            "label": "Nederlandse Spellenprijs - best family game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "1"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "295947"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2022"
+          }
+        ]
+      },
+      "label": "Cascadia",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q111340775"
+    },
+    "board-game/catan": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q881194",
+            "label": "Franckh-Kosmos"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q452426",
+            "label": "Essen Feather"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "3"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "75"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "13"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1995"
+          }
+        ]
+      },
+      "label": "The Settlers of Catan",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q17271"
+    },
+    "board-game/caylus": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q44570218",
+            "label": "Spiel des Jahres – Sonderpreis Komplexes Spiel"
+          },
+          {
+            "id": "Q1494645",
+            "label": "Nederlandse Spellenprijs"
+          },
+          {
+            "id": "Q123998149",
+            "label": "Golden Geek Award for Board Game of the Year"
+          },
+          {
+            "id": "Q123991575",
+            "label": "Golden Geek Award for Best Gamers' Board Game"
+          },
+          {
+            "id": "Q1239757",
+            "label": "International Gamers Award"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "18602"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2005"
+          }
+        ]
+      },
+      "label": "Caylus",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q932940"
+    },
+    "board-game/codenames": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q28225018",
+            "label": "Czech Games Edition"
+          },
+          {
+            "id": "Q26846390",
+            "label": "Iello"
+          },
+          {
+            "id": "Q124827469",
+            "label": "GaGa Games"
+          },
+          {
+            "id": "Q125601246",
+            "label": "White Goblin Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q1936140",
+            "label": "MinD-Spielepreis"
+          },
+          {
+            "id": "Q135509957",
+            "label": "Gouden Ludo - best family game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "4"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "8"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "15"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "178900"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2015"
+          },
+          {
+            "time": "2016-05-13"
+          }
+        ]
+      },
+      "label": "Codenames",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q25203543"
+    },
+    "board-game/concept": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q3427285",
+            "label": "Repos Production"
+          },
+          {
+            "id": "Q2866722",
+            "label": "Asmodee"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q720006",
+            "label": "As d'Or Jeu de l'Année"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "4"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "12"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "40"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "147151"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2013"
+          }
+        ]
+      },
+      "label": "Concept",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q17176549"
+    },
+    "board-game/cranium": {
+      "facts": {
+        "P1872": [
+          {
+            "value": "4"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "10"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "60"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "891"
+          }
+        ]
+      },
+      "label": "Cranium",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1138894"
+    },
+    "board-game/daybreak": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q27983243",
+            "label": "Kennerspiel des Jahres"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "1"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "334986"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2023"
+          }
+        ]
+      },
+      "label": "Daybreak",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q106513387"
+    },
+    "board-game/dixit": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q3237708",
+            "label": "Libellud"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q720006",
+            "label": "As d'Or Jeu de l'Année"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "3"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "8"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "39856"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2008"
+          }
+        ]
+      },
+      "label": "Dixit",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q906623"
+    },
+    "board-game/dominion": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q1504344",
+            "label": "Rio Grande Games"
+          },
+          {
+            "id": "Q298011",
+            "label": "ASS Altenburger"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q1916782",
+            "label": "Meeples' Choice Award"
+          },
+          {
+            "id": "Q5271197",
+            "label": "Diana Jones Award"
+          },
+          {
+            "id": "Q1206771",
+            "label": "Origins Awards"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          },
+          {
+            "id": "Q123998149",
+            "label": "Golden Geek Award for Board Game of the Year"
+          },
+          {
+            "id": "Q124005114",
+            "label": "Golden Geek Award for Best Card Game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "36218"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2008"
+          }
+        ]
+      },
+      "label": "Dominion",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1238110"
+    },
+    "board-game/el-grande": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "93"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1995"
+          }
+        ]
+      },
+      "label": "El Grande",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1324206"
+    },
+    "board-game/hanabi": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q2981309",
+            "label": "Interlude"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q1936138"
+          },
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "98778"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2010"
+          }
+        ]
+      },
+      "label": "Hanabi",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q13738509"
+    },
+    "board-game/hare-and-tortoise": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q697136",
+            "label": "Ravensburger"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q1193950",
+            "label": "Der Goldene Pöppel"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "6"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "361"
+          }
+        ]
+      },
+      "label": "Hare and Tortoise",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1324536"
+    },
+    "board-game/just-one": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q3427285",
+            "label": "Repos Production"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "3"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "7"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "30"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "254640"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2018-12-03"
+          }
+        ]
+      },
+      "label": "Just One",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q63973259"
+    },
+    "board-game/kingdom-builder": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q874168",
+            "label": "Queen Games"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q124695862",
+            "label": "Golden Geek Award for Best Abstract Board Game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "107529"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2011"
+          }
+        ]
+      },
+      "label": "Kingdom Builder",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1742108"
+    },
+    "board-game/kingdomino": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q124882805",
+            "label": "Lifestyle Boardgames"
+          },
+          {
+            "id": "Q16984610",
+            "label": "Blue Orange Games"
+          },
+          {
+            "id": "Q2310818",
+            "label": "Grand Massif"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q2067299",
+            "label": "Pegasus Spiele"
+          },
+          {
+            "id": "Q125601246",
+            "label": "White Goblin Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q135509957",
+            "label": "Gouden Ludo - best family game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "204583"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2016"
+          }
+        ]
+      },
+      "label": "Kingdomino",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q29936771"
+    },
+    "board-game/qwirkle": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q277303",
+            "label": "999 Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q1478739",
+            "label": "Mensa Select"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "25669"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2006"
+          }
+        ]
+      },
+      "label": "Qwirkle",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q279606"
+    },
+    "board-game/race-for-the-galaxy": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          },
+          {
+            "id": "Q124005114",
+            "label": "Golden Geek Award for Best Card Game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "40"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "28143"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2007"
+          }
+        ]
+      },
+      "label": "Race for the Galaxy",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q220469"
+    },
+    "board-game/scotland-yard": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q697136",
+            "label": "Ravensburger"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "6"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "45"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "438"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1983"
+          }
+        ]
+      },
+      "label": "Scotland Yard",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q670945"
+    },
+    "board-game/sky-team": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q3226979",
+            "label": "Le Scorpion Masqué"
+          },
+          {
+            "id": "Q277303",
+            "label": "999 Games"
+          },
+          {
+            "id": "Q54935403",
+            "label": "ADC Blackfire Entertainment"
+          },
+          {
+            "id": "Q2866722",
+            "label": "Asmodee"
+          },
+          {
+            "id": "Q20049710",
+            "label": "Galápagos Jogos"
+          },
+          {
+            "id": "Q881194",
+            "label": "Franckh-Kosmos"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q125395837",
+            "label": "Lavka Games"
+          },
+          {
+            "id": "Q126908283",
+            "label": "Lucky Duck Games"
+          },
+          {
+            "id": "Q123159223",
+            "label": "YOKA Board Games"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q135481648",
+            "label": "Nederlandse Spellenprijs - best family game"
+          },
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "2"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "20"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "373106"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2023"
+          }
+        ]
+      },
+      "label": "Sky Team",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q123424021"
+    },
+    "board-game/splendor": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q135481648",
+            "label": "Nederlandse Spellenprijs - best family game"
+          },
+          {
+            "id": "Q1936140",
+            "label": "MinD-Spielepreis"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "30"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "148228"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2014"
+          }
+        ]
+      },
+      "label": "Splendor",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q20037103"
+    },
+    "board-game/terraforming-mars": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q104554702",
+            "label": "FryxGames"
+          },
+          {
+            "id": "Q125395837",
+            "label": "Lavka Games"
+          },
+          {
+            "id": "Q11285544",
+            "label": "Arclight"
+          },
+          {
+            "id": "Q51846398",
+            "label": "Ghenos Games"
+          },
+          {
+            "id": "Q85986663",
+            "label": "Korea Boardgames"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q67809208",
+            "label": "MINDOK"
+          },
+          {
+            "id": "Q51846678",
+            "label": "Schwerkraft-Verlag"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q1936140",
+            "label": "MinD-Spielepreis"
+          },
+          {
+            "id": "Q113130550",
+            "label": "As d'Or Jeu de l'Année Expert"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "1"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "120"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "167791"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2016"
+          }
+        ]
+      },
+      "label": "Terraforming Mars",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q36718832"
+    },
+    "board-game/the-crew-the-quest-for-planet-nine": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q26846390",
+            "label": "Iello"
+          },
+          {
+            "id": "Q881194",
+            "label": "Franckh-Kosmos"
+          },
+          {
+            "id": "Q277303",
+            "label": "999 Games"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q27983243",
+            "label": "Kennerspiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q249353",
+            "label": "à la carte award"
+          },
+          {
+            "id": "Q113130550",
+            "label": "As d'Or Jeu de l'Année Expert"
+          },
+          {
+            "id": "Q135472508",
+            "label": "Nederlandse spellenprijs - best advanced game"
+          },
+          {
+            "id": "Q135509957",
+            "label": "Gouden Ludo - best family game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "20"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "284083"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-10"
+          },
+          {
+            "time": "2020-06-12"
+          }
+        ]
+      },
+      "label": "The Crew: The Quest for Planet Nine",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q77852578"
+    },
+    "board-game/through-the-ages": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q28225018",
+            "label": "Czech Games Edition"
+          },
+          {
+            "id": "Q122628469",
+            "label": "DiceTree Games"
+          },
+          {
+            "id": "Q137295530",
+            "label": "Eagle-Gryphon Games"
+          },
+          {
+            "id": "Q51847793",
+            "label": "HomoLudicus"
+          },
+          {
+            "id": "Q26846390",
+            "label": "Iello"
+          },
+          {
+            "id": "Q67809208",
+            "label": "MINDOK"
+          },
+          {
+            "id": "Q2067299",
+            "label": "Pegasus Spiele"
+          },
+          {
+            "id": "Q56815985",
+            "label": "Portal Games"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "120"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "25613"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2006"
+          }
+        ]
+      },
+      "label": "Through the Ages: A Story of Civilization",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q587364"
+    },
+    "board-game/ticket-to-ride": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q509534",
+            "label": "Days of Wonder"
+          },
+          {
+            "id": "Q507269",
+            "label": "Bandai"
+          },
+          {
+            "id": "Q2402727",
+            "label": "Edge Entertainment"
+          },
+          {
+            "id": "Q20049710",
+            "label": "Galápagos Jogos"
+          },
+          {
+            "id": "Q17631651",
+            "label": "Giochi Uniti"
+          },
+          {
+            "id": "Q3138899",
+            "label": "Hobby Japan"
+          },
+          {
+            "id": "Q4198514",
+            "label": "Hobby World"
+          },
+          {
+            "id": "Q85986663",
+            "label": "Korea Boardgames"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1916782",
+            "label": "Meeples' Choice Award"
+          },
+          {
+            "id": "Q5271197",
+            "label": "Diana Jones Award"
+          },
+          {
+            "id": "Q1128609",
+            "label": "Spiel des Jahres"
+          },
+          {
+            "id": "Q2030780",
+            "label": "Origins Award/Board Game"
+          },
+          {
+            "id": "Q113528301",
+            "label": "As d'Or"
+          },
+          {
+            "id": "Q5954262",
+            "label": "Juego del Año"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "30"
+          },
+          {
+            "unit": "Q7727",
+            "value": "60"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "9209"
+          },
+          {
+            "value": "160069"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2004"
+          }
+        ]
+      },
+      "label": "Ticket to Ride",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q228308"
+    },
+    "board-game/tigris-and-euphrates": {
+      "facts": {
+        "P166": [
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "2"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "4"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "42"
+          }
+        ],
+        "P577": [
+          {
+            "time": "1997"
+          }
+        ]
+      },
+      "label": "Tigris and Euphrates",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q1374184"
+    },
+    "board-game/wingspan": {
+      "facts": {
+        "P123": [
+          {
+            "id": "Q29110106",
+            "label": "Feuerland Spiele"
+          },
+          {
+            "id": "Q277303",
+            "label": "999 Games"
+          },
+          {
+            "id": "Q51846398",
+            "label": "Ghenos Games"
+          },
+          {
+            "id": "Q903615",
+            "label": "Delta Vision"
+          },
+          {
+            "id": "Q51847524",
+            "label": "Matagot"
+          },
+          {
+            "id": "Q97385241",
+            "label": "Stonemaier Games"
+          },
+          {
+            "id": "Q11285544",
+            "label": "Arclight"
+          },
+          {
+            "id": "Q2866722",
+            "label": "Asmodee"
+          },
+          {
+            "id": "Q85986663",
+            "label": "Korea Boardgames"
+          },
+          {
+            "id": "Q65248386",
+            "label": "Lautapelit.fi"
+          },
+          {
+            "id": "Q125395837",
+            "label": "Lavka Games"
+          },
+          {
+            "id": "Q67809208",
+            "label": "MINDOK"
+          },
+          {
+            "id": "Q130544750",
+            "label": "Igromag"
+          },
+          {
+            "id": "Q142267187",
+            "label": "NeoTroy Games"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q27983243",
+            "label": "Kennerspiel des Jahres"
+          },
+          {
+            "id": "Q670648",
+            "label": "Deutscher Spielepreis"
+          },
+          {
+            "id": "Q135509962",
+            "label": "Gouden Ludo - best expert game"
+          }
+        ],
+        "P1872": [
+          {
+            "value": "1"
+          }
+        ],
+        "P1873": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "2"
+          }
+        ],
+        "P2047": [
+          {
+            "unit": "Q7727",
+            "value": "40"
+          },
+          {
+            "unit": "Q7727",
+            "value": "70"
+          }
+        ],
+        "P2339": [
+          {
+            "value": "266192"
+          }
+        ],
+        "P577": [
+          {
+            "time": "2019-03-08"
+          }
+        ]
+      },
+      "label": "Wingspan",
+      "retrieved": "2026-12-28",
+      "wikidata": "Q65784798"
+    },
     "book/a-brief-history-of-time": {
       "facts": {
         "P136": [

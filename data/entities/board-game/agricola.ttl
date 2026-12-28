@@ -1,0 +1,3 @@
+</board-game/agricola#id> a schema:Game ;
+    schema:name "Agricola"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q396644> .

@@ -1,0 +1,3 @@
+</board-game/dominion#id> a schema:Game ;
+    schema:name "Dominion"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1238110> .

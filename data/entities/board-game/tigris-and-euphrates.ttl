@@ -1,0 +1,3 @@
+</board-game/tigris-and-euphrates#id> a schema:Game ;
+    schema:name "Tigris and Euphrates"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1374184> .

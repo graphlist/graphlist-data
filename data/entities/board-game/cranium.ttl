@@ -1,0 +1,3 @@
+</board-game/cranium#id> a schema:Game ;
+    schema:name "Cranium"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1138894> .

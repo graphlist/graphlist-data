@@ -1,0 +1,106 @@
+</games/strategy-board-games#id> a graphlist:Category ;
+    skos:prefLabel "Strategy Board Games"@en ;
+    schema:description "Strategy board games that won the Kennerspiel des Jahres, the Deutscher Spiele Preis or other major game awards."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Board and tabletop"@en ;
+    graphlist:memberType schema:Game .
+
+</games/strategy-board-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/strategy-board-games#id> ;
+    graphlist:inclusionCriteria "Board, card and tabletop games for experienced players, built around planning and strategy, that won major game awards (such as the Spiel des Jahres, the Kennerspiel des Jahres, the Deutscher Spiele Preis, the As d'Or or the Golden Geek Awards), as stated in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </games/strategy-board-games#entry-7-wonders> ,
+                 </games/strategy-board-games#entry-agricola> ,
+                 </games/strategy-board-games#entry-caylus> ,
+                 </games/strategy-board-games#entry-el-grande> ,
+                 </games/strategy-board-games#entry-terraforming-mars> ,
+                 </games/strategy-board-games#entry-through-the-ages> ,
+                 </games/strategy-board-games#entry-tigris-and-euphrates> ,
+                 </games/strategy-board-games#entry-wingspan> .
+
+</games/strategy-board-games#entry-7-wonders> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/7-wonders#id> ;
+    graphlist:rationale "A board game created by Antoine Bauza in 2010, which won the inaugural Kennerspiel des Jahres connoisseurs' award in 2011."@en ;
+    graphlist:citation </games/strategy-board-games#citation-7-wonders-1> .
+
+</games/strategy-board-games#citation-7-wonders-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/7_Wonders_(board_game)> ;
+    dcterms:title "7 Wonders (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-agricola> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/agricola#id> ;
+    graphlist:rationale "A Euro-style board game created by Uwe Rosenberg, which won the Spiel des Jahres special award for \"Best Complex Game 2008\" and the 2008 Deutscher Spiele Preis."@en ;
+    graphlist:citation </games/strategy-board-games#citation-agricola-1> .
+
+</games/strategy-board-games#citation-agricola-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Agricola_(board_game)> ;
+    dcterms:title "Agricola (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-caylus> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/caylus#id> ;
+    graphlist:rationale "A strategy-oriented German-style board game designed by William Attia and published in 2005, which received the Spiel des Jahres special award for complex games in 2006."@en ;
+    graphlist:citation </games/strategy-board-games#citation-caylus-1> , </games/strategy-board-games#citation-caylus-2> .
+
+</games/strategy-board-games#citation-caylus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Caylus_(game)> ;
+    dcterms:title "Caylus (game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#citation-caylus-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-el-grande> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/el-grande#id> ;
+    graphlist:rationale "A German-style board game designed by Wolfgang Kramer and Richard Ulrich, praised for its area-control mechanism and awarded the Spiel des Jahres and the Deutscher Spiele Preis in 1996."@en ;
+    graphlist:citation </games/strategy-board-games#citation-el-grande-1> .
+
+</games/strategy-board-games#citation-el-grande-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/El_Grande> ;
+    dcterms:title "El Grande - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-terraforming-mars> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/terraforming-mars#id> ;
+    graphlist:rationale "A board game for 1 to 5 players designed by Jacob Fryxelius and published by FryxGames in 2016, which received numerous awards."@en ;
+    graphlist:citation </games/strategy-board-games#citation-terraforming-mars-1> .
+
+</games/strategy-board-games#citation-terraforming-mars-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Terraforming_Mars_(board_game)> ;
+    dcterms:title "Terraforming Mars (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-through-the-ages> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/through-the-ages#id> ;
+    graphlist:rationale "A board game for 2–4 players designed by Vlaada Chvátil and published by Czech Board Games in 2006, which won multiple awards, including the International Gamers Awards in 2007."@en ;
+    graphlist:citation </games/strategy-board-games#citation-through-the-ages-1> .
+
+</games/strategy-board-games#citation-through-the-ages-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Through_the_Ages:_A_Story_of_Civilization> ;
+    dcterms:title "Through the Ages: A Story of Civilization - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-tigris-and-euphrates> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/tigris-and-euphrates#id> ;
+    graphlist:rationale "A tabletop Eurogame designed by Reiner Knizia and first published in 1997 by Hans im Glück, which won first prize in the 1998 Deutscher Spielepreis."@en ;
+    graphlist:citation </games/strategy-board-games#citation-tigris-and-euphrates-1> .
+
+</games/strategy-board-games#citation-tigris-and-euphrates-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tigris_and_Euphrates> ;
+    dcterms:title "Tigris and Euphrates - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/strategy-board-games#entry-wingspan> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/wingspan#id> ;
+    graphlist:rationale "A card-driven, engine-building board game designed by Elizabeth Hargrave and published by Stonemaier Games in 2019, which won the 2019 Kennerspiel des Jahres."@en ;
+    graphlist:citation </games/strategy-board-games#citation-wingspan-1> .
+
+</games/strategy-board-games#citation-wingspan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wingspan_(board_game)> ;
+    dcterms:title "Wingspan (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

@@ -1,0 +1,3 @@
+</board-game/catan#id> a schema:Game ;
+    schema:name "Catan"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17271> .

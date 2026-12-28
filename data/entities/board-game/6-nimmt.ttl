@@ -1,0 +1,3 @@
+</board-game/6-nimmt#id> a schema:Game ;
+    schema:name "6 nimmt!"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q258972> .

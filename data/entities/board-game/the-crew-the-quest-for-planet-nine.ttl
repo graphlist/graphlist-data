@@ -1,0 +1,3 @@
+</board-game/the-crew-the-quest-for-planet-nine#id> a schema:Game ;
+    schema:name "The Crew: The Quest for Planet Nine"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q77852578> .

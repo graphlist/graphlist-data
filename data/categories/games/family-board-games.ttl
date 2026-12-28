@@ -1,0 +1,149 @@
+</games/family-board-games#id> a graphlist:Category ;
+    skos:prefLabel "Family Board Games"@en ;
+    schema:description "Board games for players of all ages that won the Spiel des Jahres, from Catan and Carcassonne to Cascadia."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Board and tabletop"@en ;
+    graphlist:memberType schema:Game .
+
+</games/family-board-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/family-board-games#id> ;
+    graphlist:inclusionCriteria "Board, card and tabletop games easy to learn and played by groups of all ages that won major game awards (such as the Spiel des Jahres, the Kennerspiel des Jahres, the Deutscher Spiele Preis, the As d'Or or the Golden Geek Awards), as stated in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </games/family-board-games#entry-azul> ,
+                 </games/family-board-games#entry-camel-up> ,
+                 </games/family-board-games#entry-carcassonne> ,
+                 </games/family-board-games#entry-cascadia> ,
+                 </games/family-board-games#entry-catan> ,
+                 </games/family-board-games#entry-hare-and-tortoise> ,
+                 </games/family-board-games#entry-kingdom-builder> ,
+                 </games/family-board-games#entry-kingdomino> ,
+                 </games/family-board-games#entry-qwirkle> ,
+                 </games/family-board-games#entry-scotland-yard> ,
+                 </games/family-board-games#entry-ticket-to-ride> .
+
+</games/family-board-games#entry-azul> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/azul#id> ;
+    graphlist:rationale "An abstract strategy board game designed by Michael Kiesling and released by Plan B Games in 2017, which won the Spiel des Jahres in 2018."@en ;
+    graphlist:citation </games/family-board-games#citation-azul-1> , </games/family-board-games#citation-azul-2> .
+
+</games/family-board-games#citation-azul-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Azul_(board_game)> ;
+    dcterms:title "Azul (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#citation-azul-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-camel-up> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/camel-up#id> ;
+    graphlist:rationale "A board game for two to eight players, which won the Spiel des Jahres in 2014."@en ;
+    graphlist:citation </games/family-board-games#citation-camel-up-1> .
+
+</games/family-board-games#citation-camel-up-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Camel_Up> ;
+    dcterms:title "Camel Up - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-carcassonne> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/carcassonne#id> ;
+    graphlist:rationale "A tile-based Eurogame designed by Klaus-Jürgen Wrede and published in 2000 by Hans im Glück, which received the Spiel des Jahres and the Deutscher Spiele Preis awards in 2001."@en ;
+    graphlist:citation </games/family-board-games#citation-carcassonne-1> .
+
+</games/family-board-games#citation-carcassonne-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carcassonne_(board_game)> ;
+    dcterms:title "Carcassonne (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-cascadia> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/cascadia#id> ;
+    graphlist:rationale "A 2021 board game designed by Randy Flynn and published by Flatout Games, which won the 2022 Spiel des Jahres."@en ;
+    graphlist:citation </games/family-board-games#citation-cascadia-1> .
+
+</games/family-board-games#citation-cascadia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cascadia_(board_game)> ;
+    dcterms:title "Cascadia (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-catan> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/catan#id> ;
+    graphlist:rationale "A multiplayer board game designed by Klaus Teuber, previously known as The Settlers of Catan, which won the Spiel des Jahres in 1995."@en ;
+    graphlist:citation </games/family-board-games#citation-catan-1> , </games/family-board-games#citation-catan-2> .
+
+</games/family-board-games#citation-catan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Catan> ;
+    dcterms:title "Catan - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#citation-catan-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-hare-and-tortoise> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/hare-and-tortoise#id> ;
+    graphlist:rationale "A Eurogame designed by David Parlett in 1974, which won the 1979 Spiel des Jahres."@en ;
+    graphlist:citation </games/family-board-games#citation-hare-and-tortoise-1> .
+
+</games/family-board-games#citation-hare-and-tortoise-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hare_and_Tortoise> ;
+    dcterms:title "Hare and Tortoise - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-kingdom-builder> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/kingdom-builder#id> ;
+    graphlist:rationale "A strategy board game designed by Donald X. Vaccarino, which received the 2012 Spiel des Jahres (Game of the Year)."@en ;
+    graphlist:citation </games/family-board-games#citation-kingdom-builder-1> .
+
+</games/family-board-games#citation-kingdom-builder-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kingdom_Builder> ;
+    dcterms:title "Kingdom Builder - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-kingdomino> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/kingdomino#id> ;
+    graphlist:rationale "A 2016 tile board game designed by Bruno Cathala and published by Blue Orange Games, which won the 2017 Spiel des Jahres award."@en ;
+    graphlist:citation </games/family-board-games#citation-kingdomino-1> .
+
+</games/family-board-games#citation-kingdomino-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kingdomino> ;
+    dcterms:title "Kingdomino - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-qwirkle> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/qwirkle#id> ;
+    graphlist:rationale "A tile-based game for two to four players designed by Susan McKinley Ross and published by MindWare in 2006, which won the Spiel des Jahres in 2011."@en ;
+    graphlist:citation </games/family-board-games#citation-qwirkle-1> .
+
+</games/family-board-games#citation-qwirkle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Qwirkle> ;
+    dcterms:title "Qwirkle - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-scotland-yard> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/scotland-yard#id> ;
+    graphlist:rationale "A board game in which detectives cooperate to track down a criminal around the streets of London, which received the Spiel des Jahres in 1983, the year it was published."@en ;
+    graphlist:citation </games/family-board-games#citation-scotland-yard-1> .
+
+</games/family-board-games#citation-scotland-yard-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Scotland_Yard_(board_game)> ;
+    dcterms:title "Scotland Yard (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#entry-ticket-to-ride> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/ticket-to-ride#id> ;
+    graphlist:rationale "A railway-themed Eurogame designed by Alan R. Moon, which won the Spiel des Jahres in 2004."@en ;
+    graphlist:citation </games/family-board-games#citation-ticket-to-ride-1> , </games/family-board-games#citation-ticket-to-ride-2> .
+
+</games/family-board-games#citation-ticket-to-ride-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)> ;
+    dcterms:title "Ticket to Ride (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/family-board-games#citation-ticket-to-ride-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

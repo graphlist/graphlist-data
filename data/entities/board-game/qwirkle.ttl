@@ -1,0 +1,3 @@
+</board-game/qwirkle#id> a schema:Game ;
+    schema:name "Qwirkle"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q279606> .

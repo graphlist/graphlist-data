@@ -1,0 +1,3 @@
+</board-game/wingspan#id> a schema:Game ;
+    schema:name "Wingspan"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65784798> .
