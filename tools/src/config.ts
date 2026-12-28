@@ -1,5 +1,61 @@
 import { readFile } from 'node:fs/promises';
 
+export const FACT_KINDS = ['linked', 'text', 'date', 'year', 'count', 'duration', 'area', 'range', 'url'] as const;
+export type FactKind = (typeof FACT_KINDS)[number];
+export type FactRowSpec = {
+  label: string; property: string; kind: FactKind;
+  /** range only: the upper-bound property (P1873 maximum number of players). */
+  to?: string;
+  schema?: string; schemaClass?: string; capitalize?: boolean;
+};
+export type FactLinkSpec = { label: string; property: string; url: string; sameAs?: boolean };
+export type TypeFactsSpec = { rows: FactRowSpec[]; geo?: string; linksHeading?: string; links?: FactLinkSpec[] };
+
+/** Problems in the `facts` block: each type is a thing type, each property is fetched for it. */
+export function factsErrors(facts: unknown, types: string[], fetched: Record<string, string[]>): string[] {
+  if (facts === undefined) return [];
+  if (!facts || typeof facts !== 'object') return ['facts must map thing types to { rows, geo?, linksHeading?, links? }'];
+  const errors: string[] = [];
+  const name = /^[a-z][A-Za-z]+$/;
+  const cls = /^[A-Z][A-Za-z]+$/;
+  for (const [type, spec] of Object.entries(facts as Record<string, TypeFactsSpec>)) {
+    const at = `facts.${type}`;
+    if (!types.includes(type)) { errors.push(`${at}: not a thing type in entityTypes`); continue; }
+    const props = fetched[type] ?? [];
+    const known = (p: unknown, where: string) => {
+      if (typeof p !== 'string' || !props.includes(p)) errors.push(`${where}: ${String(p)} is not in wikidataFacts.properties.${type}`);
+    };
+    if (!Array.isArray(spec?.rows) || spec.rows.length === 0) { errors.push(`${at}.rows must be a non-empty array`); continue; }
+    spec.rows.forEach((r, i) => {
+      const w = `${at}.rows[${i}]`;
+      if (typeof r.label !== 'string' || r.label.trim() === '') errors.push(`${w}: label is required`);
+      known(r.property, w);
+      if (!(FACT_KINDS as readonly string[]).includes(r.kind)) errors.push(`${w}: kind must be one of ${FACT_KINDS.join(', ')}`);
+      if (r.kind === 'range') known(r.to, `${w}.to`);
+      else if (r.to !== undefined) errors.push(`${w}: "to" is only for kind range`);
+      if (r.schema !== undefined && !name.test(r.schema)) errors.push(`${w}: schema must be a Schema.org property name like "datePublished"`);
+      if (r.schemaClass !== undefined && (r.kind !== 'linked' || !cls.test(r.schemaClass))) errors.push(`${w}: schemaClass must be a Schema.org class name, on linked rows only`);
+      // Schema.org has no plain area property on Place; areas stay on the page.
+      if (r.kind === 'area' && r.schema !== undefined) errors.push(`${w}: kind area is shown on the page only (no schema)`);
+    });
+    if (spec.geo !== undefined) known(spec.geo, `${at}.geo`);
+    const links = spec.links ?? [];
+    if (!Array.isArray(links)) { errors.push(`${at}.links must be an array`); continue; }
+    if (links.length > 0 && (typeof spec.linksHeading !== 'string' || spec.linksHeading.trim() === '')) errors.push(`${at}.linksHeading is required with links`);
+    links.forEach((l, i) => {
+      const w = `${at}.links[${i}]`;
+      if (typeof l.label !== 'string' || l.label.trim() === '') errors.push(`${w}: label is required`);
+      known(l.property, w);
+      const geo = l.property === spec.geo;
+      if (typeof l.url !== 'string' || !l.url.startsWith('https://')
+        || (geo ? !(l.url.includes('$lat') && l.url.includes('$lon')) : !l.url.includes('$1'))) {
+        errors.push(`${w}: url must be an https address with ${geo ? '$lat and $lon' : '$1'}`);
+      }
+    });
+  }
+  return errors;
+}
+
 export type GraphlistConfig = {
   vocabularyNamespace: string;
   ontologyIri: string;
@@ -12,6 +68,8 @@ export type GraphlistConfig = {
   reservedNames: string[];
   /** Wikidata properties for the Facts_Cache, per thing type (task 24.2). */
   wikidataFacts: { properties: Record<string, string[]>; qualifiers?: Record<string, string[]>; referencedOnly?: string[] };
+  /** Config-driven facts box per thing type, read by the site (see $factsComment in the config). */
+  facts?: Record<string, TypeFactsSpec>;
   /** IRI prefixes that skos:closeMatch / skos:exactMatch may point into (Req 18.16). */
   classificationSchemes: string[];
   stalenessThresholdDays: number;
@@ -52,6 +110,7 @@ export async function loadConfig(path: string): Promise<GraphlistConfig> {
     || (wf.referencedOnly !== undefined && !(Array.isArray(wf.referencedOnly) && wf.referencedOnly.every(pid)))) {
     errors.push('wikidataFacts.properties must map thing types to arrays of Wikidata property IDs (P…), and qualifiers property IDs to arrays of IDs');
   }
+  errors.push(...factsErrors(raw.facts, types.map(([t]) => t), wf?.properties ?? {}));
   if (!Array.isArray(raw.classificationSchemes) || raw.classificationSchemes.length === 0
     || !raw.classificationSchemes.every((s) => typeof s === 'string' && /^https?:\/\/.+[/#]$/.test(s))) {
     errors.push('classificationSchemes must be a non-empty array of http(s) IRI prefixes ending in "/" or "#"');

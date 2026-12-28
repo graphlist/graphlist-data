@@ -26,7 +26,9 @@ export type FactValue =
   | { time: string; qualifiers?: Record<string, string[]> }
   | { value: string; qualifiers?: Record<string, string[]> }
   /** A quantity, e.g. a running time: amount as a decimal string, unit as a Wikidata Q-id (Q7727 = minute). */
-  | { value: string; unit?: string; qualifiers?: Record<string, string[]> };
+  | { value: string; unit?: string; qualifiers?: Record<string, string[]> }
+  /** Coordinates on Earth (P625), in decimal degrees. Other globes are left out. */
+  | { latitude: number; longitude: number; qualifiers?: Record<string, string[]> };
 
 export type ThingFacts = {
   wikidata: string;
@@ -75,7 +77,9 @@ export function formatTime(time: string, precision: number): string | undefined 
   return `${year}-${m[3]}-${m[4]}`;
 }
 
-function snakValue(snak: Snak): { id: string } | { time: string } | { value: string; unit?: string } | undefined {
+const EARTH = 'http://www.wikidata.org/entity/Q2';
+
+function snakValue(snak: Snak): { id: string } | { time: string } | { value: string; unit?: string } | { latitude: number; longitude: number } | undefined {
   if (snak.snaktype !== 'value' || !snak.datavalue) return undefined;
   const { type, value } = snak.datavalue;
   if (type === 'wikibase-entityid') return { id: (value as { id: string }).id };
@@ -91,6 +95,11 @@ function snakValue(snak: Snak): { id: string } | { time: string } | { value: str
     const v = value as { amount: string; unit?: string };
     const unit = /\/entity\/(Q\d+)$/.exec(v.unit ?? '')?.[1];
     return { value: v.amount.replace(/^\+/, ''), ...(unit ? { unit } : {}) };
+  }
+  if (type === 'globecoordinate') {
+    const v = value as { latitude: number; longitude: number; globe?: string };
+    if ((v.globe ?? EARTH) !== EARTH || !Number.isFinite(v.latitude) || !Number.isFinite(v.longitude)) return undefined;
+    return { latitude: v.latitude, longitude: v.longitude };
   }
   return undefined;
 }
@@ -113,7 +122,7 @@ export function extractFacts(entity: ApiEntity, properties: string[], qualifiers
       const quals: Record<string, string[]> = {};
       for (const qp of qualifiers[p] ?? []) {
         const qv = (c.qualifiers?.[qp] ?? []).map(snakValue).filter((x) => x !== undefined)
-          .map((x) => ('id' in x ? x.id : 'time' in x ? x.time : x.value));
+          .map((x) => ('id' in x ? x.id : 'time' in x ? x.time : 'latitude' in x ? `${x.latitude},${x.longitude}` : x.value));
         if (qv.length > 0) quals[qp] = qv;
       }
       const fv: FactValue = Object.keys(quals).length > 0 ? { ...v, qualifiers: quals } : v;
