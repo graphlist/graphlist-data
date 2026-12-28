@@ -1,0 +1,3 @@
+</album/fetch-the-bolt-cutters#id> a schema:MusicAlbum ;
+    schema:name "Fetch the Bolt Cutters"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q89226844> .

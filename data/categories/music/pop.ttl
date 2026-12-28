@@ -1,0 +1,124 @@
+</music/pop#id> a graphlist:Category ;
+    skos:prefLabel "Pop Albums"@en ;
+    schema:description "Pop albums that won Album of the Year or other major awards, from Thriller to recent winners."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q37073> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/pop#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/pop#id> ;
+    graphlist:inclusionCriteria "Albums in pop that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/pop#entry-1989> ,
+                 </music/pop#entry-21> ,
+                 </music/pop#entry-back-to-black> ,
+                 </music/pop#entry-brat> ,
+                 </music/pop#entry-future-nostalgia> ,
+                 </music/pop#entry-graceland> ,
+                 </music/pop#entry-purple-rain> ,
+                 </music/pop#entry-ray-of-light> ,
+                 </music/pop#entry-tapestry> ,
+                 </music/pop#entry-thriller> .
+
+</music/pop#entry-1989> a graphlist:SelectionEntry ;
+    graphlist:entity </album/1989#id> ;
+    graphlist:rationale "Taylor Swift's fifth studio album, which won Album of the Year and Best Pop Vocal Album at the 2016 Grammy Awards; selected for the National Recording Registry in 2026."@en ;
+    graphlist:citation </music/pop#citation-1989-1> .
+
+</music/pop#citation-1989-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/1989_(album)> ;
+    dcterms:title "1989 (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-21> a graphlist:SelectionEntry ;
+    graphlist:entity </album/21#id> ;
+    graphlist:rationale "Adele's second studio album, which won the 2012 Grammy Award for Album of the Year and the Brit Award for British Album of the Year."@en ;
+    graphlist:citation </music/pop#citation-21-1> .
+
+</music/pop#citation-21-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/21_(Adele_album)> ;
+    dcterms:title "21 (Adele album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-back-to-black> a graphlist:SelectionEntry ;
+    graphlist:entity </album/back-to-black#id> ;
+    graphlist:rationale "Amy Winehouse's 2006 album, which won Best Pop Vocal Album at the 2008 Grammy Awards and was selected for the National Recording Registry in 2025."@en ;
+    graphlist:citation </music/pop#citation-back-to-black-1> .
+
+</music/pop#citation-back-to-black-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Back_to_Black> ;
+    dcterms:title "Back to Black - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-brat> a graphlist:SelectionEntry ;
+    graphlist:entity </album/brat#id> ;
+    graphlist:rationale "Charli XCX's 2024 album, shortlisted for the Mercury Prize, which won three Grammy Awards, including Best Dance/Electronic Album."@en ;
+    graphlist:citation </music/pop#citation-brat-1> .
+
+</music/pop#citation-brat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Brat_(album)> ;
+    dcterms:title "Brat (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-future-nostalgia> a graphlist:SelectionEntry ;
+    graphlist:entity </album/future-nostalgia#id> ;
+    graphlist:rationale "Dua Lipa's second studio album, which won the Brit Award for British Album of the Year and Best Pop Vocal Album at the 63rd Grammy Awards."@en ;
+    graphlist:citation </music/pop#citation-future-nostalgia-1> .
+
+</music/pop#citation-future-nostalgia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Future_Nostalgia> ;
+    dcterms:title "Future Nostalgia - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-graceland> a graphlist:SelectionEntry ;
+    graphlist:entity </album/graceland#id> ;
+    graphlist:rationale "Paul Simon's album that won the 1987 Grammy for Album of the Year and was added to the National Recording Registry in 2006."@en ;
+    graphlist:citation </music/pop#citation-graceland-1> .
+
+</music/pop#citation-graceland-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Graceland_(album)> ;
+    dcterms:title "Graceland (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-purple-rain> a graphlist:SelectionEntry ;
+    graphlist:entity </album/purple-rain#id> ;
+    graphlist:rationale "Prince's album with the Revolution, which won two Grammy Awards and an Academy Award for Best Original Song Score, and was added to the National Recording Registry."@en ;
+    graphlist:citation </music/pop#citation-purple-rain-1> .
+
+</music/pop#citation-purple-rain-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Purple_Rain_(album)> ;
+    dcterms:title "Purple Rain (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-ray-of-light> a graphlist:SelectionEntry ;
+    graphlist:entity </album/ray-of-light#id> ;
+    graphlist:rationale "Madonna's seventh studio album, which won four Grammy Awards at the 41st ceremony, including Best Pop Album."@en ;
+    graphlist:citation </music/pop#citation-ray-of-light-1> .
+
+</music/pop#citation-ray-of-light-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ray_of_Light> ;
+    dcterms:title "Ray of Light - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-tapestry> a graphlist:SelectionEntry ;
+    graphlist:entity </album/tapestry#id> ;
+    graphlist:rationale "Carole King's album that won four Grammy Awards in 1972, including Album of the Year; inducted into the Grammy Hall of Fame in 1998 and the National Recording Registry in 2003."@en ;
+    graphlist:citation </music/pop#citation-tapestry-1> .
+
+</music/pop#citation-tapestry-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tapestry_(Carole_King_album)> ;
+    dcterms:title "Tapestry (Carole King album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/pop#entry-thriller> a graphlist:SelectionEntry ;
+    graphlist:entity </album/thriller#id> ;
+    graphlist:rationale "Michael Jackson's album that won eight Grammy Awards, including Album of the Year, and was inducted into the Grammy Hall of Fame and the National Recording Registry in 2008."@en ;
+    graphlist:citation </music/pop#citation-thriller-1> .
+
+</music/pop#citation-thriller-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Thriller_(album)> ;
+    dcterms:title "Thriller (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

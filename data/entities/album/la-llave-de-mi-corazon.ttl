@@ -1,0 +1,3 @@
+</album/la-llave-de-mi-corazon#id> a schema:MusicAlbum ;
+    schema:name "La Llave de Mi Corazón"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4042524> .

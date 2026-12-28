@@ -1,0 +1,3 @@
+</album/london-calling#id> a schema:MusicAlbum ;
+    schema:name "London Calling"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19003> .

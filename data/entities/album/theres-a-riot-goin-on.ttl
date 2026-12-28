@@ -1,0 +1,3 @@
+</album/theres-a-riot-goin-on#id> a schema:MusicAlbum ;
+    schema:name "There's a Riot Goin' On"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q258003> .

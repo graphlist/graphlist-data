@@ -1,0 +1,3 @@
+</album/gunfighter-ballads-and-trail-songs#id> a schema:MusicAlbum ;
+    schema:name "Gunfighter Ballads and Trail Songs"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1028780> .

@@ -1,0 +1,124 @@
+</music/rock#id> a graphlist:Category ;
+    skos:prefLabel "Rock Albums"@en ;
+    schema:description "Rock albums that won Album of the Year or were chosen for the National Recording Registry or the Grammy Hall of Fame."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q11399> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/rock#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/rock#id> ;
+    graphlist:inclusionCriteria "Albums in rock that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/rock#entry-are-you-experienced> ,
+                 </music/rock#entry-born-to-run> ,
+                 </music/rock#entry-exile-on-main-st> ,
+                 </music/rock#entry-london-calling> ,
+                 </music/rock#entry-nevermind> ,
+                 </music/rock#entry-pet-sounds> ,
+                 </music/rock#entry-rumours> ,
+                 </music/rock#entry-sgt-peppers-lonely-hearts-club-band> ,
+                 </music/rock#entry-the-dark-side-of-the-moon> ,
+                 </music/rock#entry-the-joshua-tree> .
+
+</music/rock#entry-are-you-experienced> a graphlist:SelectionEntry ;
+    graphlist:entity </album/are-you-experienced#id> ;
+    graphlist:rationale "The 1967 debut album of the Jimi Hendrix Experience, one of 50 recordings the Library of Congress added to the National Recording Registry in 2005."@en ;
+    graphlist:citation </music/rock#citation-are-you-experienced-1> .
+
+</music/rock#citation-are-you-experienced-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Are_You_Experienced> ;
+    dcterms:title "Are You Experienced - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-born-to-run> a graphlist:SelectionEntry ;
+    graphlist:entity </album/born-to-run#id> ;
+    graphlist:rationale "Bruce Springsteen's 1975 album, inducted into the National Recording Registry by the Library of Congress in 2003."@en ;
+    graphlist:citation </music/rock#citation-born-to-run-1> .
+
+</music/rock#citation-born-to-run-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Born_to_Run> ;
+    dcterms:title "Born to Run - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-exile-on-main-st> a graphlist:SelectionEntry ;
+    graphlist:entity </album/exile-on-main-st#id> ;
+    graphlist:rationale "The Rolling Stones' 1972 album, inducted into the Grammy Hall of Fame in 2012."@en ;
+    graphlist:citation </music/rock#citation-exile-on-main-st-1> .
+
+</music/rock#citation-exile-on-main-st-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Exile_on_Main_St.> ;
+    dcterms:title "Exile on Main St. - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-london-calling> a graphlist:SelectionEntry ;
+    graphlist:entity </album/london-calling#id> ;
+    graphlist:rationale "The third studio album by the Clash, inducted in 2007 into the Grammy Hall of Fame, a collection of recordings of lasting qualitative or historical significance."@en ;
+    graphlist:citation </music/rock#citation-london-calling-1> .
+
+</music/rock#citation-london-calling-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/London_Calling> ;
+    dcterms:title "London Calling - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-nevermind> a graphlist:SelectionEntry ;
+    graphlist:entity </album/nevermind#id> ;
+    graphlist:rationale "Nirvana's 1991 album, added by the Library of Congress to the National Recording Registry in 2004."@en ;
+    graphlist:citation </music/rock#citation-nevermind-1> .
+
+</music/rock#citation-nevermind-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Nevermind> ;
+    dcterms:title "Nevermind - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-pet-sounds> a graphlist:SelectionEntry ;
+    graphlist:entity </album/pet-sounds#id> ;
+    graphlist:rationale "The Beach Boys' 1966 album, the first in which any rock group abandoned the small-ensemble format for an entire album; preserved in the National Recording Registry in 2004."@en ;
+    graphlist:citation </music/rock#citation-pet-sounds-1> .
+
+</music/rock#citation-pet-sounds-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pet_Sounds> ;
+    dcterms:title "Pet Sounds - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-rumours> a graphlist:SelectionEntry ;
+    graphlist:entity </album/rumours#id> ;
+    graphlist:rationale "Fleetwood Mac's 1977 album, which won Album of the Year at the 1978 Grammy Awards and was selected for the National Recording Registry in 2017."@en ;
+    graphlist:citation </music/rock#citation-rumours-1> .
+
+</music/rock#citation-rumours-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rumours_(album)> ;
+    dcterms:title "Rumours (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-sgt-peppers-lonely-hearts-club-band> a graphlist:SelectionEntry ;
+    graphlist:entity </album/sgt-peppers-lonely-hearts-club-band#id> ;
+    graphlist:rationale "The Beatles album that won four Grammy Awards in 1968, including Album of the Year, the first rock LP to receive it; inducted into the National Recording Registry in 2003."@en ;
+    graphlist:citation </music/rock#citation-sgt-peppers-lonely-hearts-club-band-1> .
+
+</music/rock#citation-sgt-peppers-lonely-hearts-club-band-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sgt._Pepper's_Lonely_Hearts_Club_Band> ;
+    dcterms:title "Sgt. Pepper's Lonely Hearts Club Band - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-the-dark-side-of-the-moon> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-dark-side-of-the-moon#id> ;
+    graphlist:rationale "Pink Floyd's 1973 album, inducted into the Grammy Hall of Fame in 1999 and selected for the National Recording Registry in 2012."@en ;
+    graphlist:citation </music/rock#citation-the-dark-side-of-the-moon-1> .
+
+</music/rock#citation-the-dark-side-of-the-moon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon> ;
+    dcterms:title "The Dark Side of the Moon - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/rock#entry-the-joshua-tree> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-joshua-tree#id> ;
+    graphlist:rationale "U2's album that won Grammy Awards for Album of the Year and Best Rock Performance by a Duo or Group with Vocal in 1988; inducted into the Grammy Hall of Fame in 2014."@en ;
+    graphlist:citation </music/rock#citation-the-joshua-tree-1> .
+
+</music/rock#citation-the-joshua-tree-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Joshua_Tree> ;
+    dcterms:title "The Joshua Tree - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

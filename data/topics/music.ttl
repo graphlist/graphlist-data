@@ -1,0 +1,3 @@
+</music#id> a graphlist:Topic ;
+    skos:prefLabel "Music"@en ;
+    schema:description "The best albums of every genre, recognized by major music awards and national recording registries."@en .

@@ -1,0 +1,3 @@
+</album/to-pimp-a-butterfly#id> a schema:MusicAlbum ;
+    schema:name "To Pimp a Butterfly"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19602856> .

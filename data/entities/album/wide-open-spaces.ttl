@@ -1,0 +1,3 @@
+</album/wide-open-spaces#id> a schema:MusicAlbum ;
+    schema:name "Wide Open Spaces"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3279112> .

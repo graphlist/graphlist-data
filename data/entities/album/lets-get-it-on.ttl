@@ -1,0 +1,3 @@
+</album/lets-get-it-on#id> a schema:MusicAlbum ;
+    schema:name "Let's Get It On"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1094376> .

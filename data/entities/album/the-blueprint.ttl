@@ -1,0 +1,3 @@
+</album/the-blueprint#id> a schema:MusicAlbum ;
+    schema:name "The Blueprint"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1088473> .

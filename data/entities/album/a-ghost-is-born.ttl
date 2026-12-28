@@ -1,0 +1,3 @@
+</album/a-ghost-is-born#id> a schema:MusicAlbum ;
+    schema:name "A Ghost Is Born"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1426589> .

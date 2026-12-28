@@ -1,0 +1,3 @@
+</album/different-class#id> a schema:MusicAlbum ;
+    schema:name "Different Class"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q771579> .

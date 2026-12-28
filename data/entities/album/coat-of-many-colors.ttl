@@ -1,0 +1,3 @@
+</album/coat-of-many-colors#id> a schema:MusicAlbum ;
+    schema:name "Coat of Many Colors"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q868099> .

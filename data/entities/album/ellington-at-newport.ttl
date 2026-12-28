@@ -1,0 +1,3 @@
+</album/ellington-at-newport#id> a schema:MusicAlbum ;
+    schema:name "Ellington at Newport"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1332214> .

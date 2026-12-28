@@ -1,0 +1,3 @@
+</album/purple-rain#id> a schema:MusicAlbum ;
+    schema:name "Purple Rain"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q253004> .

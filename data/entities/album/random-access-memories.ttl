@@ -1,0 +1,3 @@
+</album/random-access-memories#id> a schema:MusicAlbum ;
+    schema:name "Random Access Memories"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8119033> .

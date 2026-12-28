@@ -1,0 +1,3 @@
+</album/exile-on-main-st#id> a schema:MusicAlbum ;
+    schema:name "Exile on Main St."@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q217248> .

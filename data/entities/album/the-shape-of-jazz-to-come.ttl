@@ -1,0 +1,3 @@
+</album/the-shape-of-jazz-to-come#id> a schema:MusicAlbum ;
+    schema:name "The Shape of Jazz to Come"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q930325> .

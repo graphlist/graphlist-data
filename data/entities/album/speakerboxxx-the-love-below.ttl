@@ -1,0 +1,3 @@
+</album/speakerboxxx-the-love-below#id> a schema:MusicAlbum ;
+    schema:name "Speakerboxxx/The Love Below"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q603672> .

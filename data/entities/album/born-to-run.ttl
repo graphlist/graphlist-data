@@ -1,0 +1,3 @@
+</album/born-to-run#id> a schema:MusicAlbum ;
+    schema:name "Born to Run"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q752366> .

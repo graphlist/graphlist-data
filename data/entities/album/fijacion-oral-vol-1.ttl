@@ -1,0 +1,3 @@
+</album/fijacion-oral-vol-1#id> a schema:MusicAlbum ;
+    schema:name "Fijación Oral, Vol. 1"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q828282> .

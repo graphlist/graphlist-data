@@ -1,0 +1,3 @@
+</album/cowboy-carter#id> a schema:MusicAlbum ;
+    schema:name "Cowboy Carter"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q124504661> .

@@ -1,0 +1,3 @@
+</album/modern-sounds-in-country-and-western-music#id> a schema:MusicAlbum ;
+    schema:name "Modern Sounds in Country and Western Music"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q860771> .

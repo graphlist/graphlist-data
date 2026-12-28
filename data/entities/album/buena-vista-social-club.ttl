@@ -1,0 +1,3 @@
+</album/buena-vista-social-club#id> a schema:MusicAlbum ;
+    schema:name "Buena Vista Social Club"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1597639> .

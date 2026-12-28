@@ -1,0 +1,3 @@
+</album/no-geography#id> a schema:MusicAlbum ;
+    schema:name "No Geography"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q63108250> .

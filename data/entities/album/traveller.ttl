@@ -1,0 +1,3 @@
+</album/traveller#id> a schema:MusicAlbum ;
+    schema:name "Traveller"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19881529> .

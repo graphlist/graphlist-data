@@ -1,0 +1,3 @@
+</album/babel#id> a schema:MusicAlbum ;
+    schema:name "Babel"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q210721> .

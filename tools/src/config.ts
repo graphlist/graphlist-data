@@ -7,6 +7,8 @@ export type FactRowSpec = {
   /** range only: the upper-bound property (P1873 maximum number of players). */
   to?: string;
   schema?: string; schemaClass?: string; capitalize?: boolean;
+  /** Values whose name matches this pattern (case-insensitive) are left out, e.g. sales certifications listed as awards. */
+  exclude?: string;
 };
 export type FactLinkSpec = { label: string; property: string; url: string; sameAs?: boolean };
 export type TypeFactsSpec = { rows: FactRowSpec[]; geo?: string; linksHeading?: string; links?: FactLinkSpec[] };
@@ -35,6 +37,9 @@ export function factsErrors(facts: unknown, types: string[], fetched: Record<str
       else if (r.to !== undefined) errors.push(`${w}: "to" is only for kind range`);
       if (r.schema !== undefined && !name.test(r.schema)) errors.push(`${w}: schema must be a Schema.org property name like "datePublished"`);
       if (r.schemaClass !== undefined && (r.kind !== 'linked' || !cls.test(r.schemaClass))) errors.push(`${w}: schemaClass must be a Schema.org class name, on linked rows only`);
+      if (r.exclude !== undefined) {
+        try { new RegExp(r.exclude, 'i'); } catch { errors.push(`${w}: exclude must be a valid regular expression`); }
+      }
       // Schema.org has no plain area property on Place; areas stay on the page.
       if (r.kind === 'area' && r.schema !== undefined) errors.push(`${w}: kind area is shown on the page only (no schema)`);
     });

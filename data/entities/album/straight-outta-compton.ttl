@@ -1,0 +1,3 @@
+</album/straight-outta-compton#id> a schema:MusicAlbum ;
+    schema:name "Straight Outta Compton"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q644326> .

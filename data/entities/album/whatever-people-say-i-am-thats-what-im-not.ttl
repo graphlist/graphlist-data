@@ -1,0 +1,3 @@
+</album/whatever-people-say-i-am-thats-what-im-not#id> a schema:MusicAlbum ;
+    schema:name "Whatever People Say I Am, That's What I'm Not"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q842126> .

@@ -1,0 +1,3 @@
+</album/3-feet-high-and-rising#id> a schema:MusicAlbum ;
+    schema:name "3 Feet High and Rising"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1079807> .

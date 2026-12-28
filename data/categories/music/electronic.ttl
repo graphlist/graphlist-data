@@ -1,0 +1,113 @@
+</music/electronic#id> a graphlist:Category ;
+    skos:prefLabel "Electronic Albums"@en ;
+    schema:description "Electronic and dance albums that won the Grammy for Best Dance/Electronic Album, the Mercury Prize or other major awards."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q9778> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/electronic#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/electronic#id> ;
+    graphlist:inclusionCriteria "Albums in electronic and dance music that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/electronic#entry-actual-life-3> ,
+                 </music/electronic#entry-bubba> ,
+                 </music/electronic#entry-dummy> ,
+                 </music/electronic#entry-kish-kash> ,
+                 </music/electronic#entry-new-forms> ,
+                 </music/electronic#entry-no-geography> ,
+                 </music/electronic#entry-random-access-memories> ,
+                 </music/electronic#entry-since-i-left-you> ,
+                 </music/electronic#entry-subconsciously> .
+
+</music/electronic#entry-actual-life-3> a graphlist:SelectionEntry ;
+    graphlist:entity </album/actual-life-3#id> ;
+    graphlist:rationale "Fred Again's third studio album, which won Best Dance/Electronic Album at the Grammy Awards 2024 and was shortlisted for the 2023 Mercury Prize."@en ;
+    graphlist:citation </music/electronic#citation-actual-life-3-1> .
+
+</music/electronic#citation-actual-life-3-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Actual_Life_3_(January_1_%E2%80%93_September_9_2022)> ;
+    dcterms:title "Actual Life 3 (January 1 – September 9 2022) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-bubba> a graphlist:SelectionEntry ;
+    graphlist:entity </album/bubba#id> ;
+    graphlist:rationale "Kaytranada's second studio album, which won the Grammy Award for Best Dance/Electronic Album and, at the Juno Awards of 2021, Dance Recording of the Year."@en ;
+    graphlist:citation </music/electronic#citation-bubba-1> .
+
+</music/electronic#citation-bubba-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bubba_(album)> ;
+    dcterms:title "Bubba (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-dummy> a graphlist:SelectionEntry ;
+    graphlist:entity </album/dummy#id> ;
+    graphlist:rationale "Portishead's 1994 debut studio album, which won the 1995 Mercury Music Prize."@en ;
+    graphlist:citation </music/electronic#citation-dummy-1> .
+
+</music/electronic#citation-dummy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dummy_(album)> ;
+    dcterms:title "Dummy (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-kish-kash> a graphlist:SelectionEntry ;
+    graphlist:entity </album/kish-kash#id> ;
+    graphlist:rationale "Basement Jaxx's third studio album, which won the first Grammy Award for Best Dance/Electronic Album, in 2005."@en ;
+    graphlist:citation </music/electronic#citation-kish-kash-1> .
+
+</music/electronic#citation-kish-kash-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kish_Kash> ;
+    dcterms:title "Kish Kash - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-new-forms> a graphlist:SelectionEntry ;
+    graphlist:entity </album/new-forms#id> ;
+    graphlist:rationale "The debut studio album of the British drum and bass group Roni Size & Reprazent, which won the 1997 Mercury Prize."@en ;
+    graphlist:citation </music/electronic#citation-new-forms-1> .
+
+</music/electronic#citation-new-forms-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Forms> ;
+    dcterms:title "New Forms - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-no-geography> a graphlist:SelectionEntry ;
+    graphlist:entity </album/no-geography#id> ;
+    graphlist:rationale "The Chemical Brothers' ninth studio album, which won Best Electronic/Dance Album at the 62nd Grammy Awards."@en ;
+    graphlist:citation </music/electronic#citation-no-geography-1> .
+
+</music/electronic#citation-no-geography-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/No_Geography> ;
+    dcterms:title "No Geography - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-random-access-memories> a graphlist:SelectionEntry ;
+    graphlist:entity </album/random-access-memories#id> ;
+    graphlist:rationale "Daft Punk's fourth and final studio album, which won Album of the Year and Best Dance/Electronica Album at the 2014 Grammy Awards."@en ;
+    graphlist:citation </music/electronic#citation-random-access-memories-1> .
+
+</music/electronic#citation-random-access-memories-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Random_Access_Memories> ;
+    dcterms:title "Random Access Memories - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-since-i-left-you> a graphlist:SelectionEntry ;
+    graphlist:entity </album/since-i-left-you#id> ;
+    graphlist:rationale "The Avalanches' 2000 debut album, which won four ARIA Music Awards in 2001, including Best Dance Release."@en ;
+    graphlist:citation </music/electronic#citation-since-i-left-you-1> .
+
+</music/electronic#citation-since-i-left-you-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Since_I_Left_You> ;
+    dcterms:title "Since I Left You - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/electronic#entry-subconsciously> a graphlist:SelectionEntry ;
+    graphlist:entity </album/subconsciously#id> ;
+    graphlist:rationale "The sixth studio album by the South African DJ and producer Black Coffee, which won Best Dance/Electronic at the 64th Grammy Awards."@en ;
+    graphlist:citation </music/electronic#citation-subconsciously-1> .
+
+</music/electronic#citation-subconsciously-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Subconsciously> ;
+    dcterms:title "Subconsciously - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

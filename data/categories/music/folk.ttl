@@ -1,0 +1,91 @@
+</music/folk#id> a graphlist:Category ;
+    skos:prefLabel "Folk Albums"@en ;
+    schema:description "Folk and folk rock albums that won Album of the Year or were chosen for the National Recording Registry or the Grammy Hall of Fame."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q43343> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/folk#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/folk#id> ;
+    graphlist:inclusionCriteria "Albums in folk and folk rock that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/folk#entry-babel> ,
+                 </music/folk#entry-bridge-over-troubled-water> ,
+                 </music/folk#entry-car-wheels-on-a-gravel-road> ,
+                 </music/folk#entry-harvest> ,
+                 </music/folk#entry-joan-baez> ,
+                 </music/folk#entry-sweet-baby-james> ,
+                 </music/folk#entry-the-freewheelin-bob-dylan> .
+
+</music/folk#entry-babel> a graphlist:SelectionEntry ;
+    graphlist:entity </album/babel#id> ;
+    graphlist:rationale "The second studio album by the British folk rock band Mumford & Sons, which won Album of the Year at the 55th Grammy Awards."@en ;
+    graphlist:citation </music/folk#citation-babel-1> .
+
+</music/folk#citation-babel-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Babel_(Mumford_%26_Sons_album)> ;
+    dcterms:title "Babel (Mumford & Sons album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-bridge-over-troubled-water> a graphlist:SelectionEntry ;
+    graphlist:entity </album/bridge-over-troubled-water#id> ;
+    graphlist:rationale "The final studio album by the folk rock duo Simon & Garfunkel, which received six Grammy Awards at the 1971 ceremony, including Album of the Year."@en ;
+    graphlist:citation </music/folk#citation-bridge-over-troubled-water-1> .
+
+</music/folk#citation-bridge-over-troubled-water-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water> ;
+    dcterms:title "Bridge over Troubled Water - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-car-wheels-on-a-gravel-road> a graphlist:SelectionEntry ;
+    graphlist:entity </album/car-wheels-on-a-gravel-road#id> ;
+    graphlist:rationale "Lucinda Williams's 1998 album, which won the Grammy Award for Best Contemporary Folk Album in 1999."@en ;
+    graphlist:citation </music/folk#citation-car-wheels-on-a-gravel-road-1> .
+
+</music/folk#citation-car-wheels-on-a-gravel-road-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Car_Wheels_on_a_Gravel_Road> ;
+    dcterms:title "Car Wheels on a Gravel Road - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-harvest> a graphlist:SelectionEntry ;
+    graphlist:entity </album/harvest#id> ;
+    graphlist:rationale "Neil Young's 1972 album, inducted into the Grammy Hall of Fame in 2015."@en ;
+    graphlist:citation </music/folk#citation-harvest-1> .
+
+</music/folk#citation-harvest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvest_(Neil_Young_album)> ;
+    dcterms:title "Harvest (Neil Young album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-joan-baez> a graphlist:SelectionEntry ;
+    graphlist:entity </album/joan-baez#id> ;
+    graphlist:rationale "Joan Baez's debut solo album, selected in 2015 for the National Recording Registry of the Library of Congress."@en ;
+    graphlist:citation </music/folk#citation-joan-baez-1> .
+
+</music/folk#citation-joan-baez-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Joan_Baez_(album)> ;
+    dcterms:title "Joan Baez (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-sweet-baby-james> a graphlist:SelectionEntry ;
+    graphlist:entity </album/sweet-baby-james#id> ;
+    graphlist:rationale "James Taylor's 1970 album, nominated for Album of the Year and inducted into the Grammy Hall of Fame in 2002."@en ;
+    graphlist:citation </music/folk#citation-sweet-baby-james-1> .
+
+</music/folk#citation-sweet-baby-james-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sweet_Baby_James> ;
+    dcterms:title "Sweet Baby James - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/folk#entry-the-freewheelin-bob-dylan> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-freewheelin-bob-dylan#id> ;
+    graphlist:rationale "Bob Dylan's second studio album, one of the first 50 recordings chosen by the Library of Congress for the National Recording Registry, in 2002."@en ;
+    graphlist:citation </music/folk#citation-the-freewheelin-bob-dylan-1> .
+
+</music/folk#citation-the-freewheelin-bob-dylan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Freewheelin'_Bob_Dylan> ;
+    dcterms:title "The Freewheelin' Bob Dylan - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
