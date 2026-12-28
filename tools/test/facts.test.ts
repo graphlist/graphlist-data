@@ -77,6 +77,12 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
     expect(facts).toEqual({ P2047: [{ value: '102', unit: 'Q7727' }] });
   });
 
+  it('keeps coordinates on Earth in decimal degrees, and leaves out other globes', () => {
+    const coord = (globe: string) => ({ rank: 'normal' as const, mainsnak: { snaktype: 'value', datavalue: { type: 'globecoordinate', value: { latitude: 44.6, longitude: -110.5, altitude: null, precision: 0.0166, globe } } } });
+    expect(extractFacts({ claims: { P625: [coord('http://www.wikidata.org/entity/Q2')] } }, ['P625'])).toEqual({ P625: [{ latitude: 44.6, longitude: -110.5 }] });
+    expect(extractFacts({ claims: { P625: [coord('http://www.wikidata.org/entity/Q405')] } }, ['P625'])).toEqual({});
+  });
+
   it('extracts the profile facts from recorded responses, with English labels for linked items', async () => {
     const { fn, calls } = recordedFetch();
     const r = await fetchFacts(things, await cfgFacts(), { date: '2026-12-13', fetch: fn });
