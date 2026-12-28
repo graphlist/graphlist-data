@@ -42,6 +42,8 @@ describe('config', () => {
       },
       place: { rows: [{ label: 'Where', property: 'P625', kind: 'text' }], geo: 'P625', linksHeading: 'Map', links: [{ label: 'OSM', property: 'P625', url: 'https://www.openstreetmap.org/$1' }] },
     };
+    expect(factsErrors({ album: { rows: [{ label: 'Awards', property: 'P175', kind: 'text', exclude: '(gold' }] } }, ['album'], fetched))
+      .toEqual(['facts.album.rows[0]: exclude must be a valid regular expression']);
     const errors = factsErrors(bad, ['album', 'place'], fetched);
     expect(errors).toEqual([
       'facts.song: not a thing type in entityTypes',
