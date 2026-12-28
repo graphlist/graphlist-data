@@ -1,0 +1,3 @@
+</album/tapestry#id> a schema:MusicAlbum ;
+    schema:name "Tapestry"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q411032> .

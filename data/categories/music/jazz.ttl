@@ -1,0 +1,91 @@
+</music/jazz#id> a graphlist:Category ;
+    skos:prefLabel "Jazz Albums"@en ;
+    schema:description "Jazz albums chosen for the National Recording Registry or the Grammy Hall of Fame, or that won major Grammy Awards."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q8341> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/jazz#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/jazz#id> ;
+    graphlist:inclusionCriteria "Albums in jazz that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/jazz#entry-ellington-at-newport> ,
+                 </music/jazz#entry-getz-gilberto> ,
+                 </music/jazz#entry-head-hunters> ,
+                 </music/jazz#entry-kind-of-blue> ,
+                 </music/jazz#entry-mingus-ah-um> ,
+                 </music/jazz#entry-saxophone-colossus> ,
+                 </music/jazz#entry-the-shape-of-jazz-to-come> .
+
+</music/jazz#entry-ellington-at-newport> a graphlist:SelectionEntry ;
+    graphlist:entity </album/ellington-at-newport#id> ;
+    graphlist:rationale "A 1956 live album of Duke Ellington's concert at the Newport Jazz Festival, which revitalized his career; selected for the National Recording Registry in 2022."@en ;
+    graphlist:citation </music/jazz#citation-ellington-at-newport-1> .
+
+</music/jazz#citation-ellington-at-newport-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ellington_at_Newport> ;
+    dcterms:title "Ellington at Newport - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-getz-gilberto> a graphlist:SelectionEntry ;
+    graphlist:entity </album/getz-gilberto#id> ;
+    graphlist:rationale "A jazz and bossa nova album by Stan Getz and João Gilberto, which won Grammy Awards and became the first non-American album to win Album of the Year, in 1965."@en ;
+    graphlist:citation </music/jazz#citation-getz-gilberto-1> .
+
+</music/jazz#citation-getz-gilberto-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Getz/Gilberto> ;
+    dcterms:title "Getz/Gilberto - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-head-hunters> a graphlist:SelectionEntry ;
+    graphlist:entity </album/head-hunters#id> ;
+    graphlist:rationale "A 1973 studio album by Herbie Hancock, inducted into the National Recording Registry by the Library of Congress in 2008."@en ;
+    graphlist:citation </music/jazz#citation-head-hunters-1> .
+
+</music/jazz#citation-head-hunters-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Head_Hunters> ;
+    dcterms:title "Head Hunters - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-kind-of-blue> a graphlist:SelectionEntry ;
+    graphlist:entity </album/kind-of-blue#id> ;
+    graphlist:rationale "A 1959 studio album by Miles Davis, among the first fifty recordings the Library of Congress selected for the National Recording Registry, in 2002."@en ;
+    graphlist:citation </music/jazz#citation-kind-of-blue-1> .
+
+</music/jazz#citation-kind-of-blue-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kind_of_Blue> ;
+    dcterms:title "Kind of Blue - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-mingus-ah-um> a graphlist:SelectionEntry ;
+    graphlist:entity </album/mingus-ah-um#id> ;
+    graphlist:rationale "A studio album by the American jazz musician Charles Mingus, his first for Columbia, inducted into the Grammy Hall of Fame in 2013."@en ;
+    graphlist:citation </music/jazz#citation-mingus-ah-um-1> .
+
+</music/jazz#citation-mingus-ah-um-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mingus_Ah_Um> ;
+    dcterms:title "Mingus Ah Um - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-saxophone-colossus> a graphlist:SelectionEntry ;
+    graphlist:entity </album/saxophone-colossus#id> ;
+    graphlist:rationale "The sixth studio album by Sonny Rollins, selected for preservation in the National Recording Registry by the Library of Congress in 2016."@en ;
+    graphlist:citation </music/jazz#citation-saxophone-colossus-1> .
+
+</music/jazz#citation-saxophone-colossus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saxophone_Colossus> ;
+    dcterms:title "Saxophone Colossus - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/jazz#entry-the-shape-of-jazz-to-come> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-shape-of-jazz-to-come#id> ;
+    graphlist:rationale "The third studio album by Ornette Coleman, added to the National Recording Registry by the Library of Congress in 2012 and inducted into the Grammy Hall of Fame in 2015."@en ;
+    graphlist:citation </music/jazz#citation-the-shape-of-jazz-to-come-1> .
+
+</music/jazz#citation-the-shape-of-jazz-to-come-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come> ;
+    dcterms:title "The Shape of Jazz to Come - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

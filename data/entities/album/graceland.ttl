@@ -1,0 +1,3 @@
+</album/graceland#id> a schema:MusicAlbum ;
+    schema:name "Graceland"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1027822> .

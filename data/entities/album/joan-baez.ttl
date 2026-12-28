@@ -1,0 +1,3 @@
+</album/joan-baez#id> a schema:MusicAlbum ;
+    schema:name "Joan Baez"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q845927> .

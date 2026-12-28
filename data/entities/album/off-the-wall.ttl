@@ -1,0 +1,3 @@
+</album/off-the-wall#id> a schema:MusicAlbum ;
+    schema:name "Off the Wall"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q44289> .

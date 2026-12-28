@@ -1,0 +1,3 @@
+</album/the-freewheelin-bob-dylan#id> a schema:MusicAlbum ;
+    schema:name "The Freewheelin' Bob Dylan"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11632> .

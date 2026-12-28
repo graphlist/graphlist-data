@@ -1,0 +1,113 @@
+</music/soul-and-rnb#id> a graphlist:Category ;
+    skos:prefLabel "Soul and R&B Albums"@en ;
+    schema:description "Soul and R&B albums that won Grammy Awards or were chosen for the Grammy Hall of Fame or the National Recording Registry."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q131272> , <http://www.wikidata.org/entity/Q45981> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/soul-and-rnb#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/soul-and-rnb#id> ;
+    graphlist:inclusionCriteria "Albums in soul and R&B that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/soul-and-rnb#entry-channel-orange> ,
+                 </music/soul-and-rnb#entry-lemonade> ,
+                 </music/soul-and-rnb#entry-lets-get-it-on> ,
+                 </music/soul-and-rnb#entry-off-the-wall> ,
+                 </music/soul-and-rnb#entry-rhythm-nation-1814> ,
+                 </music/soul-and-rnb#entry-songs-in-the-key-of-life> ,
+                 </music/soul-and-rnb#entry-the-miseducation-of-lauryn-hill> ,
+                 </music/soul-and-rnb#entry-theres-a-riot-goin-on> ,
+                 </music/soul-and-rnb#entry-voodoo> .
+
+</music/soul-and-rnb#entry-channel-orange> a graphlist:SelectionEntry ;
+    graphlist:entity </album/channel-orange#id> ;
+    graphlist:rationale "Frank Ocean's debut studio album, which won Best Urban Contemporary Album at the 2013 Grammy Awards and was nominated for Album of the Year."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-channel-orange-1> .
+
+</music/soul-and-rnb#citation-channel-orange-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Channel_Orange> ;
+    dcterms:title "Channel Orange - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-lemonade> a graphlist:SelectionEntry ;
+    graphlist:entity </album/lemonade#id> ;
+    graphlist:rationale "Beyoncé's sixth studio album, which won Best Urban Contemporary Album at the 59th Grammy Awards and a Peabody Award."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-lemonade-1> .
+
+</music/soul-and-rnb#citation-lemonade-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lemonade_(album)> ;
+    dcterms:title "Lemonade (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-lets-get-it-on> a graphlist:SelectionEntry ;
+    graphlist:entity </album/lets-get-it-on#id> ;
+    graphlist:rationale "Marvin Gaye's twelfth studio album, inducted into the Grammy Hall of Fame as a historically important recording."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-lets-get-it-on-1> .
+
+</music/soul-and-rnb#citation-lets-get-it-on-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Let's_Get_It_On> ;
+    dcterms:title "Let's Get It On - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-off-the-wall> a graphlist:SelectionEntry ;
+    graphlist:entity </album/off-the-wall#id> ;
+    graphlist:rationale "Michael Jackson's 1979 album, his first produced by Quincy Jones, which won Favorite Soul/R&B Album at the American Music Awards and was inducted into the Grammy Hall of Fame in 2008."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-off-the-wall-1> .
+
+</music/soul-and-rnb#citation-off-the-wall-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Off_the_Wall> ;
+    dcterms:title "Off the Wall - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-rhythm-nation-1814> a graphlist:SelectionEntry ;
+    graphlist:entity </album/rhythm-nation-1814#id> ;
+    graphlist:rationale "Janet Jackson's fourth studio album, selected by the Library of Congress for the National Recording Registry and inducted into the Grammy Hall of Fame in 2026."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-rhythm-nation-1814-1> .
+
+</music/soul-and-rnb#citation-rhythm-nation-1814-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Janet_Jackson's_Rhythm_Nation_1814> ;
+    dcterms:title "Janet Jackson's Rhythm Nation 1814 - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-songs-in-the-key-of-life> a graphlist:SelectionEntry ;
+    graphlist:entity </album/songs-in-the-key-of-life#id> ;
+    graphlist:rationale "Stevie Wonder's album that won Album of the Year at the 19th Grammy Awards; inducted into the Grammy Hall of Fame in 2002 and the National Recording Registry in 2005."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-songs-in-the-key-of-life-1> .
+
+</music/soul-and-rnb#citation-songs-in-the-key-of-life-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life> ;
+    dcterms:title "Songs in the Key of Life - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-the-miseducation-of-lauryn-hill> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-miseducation-of-lauryn-hill#id> ;
+    graphlist:rationale "Lauryn Hill's debut solo album, which won Album of the Year and Best R&B Album at the 41st Grammy Awards and has been added to the National Recording Registry."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-the-miseducation-of-lauryn-hill-1> .
+
+</music/soul-and-rnb#citation-the-miseducation-of-lauryn-hill-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill> ;
+    dcterms:title "The Miseducation of Lauryn Hill - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-theres-a-riot-goin-on> a graphlist:SelectionEntry ;
+    graphlist:entity </album/theres-a-riot-goin-on#id> ;
+    graphlist:rationale "The fifth studio album by the funk and soul band Sly and the Family Stone, inducted into the Grammy Hall of Fame in 1999."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-theres-a-riot-goin-on-1> .
+
+</music/soul-and-rnb#citation-theres-a-riot-goin-on-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/There's_a_Riot_Goin'_On> ;
+    dcterms:title "There's a Riot Goin' On - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/soul-and-rnb#entry-voodoo> a graphlist:SelectionEntry ;
+    graphlist:entity </album/voodoo#id> ;
+    graphlist:rationale "D'Angelo's second studio album, released in 2000, which won the Grammy Award for Best R&B Album."@en ;
+    graphlist:citation </music/soul-and-rnb#citation-voodoo-1> .
+
+</music/soul-and-rnb#citation-voodoo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Voodoo_(D'Angelo_album)> ;
+    dcterms:title "Voodoo (D'Angelo album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

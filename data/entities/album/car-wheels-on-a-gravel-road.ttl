@@ -1,0 +1,3 @@
+</album/car-wheels-on-a-gravel-road#id> a schema:MusicAlbum ;
+    schema:name "Car Wheels on a Gravel Road"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q858302> .

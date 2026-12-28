@@ -1,0 +1,3 @@
+</album/illmatic#id> a schema:MusicAlbum ;
+    schema:name "Illmatic"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q847541> .

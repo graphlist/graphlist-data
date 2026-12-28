@@ -1,0 +1,3 @@
+</album/bridge-over-troubled-water#id> a schema:MusicAlbum ;
+    schema:name "Bridge over Troubled Water"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q655502> .

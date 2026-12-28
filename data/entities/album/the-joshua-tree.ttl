@@ -1,0 +1,3 @@
+</album/the-joshua-tree#id> a schema:MusicAlbum ;
+    schema:name "The Joshua Tree"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q152873> .

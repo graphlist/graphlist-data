@@ -1,0 +1,3 @@
+</album/sweet-baby-james#id> a schema:MusicAlbum ;
+    schema:name "Sweet Baby James"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q745580> .

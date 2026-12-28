@@ -1,0 +1,3 @@
+</album/supernatural#id> a schema:MusicAlbum ;
+    schema:name "Supernatural"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q819127> .

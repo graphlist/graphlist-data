@@ -1,0 +1,3 @@
+</album/los-de-atras-vienen-conmigo#id> a schema:MusicAlbum ;
+    schema:name "Los de atrás vienen conmigo"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3837422> .

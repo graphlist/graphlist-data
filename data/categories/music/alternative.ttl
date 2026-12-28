@@ -1,0 +1,124 @@
+</music/alternative#id> a graphlist:Category ;
+    skos:prefLabel "Alternative Albums"@en ;
+    schema:description "Alternative and indie rock albums that won the Mercury Prize, the Grammy for Best Alternative Music Album or Album of the Year."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q11366> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/alternative#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/alternative#id> ;
+    graphlist:inclusionCriteria "Albums in alternative and indie rock that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/alternative#entry-a-ghost-is-born> ,
+                 </music/alternative#entry-an-awesome-wave> ,
+                 </music/alternative#entry-different-class> ,
+                 </music/alternative#entry-elephant> ,
+                 </music/alternative#entry-fetch-the-bolt-cutters> ,
+                 </music/alternative#entry-franz-ferdinand> ,
+                 </music/alternative#entry-let-england-shake> ,
+                 </music/alternative#entry-ok-computer> ,
+                 </music/alternative#entry-the-suburbs> ,
+                 </music/alternative#entry-whatever-people-say-i-am-thats-what-im-not> .
+
+</music/alternative#entry-a-ghost-is-born> a graphlist:SelectionEntry ;
+    graphlist:entity </album/a-ghost-is-born#id> ;
+    graphlist:rationale "Wilco's fifth studio album, released in 2004, which earned the band a Grammy Award for Best Alternative Music Album."@en ;
+    graphlist:citation </music/alternative#citation-a-ghost-is-born-1> .
+
+</music/alternative#citation-a-ghost-is-born-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Ghost_Is_Born> ;
+    dcterms:title "A Ghost Is Born - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-an-awesome-wave> a graphlist:SelectionEntry ;
+    graphlist:entity </album/an-awesome-wave#id> ;
+    graphlist:rationale "Alt-J's debut album, which won the 2012 Mercury Prize and, in 2013, Album of the Year at the Ivor Novello Awards."@en ;
+    graphlist:citation </music/alternative#citation-an-awesome-wave-1> .
+
+</music/alternative#citation-an-awesome-wave-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/An_Awesome_Wave> ;
+    dcterms:title "An Awesome Wave - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-different-class> a graphlist:SelectionEntry ;
+    graphlist:entity </album/different-class#id> ;
+    graphlist:rationale "Pulp's 1995 album, which won the 1996 Mercury Music Prize."@en ;
+    graphlist:citation </music/alternative#citation-different-class-1> .
+
+</music/alternative#citation-different-class-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Different_Class> ;
+    dcterms:title "Different Class - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-elephant> a graphlist:SelectionEntry ;
+    graphlist:entity </album/elephant#id> ;
+    graphlist:rationale "The White Stripes' fourth studio album, which won Best Alternative Music Album at the 2004 Grammy Awards and was nominated for Album of the Year."@en ;
+    graphlist:citation </music/alternative#citation-elephant-1> .
+
+</music/alternative#citation-elephant-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Elephant_(album)> ;
+    dcterms:title "Elephant (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-fetch-the-bolt-cutters> a graphlist:SelectionEntry ;
+    graphlist:entity </album/fetch-the-bolt-cutters#id> ;
+    graphlist:rationale "Fiona Apple's fifth studio album, which won Best Alternative Music Album at the 63rd Grammy Awards."@en ;
+    graphlist:citation </music/alternative#citation-fetch-the-bolt-cutters-1> .
+
+</music/alternative#citation-fetch-the-bolt-cutters-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fetch_the_Bolt_Cutters> ;
+    dcterms:title "Fetch the Bolt Cutters - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-franz-ferdinand> a graphlist:SelectionEntry ;
+    graphlist:entity </album/franz-ferdinand#id> ;
+    graphlist:rationale "The debut studio album by the Scottish indie rock band Franz Ferdinand, which won the 2004 Mercury Music Prize."@en ;
+    graphlist:citation </music/alternative#citation-franz-ferdinand-1> .
+
+</music/alternative#citation-franz-ferdinand-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Franz_Ferdinand_(album)> ;
+    dcterms:title "Franz Ferdinand (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-let-england-shake> a graphlist:SelectionEntry ;
+    graphlist:entity </album/let-england-shake#id> ;
+    graphlist:rationale "PJ Harvey's eighth studio album, which won the Mercury Prize in 2011 and Album of the Year at the 2012 Ivor Novello Awards."@en ;
+    graphlist:citation </music/alternative#citation-let-england-shake-1> .
+
+</music/alternative#citation-let-england-shake-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Let_England_Shake> ;
+    dcterms:title "Let England Shake - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-ok-computer> a graphlist:SelectionEntry ;
+    graphlist:entity </album/ok-computer#id> ;
+    graphlist:rationale "Radiohead's 1997 album, which won Best Alternative Music Album at the 1998 Grammy Awards and was added to the National Recording Registry in 2014."@en ;
+    graphlist:citation </music/alternative#citation-ok-computer-1> .
+
+</music/alternative#citation-ok-computer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/OK_Computer> ;
+    dcterms:title "OK Computer - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-the-suburbs> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-suburbs#id> ;
+    graphlist:rationale "Arcade Fire's third studio album, which won Album of the Year at the 2011 Grammy Awards and the 2011 Juno Awards, and the 2011 Polaris Music Prize."@en ;
+    graphlist:citation </music/alternative#citation-the-suburbs-1> .
+
+</music/alternative#citation-the-suburbs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Suburbs> ;
+    dcterms:title "The Suburbs - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/alternative#entry-whatever-people-say-i-am-thats-what-im-not> a graphlist:SelectionEntry ;
+    graphlist:entity </album/whatever-people-say-i-am-thats-what-im-not#id> ;
+    graphlist:rationale "Arctic Monkeys' 2006 debut album, which won the 2006 Mercury Prize and the Brit Award for Best British Album."@en ;
+    graphlist:citation </music/alternative#citation-whatever-people-say-i-am-thats-what-im-not-1> .
+
+</music/alternative#citation-whatever-people-say-i-am-thats-what-im-not-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Whatever_People_Say_I_Am,_That's_What_I'm_Not> ;
+    dcterms:title "Whatever People Say I Am, That's What I'm Not - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

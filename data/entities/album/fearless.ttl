@@ -1,0 +1,3 @@
+</album/fearless#id> a schema:MusicAlbum ;
+    schema:name "Fearless"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q842214> .

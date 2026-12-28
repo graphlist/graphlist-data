@@ -1,0 +1,3 @@
+</album/songs-in-the-key-of-life#id> a schema:MusicAlbum ;
+    schema:name "Songs in the Key of Life"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q845040> .

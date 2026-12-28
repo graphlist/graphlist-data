@@ -1,0 +1,3 @@
+</album/getz-gilberto#id> a schema:MusicAlbum ;
+    schema:name "Getz/Gilberto"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1010134> .

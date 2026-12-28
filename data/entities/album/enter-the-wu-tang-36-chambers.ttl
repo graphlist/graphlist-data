@@ -1,0 +1,3 @@
+</album/enter-the-wu-tang-36-chambers#id> a schema:MusicAlbum ;
+    schema:name "Enter the Wu-Tang (36 Chambers)"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q679150> .

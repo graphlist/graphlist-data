@@ -1,0 +1,113 @@
+</music/hip-hop#id> a graphlist:Category ;
+    skos:prefLabel "Hip Hop Albums"@en ;
+    schema:description "Hip hop albums that won Grammy Awards or were chosen for the National Recording Registry, from N.W.A to Kendrick Lamar."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q11401> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/hip-hop#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/hip-hop#id> ;
+    graphlist:inclusionCriteria "Albums in hip hop that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/hip-hop#entry-3-feet-high-and-rising> ,
+                 </music/hip-hop#entry-enter-the-wu-tang-36-chambers> ,
+                 </music/hip-hop#entry-illmatic> ,
+                 </music/hip-hop#entry-ready-to-die> ,
+                 </music/hip-hop#entry-speakerboxxx-the-love-below> ,
+                 </music/hip-hop#entry-straight-outta-compton> ,
+                 </music/hip-hop#entry-the-blueprint> ,
+                 </music/hip-hop#entry-the-chronic> ,
+                 </music/hip-hop#entry-to-pimp-a-butterfly> .
+
+</music/hip-hop#entry-3-feet-high-and-rising> a graphlist:SelectionEntry ;
+    graphlist:entity </album/3-feet-high-and-rising#id> ;
+    graphlist:rationale "The 1989 debut album of De La Soul, selected by the Library of Congress as a 2010 addition to the National Recording Registry."@en ;
+    graphlist:citation </music/hip-hop#citation-3-feet-high-and-rising-1> .
+
+</music/hip-hop#citation-3-feet-high-and-rising-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/3_Feet_High_and_Rising> ;
+    dcterms:title "3 Feet High and Rising - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-enter-the-wu-tang-36-chambers> a graphlist:SelectionEntry ;
+    graphlist:entity </album/enter-the-wu-tang-36-chambers#id> ;
+    graphlist:rationale "The 1993 debut album of the Wu-Tang Clan, selected by the Library of Congress for the National Recording Registry in 2022."@en ;
+    graphlist:citation </music/hip-hop#citation-enter-the-wu-tang-36-chambers-1> .
+
+</music/hip-hop#citation-enter-the-wu-tang-36-chambers-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Enter_the_Wu-Tang_(36_Chambers)> ;
+    dcterms:title "Enter the Wu-Tang (36 Chambers) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-illmatic> a graphlist:SelectionEntry ;
+    graphlist:entity </album/illmatic#id> ;
+    graphlist:rationale "The 1994 debut album of the rapper Nas, selected by the Library of Congress for preservation in the National Recording Registry."@en ;
+    graphlist:citation </music/hip-hop#citation-illmatic-1> .
+
+</music/hip-hop#citation-illmatic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Illmatic> ;
+    dcterms:title "Illmatic - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-ready-to-die> a graphlist:SelectionEntry ;
+    graphlist:entity </album/ready-to-die#id> ;
+    graphlist:rationale "The 1994 debut album of The Notorious B.I.G., added to the National Recording Registry by the Library of Congress in 2024."@en ;
+    graphlist:citation </music/hip-hop#citation-ready-to-die-1> .
+
+</music/hip-hop#citation-ready-to-die-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ready_to_Die> ;
+    dcterms:title "Ready to Die - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-speakerboxxx-the-love-below> a graphlist:SelectionEntry ;
+    graphlist:entity </album/speakerboxxx-the-love-below#id> ;
+    graphlist:rationale "Outkast's album that won Album of the Year and Best Rap Album at the 2004 Grammy Awards, only the second hip-hop album to win the former."@en ;
+    graphlist:citation </music/hip-hop#citation-speakerboxxx-the-love-below-1> .
+
+</music/hip-hop#citation-speakerboxxx-the-love-below-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Speakerboxxx/The_Love_Below> ;
+    dcterms:title "Speakerboxxx/The Love Below - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-straight-outta-compton> a graphlist:SelectionEntry ;
+    graphlist:entity </album/straight-outta-compton#id> ;
+    graphlist:rationale "N.W.A's 1989 debut album, the first rap album inducted into the Grammy Hall of Fame, in 2016, and added to the National Recording Registry in 2017."@en ;
+    graphlist:citation </music/hip-hop#citation-straight-outta-compton-1> .
+
+</music/hip-hop#citation-straight-outta-compton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Straight_Outta_Compton> ;
+    dcterms:title "Straight Outta Compton - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-the-blueprint> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-blueprint#id> ;
+    graphlist:rationale "Jay-Z's 2001 album, selected for the National Recording Registry in 2018 as the first entry created in the 21st century."@en ;
+    graphlist:citation </music/hip-hop#citation-the-blueprint-1> .
+
+</music/hip-hop#citation-the-blueprint-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Blueprint> ;
+    dcterms:title "The Blueprint - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-the-chronic> a graphlist:SelectionEntry ;
+    graphlist:entity </album/the-chronic#id> ;
+    graphlist:rationale "The debut studio album of the rapper and producer Dr. Dre, selected by the Library of Congress for the National Recording Registry in 2019."@en ;
+    graphlist:citation </music/hip-hop#citation-the-chronic-1> .
+
+</music/hip-hop#citation-the-chronic-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Chronic> ;
+    dcterms:title "The Chronic - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/hip-hop#entry-to-pimp-a-butterfly> a graphlist:SelectionEntry ;
+    graphlist:entity </album/to-pimp-a-butterfly#id> ;
+    graphlist:rationale "Kendrick Lamar's third studio album, which won Best Rap Album at the 2016 Grammy Awards and was nominated for Album of the Year."@en ;
+    graphlist:citation </music/hip-hop#citation-to-pimp-a-butterfly-1> .
+
+</music/hip-hop#citation-to-pimp-a-butterfly-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/To_Pimp_a_Butterfly> ;
+    dcterms:title "To Pimp a Butterfly - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

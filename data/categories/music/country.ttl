@@ -1,0 +1,124 @@
+</music/country#id> a graphlist:Category ;
+    skos:prefLabel "Country Albums"@en ;
+    schema:description "Country albums that won Grammy or Country Music Association awards or were chosen for the National Recording Registry."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q83440> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/country#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/country#id> ;
+    graphlist:inclusionCriteria "Albums in country music that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/country#entry-at-folsom-prison> ,
+                 </music/country#entry-coat-of-many-colors> ,
+                 </music/country#entry-cowboy-carter> ,
+                 </music/country#entry-fearless> ,
+                 </music/country#entry-golden-hour> ,
+                 </music/country#entry-gunfighter-ballads-and-trail-songs> ,
+                 </music/country#entry-modern-sounds-in-country-and-western-music> ,
+                 </music/country#entry-red-headed-stranger> ,
+                 </music/country#entry-traveller> ,
+                 </music/country#entry-wide-open-spaces> .
+
+</music/country#entry-at-folsom-prison> a graphlist:SelectionEntry ;
+    graphlist:entity </album/at-folsom-prison#id> ;
+    graphlist:rationale "Johnny Cash's first live album, which won the Grammy for Best Album Notes in 1969, while \"Folsom Prison Blues\" won Best Country Vocal Performance, Male."@en ;
+    graphlist:citation </music/country#citation-at-folsom-prison-1> .
+
+</music/country#citation-at-folsom-prison-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/At_Folsom_Prison> ;
+    dcterms:title "At Folsom Prison - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-coat-of-many-colors> a graphlist:SelectionEntry ;
+    graphlist:entity </album/coat-of-many-colors#id> ;
+    graphlist:rationale "Dolly Parton's eighth studio album, inducted into the National Recording Registry in 2011."@en ;
+    graphlist:citation </music/country#citation-coat-of-many-colors-1> .
+
+</music/country#citation-coat-of-many-colors-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Coat_of_Many_Colors> ;
+    dcterms:title "Coat of Many Colors - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-cowboy-carter> a graphlist:SelectionEntry ;
+    graphlist:entity </album/cowboy-carter#id> ;
+    graphlist:rationale "Beyoncé's eighth studio album, which won Album of the Year and Best Country Album at the 67th Grammy Awards, where she became the first Black artist to win the latter."@en ;
+    graphlist:citation </music/country#citation-cowboy-carter-1> .
+
+</music/country#citation-cowboy-carter-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cowboy_Carter> ;
+    dcterms:title "Cowboy Carter - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-fearless> a graphlist:SelectionEntry ;
+    graphlist:entity </album/fearless#id> ;
+    graphlist:rationale "Taylor Swift's second studio album, which won Album of the Year at the Country Music Association and Academy of Country Music Awards in 2009, and Album of the Year and Best Country Album at the Grammy Awards in 2010."@en ;
+    graphlist:citation </music/country#citation-fearless-1> .
+
+</music/country#citation-fearless-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fearless_(Taylor_Swift_album)> ;
+    dcterms:title "Fearless (Taylor Swift album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-golden-hour> a graphlist:SelectionEntry ;
+    graphlist:entity </album/golden-hour#id> ;
+    graphlist:rationale "Kacey Musgraves's 2018 album, which won Album of the Year and Best Country Album at the 61st Grammy Awards and Album of the Year at the Country Music Association Awards."@en ;
+    graphlist:citation </music/country#citation-golden-hour-1> .
+
+</music/country#citation-golden-hour-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Golden_Hour_(Kacey_Musgraves_album)> ;
+    dcterms:title "Golden Hour (Kacey Musgraves album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-gunfighter-ballads-and-trail-songs> a graphlist:SelectionEntry ;
+    graphlist:entity </album/gunfighter-ballads-and-trail-songs#id> ;
+    graphlist:rationale "Marty Robbins's 1959 album, selected for preservation in the National Recording Registry by the Library of Congress in 2017."@en ;
+    graphlist:citation </music/country#citation-gunfighter-ballads-and-trail-songs-1> .
+
+</music/country#citation-gunfighter-ballads-and-trail-songs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gunfighter_Ballads_and_Trail_Songs> ;
+    dcterms:title "Gunfighter Ballads and Trail Songs - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-modern-sounds-in-country-and-western-music> a graphlist:SelectionEntry ;
+    graphlist:entity </album/modern-sounds-in-country-and-western-music#id> ;
+    graphlist:rationale "A studio album by the singer and pianist Ray Charles, selected by the Library of Congress for preservation in the National Recording Registry in 2026."@en ;
+    graphlist:citation </music/country#citation-modern-sounds-in-country-and-western-music-1> .
+
+</music/country#citation-modern-sounds-in-country-and-western-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Modern_Sounds_in_Country_and_Western_Music> ;
+    dcterms:title "Modern Sounds in Country and Western Music - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-red-headed-stranger> a graphlist:SelectionEntry ;
+    graphlist:entity </album/red-headed-stranger#id> ;
+    graphlist:rationale "Willie Nelson's 1975 outlaw country album, inducted into the National Recording Registry in 2010."@en ;
+    graphlist:citation </music/country#citation-red-headed-stranger-1> .
+
+</music/country#citation-red-headed-stranger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Red_Headed_Stranger> ;
+    dcterms:title "Red Headed Stranger - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-traveller> a graphlist:SelectionEntry ;
+    graphlist:entity </album/traveller#id> ;
+    graphlist:rationale "Chris Stapleton's debut solo album, named Album of the Year at the Country Music Association Awards and the Academy of Country Music Awards, and winner of Best Country Album at the 58th Grammy Awards."@en ;
+    graphlist:citation </music/country#citation-traveller-1> .
+
+</music/country#citation-traveller-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Traveller_(Chris_Stapleton_album)> ;
+    dcterms:title "Traveller (Chris Stapleton album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/country#entry-wide-open-spaces> a graphlist:SelectionEntry ;
+    graphlist:entity </album/wide-open-spaces#id> ;
+    graphlist:rationale "The major label debut of the Dixie Chicks, selected for preservation in the National Recording Registry by the Library of Congress in 2024."@en ;
+    graphlist:citation </music/country#citation-wide-open-spaces-1> .
+
+</music/country#citation-wide-open-spaces-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wide_Open_Spaces_(album)> ;
+    dcterms:title "Wide Open Spaces (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

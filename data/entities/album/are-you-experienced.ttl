@@ -1,0 +1,3 @@
+</album/are-you-experienced#id> a schema:MusicAlbum ;
+    schema:name "Are You Experienced"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q640397> .

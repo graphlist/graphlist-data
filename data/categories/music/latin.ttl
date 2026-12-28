@@ -1,0 +1,102 @@
+</music/latin#id> a graphlist:Category ;
+    skos:prefLabel "Latin Albums"@en ;
+    schema:description "Latin albums that won the Latin Grammy for Album of the Year or other major awards, from Buena Vista Social Club to Bad Bunny."@en ;
+    graphlist:topic </music#id> ;
+    graphlist:group "By genre"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q18345375> ;
+    graphlist:memberType schema:MusicAlbum .
+
+</music/latin#selection> a graphlist:Selection ;
+    graphlist:forCategory </music/latin#id> ;
+    graphlist:inclusionCriteria "Albums in Latin music, in Spanish or by Latin American and Latino artists, that won major music awards (such as the Grammy Awards, the Latin Grammy Awards or the Mercury Prize) or were chosen for the Grammy Hall of Fame or the Library of Congress National Recording Registry, as stated in independent sources. One album per artist."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </music/latin#entry-amor-prohibido> ,
+                 </music/latin#entry-buena-vista-social-club> ,
+                 </music/latin#entry-debi-tirar-mas-fotos> ,
+                 </music/latin#entry-el-mal-querer> ,
+                 </music/latin#entry-fijacion-oral-vol-1> ,
+                 </music/latin#entry-la-llave-de-mi-corazon> ,
+                 </music/latin#entry-los-de-atras-vienen-conmigo> ,
+                 </music/latin#entry-supernatural> .
+
+</music/latin#entry-amor-prohibido> a graphlist:SelectionEntry ;
+    graphlist:entity </album/amor-prohibido#id> ;
+    graphlist:rationale "Selena's 1994 album, which won the Lo Nuestro Award for Best Regional Mexican Album and was inducted into the Grammy Hall of Fame in 2026."@en ;
+    graphlist:citation </music/latin#citation-amor-prohibido-1> .
+
+</music/latin#citation-amor-prohibido-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amor_Prohibido> ;
+    dcterms:title "Amor Prohibido - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-buena-vista-social-club> a graphlist:SelectionEntry ;
+    graphlist:entity </album/buena-vista-social-club#id> ;
+    graphlist:rationale "The only studio album by the Cuban ensemble Buena Vista Social Club, selected in 2022 for preservation in the National Recording Registry."@en ;
+    graphlist:citation </music/latin#citation-buena-vista-social-club-1> .
+
+</music/latin#citation-buena-vista-social-club-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)> ;
+    dcterms:title "Buena Vista Social Club (album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-debi-tirar-mas-fotos> a graphlist:SelectionEntry ;
+    graphlist:entity </album/debi-tirar-mas-fotos#id> ;
+    graphlist:rationale "Bad Bunny's album that won five Latin Grammy Awards, including Album of the Year, and became the first album to win Album of the Year at both the Grammys and Latin Grammys."@en ;
+    graphlist:citation </music/latin#citation-debi-tirar-mas-fotos-1> .
+
+</music/latin#citation-debi-tirar-mas-fotos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deb%C3%AD_Tirar_M%C3%A1s_Fotos> ;
+    dcterms:title "Debí Tirar Más Fotos - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-el-mal-querer> a graphlist:SelectionEntry ;
+    graphlist:entity </album/el-mal-querer#id> ;
+    graphlist:rationale "Rosalía's second studio album, which won Album of the Year at the Latin Grammy Awards and the Grammy Award for Best Latin Rock, Urban or Alternative Album."@en ;
+    graphlist:citation </music/latin#citation-el-mal-querer-1> .
+
+</music/latin#citation-el-mal-querer-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/El_mal_querer> ;
+    dcterms:title "El mal querer - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-fijacion-oral-vol-1> a graphlist:SelectionEntry ;
+    graphlist:entity </album/fijacion-oral-vol-1#id> ;
+    graphlist:rationale "Shakira's sixth studio album, which won Album of the Year at the 7th Latin Grammy Awards, the first by a female artist, and Best Latin Rock/Alternative Album at the Grammy Awards."@en ;
+    graphlist:citation </music/latin#citation-fijacion-oral-vol-1-1> .
+
+</music/latin#citation-fijacion-oral-vol-1-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fijaci%C3%B3n_Oral,_Vol._1> ;
+    dcterms:title "Fijación Oral, Vol. 1 - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-la-llave-de-mi-corazon> a graphlist:SelectionEntry ;
+    graphlist:entity </album/la-llave-de-mi-corazon#id> ;
+    graphlist:rationale "Juan Luis Guerra's album that won six awards at the 8th Latin Grammy Awards, including Album of the Year, and a Grammy for Best Traditional Tropical Latin Album."@en ;
+    graphlist:citation </music/latin#citation-la-llave-de-mi-corazon-1> .
+
+</music/latin#citation-la-llave-de-mi-corazon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/La_Llave_de_Mi_Coraz%C3%B3n> ;
+    dcterms:title "La Llave de Mi Corazón - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-los-de-atras-vienen-conmigo> a graphlist:SelectionEntry ;
+    graphlist:entity </album/los-de-atras-vienen-conmigo#id> ;
+    graphlist:rationale "Calle 13's third studio album, which won Best Latin Rock, Alternative or Urban Album at the 52nd Grammy Awards and five Latin Grammys, including Album of the Year."@en ;
+    graphlist:citation </music/latin#citation-los-de-atras-vienen-conmigo-1> .
+
+</music/latin#citation-los-de-atras-vienen-conmigo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Los_de_Atr%C3%A1s_Vienen_Conmigo> ;
+    dcterms:title "Los de Atrás Vienen Conmigo - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</music/latin#entry-supernatural> a graphlist:SelectionEntry ;
+    graphlist:entity </album/supernatural#id> ;
+    graphlist:rationale "Santana's 1999 album, which won nine Grammy Awards at the 2000 ceremony and three Latin Grammy Awards, and was inducted into the Grammy Hall of Fame in 2025."@en ;
+    graphlist:citation </music/latin#citation-supernatural-1> .
+
+</music/latin#citation-supernatural-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Supernatural_(Santana_album)> ;
+    dcterms:title "Supernatural (Santana album) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

@@ -1,0 +1,3 @@
+</album/the-suburbs#id> a schema:MusicAlbum ;
+    schema:name "The Suburbs"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1575638> .

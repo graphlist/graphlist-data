@@ -1,0 +1,3 @@
+</album/channel-orange#id> a schema:MusicAlbum ;
+    schema:name "Channel Orange"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q402035> .
