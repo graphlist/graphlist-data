@@ -1,0 +1,89 @@
+</podcasts/fiction-and-audio-drama#id> a graphlist:Category ;
+    skos:prefLabel "Fiction and Audio Drama Podcasts"@en ;
+    schema:description "Audio drama and fiction podcasts that won the Ambies or the British Podcast Awards, from horror series to experimental fiction."@en ;
+    graphlist:topic </podcasts#id> ;
+    graphlist:group "Fiction and comedy"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q105885059> ;
+    graphlist:memberType schema:PodcastSeries .
+
+</podcasts/fiction-and-audio-drama#selection> a graphlist:Selection ;
+    graphlist:forCategory </podcasts/fiction-and-audio-drama#id> ;
+    graphlist:inclusionCriteria "Fiction and audio drama podcasts that won a major podcast award (the Peabody Awards, the Ambies, the British Podcast Awards, the iHeartRadio Podcast Awards or the Pulitzer Prize for Audio Reporting), as stated in independent sources. Wins only, never nominations."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </podcasts/fiction-and-audio-drama#entry-blood-ties> ,
+                 </podcasts/fiction-and-audio-drama#entry-imaginary-advice> ,
+                 </podcasts/fiction-and-audio-drama#entry-the-left-right-game> ,
+                 </podcasts/fiction-and-audio-drama#entry-the-magnus-archives> ,
+                 </podcasts/fiction-and-audio-drama#entry-what-happened-in-skinner> .
+
+</podcasts/fiction-and-audio-drama#entry-blood-ties> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/blood-ties#id> ;
+    graphlist:rationale "A fictional crime podcast by Wondery starring Josh Gad and Gillian Jacobs, whose second season won Best Fiction Podcast at the Ambies in 2021."@en ;
+    graphlist:citation </podcasts/fiction-and-audio-drama#citation-blood-ties-1> , </podcasts/fiction-and-audio-drama#citation-blood-ties-2> .
+
+</podcasts/fiction-and-audio-drama#citation-blood-ties-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blood_Ties_(podcast)> ;
+    dcterms:title "Blood Ties (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#citation-blood-ties-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#entry-imaginary-advice> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/imaginary-advice#id> ;
+    graphlist:rationale "An experimental audio fiction podcast by Ross Sutherland, which won Best Fiction Podcast at the British Podcast Awards in 2018."@en ;
+    graphlist:citation </podcasts/fiction-and-audio-drama#citation-imaginary-advice-1> , </podcasts/fiction-and-audio-drama#citation-imaginary-advice-2> .
+
+</podcasts/fiction-and-audio-drama#citation-imaginary-advice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Imaginary_Advice> ;
+    dcterms:title "Imaginary Advice - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#citation-imaginary-advice-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/British_Podcast_Awards> ;
+    dcterms:title "British Podcast Awards - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#entry-the-left-right-game> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/the-left-right-game#id> ;
+    graphlist:rationale "A 2020 science fiction horror podcast written by Jack Anderson, which won Best Production and Sound Design and Best Performer in Audio Fiction at the Ambies in 2021."@en ;
+    graphlist:citation </podcasts/fiction-and-audio-drama#citation-the-left-right-game-1> , </podcasts/fiction-and-audio-drama#citation-the-left-right-game-2> .
+
+</podcasts/fiction-and-audio-drama#citation-the-left-right-game-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Left_Right_Game> ;
+    dcterms:title "The Left Right Game - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#citation-the-left-right-game-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#entry-the-magnus-archives> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/the-magnus-archives#id> ;
+    graphlist:rationale "A supernatural horror fiction podcast written by Jonathan Sims and distributed by Rusty Quill, the recipient of several podcast awards."@en ;
+    graphlist:citation </podcasts/fiction-and-audio-drama#citation-the-magnus-archives-1> .
+
+</podcasts/fiction-and-audio-drama#citation-the-magnus-archives-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Magnus_Archives> ;
+    dcterms:title "The Magnus Archives - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#entry-what-happened-in-skinner> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/what-happened-in-skinner#id> ;
+    graphlist:rationale "A horror fiction podcast and alternate reality game created by Aaron Blanton and Katrina Braun, which won Best Indie Podcast at the Ambies in 2025."@en ;
+    graphlist:citation </podcasts/fiction-and-audio-drama#citation-what-happened-in-skinner-1> , </podcasts/fiction-and-audio-drama#citation-what-happened-in-skinner-2> .
+
+</podcasts/fiction-and-audio-drama#citation-what-happened-in-skinner-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/What_Happened_in_Skinner> ;
+    dcterms:title "What Happened in Skinner - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/fiction-and-audio-drama#citation-what-happened-in-skinner-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

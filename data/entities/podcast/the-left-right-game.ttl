@@ -1,0 +1,3 @@
+</podcast/the-left-right-game#id> a schema:PodcastSeries ;
+    schema:name "The Left Right Game"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96409430> .

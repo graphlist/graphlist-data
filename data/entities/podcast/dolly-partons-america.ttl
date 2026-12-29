@@ -1,0 +1,3 @@
+</podcast/dolly-partons-america#id> a schema:PodcastSeries ;
+    schema:name "Dolly Parton's America"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q85757320> .

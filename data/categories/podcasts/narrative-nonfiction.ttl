@@ -1,0 +1,211 @@
+</podcasts/narrative-nonfiction#id> a graphlist:Category ;
+    skos:prefLabel "Narrative Nonfiction Podcasts"@en ;
+    schema:description "Documentary and investigative podcasts that won the Peabody, the Ambies or the Pulitzer, from Serial and S-Town to In the Dark."@en ;
+    graphlist:topic </podcasts#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q106625419> , <http://www.wikidata.org/entity/Q105012024> ;
+    graphlist:memberType schema:PodcastSeries .
+
+</podcasts/narrative-nonfiction#selection> a graphlist:Selection ;
+    graphlist:forCategory </podcasts/narrative-nonfiction#id> ;
+    graphlist:inclusionCriteria "Documentary, investigative and true crime podcasts that won a major podcast award (the Peabody Awards, the Ambies, the British Podcast Awards, the iHeartRadio Podcast Awards or the Pulitzer Prize for Audio Reporting), as stated in independent sources. Wins only, never nominations."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </podcasts/narrative-nonfiction#entry-believed> ,
+                 </podcasts/narrative-nonfiction#entry-dolly-partons-america> ,
+                 </podcasts/narrative-nonfiction#entry-dr-death> ,
+                 </podcasts/narrative-nonfiction#entry-dying-for-sex> ,
+                 </podcasts/narrative-nonfiction#entry-floodlines> ,
+                 </podcasts/narrative-nonfiction#entry-im-not-a-monster> ,
+                 </podcasts/narrative-nonfiction#entry-in-the-dark> ,
+                 </podcasts/narrative-nonfiction#entry-s-town> ,
+                 </podcasts/narrative-nonfiction#entry-serial> ,
+                 </podcasts/narrative-nonfiction#entry-the-dropout> ,
+                 </podcasts/narrative-nonfiction#entry-the-promise> ,
+                 </podcasts/narrative-nonfiction#entry-the-retrievals> .
+
+</podcasts/narrative-nonfiction#entry-believed> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/believed#id> ;
+    graphlist:rationale "A documentary miniseries podcast produced by NPR, which won a Peabody Award in 2018 for exploring the Larry Nassar scandal from the survivors' point of view."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-believed-1> , </podcasts/narrative-nonfiction#citation-believed-2> .
+
+</podcasts/narrative-nonfiction#citation-believed-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Believed_(podcast)> ;
+    dcterms:title "Believed (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-believed-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2010%E2%80%932019)> ;
+    dcterms:title "List of Peabody Award winners (2010–2019) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-dolly-partons-america> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/dolly-partons-america#id> ;
+    graphlist:rationale "A 2019 nine-part nonfiction podcast hosted by Jad Abumrad and produced at WNYC Studios about Dolly Parton's career, which won a Peabody Award in 2019."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-dolly-partons-america-1> , </podcasts/narrative-nonfiction#citation-dolly-partons-america-2> .
+
+</podcasts/narrative-nonfiction#citation-dolly-partons-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dolly_Parton's_America> ;
+    dcterms:title "Dolly Parton's America - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-dolly-partons-america-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2010%E2%80%932019)> ;
+    dcterms:title "List of Peabody Award winners (2010–2019) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-dr-death> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/dr-death#id> ;
+    graphlist:rationale "A podcast by Wondery and Audible about cases of medical malpractice, which won Best True Crime Podcast at the Ambies in 2021."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-dr-death-1> , </podcasts/narrative-nonfiction#citation-dr-death-2> .
+
+</podcasts/narrative-nonfiction#citation-dr-death-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dr._Death_(podcast)> ;
+    dcterms:title "Dr. Death (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-dr-death-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-dying-for-sex> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/dying-for-sex#id> ;
+    graphlist:rationale "A podcast presented by Molly Kochan and Nikki Boyer, which won Podcast of the Year at the Ambies in 2021."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-dying-for-sex-1> , </podcasts/narrative-nonfiction#citation-dying-for-sex-2> .
+
+</podcasts/narrative-nonfiction#citation-dying-for-sex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dying_for_Sex_(podcast)> ;
+    dcterms:title "Dying for Sex (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-dying-for-sex-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-floodlines> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/floodlines#id> ;
+    graphlist:rationale "An eight-part podcast miniseries about Hurricane Katrina hosted by Vann R. Newkirk II and produced by The Atlantic, which won a Peabody Award in 2020."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-floodlines-1> , </podcasts/narrative-nonfiction#citation-floodlines-2> .
+
+</podcasts/narrative-nonfiction#citation-floodlines-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Floodlines> ;
+    dcterms:title "Floodlines - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-floodlines-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-im-not-a-monster> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/im-not-a-monster#id> ;
+    graphlist:rationale "A BBC Sounds documentary podcast produced by BBC Panorama and PBS Frontline, which won Best Documentary Podcast at the Ambies in 2021."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-im-not-a-monster-1> , </podcasts/narrative-nonfiction#citation-im-not-a-monster-2> .
+
+</podcasts/narrative-nonfiction#citation-im-not-a-monster-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/I'm_Not_A_Monster> ;
+    dcterms:title "I'm Not A Monster - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-im-not-a-monster-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-in-the-dark> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/in-the-dark#id> ;
+    graphlist:rationale "An investigative journalism podcast hosted by Madeleine Baran, which won Peabody Awards in 2016, 2019 and 2024 and the Pulitzer Prize for Audio Reporting in 2025."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-in-the-dark-1> , </podcasts/narrative-nonfiction#citation-in-the-dark-2> , </podcasts/narrative-nonfiction#citation-in-the-dark-3> , </podcasts/narrative-nonfiction#citation-in-the-dark-4> .
+
+</podcasts/narrative-nonfiction#citation-in-the-dark-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/In_the_Dark_(podcast)> ;
+    dcterms:title "In the Dark (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-in-the-dark-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2010%E2%80%932019)> ;
+    dcterms:title "List of Peabody Award winners (2010–2019) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-in-the-dark-3> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-in-the-dark-4> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Audio_Reporting> ;
+    dcterms:title "Pulitzer Prize for Audio Reporting - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-s-town> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/s-town#id> ;
+    graphlist:rationale "An investigative journalism podcast hosted by Brian Reed and created by the producers of Serial and This American Life, which won a Peabody Award in 2017."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-s-town-1> , </podcasts/narrative-nonfiction#citation-s-town-2> .
+
+</podcasts/narrative-nonfiction#citation-s-town-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/S-Town> ;
+    dcterms:title "S-Town - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-s-town-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2010%E2%80%932019)> ;
+    dcterms:title "List of Peabody Award winners (2010–2019) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-serial> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/serial#id> ;
+    graphlist:rationale "An investigative journalism podcast hosted by Sarah Koenig, which won a Peabody Award in April 2015 for its innovative telling of a long-form nonfiction story."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-serial-1> .
+
+</podcasts/narrative-nonfiction#citation-serial-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Serial_(podcast)> ;
+    dcterms:title "Serial (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-the-dropout> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/the-dropout#id> ;
+    graphlist:rationale "A true crime podcast hosted by Rebecca Jarvis about Elizabeth Holmes and Theranos, produced by ABC News, which won Podcast of the Year at the iHeartRadio Podcast Awards in 2020."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-the-dropout-1> , </podcasts/narrative-nonfiction#citation-the-dropout-2> .
+
+</podcasts/narrative-nonfiction#citation-the-dropout-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Dropout_(podcast)> ;
+    dcterms:title "The Dropout (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-the-dropout-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IHeartRadio_Podcast_Awards> ;
+    dcterms:title "iHeartRadio Podcast Awards - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-the-promise> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/the-promise#id> ;
+    graphlist:rationale "A podcast produced by Nashville Public Radio, whose second season, on Nashville's fight against desegregation, won a Peabody Award in 2020."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-the-promise-1> , </podcasts/narrative-nonfiction#citation-the-promise-2> .
+
+</podcasts/narrative-nonfiction#citation-the-promise-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Promise_(podcast)> ;
+    dcterms:title "The Promise (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-the-promise-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#entry-the-retrievals> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/the-retrievals#id> ;
+    graphlist:rationale "A podcast by Serial Productions and The New York Times hosted by Susan Burton, which won a Peabody Award in 2023."@en ;
+    graphlist:citation </podcasts/narrative-nonfiction#citation-the-retrievals-1> , </podcasts/narrative-nonfiction#citation-the-retrievals-2> .
+
+</podcasts/narrative-nonfiction#citation-the-retrievals-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Retrievals> ;
+    dcterms:title "The Retrievals - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/narrative-nonfiction#citation-the-retrievals-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

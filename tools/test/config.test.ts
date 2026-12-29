@@ -19,9 +19,9 @@ describe('config', () => {
     expect(prefixBlock(cfg)).toContain('@prefix graphlist: <https://graphlist.net/ontology#> .');
   });
 
-  it('has a config-driven facts box for album, board-game, play, place and university, each fetching what it shows', async () => {
+  it('has a config-driven facts box for album, board-game, play, place, podcast and university, each fetching what it shows', async () => {
     const cfg = await loadConfig(configPath);
-    expect(Object.keys(cfg.facts ?? {}).sort()).toEqual(['album', 'board-game', 'place', 'play', 'university']);
+    expect(Object.keys(cfg.facts ?? {}).sort()).toEqual(['album', 'board-game', 'place', 'play', 'podcast', 'university']);
     expect(cfg.topics).toContain('theater');
     expect(cfg.facts!.place!.geo).toBe('P625');
   });

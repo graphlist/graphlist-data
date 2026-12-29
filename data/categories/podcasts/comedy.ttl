@@ -1,0 +1,89 @@
+</podcasts/comedy#id> a graphlist:Category ;
+    skos:prefLabel "Comedy Podcasts"@en ;
+    schema:description "Comedy podcasts that won the Ambies, the British Podcast Awards or the Chortle Awards, from Conan O'Brien to No Such Thing as a Fish."@en ;
+    graphlist:topic </podcasts#id> ;
+    graphlist:group "Fiction and comedy"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q105011645> ;
+    graphlist:memberType schema:PodcastSeries .
+
+</podcasts/comedy#selection> a graphlist:Selection ;
+    graphlist:forCategory </podcasts/comedy#id> ;
+    graphlist:inclusionCriteria "Comedy podcasts that won a major podcast award (the Peabody Awards, the Ambies, the British Podcast Awards, the iHeartRadio Podcast Awards the Chortle Awards or the Pulitzer Prize for Audio Reporting), as stated in independent sources. Wins only, never nominations."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </podcasts/comedy#entry-beef-and-dairy-network-podcast> ,
+                 </podcasts/comedy#entry-conan-obrien-needs-a-friend> ,
+                 </podcasts/comedy#entry-las-culturistas> ,
+                 </podcasts/comedy#entry-my-dad-wrote-a-porno> ,
+                 </podcasts/comedy#entry-no-such-thing-as-a-fish> .
+
+</podcasts/comedy#entry-beef-and-dairy-network-podcast> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/beef-and-dairy-network-podcast#id> ;
+    graphlist:rationale "A monthly comedy podcast written, produced and hosted by the comedian Benjamin Partridge, which won Best Comedy Podcast at the British Podcast Awards in 2017 and 2018."@en ;
+    graphlist:citation </podcasts/comedy#citation-beef-and-dairy-network-podcast-1> , </podcasts/comedy#citation-beef-and-dairy-network-podcast-2> .
+
+</podcasts/comedy#citation-beef-and-dairy-network-podcast-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beef_and_Dairy_Network_Podcast> ;
+    dcterms:title "Beef and Dairy Network Podcast - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#citation-beef-and-dairy-network-podcast-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/British_Podcast_Awards> ;
+    dcterms:title "British Podcast Awards - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#entry-conan-obrien-needs-a-friend> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/conan-obrien-needs-a-friend#id> ;
+    graphlist:rationale "A weekly podcast hosted by the comedian Conan O'Brien, which won Best Comedy Podcast at the Ambies in 2021 and 2026."@en ;
+    graphlist:citation </podcasts/comedy#citation-conan-obrien-needs-a-friend-1> , </podcasts/comedy#citation-conan-obrien-needs-a-friend-2> .
+
+</podcasts/comedy#citation-conan-obrien-needs-a-friend-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Conan_O'Brien_Needs_a_Friend> ;
+    dcterms:title "Conan O'Brien Needs a Friend - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#citation-conan-obrien-needs-a-friend-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#entry-las-culturistas> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/las-culturistas#id> ;
+    graphlist:rationale "A pop-culture and comedy podcast co-hosted by Bowen Yang and Matt Rogers, which won Best Comedy Podcast at the Ambies in 2025."@en ;
+    graphlist:citation </podcasts/comedy#citation-las-culturistas-1> , </podcasts/comedy#citation-las-culturistas-2> .
+
+</podcasts/comedy#citation-las-culturistas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Las_Culturistas> ;
+    dcterms:title "Las Culturistas - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#citation-las-culturistas-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ambies> ;
+    dcterms:title "Ambies - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#entry-my-dad-wrote-a-porno> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/my-dad-wrote-a-porno#id> ;
+    graphlist:rationale "A British comedy podcast hosted by Jamie Morton, James Cooper and Alice Levine, which won the Podcast Champion award at the British Podcast Awards in 2019."@en ;
+    graphlist:citation </podcasts/comedy#citation-my-dad-wrote-a-porno-1> , </podcasts/comedy#citation-my-dad-wrote-a-porno-2> .
+
+</podcasts/comedy#citation-my-dad-wrote-a-porno-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/My_Dad_Wrote_a_Porno> ;
+    dcterms:title "My Dad Wrote a Porno - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#citation-my-dad-wrote-a-porno-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/British_Podcast_Awards> ;
+    dcterms:title "British Podcast Awards - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/comedy#entry-no-such-thing-as-a-fish> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/no-such-thing-as-a-fish#id> ;
+    graphlist:rationale "A weekly British podcast presented by the researchers behind the BBC Two panel game QI, which won the \"Internet Award\" in the Chortle Awards in 2015 and 2016."@en ;
+    graphlist:citation </podcasts/comedy#citation-no-such-thing-as-a-fish-1> .
+
+</podcasts/comedy#citation-no-such-thing-as-a-fish-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/No_Such_Thing_as_a_Fish> ;
+    dcterms:title "No Such Thing as a Fish - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

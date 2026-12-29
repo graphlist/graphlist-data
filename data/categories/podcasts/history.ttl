@@ -1,0 +1,95 @@
+</podcasts/history#id> a graphlist:Category ;
+    skos:prefLabel "History Podcasts"@en ;
+    schema:description "History podcasts that won the Peabody Awards or the iHeartRadio Podcast Awards, from Watergate to the AIDS epidemic."@en ;
+    graphlist:topic </podcasts#id> ;
+    graphlist:group "Nonfiction"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q105011823> ;
+    skos:related </podcasts/narrative-nonfiction#id> ;
+    graphlist:memberType schema:PodcastSeries .
+
+</podcasts/history#selection> a graphlist:Selection ;
+    graphlist:forCategory </podcasts/history#id> ;
+    graphlist:inclusionCriteria "History podcasts that won a major podcast award (the Peabody Awards, the Ambies, the British Podcast Awards, the iHeartRadio Podcast Awards or the Pulitzer Prize for Audio Reporting), as stated in independent sources. Wins only, never nominations."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </podcasts/history#entry-blindspot> ,
+                 </podcasts/history#entry-buried-truths> ,
+                 </podcasts/history#entry-fela-kuti-fear-no-man> ,
+                 </podcasts/history#entry-slow-burn> ,
+                 </podcasts/history#entry-throughline> .
+
+</podcasts/history#entry-blindspot> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/blindspot#id> ;
+    graphlist:rationale "A podcast hosted by Kala Lea and produced by WNYC Studios, which won a Peabody Award in 2024 for \"The Plague in the Shadows\", on the early years of the AIDS epidemic."@en ;
+    graphlist:citation </podcasts/history#citation-blindspot-1> , </podcasts/history#citation-blindspot-2> .
+
+</podcasts/history#citation-blindspot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Blindspot_(podcast)> ;
+    dcterms:title "Blindspot (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#citation-blindspot-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#entry-buried-truths> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/buried-truths#id> ;
+    graphlist:rationale "A history podcast hosted by Hank Klibanoff and produced by WABE in Atlanta, which won a Peabody Award in 2018 for its exploration of voter suppression in Georgia in 1948."@en ;
+    graphlist:citation </podcasts/history#citation-buried-truths-1> , </podcasts/history#citation-buried-truths-2> .
+
+</podcasts/history#citation-buried-truths-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Buried_Truths> ;
+    dcterms:title "Buried Truths - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#citation-buried-truths-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2010%E2%80%932019)> ;
+    dcterms:title "List of Peabody Award winners (2010–2019) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#entry-fela-kuti-fear-no-man> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/fela-kuti-fear-no-man#id> ;
+    graphlist:rationale "A twelve-episode podcast series about the life, music and political activism of the Nigerian musician Fela Kuti, which won a Peabody Award in 2025."@en ;
+    graphlist:citation </podcasts/history#citation-fela-kuti-fear-no-man-1> , </podcasts/history#citation-fela-kuti-fear-no-man-2> .
+
+</podcasts/history#citation-fela-kuti-fear-no-man-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fela_Kuti:_Fear_No_Man> ;
+    dcterms:title "Fela Kuti: Fear No Man - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#citation-fela-kuti-fear-no-man-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#entry-slow-burn> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/slow-burn#id> ;
+    graphlist:rationale "A narrative podcast produced by Slate Plus, whose first season, about the Watergate scandal, won Podcast of the Year at the iHeartRadio Podcast Awards in 2019."@en ;
+    graphlist:citation </podcasts/history#citation-slow-burn-1> , </podcasts/history#citation-slow-burn-2> .
+
+</podcasts/history#citation-slow-burn-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Slow_Burn_(podcast)> ;
+    dcterms:title "Slow Burn (podcast) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#citation-slow-burn-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IHeartRadio_Podcast_Awards> ;
+    dcterms:title "iHeartRadio Podcast Awards - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#entry-throughline> a graphlist:SelectionEntry ;
+    graphlist:entity </podcast/throughline#id> ;
+    graphlist:rationale "A historical podcast and radio program from NPR, which won a Peabody Award in 2021 for \"Afghanistan: The Center of the World\"."@en ;
+    graphlist:citation </podcasts/history#citation-throughline-1> , </podcasts/history#citation-throughline-2> .
+
+</podcasts/history#citation-throughline-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Throughline> ;
+    dcterms:title "Throughline - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</podcasts/history#citation-throughline-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/List_of_Peabody_Award_winners_(2020%E2%80%932029)> ;
+    dcterms:title "List of Peabody Award winners (2020–2029) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

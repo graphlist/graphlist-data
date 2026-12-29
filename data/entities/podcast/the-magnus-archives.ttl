@@ -1,0 +1,3 @@
+</podcast/the-magnus-archives#id> a schema:PodcastSeries ;
+    schema:name "The Magnus Archives"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q73747562> .
