@@ -1,0 +1,3 @@
+</place/museum-of-science-and-industry#id> a schema:Place, schema:Museum ;
+    schema:name "Griffin Museum of Science and Industry"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1414079> .

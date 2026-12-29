@@ -1,0 +1,136 @@
+</places/ancient-sites#id> a graphlist:Category ;
+    skos:prefLabel "Ancient Sites"@en ;
+    schema:description "Ancient cities, temples and monuments, from the pyramids of Giza and Pompeii to Göbekli Tepe and Teotihuacan."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Culture and history"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q839954> ;
+    skos:related </places/cultural-world-heritage-sites#id> ;
+    graphlist:memberType schema:Place .
+
+</places/ancient-sites#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/ancient-sites#id> ;
+    graphlist:inclusionCriteria "Ancient cities, temples and monuments recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/ancient-sites#entry-baalbek> ,
+                 </places/ancient-sites#entry-colosseum> ,
+                 </places/ancient-sites#entry-delphi> ,
+                 </places/ancient-sites#entry-ephesus> ,
+                 </places/ancient-sites#entry-giza-pyramid-complex> ,
+                 </places/ancient-sites#entry-gobekli-tepe> ,
+                 </places/ancient-sites#entry-knossos> ,
+                 </places/ancient-sites#entry-machu-picchu> ,
+                 </places/ancient-sites#entry-pompeii> ,
+                 </places/ancient-sites#entry-teotihuacan> ,
+                 </places/ancient-sites#entry-terracotta-army> .
+
+</places/ancient-sites#entry-baalbek> a graphlist:SelectionEntry ;
+    graphlist:entity </place/baalbek#id> ;
+    graphlist:rationale "A city in Lebanon known for the ruins of the Roman temple complex, including the Temple of Bacchus and the Temple of Jupiter, inscribed in 1984 as a UNESCO World Heritage site."@en ;
+    graphlist:citation </places/ancient-sites#citation-baalbek-1> .
+
+</places/ancient-sites#citation-baalbek-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Baalbek> ;
+    dcterms:title "Baalbek - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-colosseum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/colosseum#id> ;
+    graphlist:rationale "An elliptical amphitheatre in the centre of Rome, just east of the Roman Forum, a renowned symbol of Imperial Rome."@en ;
+    graphlist:citation </places/ancient-sites#citation-colosseum-1> .
+
+</places/ancient-sites#citation-colosseum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Colosseum> ;
+    dcterms:title "Colosseum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-delphi> a graphlist:SelectionEntry ;
+    graphlist:entity </place/delphi#id> ;
+    graphlist:rationale "An ancient sacred precinct in central Greece, now an archaeological site recognized by UNESCO as a World Heritage Site."@en ;
+    graphlist:citation </places/ancient-sites#citation-delphi-1> .
+
+</places/ancient-sites#citation-delphi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Delphi> ;
+    dcterms:title "Delphi - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-ephesus> a graphlist:SelectionEntry ;
+    graphlist:entity </place/ephesus#id> ;
+    graphlist:rationale "An ancient Greek city on the coast of Ionia, in present-day Turkey, famous for the nearby Temple of Artemis, one of the Seven Wonders of the Ancient World."@en ;
+    graphlist:citation </places/ancient-sites#citation-ephesus-1> .
+
+</places/ancient-sites#citation-ephesus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ephesus> ;
+    dcterms:title "Ephesus - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-giza-pyramid-complex> a graphlist:SelectionEntry ;
+    graphlist:entity </place/giza-pyramid-complex#id> ;
+    graphlist:rationale "The site of the Great Pyramid, the pyramids of Khafre and Menkaure and the Great Sphinx, part of a UNESCO World Heritage Site inscribed in 1979; the Great Pyramid is the only Ancient Wonder still in existence."@en ;
+    graphlist:citation </places/ancient-sites#citation-giza-pyramid-complex-1> .
+
+</places/ancient-sites#citation-giza-pyramid-complex-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Giza_pyramid_complex> ;
+    dcterms:title "Giza pyramid complex - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-gobekli-tepe> a graphlist:SelectionEntry ;
+    graphlist:entity </place/gobekli-tepe#id> ;
+    graphlist:rationale "A Neolithic archaeological site in Turkey, known for large circular structures with stone pillars that are among the world's oldest known megaliths."@en ;
+    graphlist:citation </places/ancient-sites#citation-gobekli-tepe-1> .
+
+</places/ancient-sites#citation-gobekli-tepe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe> ;
+    dcterms:title "Göbekli Tepe - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-knossos> a graphlist:SelectionEntry ;
+    graphlist:entity </place/knossos#id> ;
+    graphlist:rationale "An archaeological site in Crete, the largest centre of the Minoan civilisation, widely considered Europe's oldest city."@en ;
+    graphlist:citation </places/ancient-sites#citation-knossos-1> .
+
+</places/ancient-sites#citation-knossos-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Knossos> ;
+    dcterms:title "Knossos - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-machu-picchu> a graphlist:SelectionEntry ;
+    graphlist:entity </place/machu-picchu#id> ;
+    graphlist:rationale "A 15th-century Inca citadel on a mountain ridge in southern Peru, built around 1450 and believed to have served as an estate for the Inca emperor Pachacuti."@en ;
+    graphlist:citation </places/ancient-sites#citation-machu-picchu-1> .
+
+</places/ancient-sites#citation-machu-picchu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Machu_Picchu> ;
+    dcterms:title "Machu Picchu - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-pompeii> a graphlist:SelectionEntry ;
+    graphlist:entity </place/pompeii#id> ;
+    graphlist:rationale "A Roman city near Naples, buried under volcanic ash and pumice in the eruption of Mount Vesuvius in 79 AD."@en ;
+    graphlist:citation </places/ancient-sites#citation-pompeii-1> .
+
+</places/ancient-sites#citation-pompeii-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pompeii> ;
+    dcterms:title "Pompeii - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-teotihuacan> a graphlist:SelectionEntry ;
+    graphlist:entity </place/teotihuacan#id> ;
+    graphlist:rationale "An ancient Mesoamerican city in Mexico, established around 100 BCE, which was the largest city in the Americas at its zenith."@en ;
+    graphlist:citation </places/ancient-sites#citation-teotihuacan-1> .
+
+</places/ancient-sites#citation-teotihuacan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Teotihuacan> ;
+    dcterms:title "Teotihuacan - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/ancient-sites#entry-terracotta-army> a graphlist:SelectionEntry ;
+    graphlist:entity </place/terracotta-army#id> ;
+    graphlist:rationale "A collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China, buried with him in 210–209 BC and discovered in 1974."@en ;
+    graphlist:citation </places/ancient-sites#citation-terracotta-army-1> .
+
+</places/ancient-sites#citation-terracotta-army-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Terracotta_Army> ;
+    dcterms:title "Terracotta Army - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

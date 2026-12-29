@@ -1,0 +1,3 @@
+</place/ha-long-bay#id> a schema:Place ;
+    schema:name "Hạ Long Bay"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q190128> .

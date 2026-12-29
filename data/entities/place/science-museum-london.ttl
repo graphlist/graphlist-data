@@ -1,0 +1,3 @@
+</place/science-museum-london#id> a schema:Place, schema:Museum ;
+    schema:name "Science Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q674773> .

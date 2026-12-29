@@ -1,0 +1,3 @@
+</place/schonbrunn-palace#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Schönbrunn Palace"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131330> .

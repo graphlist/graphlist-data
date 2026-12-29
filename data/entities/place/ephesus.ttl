@@ -1,0 +1,3 @@
+</place/ephesus#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Ephesus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q47611> .

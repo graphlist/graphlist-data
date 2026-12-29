@@ -1,0 +1,3 @@
+</place/acropolis-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Acropolis Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q421084> .

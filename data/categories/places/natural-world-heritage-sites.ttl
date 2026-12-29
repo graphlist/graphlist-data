@@ -1,0 +1,136 @@
+</places/natural-world-heritage-sites#id> a graphlist:Category ;
+    skos:prefLabel "Natural World Heritage Sites"@en ;
+    schema:description "Reefs, lakes, deltas, mountains and coasts inscribed on the UNESCO World Heritage List for their natural value."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Nature"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q9259> ;
+    skos:related </places/national-parks#id> ;
+    graphlist:memberType schema:Place .
+
+</places/natural-world-heritage-sites#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/natural-world-heritage-sites#id> ;
+    graphlist:inclusionCriteria "Natural places, such as reefs, lakes, mountains and deltas, recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/natural-world-heritage-sites#entry-dolomites> ,
+                 </places/natural-world-heritage-sites#entry-giants-causeway> ,
+                 </places/natural-world-heritage-sites#entry-great-barrier-reef> ,
+                 </places/natural-world-heritage-sites#entry-ha-long-bay> ,
+                 </places/natural-world-heritage-sites#entry-jiuzhaigou> ,
+                 </places/natural-world-heritage-sites#entry-jungfrau-aletsch-protected-area> ,
+                 </places/natural-world-heritage-sites#entry-lake-baikal> ,
+                 </places/natural-world-heritage-sites#entry-ngorongoro-conservation-area> ,
+                 </places/natural-world-heritage-sites#entry-okavango-delta> ,
+                 </places/natural-world-heritage-sites#entry-socotra> ,
+                 </places/natural-world-heritage-sites#entry-tsingy-de-bemaraha-national-park> .
+
+</places/natural-world-heritage-sites#entry-dolomites> a graphlist:SelectionEntry ;
+    graphlist:entity </place/dolomites#id> ;
+    graphlist:rationale "A mountain range in northeastern Italy, declared a UNESCO World Heritage Site on 26 June 2009."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-dolomites-1> .
+
+</places/natural-world-heritage-sites#citation-dolomites-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dolomites> ;
+    dcterms:title "Dolomites - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-giants-causeway> a graphlist:SelectionEntry ;
+    graphlist:entity </place/giants-causeway#id> ;
+    graphlist:rationale "An area of about 40,000 interlocking basalt columns in Northern Ireland, the result of an ancient volcanic fissure eruption, declared a World Heritage Site by UNESCO in 1986."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-giants-causeway-1> .
+
+</places/natural-world-heritage-sites#citation-giants-causeway-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Giant's_Causeway> ;
+    dcterms:title "Giant's Causeway - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-great-barrier-reef> a graphlist:SelectionEntry ;
+    graphlist:entity </place/great-barrier-reef#id> ;
+    graphlist:rationale "The world's largest coral reef system, off Queensland, selected as a World Heritage Site in 1981."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-great-barrier-reef-1> .
+
+</places/natural-world-heritage-sites#citation-great-barrier-reef-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Great_Barrier_Reef> ;
+    dcterms:title "Great Barrier Reef - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-ha-long-bay> a graphlist:SelectionEntry ;
+    graphlist:entity </place/ha-long-bay#id> ;
+    graphlist:rationale "A bay in northeastern Vietnam with thousands of limestone karsts and islets, listed as a UNESCO World Heritage Site in 1994."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-ha-long-bay-1> .
+
+</places/natural-world-heritage-sites#citation-ha-long-bay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay> ;
+    dcterms:title "Hạ Long Bay - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-jiuzhaigou> a graphlist:SelectionEntry ;
+    graphlist:entity </place/jiuzhaigou#id> ;
+    graphlist:rationale "A nature reserve and national park in Sichuan Province, China, inscribed by UNESCO as a World Heritage Site in 1992 and a World Biosphere Reserve in 1997."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-jiuzhaigou-1> .
+
+</places/natural-world-heritage-sites#citation-jiuzhaigou-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jiuzhaigou> ;
+    dcterms:title "Jiuzhaigou - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-jungfrau-aletsch-protected-area> a graphlist:SelectionEntry ;
+    graphlist:entity </place/jungfrau-aletsch-protected-area#id> ;
+    graphlist:rationale "A protected area in south-western Switzerland, the first World Natural Heritage site in the Alps, inscribed in 2001."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-jungfrau-aletsch-protected-area-1> .
+
+</places/natural-world-heritage-sites#citation-jungfrau-aletsch-protected-area-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jungfrau-Aletsch_protected_area> ;
+    dcterms:title "Jungfrau-Aletsch protected area - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-lake-baikal> a graphlist:SelectionEntry ;
+    graphlist:entity </place/lake-baikal#id> ;
+    graphlist:rationale "A rift lake in southern Siberia, Russia, the deepest and oldest lake in the world, declared a World Heritage Site by UNESCO in 1996."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-lake-baikal-1> .
+
+</places/natural-world-heritage-sites#citation-lake-baikal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lake_Baikal> ;
+    dcterms:title "Lake Baikal - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-ngorongoro-conservation-area> a graphlist:SelectionEntry ;
+    graphlist:entity </place/ngorongoro-conservation-area#id> ;
+    graphlist:rationale "A protected area and UNESCO World Heritage Site in the Crater Highlands of northeastern Tanzania."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-ngorongoro-conservation-area-1> .
+
+</places/natural-world-heritage-sites#citation-ngorongoro-conservation-area-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area> ;
+    dcterms:title "Ngorongoro Conservation Area - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-okavango-delta> a graphlist:SelectionEntry ;
+    graphlist:entity </place/okavango-delta#id> ;
+    graphlist:rationale "An inland delta in Botswana, one of the few interior delta systems that do not flow into a sea or ocean, which in 2014 became the 1000th site inscribed on the UNESCO World Heritage List."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-okavango-delta-1> .
+
+</places/natural-world-heritage-sites#citation-okavango-delta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Okavango_Delta> ;
+    dcterms:title "Okavango Delta - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-socotra> a graphlist:SelectionEntry ;
+    graphlist:entity </place/socotra#id> ;
+    graphlist:rationale "An island in the Indian Ocean that is part of Yemen, recognized as a UNESCO World Heritage Site in 2008."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-socotra-1> .
+
+</places/natural-world-heritage-sites#citation-socotra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Socotra> ;
+    dcterms:title "Socotra - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/natural-world-heritage-sites#entry-tsingy-de-bemaraha-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/tsingy-de-bemaraha-national-park#id> ;
+    graphlist:rationale "A national park in northwest Madagascar around two geological formations, the Great Tsingy and the Little Tsingy, which with the adjacent strict nature reserve is a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/natural-world-heritage-sites#citation-tsingy-de-bemaraha-national-park-1> .
+
+</places/natural-world-heritage-sites#citation-tsingy-de-bemaraha-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_National_Park> ;
+    dcterms:title "Tsingy de Bemaraha National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

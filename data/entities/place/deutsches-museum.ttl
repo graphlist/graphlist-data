@@ -1,0 +1,3 @@
+</place/deutsches-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Deutsches Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131617> .

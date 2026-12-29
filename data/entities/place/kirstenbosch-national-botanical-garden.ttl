@@ -1,0 +1,3 @@
+</place/kirstenbosch-national-botanical-garden#id> a schema:Place, schema:Park ;
+    schema:name "Kirstenbosch National Botanical Garden"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q289277> .

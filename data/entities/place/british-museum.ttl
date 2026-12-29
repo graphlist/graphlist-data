@@ -1,0 +1,3 @@
+</place/british-museum#id> a schema:Place, schema:Museum ;
+    schema:name "British Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6373> .

@@ -1,0 +1,3 @@
+</place/mohenjo-daro#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Mohenjo-daro"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5725> .

@@ -1,0 +1,3 @@
+</place/cologne-cathedral#id> a schema:Place, schema:Church ;
+    schema:name "Cologne Cathedral"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4176> .

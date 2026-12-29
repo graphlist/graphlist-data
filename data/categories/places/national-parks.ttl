@@ -1,0 +1,135 @@
+</places/national-parks#id> a graphlist:Category ;
+    skos:prefLabel "National Parks"@en ;
+    schema:description "National parks from Yellowstone, the first in the US, to Patagonia and the Serengeti, many also World Heritage Sites."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Nature"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q46169> ;
+    graphlist:memberType schema:Place .
+
+</places/national-parks#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/national-parks#id> ;
+    graphlist:inclusionCriteria "National parks recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/national-parks#entry-banff-national-park> ,
+                 </places/national-parks#entry-fiordland-national-park> ,
+                 </places/national-parks#entry-great-smoky-mountains-national-park> ,
+                 </places/national-parks#entry-komodo-national-park> ,
+                 </places/national-parks#entry-kruger-national-park> ,
+                 </places/national-parks#entry-los-glaciares-national-park> ,
+                 </places/national-parks#entry-plitvice-lakes-national-park> ,
+                 </places/national-parks#entry-serengeti-national-park> ,
+                 </places/national-parks#entry-torres-del-paine-national-park> ,
+                 </places/national-parks#entry-yellowstone-national-park> ,
+                 </places/national-parks#entry-yosemite-national-park> .
+
+</places/national-parks#entry-banff-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/banff-national-park#id> ;
+    graphlist:rationale "Canada's first national park, established in 1885 as Rocky Mountains Park."@en ;
+    graphlist:citation </places/national-parks#citation-banff-national-park-1> .
+
+</places/national-parks#citation-banff-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Banff_National_Park> ;
+    dcterms:title "Banff National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-fiordland-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/fiordland-national-park#id> ;
+    graphlist:rationale "The largest of the 13 national parks in New Zealand, occupying almost half of Te Wāhipounamu, a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/national-parks#citation-fiordland-national-park-1> .
+
+</places/national-parks#citation-fiordland-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fiordland_National_Park> ;
+    dcterms:title "Fiordland National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-great-smoky-mountains-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/great-smoky-mountains-national-park#id> ;
+    graphlist:rationale "A national park in North Carolina and Tennessee, chartered by the United States Congress in 1934, designated a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988."@en ;
+    graphlist:citation </places/national-parks#citation-great-smoky-mountains-national-park-1> .
+
+</places/national-parks#citation-great-smoky-mountains-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park> ;
+    dcterms:title "Great Smoky Mountains National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-komodo-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/komodo-national-park#id> ;
+    graphlist:rationale "A national park in Indonesia founded in 1980 to protect the Komodo dragon, and declared a UNESCO World Heritage Site and a Man and Biosphere Reserve in 1991."@en ;
+    graphlist:citation </places/national-parks#citation-komodo-national-park-1> .
+
+</places/national-parks#citation-komodo-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Komodo_National_Park> ;
+    dcterms:title "Komodo National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-kruger-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/kruger-national-park#id> ;
+    graphlist:rationale "A national park in the provinces of Limpopo and Mpumalanga, which became South Africa's first national park in 1926 and is part of an area designated as a biosphere reserve."@en ;
+    graphlist:citation </places/national-parks#citation-kruger-national-park-1> .
+
+</places/national-parks#citation-kruger-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kruger_National_Park> ;
+    dcterms:title "Kruger National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-los-glaciares-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/los-glaciares-national-park#id> ;
+    graphlist:rationale "The largest national park in Argentina, declared a World Heritage Site by UNESCO in 1981 and named after the giant ice cap that feeds 47 large glaciers."@en ;
+    graphlist:citation </places/national-parks#citation-los-glaciares-national-park-1> .
+
+</places/national-parks#citation-los-glaciares-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Los_Glaciares_National_Park> ;
+    dcterms:title "Los Glaciares National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-plitvice-lakes-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/plitvice-lakes-national-park#id> ;
+    graphlist:rationale "One of the oldest national parks in Croatia, founded in 1949 and inscribed on the UNESCO World Heritage list in 1979 for its series of tufa lakes, caves and waterfalls."@en ;
+    graphlist:citation </places/national-parks#citation-plitvice-lakes-national-park-1> .
+
+</places/national-parks#citation-plitvice-lakes-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park> ;
+    dcterms:title "Plitvice Lakes National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-serengeti-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/serengeti-national-park#id> ;
+    graphlist:rationale "A national park in northern Tanzania, established in 1940, known for the largest annual animal migration in the world, of wildebeest and zebra."@en ;
+    graphlist:citation </places/national-parks#citation-serengeti-national-park-1> .
+
+</places/national-parks#citation-serengeti-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Serengeti_National_Park> ;
+    dcterms:title "Serengeti National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-torres-del-paine-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/torres-del-paine-national-park#id> ;
+    graphlist:rationale "A national park of mountains, glaciers, lakes and rivers in southern Chilean Patagonia, established as a national park in 1959."@en ;
+    graphlist:citation </places/national-parks#citation-torres-del-paine-national-park-1> .
+
+</places/national-parks#citation-torres-del-paine-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park> ;
+    dcterms:title "Torres del Paine National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-yellowstone-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/yellowstone-national-park#id> ;
+    graphlist:rationale "A national park of the United States, mainly in Wyoming, established by the U.S. Congress and signed into law by President Ulysses S. Grant on March 1, 1872, as the first national park in the US."@en ;
+    graphlist:citation </places/national-parks#citation-yellowstone-national-park-1> .
+
+</places/national-parks#citation-yellowstone-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yellowstone_National_Park> ;
+    dcterms:title "Yellowstone National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/national-parks#entry-yosemite-national-park> a graphlist:SelectionEntry ;
+    graphlist:entity </place/yosemite-national-park#id> ;
+    graphlist:rationale "A national park of the United States in California, designated a World Heritage Site in 1984 and internationally recognized for its granite cliffs, waterfalls and groves of giant sequoia."@en ;
+    graphlist:citation </places/national-parks#citation-yosemite-national-park-1> .
+
+</places/national-parks#citation-yosemite-national-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yosemite_National_Park> ;
+    dcterms:title "Yosemite National Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

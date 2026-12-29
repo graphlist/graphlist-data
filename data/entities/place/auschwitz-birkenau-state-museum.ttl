@@ -1,0 +1,3 @@
+</place/auschwitz-birkenau-state-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Auschwitz-Birkenau State Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q819729> .

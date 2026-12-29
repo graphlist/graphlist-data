@@ -1,0 +1,3 @@
+</place/westminster-abbey#id> a schema:Place, schema:Church ;
+    schema:name "Westminster Abbey"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5933> .

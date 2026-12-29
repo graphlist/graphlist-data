@@ -1,0 +1,3 @@
+</place/himeji-castle#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Himeji Castle"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q188754> .

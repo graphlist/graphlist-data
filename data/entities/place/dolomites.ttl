@@ -1,0 +1,3 @@
+</place/dolomites#id> a schema:Place ;
+    schema:name "Dolomites"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1283> .

@@ -1,0 +1,3 @@
+</place/windsor-castle#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Windsor Castle"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q42646> .

@@ -1,0 +1,3 @@
+</place/pergamon-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Pergamon Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157298> .

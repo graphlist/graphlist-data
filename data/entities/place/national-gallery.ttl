@@ -1,0 +1,3 @@
+</place/national-gallery#id> a schema:Place, schema:Museum ;
+    schema:name "National Gallery"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180788> .

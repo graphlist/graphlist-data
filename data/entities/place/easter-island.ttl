@@ -1,0 +1,3 @@
+</place/easter-island#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Easter Island"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14452> .

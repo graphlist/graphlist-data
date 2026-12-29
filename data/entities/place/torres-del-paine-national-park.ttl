@@ -1,0 +1,3 @@
+</place/torres-del-paine-national-park#id> a schema:Place, schema:Park ;
+    schema:name "Torres del Paine National Park"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q901646> .

@@ -1,0 +1,3 @@
+</place/metropolitan-museum-of-art#id> a schema:Place, schema:Museum ;
+    schema:name "Metropolitan Museum of Art"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q160236> .

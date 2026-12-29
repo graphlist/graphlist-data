@@ -1,0 +1,113 @@
+</places/botanical-gardens#id> a graphlist:Category ;
+    skos:prefLabel "Botanical Gardens"@en ;
+    schema:description "Botanical gardens with World Heritage status or a founding role, from Padua and Kew to Singapore and Kirstenbosch."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Nature"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q167346> ;
+    graphlist:memberType schema:Place .
+
+</places/botanical-gardens#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/botanical-gardens#id> ;
+    graphlist:inclusionCriteria "Botanical gardens recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/botanical-gardens#entry-butchart-gardens> ,
+                 </places/botanical-gardens#entry-jardin-des-plantes> ,
+                 </places/botanical-gardens#entry-kirstenbosch-national-botanical-garden> ,
+                 </places/botanical-gardens#entry-montreal-botanical-garden> ,
+                 </places/botanical-gardens#entry-new-york-botanical-garden> ,
+                 </places/botanical-gardens#entry-orto-botanico-di-padova> ,
+                 </places/botanical-gardens#entry-rio-de-janeiro-botanical-garden> ,
+                 </places/botanical-gardens#entry-royal-botanic-gardens-kew> ,
+                 </places/botanical-gardens#entry-singapore-botanic-gardens> .
+
+</places/botanical-gardens#entry-butchart-gardens> a graphlist:SelectionEntry ;
+    graphlist:entity </place/butchart-gardens#id> ;
+    graphlist:rationale "A floral display garden in Brentwood Bay, British Columbia, designated a National Historic Site of Canada."@en ;
+    graphlist:citation </places/botanical-gardens#citation-butchart-gardens-1> .
+
+</places/botanical-gardens#citation-butchart-gardens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Butchart_Gardens> ;
+    dcterms:title "Butchart Gardens - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-jardin-des-plantes> a graphlist:SelectionEntry ;
+    graphlist:entity </place/jardin-des-plantes#id> ;
+    graphlist:rationale "The botanical garden of Paris, headquarters of the National Museum of Natural History and a national historical landmark, whose original purpose in the 17th century was to grow medicinal plants."@en ;
+    graphlist:citation </places/botanical-gardens#citation-jardin-des-plantes-1> .
+
+</places/botanical-gardens#citation-jardin-des-plantes-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Jardin_des_Plantes> ;
+    dcterms:title "Jardin des Plantes - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-kirstenbosch-national-botanical-garden> a graphlist:SelectionEntry ;
+    graphlist:entity </place/kirstenbosch-national-botanical-garden#id> ;
+    graphlist:rationale "A botanical garden at the foot of Table Mountain in Cape Town, founded in 1913 to preserve native flora, the first botanical garden in the world with this ethos."@en ;
+    graphlist:citation </places/botanical-gardens#citation-kirstenbosch-national-botanical-garden-1> .
+
+</places/botanical-gardens#citation-kirstenbosch-national-botanical-garden-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden> ;
+    dcterms:title "Kirstenbosch National Botanical Garden - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-montreal-botanical-garden> a graphlist:SelectionEntry ;
+    graphlist:entity </place/montreal-botanical-garden#id> ;
+    graphlist:rationale "A botanical garden in Montreal of 75 hectares of thematic gardens, designated a National Historic Site of Canada in 2008."@en ;
+    graphlist:citation </places/botanical-gardens#citation-montreal-botanical-garden-1> .
+
+</places/botanical-gardens#citation-montreal-botanical-garden-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Montreal_Botanical_Garden> ;
+    dcterms:title "Montreal Botanical Garden - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-new-york-botanical-garden> a graphlist:SelectionEntry ;
+    graphlist:entity </place/new-york-botanical-garden#id> ;
+    graphlist:rationale "A botanical garden in the Bronx, New York City, listed as a National Historic Landmark District."@en ;
+    graphlist:citation </places/botanical-gardens#citation-new-york-botanical-garden-1> .
+
+</places/botanical-gardens#citation-new-york-botanical-garden-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_York_Botanical_Garden> ;
+    dcterms:title "New York Botanical Garden - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-orto-botanico-di-padova> a graphlist:SelectionEntry ;
+    graphlist:entity </place/orto-botanico-di-padova#id> ;
+    graphlist:rationale "A botanical garden in Padua, Italy, founded in June 1545 by the Venetian Republic, the world's oldest academic botanical garden still at its original site."@en ;
+    graphlist:citation </places/botanical-gardens#citation-orto-botanico-di-padova-1> .
+
+</places/botanical-gardens#citation-orto-botanico-di-padova-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Orto_botanico_di_Padova> ;
+    dcterms:title "Orto botanico di Padova - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-rio-de-janeiro-botanical-garden> a graphlist:SelectionEntry ;
+    graphlist:entity </place/rio-de-janeiro-botanical-garden#id> ;
+    graphlist:rationale "A botanical garden founded in 1808 by King John VI of Portugal, designated a biosphere reserve by UNESCO in 1992."@en ;
+    graphlist:citation </places/botanical-gardens#citation-rio-de-janeiro-botanical-garden-1> .
+
+</places/botanical-gardens#citation-rio-de-janeiro-botanical-garden-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rio_de_Janeiro_Botanical_Garden> ;
+    dcterms:title "Rio de Janeiro Botanical Garden - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-royal-botanic-gardens-kew> a graphlist:SelectionEntry ;
+    graphlist:entity </place/royal-botanic-gardens-kew#id> ;
+    graphlist:rationale "A botanical garden in London whose site at Kew became a UNESCO World Heritage Site in 2003, with collections of over 27,000 taxa of living plants."@en ;
+    graphlist:citation </places/botanical-gardens#citation-royal-botanic-gardens-kew-1> .
+
+</places/botanical-gardens#citation-royal-botanic-gardens-kew-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew> ;
+    dcterms:title "Royal Botanic Gardens, Kew - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/botanical-gardens#entry-singapore-botanic-gardens> a graphlist:SelectionEntry ;
+    graphlist:entity </place/singapore-botanic-gardens#id> ;
+    graphlist:rationale "A tropical garden founded at its present site in 1859, the only tropical garden honoured as a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/botanical-gardens#citation-singapore-botanic-gardens-1> .
+
+</places/botanical-gardens#citation-singapore-botanic-gardens-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens> ;
+    dcterms:title "Singapore Botanic Gardens - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

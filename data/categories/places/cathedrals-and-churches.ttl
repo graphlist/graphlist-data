@@ -1,0 +1,124 @@
+</places/cathedrals-and-churches#id> a graphlist:Category ;
+    skos:prefLabel "Cathedrals and Churches"@en ;
+    schema:description "Cathedrals, basilicas and churches recognized as World Heritage Sites or for their place in architectural history."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Culture and history"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q2977> , <http://www.wikidata.org/entity/Q16970> ;
+    graphlist:memberType schema:Place .
+
+</places/cathedrals-and-churches#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/cathedrals-and-churches#id> ;
+    graphlist:inclusionCriteria "Cathedrals, basilicas and churches recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/cathedrals-and-churches#entry-canterbury-cathedral> ,
+                 </places/cathedrals-and-churches#entry-chartres-cathedral> ,
+                 </places/cathedrals-and-churches#entry-cologne-cathedral> ,
+                 </places/cathedrals-and-churches#entry-milan-cathedral> ,
+                 </places/cathedrals-and-churches#entry-notre-dame-de-paris> ,
+                 </places/cathedrals-and-churches#entry-sagrada-familia> ,
+                 </places/cathedrals-and-churches#entry-saint-basils-cathedral> ,
+                 </places/cathedrals-and-churches#entry-seville-cathedral> ,
+                 </places/cathedrals-and-churches#entry-st-peters-basilica> ,
+                 </places/cathedrals-and-churches#entry-westminster-abbey> .
+
+</places/cathedrals-and-churches#entry-canterbury-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/canterbury-cathedral#id> ;
+    graphlist:rationale "The cathedral of the archbishop of Canterbury, founded in 597, on the site of one of the oldest Christian structures in England and part of a World Heritage Site."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-canterbury-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-canterbury-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Canterbury_Cathedral> ;
+    dcterms:title "Canterbury Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-chartres-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/chartres-cathedral#id> ;
+    graphlist:rationale "A Catholic cathedral in Chartres, France, designated a World Heritage Site by UNESCO in 1979, which called it \"the high point of French Gothic art\"."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-chartres-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-chartres-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Chartres_Cathedral> ;
+    dcterms:title "Chartres Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-cologne-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/cologne-cathedral#id> ;
+    graphlist:rationale "A Catholic cathedral in Cologne, Germany, a monument of Gothic architecture begun in 1248 and declared a World Heritage Site in 1996."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-cologne-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-cologne-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cologne_Cathedral> ;
+    dcterms:title "Cologne Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-milan-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/milan-cathedral#id> ;
+    graphlist:rationale "The seat of the Archbishop of Milan, whose construction began in 1386 and was completed in 1965, nearly six centuries later."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-milan-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-milan-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Milan_Cathedral> ;
+    dcterms:title "Milan Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-notre-dame-de-paris> a graphlist:SelectionEntry ;
+    graphlist:entity </place/notre-dame-de-paris#id> ;
+    graphlist:rationale "A medieval Catholic cathedral in Paris, considered one of the finest examples of French Gothic architecture, which reopened in December 2024 after a fire in April 2019."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-notre-dame-de-paris-1> .
+
+</places/cathedrals-and-churches#citation-notre-dame-de-paris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Notre-Dame_de_Paris> ;
+    dcterms:title "Notre-Dame de Paris - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-sagrada-familia> a graphlist:SelectionEntry ;
+    graphlist:entity </place/sagrada-familia#id> ;
+    graphlist:rationale "A Catholic basilica under construction in Barcelona since 19 March 1882, parts of which were declared a UNESCO World Heritage Site in 2005 under \"Works of Antoni Gaudí\"."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-sagrada-familia-1> .
+
+</places/cathedrals-and-churches#citation-sagrada-familia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia> ;
+    dcterms:title "Sagrada Família - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-saint-basils-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/saint-basils-cathedral#id> ;
+    graphlist:rationale "A Russian Orthodox church on Red Square in Moscow, part of the Moscow Kremlin and Red Square UNESCO World Heritage Site since 1990."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-saint-basils-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-saint-basils-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral> ;
+    dcterms:title "Saint Basil's Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-seville-cathedral> a graphlist:SelectionEntry ;
+    graphlist:entity </place/seville-cathedral#id> ;
+    graphlist:rationale "A Catholic cathedral in Seville, Spain, registered by UNESCO as a World Heritage Site in 1987 together with the Alcázar palace complex and the General Archive of the Indies."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-seville-cathedral-1> .
+
+</places/cathedrals-and-churches#citation-seville-cathedral-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Seville_Cathedral> ;
+    dcterms:title "Seville Cathedral - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-st-peters-basilica> a graphlist:SelectionEntry ;
+    graphlist:entity </place/st-peters-basilica#id> ;
+    graphlist:rationale "A church of the Italian Renaissance in Vatican City, built between 1506 and 1626 and designed principally by Donato Bramante, Michelangelo and Carlo Maderno."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-st-peters-basilica-1> .
+
+</places/cathedrals-and-churches#citation-st-peters-basilica-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/St._Peter's_Basilica> ;
+    dcterms:title "St. Peter's Basilica - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cathedrals-and-churches#entry-westminster-abbey> a graphlist:SelectionEntry ;
+    graphlist:entity </place/westminster-abbey#id> ;
+    graphlist:rationale "An Anglican church in London, the location of the coronations of 40 English and British monarchs since 1066."@en ;
+    graphlist:citation </places/cathedrals-and-churches#citation-westminster-abbey-1> .
+
+</places/cathedrals-and-churches#citation-westminster-abbey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Westminster_Abbey> ;
+    dcterms:title "Westminster Abbey - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
