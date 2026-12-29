@@ -1,0 +1,103 @@
+</events/literary-festivals#id> a graphlist:Category ;
+    skos:prefLabel "Literary Festivals"@en ;
+    schema:description "Long-running literary and poetry festivals, from Ilkley, founded by W. H. Auden, to Hay, Prague and Struga."@en ;
+    graphlist:topic </events#id> ;
+    graphlist:group "Arts and literature"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q23902005> ;
+    skos:related </events/arts-and-theater-festivals#id> ;
+    graphlist:memberType schema:Event .
+
+</events/literary-festivals#selection> a graphlist:Selection ;
+    graphlist:forCategory </events/literary-festivals#id> ;
+    graphlist:inclusionCriteria "Long-running literary and poetry festivals, founded at least 25 years ago and still held, recognized by a documented founding role or first, an official accreditation or a UNESCO or national heritage designation, as stated in independent sources. No attendance figures."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </events/literary-festivals#entry-festivaletteratura> ,
+                 </events/literary-festivals#entry-hay-festival> ,
+                 </events/literary-festivals#entry-ilkley-literature-festival> ,
+                 </events/literary-festivals#entry-melbourne-writers-festival> ,
+                 </events/literary-festivals#entry-national-book-festival> ,
+                 </events/literary-festivals#entry-prague-writers-festival> ,
+                 </events/literary-festivals#entry-struga-poetry-evenings> ,
+                 </events/literary-festivals#entry-sydney-writers-festival> .
+
+</events/literary-festivals#entry-festivaletteratura> a graphlist:SelectionEntry ;
+    graphlist:entity </event/festivaletteratura#id> ;
+    graphlist:rationale "An annual literary festival in Mantua, Italy, established in 1997 and run mostly by volunteers."@en ;
+    graphlist:citation </events/literary-festivals#citation-festivaletteratura-1> .
+
+</events/literary-festivals#citation-festivaletteratura-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Festivaletteratura> ;
+    dcterms:title "Festivaletteratura - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-hay-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/hay-festival#id> ;
+    graphlist:rationale "An annual literature festival held since 1988 in Hay-on-Wye, Wales, devised by Norman, Rhoda and Peter Florence."@en ;
+    graphlist:citation </events/literary-festivals#citation-hay-festival-1> .
+
+</events/literary-festivals#citation-hay-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hay_Festival> ;
+    dcterms:title "Hay Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-ilkley-literature-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/ilkley-literature-festival#id> ;
+    graphlist:rationale "A literature festival in Ilkley, Yorkshire, inaugurated in 1973 by the poet W. H. Auden, the oldest of its type in the north of England."@en ;
+    graphlist:citation </events/literary-festivals#citation-ilkley-literature-festival-1> .
+
+</events/literary-festivals#citation-ilkley-literature-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ilkley_Literature_Festival> ;
+    dcterms:title "Ilkley Literature Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-melbourne-writers-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/melbourne-writers-festival#id> ;
+    graphlist:rationale "An annual literary festival in Melbourne, a UNESCO City of Literature, and part of the Word Alliance of eight international literary festivals."@en ;
+    graphlist:citation </events/literary-festivals#citation-melbourne-writers-festival-1> .
+
+</events/literary-festivals#citation-melbourne-writers-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Melbourne_Writers_Festival> ;
+    dcterms:title "Melbourne Writers Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-national-book-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/national-book-festival#id> ;
+    graphlist:rationale "An annual literary festival in Washington, D.C., organized and sponsored by the Library of Congress."@en ;
+    graphlist:citation </events/literary-festivals#citation-national-book-festival-1> .
+
+</events/literary-festivals#citation-national-book-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Book_Festival> ;
+    dcterms:title "National Book Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-prague-writers-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/prague-writers-festival#id> ;
+    graphlist:rationale "An annual literary festival in Prague, Czech Republic, held every spring since 1991."@en ;
+    graphlist:citation </events/literary-festivals#citation-prague-writers-festival-1> .
+
+</events/literary-festivals#citation-prague-writers-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prague_Writers'_Festival> ;
+    dcterms:title "Prague Writers' Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-struga-poetry-evenings> a graphlist:SelectionEntry ;
+    graphlist:entity </event/struga-poetry-evenings#id> ;
+    graphlist:rationale "An international poetry festival in Struga, North Macedonia, whose Golden Wreath award has gone to poets including Mahmoud Darwish."@en ;
+    graphlist:citation </events/literary-festivals#citation-struga-poetry-evenings-1> .
+
+</events/literary-festivals#citation-struga-poetry-evenings-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Struga_Poetry_Evenings> ;
+    dcterms:title "Struga Poetry Evenings - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/literary-festivals#entry-sydney-writers-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/sydney-writers-festival#id> ;
+    graphlist:rationale "An annual literary festival in Sydney, whose inaugural festival took place in 1997."@en ;
+    graphlist:citation </events/literary-festivals#citation-sydney-writers-festival-1> .
+
+</events/literary-festivals#citation-sydney-writers-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sydney_Writers'_Festival> ;
+    dcterms:title "Sydney Writers' Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

@@ -1,0 +1,3 @@
+</event/documenta#id> a schema:Event, schema:Festival ;
+    schema:name "Documenta"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q72823> .

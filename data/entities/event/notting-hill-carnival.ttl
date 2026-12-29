@@ -1,0 +1,3 @@
+</event/notting-hill-carnival#id> a schema:Event, schema:Festival ;
+    schema:name "Notting Hill Carnival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q586220> .

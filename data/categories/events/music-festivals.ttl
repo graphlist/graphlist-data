@@ -1,0 +1,135 @@
+</events/music-festivals#id> a graphlist:Category ;
+    skos:prefLabel "Music Festivals"@en ;
+    schema:description "Long-running music festivals with a founding role, from Newport Jazz in 1954 to Glastonbury, Roskilde and Fuji Rock."@en ;
+    graphlist:topic </events#id> ;
+    graphlist:group "Film and music"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q868557> ;
+    graphlist:memberType schema:Event .
+
+</events/music-festivals#selection> a graphlist:Selection ;
+    graphlist:forCategory </events/music-festivals#id> ;
+    graphlist:inclusionCriteria "Long-running music festivals, founded at least 25 years ago and still held, recognized by a documented founding role or first, an official accreditation or a UNESCO or national heritage designation, as stated in independent sources. No attendance figures."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </events/music-festivals#entry-fete-de-la-musique> ,
+                 </events/music-festivals#entry-fuji-rock-festival> ,
+                 </events/music-festivals#entry-glastonbury-festival> ,
+                 </events/music-festivals#entry-monterey-jazz-festival> ,
+                 </events/music-festivals#entry-new-orleans-jazz-and-heritage-festival> ,
+                 </events/music-festivals#entry-newport-folk-festival> ,
+                 </events/music-festivals#entry-newport-jazz-festival> ,
+                 </events/music-festivals#entry-paleo-festival> ,
+                 </events/music-festivals#entry-pinkpop-festival> ,
+                 </events/music-festivals#entry-roskilde-festival> ,
+                 </events/music-festivals#entry-wacken-open-air> .
+
+</events/music-festivals#entry-fete-de-la-musique> a graphlist:SelectionEntry ;
+    graphlist:entity </event/fete-de-la-musique#id> ;
+    graphlist:rationale "An all-day music celebration on the summer solstice, an idea of the French culture minister Jack Lang and Maurice Fleuret, first held in Paris in 1982 and every 21 June since."@en ;
+    graphlist:citation </events/music-festivals#citation-fete-de-la-musique-1> .
+
+</events/music-festivals#citation-fete-de-la-musique-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/F%C3%AAte_de_la_Musique> ;
+    dcterms:title "Fête de la Musique - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-fuji-rock-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/fuji-rock-festival#id> ;
+    graphlist:rationale "An annual music festival in Niigata Prefecture, Japan, named after its first event in 1997 at the base of Mount Fuji."@en ;
+    graphlist:citation </events/music-festivals#citation-fuji-rock-festival-1> .
+
+</events/music-festivals#citation-fuji-rock-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fuji_Rock_Festival> ;
+    dcterms:title "Fuji Rock Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-glastonbury-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/glastonbury-festival#id> ;
+    graphlist:rationale "A festival of contemporary performing arts first hosted by Michael Eavis in 1970, then called the Pilton Festival."@en ;
+    graphlist:citation </events/music-festivals#citation-glastonbury-festival-1> .
+
+</events/music-festivals#citation-glastonbury-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glastonbury_Festival> ;
+    dcterms:title "Glastonbury Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-monterey-jazz-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/monterey-jazz-festival#id> ;
+    graphlist:rationale "An annual music festival in Monterey, California, which debuted on October 3, 1958, championed by Dave Brubeck."@en ;
+    graphlist:citation </events/music-festivals#citation-monterey-jazz-festival-1> .
+
+</events/music-festivals#citation-monterey-jazz-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Monterey_Jazz_Festival> ;
+    dcterms:title "Monterey Jazz Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-new-orleans-jazz-and-heritage-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/new-orleans-jazz-and-heritage-festival#id> ;
+    graphlist:rationale "An annual celebration of local music and culture in New Orleans, established in 1970 by a nonprofit foundation that returns the funds it generates to the local community."@en ;
+    graphlist:citation </events/music-festivals#citation-new-orleans-jazz-and-heritage-festival-1> .
+
+</events/music-festivals#citation-new-orleans-jazz-and-heritage-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_Orleans_Jazz_%26_Heritage_Festival> ;
+    dcterms:title "New Orleans Jazz & Heritage Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-newport-folk-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/newport-folk-festival#id> ;
+    graphlist:rationale "An annual folk music festival in Newport, Rhode Island, begun in 1959 by George Wein, Pete Seeger and others, one of the first modern music festivals in America."@en ;
+    graphlist:citation </events/music-festivals#citation-newport-folk-festival-1> .
+
+</events/music-festivals#citation-newport-folk-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Newport_Folk_Festival> ;
+    dcterms:title "Newport Folk Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-newport-jazz-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/newport-jazz-festival#id> ;
+    graphlist:rationale "An annual jazz festival in Newport, Rhode Island, established in 1954 by Elaine Lorillard, with George Wein organizing the first festival."@en ;
+    graphlist:citation </events/music-festivals#citation-newport-jazz-festival-1> .
+
+</events/music-festivals#citation-newport-jazz-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Newport_Jazz_Festival> ;
+    dcterms:title "Newport Jazz Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-paleo-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/paleo-festival#id> ;
+    graphlist:rationale "An annual open-air festival in Nyon, Switzerland, which started in 1976 as the Nyon Folk Festival."@en ;
+    graphlist:citation </events/music-festivals#citation-paleo-festival-1> .
+
+</events/music-festivals#citation-paleo-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pal%C3%A9o_Festival> ;
+    dcterms:title "Paléo Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-pinkpop-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/pinkpop-festival#id> ;
+    graphlist:rationale "An annual music festival in Landgraaf, Netherlands, begun in 1970, which holds the longest consecutive record among annual pop festivals."@en ;
+    graphlist:citation </events/music-festivals#citation-pinkpop-festival-1> .
+
+</events/music-festivals#citation-pinkpop-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pinkpop_Festival> ;
+    dcterms:title "Pinkpop Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-roskilde-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/roskilde-festival#id> ;
+    graphlist:rationale "A music festival held annually south of Roskilde, Denmark's first music-oriented festival."@en ;
+    graphlist:citation </events/music-festivals#citation-roskilde-festival-1> .
+
+</events/music-festivals#citation-roskilde-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Roskilde_Festival> ;
+    dcterms:title "Roskilde Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/music-festivals#entry-wacken-open-air> a graphlist:SelectionEntry ;
+    graphlist:entity </event/wacken-open-air#id> ;
+    graphlist:rationale "A heavy metal music festival held every year since 1990 in the village of Wacken in Schleswig-Holstein, Germany."@en ;
+    graphlist:citation </events/music-festivals#citation-wacken-open-air-1> .
+
+</events/music-festivals#citation-wacken-open-air-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wacken_Open_Air> ;
+    dcterms:title "Wacken Open Air - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

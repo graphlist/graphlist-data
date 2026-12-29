@@ -1,0 +1,124 @@
+</events/arts-and-theater-festivals#id> a graphlist:Category ;
+    skos:prefLabel "Arts and Theater Festivals"@en ;
+    schema:description "Arts, theater and classical music festivals with a founding role, from Bayreuth and the Venice Biennale to Avignon and the Edinburgh Fringe."@en ;
+    graphlist:topic </events#id> ;
+    graphlist:group "Arts and literature"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q4801521> ;
+    graphlist:memberType schema:Event .
+
+</events/arts-and-theater-festivals#selection> a graphlist:Selection ;
+    graphlist:forCategory </events/arts-and-theater-festivals#id> ;
+    graphlist:inclusionCriteria "Long-running arts, theater and classical music festivals, founded at least 25 years ago and still held, recognized by a documented founding role or first, an official accreditation or a UNESCO or national heritage designation, as stated in independent sources. No attendance figures."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </events/arts-and-theater-festivals#entry-bayreuth-festival> ,
+                 </events/arts-and-theater-festivals#entry-documenta> ,
+                 </events/arts-and-theater-festivals#entry-edinburgh-festival-fringe> ,
+                 </events/arts-and-theater-festivals#entry-edinburgh-international-festival> ,
+                 </events/arts-and-theater-festivals#entry-festival-davignon> ,
+                 </events/arts-and-theater-festivals#entry-festival-dei-due-mondi> ,
+                 </events/arts-and-theater-festivals#entry-holland-festival> ,
+                 </events/arts-and-theater-festivals#entry-lucerne-festival> ,
+                 </events/arts-and-theater-festivals#entry-salzburg-festival> ,
+                 </events/arts-and-theater-festivals#entry-venice-biennale> .
+
+</events/arts-and-theater-festivals#entry-bayreuth-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/bayreuth-festival#id> ;
+    graphlist:rationale "An annual music festival in Bayreuth, Germany, conceived by Richard Wagner himself to present his stage works in the Bayreuth Festspielhaus, a theatre he helped design."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-bayreuth-festival-1> .
+
+</events/arts-and-theater-festivals#citation-bayreuth-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bayreuth_Festival> ;
+    dcterms:title "Bayreuth Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-documenta> a graphlist:SelectionEntry ;
+    graphlist:entity </event/documenta#id> ;
+    graphlist:rationale "An exhibition of contemporary art held every five years in Kassel, Germany, founded by the artist and curator Arnold Bode in 1955."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-documenta-1> .
+
+</events/arts-and-theater-festivals#citation-documenta-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Documenta> ;
+    dcterms:title "Documenta - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-edinburgh-festival-fringe> a graphlist:SelectionEntry ;
+    graphlist:entity </event/edinburgh-festival-fringe#id> ;
+    graphlist:rationale "An arts festival established in 1947 as an unofficial offshoot of the Edinburgh International Festival, and the origin of the term \"fringe theatre\"."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-edinburgh-festival-fringe-1> .
+
+</events/arts-and-theater-festivals#citation-edinburgh-festival-fringe-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edinburgh_Festival_Fringe> ;
+    dcterms:title "Edinburgh Festival Fringe - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-edinburgh-international-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/edinburgh-international-festival#id> ;
+    graphlist:rationale "An annual arts festival in Edinburgh, first held as the International Festival of Music and Drama between 22 August and 11 September 1947."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-edinburgh-international-festival-1> .
+
+</events/arts-and-theater-festivals#citation-edinburgh-international-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Edinburgh_International_Festival> ;
+    dcterms:title "Edinburgh International Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-festival-davignon> a graphlist:SelectionEntry ;
+    graphlist:entity </event/festival-davignon#id> ;
+    graphlist:rationale "An annual arts festival in Avignon, founded in 1947 by Jean Vilar, the oldest existent festival in France."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-festival-davignon-1> .
+
+</events/arts-and-theater-festivals#citation-festival-davignon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Festival_d'Avignon> ;
+    dcterms:title "Festival d'Avignon - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-festival-dei-due-mondi> a graphlist:SelectionEntry ;
+    graphlist:entity </event/festival-dei-due-mondi#id> ;
+    graphlist:rationale "An annual music and opera festival in Spoleto, Italy, founded by the composer Gian Carlo Menotti in 1958 to bring American and European culture together."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-festival-dei-due-mondi-1> .
+
+</events/arts-and-theater-festivals#citation-festival-dei-due-mondi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Festival_dei_Due_Mondi> ;
+    dcterms:title "Festival dei Due Mondi - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-holland-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/holland-festival#id> ;
+    graphlist:rationale "The oldest performing arts festival in the Netherlands."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-holland-festival-1> .
+
+</events/arts-and-theater-festivals#citation-holland-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Holland_Festival> ;
+    dcterms:title "Holland Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-lucerne-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/lucerne-festival#id> ;
+    graphlist:rationale "A series of classical music festivals in Lucerne, Switzerland, founded in 1938 by Ernest Ansermet and Walter Schulthess."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-lucerne-festival-1> .
+
+</events/arts-and-theater-festivals#citation-lucerne-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Lucerne_Festival> ;
+    dcterms:title "Lucerne Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-salzburg-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/salzburg-festival#id> ;
+    graphlist:rationale "A festival of music and drama in Salzburg, Austria, established in 1920 and held each summer."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-salzburg-festival-1> .
+
+</events/arts-and-theater-festivals#citation-salzburg-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Salzburg_Festival> ;
+    dcterms:title "Salzburg Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/arts-and-theater-festivals#entry-venice-biennale> a graphlist:SelectionEntry ;
+    graphlist:entity </event/venice-biennale#id> ;
+    graphlist:rationale "An international cultural exhibition in Venice, organised every other year since 1895, which makes it the oldest of its kind; its awards are the Golden Lions."@en ;
+    graphlist:citation </events/arts-and-theater-festivals#citation-venice-biennale-1> .
+
+</events/arts-and-theater-festivals#citation-venice-biennale-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Venice_Biennale> ;
+    dcterms:title "Venice Biennale - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

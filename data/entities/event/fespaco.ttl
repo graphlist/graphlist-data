@@ -1,0 +1,3 @@
+</event/fespaco#id> a schema:Event, schema:Festival ;
+    schema:name "FESPACO (Panafrican Film and Television Festival of Ouagadougou)"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1202380> .

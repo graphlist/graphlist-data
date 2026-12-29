@@ -1,0 +1,3 @@
+</event/oktoberfest#id> a schema:Event, schema:Festival ;
+    schema:name "Oktoberfest"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q102400> .

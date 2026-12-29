@@ -1,0 +1,3 @@
+</event/struga-poetry-evenings#id> a schema:Event, schema:Festival ;
+    schema:name "Struga Poetry Evenings"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1210792> .

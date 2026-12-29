@@ -1,0 +1,3 @@
+</event/wacken-open-air#id> a schema:Event, schema:Festival ;
+    schema:name "Wacken Open Air"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157845> .

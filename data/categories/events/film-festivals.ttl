@@ -1,0 +1,146 @@
+</events/film-festivals#id> a graphlist:Category ;
+    skos:prefLabel "Film Festivals"@en ;
+    schema:description "Film festivals with a founding role or FIAPF accreditation, from Venice, the oldest, to Cairo, Mar del Plata and FESPACO."@en ;
+    graphlist:topic </events#id> ;
+    graphlist:group "Film and music"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q220505> ;
+    graphlist:memberType schema:Event .
+
+</events/film-festivals#selection> a graphlist:Selection ;
+    graphlist:forCategory </events/film-festivals#id> ;
+    graphlist:inclusionCriteria "Long-running film festivals, founded at least 25 years ago and still held, recognized by a documented founding role or first, an official accreditation or a UNESCO or national heritage designation, as stated in independent sources. No attendance figures."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </events/film-festivals#entry-annecy-international-animation-film-festival> ,
+                 </events/film-festivals#entry-berlin-international-film-festival> ,
+                 </events/film-festivals#entry-busan-international-film-festival> ,
+                 </events/film-festivals#entry-cairo-international-film-festival> ,
+                 </events/film-festivals#entry-cannes-film-festival> ,
+                 </events/film-festivals#entry-fespaco> ,
+                 </events/film-festivals#entry-karlovy-vary-international-film-festival> ,
+                 </events/film-festivals#entry-locarno-film-festival> ,
+                 </events/film-festivals#entry-mar-del-plata-international-film-festival> ,
+                 </events/film-festivals#entry-san-sebastian-international-film-festival> ,
+                 </events/film-festivals#entry-sundance-film-festival> ,
+                 </events/film-festivals#entry-venice-film-festival> .
+
+</events/film-festivals#entry-annecy-international-animation-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/annecy-international-animation-film-festival#id> ;
+    graphlist:rationale "A festival of animated film in Annecy, France, created in 1960, initially held every two years and annually since 1998."@en ;
+    graphlist:citation </events/film-festivals#citation-annecy-international-animation-film-festival-1> .
+
+</events/film-festivals#citation-annecy-international-animation-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Annecy_International_Animation_Film_Festival> ;
+    dcterms:title "Annecy International Animation Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-berlin-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/berlin-international-film-festival#id> ;
+    graphlist:rationale "An annual film festival in Berlin whose major awards, the Golden Bear and Silver Bears, are decided by an international jury."@en ;
+    graphlist:citation </events/film-festivals#citation-berlin-international-film-festival-1> .
+
+</events/film-festivals#citation-berlin-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Berlin_International_Film_Festival> ;
+    dcterms:title "Berlin International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-busan-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/busan-international-film-festival#id> ;
+    graphlist:rationale "A film festival in Busan, South Korea, whose first edition in September 1996 was also the first international film festival in Korea."@en ;
+    graphlist:citation </events/film-festivals#citation-busan-international-film-festival-1> .
+
+</events/film-festivals#citation-busan-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Busan_International_Film_Festival> ;
+    dcterms:title "Busan International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-cairo-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/cairo-international-film-festival#id> ;
+    graphlist:rationale "A film festival founded in 1976, the only international competitive feature film festival recognized by the FIAPF in Africa and the Arab world, and the oldest in this category."@en ;
+    graphlist:citation </events/film-festivals#citation-cairo-international-film-festival-1> .
+
+</events/film-festivals#citation-cairo-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cairo_International_Film_Festival> ;
+    dcterms:title "Cairo International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-cannes-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/cannes-film-festival#id> ;
+    graphlist:rationale "A film festival founded in 1946 and held at the Palais des Festivals et des Congrès, formally accredited by the FIAPF in 1951."@en ;
+    graphlist:citation </events/film-festivals#citation-cannes-film-festival-1> .
+
+</events/film-festivals#citation-cannes-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cannes_Film_Festival> ;
+    dcterms:title "Cannes Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-fespaco> a graphlist:SelectionEntry ;
+    graphlist:entity </event/fespaco#id> ;
+    graphlist:rationale "A film festival held every second year in Ouagadougou, Burkina Faso, which accepts for competition only films by African filmmakers, chiefly produced in Africa."@en ;
+    graphlist:citation </events/film-festivals#citation-fespaco-1> .
+
+</events/film-festivals#citation-fespaco-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Panafrican_Film_and_Television_Festival_of_Ouagadougou> ;
+    dcterms:title "Panafrican Film and Television Festival of Ouagadougou - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-karlovy-vary-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/karlovy-vary-international-film-festival#id> ;
+    graphlist:rationale "An annual film festival in Karlovy Vary, Czech Republic, one of the oldest film festivals in the world."@en ;
+    graphlist:citation </events/film-festivals#citation-karlovy-vary-international-film-festival-1> .
+
+</events/film-festivals#citation-karlovy-vary-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Karlovy_Vary_International_Film_Festival> ;
+    dcterms:title "Karlovy Vary International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-locarno-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/locarno-film-festival#id> ;
+    graphlist:rationale "An international film festival in Locarno, Switzerland, founded in 1946, whose top prize, the Golden Leopard, goes to the best film in the International Competition."@en ;
+    graphlist:citation </events/film-festivals#citation-locarno-film-festival-1> .
+
+</events/film-festivals#citation-locarno-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Locarno_Film_Festival> ;
+    dcterms:title "Locarno Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-mar-del-plata-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/mar-del-plata-international-film-festival#id> ;
+    graphlist:rationale "A film festival in Mar del Plata, Argentina, the only competitive feature festival in Latin America recognized by the FIAPF and the oldest in this category in the Americas."@en ;
+    graphlist:citation </events/film-festivals#citation-mar-del-plata-international-film-festival-1> .
+
+</events/film-festivals#citation-mar-del-plata-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mar_del_Plata_International_Film_Festival> ;
+    dcterms:title "Mar del Plata International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-san-sebastian-international-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/san-sebastian-international-film-festival#id> ;
+    graphlist:rationale "A film festival founded in 1953 and accredited by the International Federation of Film Producers Associations (FIAPF) as a competitive film festival."@en ;
+    graphlist:citation </events/film-festivals#citation-san-sebastian-international-film-festival-1> .
+
+</events/film-festivals#citation-san-sebastian-international-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/San_Sebasti%C3%A1n_International_Film_Festival> ;
+    dcterms:title "San Sebastián International Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-sundance-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/sundance-film-festival#id> ;
+    graphlist:rationale "A film festival organized by the Sundance Institute, established in Salt Lake City, Utah, in 1978 as the Utah/US Film Festival."@en ;
+    graphlist:citation </events/film-festivals#citation-sundance-film-festival-1> .
+
+</events/film-festivals#citation-sundance-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sundance_Film_Festival> ;
+    dcterms:title "Sundance Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/film-festivals#entry-venice-film-festival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/venice-film-festival#id> ;
+    graphlist:rationale "The world's oldest film festival, founded in Venice in August 1932 as part of the Venice Biennale and formally accredited by the FIAPF in 1951."@en ;
+    graphlist:citation </events/film-festivals#citation-venice-film-festival-1> .
+
+</events/film-festivals#citation-venice-film-festival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Venice_Film_Festival> ;
+    dcterms:title "Venice Film Festival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

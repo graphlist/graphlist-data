@@ -1,0 +1,3 @@
+</event/national-book-festival#id> a schema:Event, schema:Festival ;
+    schema:name "National Book Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1792734> .

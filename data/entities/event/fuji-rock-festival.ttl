@@ -1,0 +1,3 @@
+</event/fuji-rock-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Fuji Rock Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1151186> .

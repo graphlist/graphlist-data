@@ -1,0 +1,3 @@
+</event/patum-de-berga#id> a schema:Event, schema:Festival ;
+    schema:name "Patum de Berga"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1816129> .

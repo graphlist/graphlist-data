@@ -1,0 +1,3 @@
+</event/annecy-international-animation-film-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Annecy International Animation Film Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1408677> .

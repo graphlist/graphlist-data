@@ -1,0 +1,3 @@
+</event/carnival-of-binche#id> a schema:Event, schema:Festival ;
+    schema:name "Carnival of Binche"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35330> .

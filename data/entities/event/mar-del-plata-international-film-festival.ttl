@@ -1,0 +1,3 @@
+</event/mar-del-plata-international-film-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Mar del Plata International Film Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q949173> .

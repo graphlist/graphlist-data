@@ -1,0 +1,3 @@
+</event/lucerne-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Lucerne Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q115854> .
