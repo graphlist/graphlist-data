@@ -1,0 +1,3 @@
+</play/the-lehman-trilogy#id> a schema:Play ;
+    schema:name "The Lehman Trilogy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30888980> .

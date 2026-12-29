@@ -1,3 +1,4 @@
-</book/death-of-a-salesman#id> a schema:Book ;
+</play/death-of-a-salesman#id> a schema:Play ;
     schema:name "Death of a Salesman"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q820862> .

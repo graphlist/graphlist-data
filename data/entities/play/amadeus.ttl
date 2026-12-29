@@ -1,0 +1,3 @@
+</play/amadeus#id> a schema:Play ;
+    schema:name "Amadeus"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q451831> .

@@ -1,3 +1,4 @@
-</book/long-days-journey-into-night#id> a schema:Book ;
+</play/long-days-journey-into-night#id> a schema:Play ;
     schema:name "Long Day's Journey into Night"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q618430> .

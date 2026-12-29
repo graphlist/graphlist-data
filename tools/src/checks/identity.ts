@@ -2,7 +2,7 @@
 import { type Check, type Finding, NS, RDF_TYPE, iriParts, v, w } from './graph.ts';
 
 /**
- * Previous addresses (graphlist:previousSlug, and graphlist:previousType on things) never
+ * Previous addresses (graphlist:previousSlug, graphlist:previousType on things, graphlist:previousTopic on lists) never
  * collide with another resource's current or previous address (Req 3.17, 11.9).
  * Addresses are compared as paths: "companies/ai", "companies/ai/de", "company/acme".
  */
@@ -22,7 +22,9 @@ export const slugCollision: Check = (g, ctx) => {
   for (const r of kindOf.keys()) {
     const segments = pathOf(r).split('/');
     const slugs = [segments.at(-1)!, ...g.objects(r, graphlist('previousSlug')).map((p) => p.value)];
-    const types = kindOf.get(r) === 'Entity' ? [segments[0]!, ...g.objects(r, graphlist('previousType')).map((t) => t.value)] : [segments[0]!];
+    // Things may have had another type, lists another topic (graphlist:previousTopic).
+    const types = kindOf.get(r) === 'Entity' ? [segments[0]!, ...g.objects(r, graphlist('previousType')).map((t) => t.value)]
+      : kindOf.get(r) === 'Category' ? [segments[0]!, ...g.objects(r, graphlist('previousTopic')).map((t) => t.value)] : [segments[0]!];
     // Every combination of a current-or-previous type and slug, except current + current.
     types.forEach((type, ti) => slugs.forEach((slug, si) => {
       if (ti === 0 && si === 0) return;

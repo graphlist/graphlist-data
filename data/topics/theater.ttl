@@ -1,0 +1,3 @@
+</theater#id> a graphlist:Topic ;
+    skos:prefLabel "Theater"@en ;
+    schema:description "The best plays and musicals, recognized by the Tony Awards, the Olivier Awards and the Pulitzer Prize for Drama."@en .

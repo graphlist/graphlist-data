@@ -1,3 +1,4 @@
-</book/doubt#id> a schema:Book ;
+</play/doubt#id> a schema:Play ;
     schema:name "Doubt: A Parable"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q3793880> .

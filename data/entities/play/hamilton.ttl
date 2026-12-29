@@ -1,0 +1,3 @@
+</play/hamilton#id> a schema:Play ;
+    schema:name "Hamilton"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19320959> .

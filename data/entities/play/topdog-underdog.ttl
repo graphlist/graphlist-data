@@ -1,0 +1,3 @@
+</play/topdog-underdog#id> a schema:Play ;
+    schema:name "Topdog/Underdog"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7824793> .

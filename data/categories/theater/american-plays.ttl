@@ -1,0 +1,148 @@
+</theater/american-plays#id> a graphlist:Category ;
+    skos:prefLabel "American Plays"@en ;
+    schema:description "American plays that won the Pulitzer Prize for Drama, from Our Town and Death of a Salesman to Sweat."@en ;
+    graphlist:topic </theater#id> ;
+    graphlist:group "Plays"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q25379> ;
+    graphlist:previousTopic "books" ;
+    graphlist:previousSlug "plays" ;
+    graphlist:memberType schema:Play .
+
+</theater/american-plays#selection> a graphlist:Selection ;
+    graphlist:forCategory </theater/american-plays#id> ;
+    graphlist:inclusionCriteria "Plays by American playwrights that won a major theater award (the Tony Awards, the Laurence Olivier Awards, the Pulitzer Prize for Drama or the New York Drama Critics' Circle Award) or hold a documented place in theater history, as stated in independent sources. Box office and length of run are not used."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </theater/american-plays#entry-angels-in-america> ,
+                 </theater/american-plays#entry-august-osage-county> ,
+                 </theater/american-plays#entry-cat-on-a-hot-tin-roof> ,
+                 </theater/american-plays#entry-clybourne-park> ,
+                 </theater/american-plays#entry-death-of-a-salesman> ,
+                 </theater/american-plays#entry-doubt> ,
+                 </theater/american-plays#entry-fences> ,
+                 </theater/american-plays#entry-long-days-journey-into-night> ,
+                 </theater/american-plays#entry-our-town> ,
+                 </theater/american-plays#entry-proof> ,
+                 </theater/american-plays#entry-sweat> ,
+                 </theater/american-plays#entry-topdog-underdog> .
+
+</theater/american-plays#entry-angels-in-america> a graphlist:SelectionEntry ;
+    graphlist:entity </play/angels-in-america#id> ;
+    graphlist:rationale "A 1991 two-part play by Tony Kushner, which won the Pulitzer Prize for Drama, the Tony Award for Best Play and the Drama Desk Award for Outstanding Play."@en ;
+    graphlist:citation </theater/american-plays#citation-angels-in-america-1> .
+
+</theater/american-plays#citation-angels-in-america-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Angels_in_America> ;
+    dcterms:title "Angels in America - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-august-osage-county> a graphlist:SelectionEntry ;
+    graphlist:entity </play/august-osage-county#id> ;
+    graphlist:rationale "A tragicomedy by Tracy Letts, which received the 2008 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/american-plays#citation-august-osage-county-1> .
+
+</theater/american-plays#citation-august-osage-county-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/August:_Osage_County> ;
+    dcterms:title "August: Osage County - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-cat-on-a-hot-tin-roof> a graphlist:SelectionEntry ;
+    graphlist:entity </play/cat-on-a-hot-tin-roof#id> ;
+    graphlist:rationale "A 1955 three-act play by Tennessee Williams, which won the Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/american-plays#citation-cat-on-a-hot-tin-roof-1> .
+
+</theater/american-plays#citation-cat-on-a-hot-tin-roof-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof> ;
+    dcterms:title "Cat on a Hot Tin Roof - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-clybourne-park> a graphlist:SelectionEntry ;
+    graphlist:entity </play/clybourne-park#id> ;
+    graphlist:rationale "A 2010 play by Bruce Norris inspired by A Raisin in the Sun, which was awarded the 2011 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/american-plays#citation-clybourne-park-1> .
+
+</theater/american-plays#citation-clybourne-park-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Clybourne_Park> ;
+    dcterms:title "Clybourne Park - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-death-of-a-salesman> a graphlist:SelectionEntry ;
+    graphlist:entity </play/death-of-a-salesman#id> ;
+    graphlist:rationale "A 1949 stage play by Arthur Miller, which won the 1949 Pulitzer Prize for Drama and the Tony Award for Best Play."@en ;
+    graphlist:citation </theater/american-plays#citation-death-of-a-salesman-1> .
+
+</theater/american-plays#citation-death-of-a-salesman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Death_of_a_Salesman> ;
+    dcterms:title "Death of a Salesman - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-doubt> a graphlist:SelectionEntry ;
+    graphlist:entity </play/doubt#id> ;
+    graphlist:rationale "A stage play by John Patrick Shanley, which won the 2005 Pulitzer Prize for Drama and the 2005 Tony Award for Best Play."@en ;
+    graphlist:citation </theater/american-plays#citation-doubt-1> .
+
+</theater/american-plays#citation-doubt-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Doubt:_A_Parable> ;
+    dcterms:title "Doubt: A Parable - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-fences> a graphlist:SelectionEntry ;
+    graphlist:entity </play/fences#id> ;
+    graphlist:rationale "A 1985 play by August Wilson, which won the 1987 Pulitzer Prize for Drama and the 1987 Tony Award for Best Play."@en ;
+    graphlist:citation </theater/american-plays#citation-fences-1> .
+
+</theater/american-plays#citation-fences-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fences_(play)> ;
+    dcterms:title "Fences (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-long-days-journey-into-night> a graphlist:SelectionEntry ;
+    graphlist:entity </play/long-days-journey-into-night#id> ;
+    graphlist:rationale "A play by Eugene O'Neill, which opened on Broadway in November 1956, winning the Tony Award for Best Play, and for which O'Neill received the 1957 Pulitzer Prize for Drama posthumously."@en ;
+    graphlist:citation </theater/american-plays#citation-long-days-journey-into-night-1> .
+
+</theater/american-plays#citation-long-days-journey-into-night-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Long_Day's_Journey_into_Night> ;
+    dcterms:title "Long Day's Journey into Night - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-our-town> a graphlist:SelectionEntry ;
+    graphlist:entity </play/our-town#id> ;
+    graphlist:rationale "A three-act play by Thornton Wilder, first performed at the McCarter Theatre in Princeton on January 22, 1938, which received the Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/american-plays#citation-our-town-1> .
+
+</theater/american-plays#citation-our-town-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Our_Town> ;
+    dcterms:title "Our Town - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-proof> a graphlist:SelectionEntry ;
+    graphlist:entity </play/proof#id> ;
+    graphlist:rationale "A play by David Auburn, which won the 2001 Pulitzer Prize for Drama and the Tony Award for Best Play."@en ;
+    graphlist:citation </theater/american-plays#citation-proof-1> .
+
+</theater/american-plays#citation-proof-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Proof_(play)> ;
+    dcterms:title "Proof (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-sweat> a graphlist:SelectionEntry ;
+    graphlist:entity </play/sweat#id> ;
+    graphlist:rationale "A 2015 play by Lynn Nottage, which won the 2017 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/american-plays#citation-sweat-1> .
+
+</theater/american-plays#citation-sweat-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sweat_(play)> ;
+    dcterms:title "Sweat (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/american-plays#entry-topdog-underdog> a graphlist:SelectionEntry ;
+    graphlist:entity </play/topdog-underdog#id> ;
+    graphlist:rationale "A play by Suzan-Lori Parks, for which she received the Pulitzer Prize for Drama in 2002."@en ;
+    graphlist:citation </theater/american-plays#citation-topdog-underdog-1> .
+
+</theater/american-plays#citation-topdog-underdog-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Topdog/Underdog> ;
+    dcterms:title "Topdog/Underdog - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

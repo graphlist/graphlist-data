@@ -1,3 +1,4 @@
-</book/waiting-for-godot#id> a schema:Book ;
+</play/waiting-for-godot#id> a schema:Play ;
     schema:name "Waiting for Godot"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q19871> .

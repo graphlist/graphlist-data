@@ -1,0 +1,3 @@
+</play/you-cant-take-it-with-you#id> a schema:Play ;
+    schema:name "You Can't Take It with You"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15147779> .

@@ -278,6 +278,12 @@ export const INVALID_FIXTURES: InvalidFixture[] = [
     expect: [v('slug-collision', '/company/acme-robotics#id')],
   },
   {
+    name: 'previous-topic-collision',
+    breaks: 'Req 3.17, 11.9 (list moved to another topic: its old address is another list\'s current one)',
+    edits: [{ file: 'categories/books/programming.ttl', find: '    graphlist:topic </books#id> ;\n', replace: '    graphlist:topic </books#id> ;\n    graphlist:previousTopic "companies" ;\n    graphlist:previousSlug "ai" ;\n' }],
+    expect: [v('slug-collision', '/books/programming#id')],
+  },
+  {
     name: 'previous-type-collision',
     breaks: 'Req 3.17, 11.9 (type-change redirect, task 23.1)',
     edits: [{ file: 'entities/company/acme-robotics.ttl', find: '    schema:url <https://acme-robotics.example> ;\n', replace: '    schema:url <https://acme-robotics.example> ;\n    graphlist:previousType "book" ;\n    graphlist:previousSlug "clean-pipelines" ;\n' }],

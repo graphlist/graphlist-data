@@ -1,3 +1,4 @@
-</book/our-town#id> a schema:Book ;
+</play/our-town#id> a schema:Play ;
     schema:name "Our Town"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q1755219> .

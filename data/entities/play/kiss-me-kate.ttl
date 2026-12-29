@@ -1,0 +1,3 @@
+</play/kiss-me-kate#id> a schema:Play ;
+    schema:name "Kiss Me, Kate"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1330969> .

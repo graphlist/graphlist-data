@@ -1,3 +1,4 @@
-</book/august-osage-county#id> a schema:Book ;
+</play/august-osage-county#id> a schema:Play ;
     schema:name "August: Osage County"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q2944381> .

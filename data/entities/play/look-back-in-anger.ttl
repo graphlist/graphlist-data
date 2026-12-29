@@ -1,0 +1,3 @@
+</play/look-back-in-anger#id> a schema:Play ;
+    schema:name "Look Back in Anger"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q884005> .

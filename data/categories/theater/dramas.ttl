@@ -1,0 +1,92 @@
+</theater/dramas#id> a graphlist:Category ;
+    skos:prefLabel "Dramas"@en ;
+    schema:description "Landmark dramas from Broadway and beyond, from The Crucible and A Raisin in the Sun to Waiting for Godot and Copenhagen."@en ;
+    graphlist:topic </theater#id> ;
+    graphlist:group "Plays"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q25379> ;
+    skos:related </theater/american-plays#id> , </theater/british-plays#id> ;
+    graphlist:memberType schema:Play .
+
+</theater/dramas#selection> a graphlist:Selection ;
+    graphlist:forCategory </theater/dramas#id> ;
+    graphlist:inclusionCriteria "Dramatic plays from any country that won a major theater award (the Tony Awards, the Laurence Olivier Awards, the Pulitzer Prize for Drama or the New York Drama Critics' Circle Award) or hold a documented place in theater history, as stated in independent sources. Box office and length of run are not used."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </theater/dramas#entry-a-raisin-in-the-sun> ,
+                 </theater/dramas#entry-copenhagen> ,
+                 </theater/dramas#entry-glengarry-glen-ross> ,
+                 </theater/dramas#entry-the-crucible> ,
+                 </theater/dramas#entry-the-lehman-trilogy> ,
+                 </theater/dramas#entry-waiting-for-godot> ,
+                 </theater/dramas#entry-whos-afraid-of-virginia-woolf> .
+
+</theater/dramas#entry-a-raisin-in-the-sun> a graphlist:SelectionEntry ;
+    graphlist:entity </play/a-raisin-in-the-sun#id> ;
+    graphlist:rationale "A play by Lorraine Hansberry that debuted on Broadway in 1959, named the best play of 1959 by the New York Drama Critics' Circle."@en ;
+    graphlist:citation </theater/dramas#citation-a-raisin-in-the-sun-1> .
+
+</theater/dramas#citation-a-raisin-in-the-sun-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun> ;
+    dcterms:title "A Raisin in the Sun - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-copenhagen> a graphlist:SelectionEntry ;
+    graphlist:entity </play/copenhagen#id> ;
+    graphlist:rationale "A play by Michael Frayn about a 1941 meeting between the physicists Niels Bohr and Werner Heisenberg, which won the Tony Award for Best Play."@en ;
+    graphlist:citation </theater/dramas#citation-copenhagen-1> .
+
+</theater/dramas#citation-copenhagen-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Copenhagen_(play)> ;
+    dcterms:title "Copenhagen (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-glengarry-glen-ross> a graphlist:SelectionEntry ;
+    graphlist:entity </play/glengarry-glen-ross#id> ;
+    graphlist:rationale "A 1983 stage play by David Mamet, for which Mamet won the Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/dramas#citation-glengarry-glen-ross-1> .
+
+</theater/dramas#citation-glengarry-glen-ross-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glengarry_Glen_Ross> ;
+    dcterms:title "Glengarry Glen Ross - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-the-crucible> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-crucible#id> ;
+    graphlist:rationale "A 1953 play by Arthur Miller, first performed at the Martin Beck Theatre on Broadway, which won the 1953 Tony Award for Best Play."@en ;
+    graphlist:citation </theater/dramas#citation-the-crucible-1> .
+
+</theater/dramas#citation-the-crucible-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Crucible> ;
+    dcterms:title "The Crucible - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-the-lehman-trilogy> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-lehman-trilogy#id> ;
+    graphlist:rationale "A three-act play by the Italian playwright Stefano Massini, whose production won five Tony Awards, including Best Play."@en ;
+    graphlist:citation </theater/dramas#citation-the-lehman-trilogy-1> .
+
+</theater/dramas#citation-the-lehman-trilogy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Lehman_Trilogy> ;
+    dcterms:title "The Lehman Trilogy - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-waiting-for-godot> a graphlist:SelectionEntry ;
+    graphlist:entity </play/waiting-for-godot#id> ;
+    graphlist:rationale "A play by Samuel Beckett, first performed in 1953 in French as En attendant Godot, which the dramatist Martin Esslin described as part of the Theatre of the Absurd."@en ;
+    graphlist:citation </theater/dramas#citation-waiting-for-godot-1> .
+
+</theater/dramas#citation-waiting-for-godot-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Waiting_for_Godot> ;
+    dcterms:title "Waiting for Godot - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/dramas#entry-whos-afraid-of-virginia-woolf> a graphlist:SelectionEntry ;
+    graphlist:entity </play/whos-afraid-of-virginia-woolf#id> ;
+    graphlist:rationale "A play by Edward Albee first staged in October 1962, which won both the 1963 Tony Award for Best Play and the New York Drama Critics' Circle Award for Best Play."@en ;
+    graphlist:citation </theater/dramas#citation-whos-afraid-of-virginia-woolf-1> .
+
+</theater/dramas#citation-whos-afraid-of-virginia-woolf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Who's_Afraid_of_Virginia_Woolf?> ;
+    dcterms:title "Who's Afraid of Virginia Woolf? - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

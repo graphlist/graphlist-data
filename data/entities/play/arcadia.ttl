@@ -1,0 +1,3 @@
+</play/arcadia#id> a schema:Play ;
+    schema:name "Arcadia"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q672288> .
