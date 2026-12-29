@@ -1,0 +1,3 @@
+</university/london-film-school#id> a schema:CollegeOrUniversity ;
+    schema:name "London Film School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q931716> .

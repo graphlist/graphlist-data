@@ -1,0 +1,3 @@
+</university/usc-school-of-cinematic-arts#id> a schema:CollegeOrUniversity ;
+    schema:name "USC School of Cinematic Arts"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1583249> .

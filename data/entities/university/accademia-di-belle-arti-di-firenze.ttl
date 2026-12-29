@@ -1,0 +1,3 @@
+</university/accademia-di-belle-arti-di-firenze#id> a schema:CollegeOrUniversity ;
+    schema:name "Accademia di Belle Arti di Firenze"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4585397> .

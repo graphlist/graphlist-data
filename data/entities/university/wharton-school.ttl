@@ -1,0 +1,3 @@
+</university/wharton-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Wharton School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1329269> .

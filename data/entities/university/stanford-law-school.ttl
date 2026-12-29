@@ -1,0 +1,3 @@
+</university/stanford-law-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Stanford Law School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8012895> .

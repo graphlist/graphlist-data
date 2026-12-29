@@ -1,0 +1,3 @@
+</university/juilliard-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Juilliard School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q503246> .

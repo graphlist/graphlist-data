@@ -1,0 +1,113 @@
+</universities/music-conservatories#id> a graphlist:Category ;
+    skos:prefLabel "Music Conservatories"@en ;
+    schema:description "Conservatories founded by composers, royal charters and music societies, from Paris and Vienna to Leipzig and Juilliard. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Arts schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q184644> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/music-conservatories#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/music-conservatories#id> ;
+    graphlist:inclusionCriteria "Music conservatories and music universities recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/music-conservatories#entry-conservatoire-de-paris> ,
+                 </universities/music-conservatories#entry-eastman-school-of-music> ,
+                 </universities/music-conservatories#entry-franz-liszt-academy-of-music> ,
+                 </universities/music-conservatories#entry-juilliard-school> ,
+                 </universities/music-conservatories#entry-royal-academy-of-music> ,
+                 </universities/music-conservatories#entry-royal-college-of-music> ,
+                 </universities/music-conservatories#entry-sibelius-academy> ,
+                 </universities/music-conservatories#entry-university-of-music-and-performing-arts-vienna> ,
+                 </universities/music-conservatories#entry-university-of-music-and-theatre-leipzig> .
+
+</universities/music-conservatories#entry-conservatoire-de-paris> a graphlist:SelectionEntry ;
+    graphlist:entity </university/conservatoire-de-paris#id> ;
+    graphlist:rationale "A college of music and dance in Paris, founded in 1795."@en ;
+    graphlist:citation </universities/music-conservatories#citation-conservatoire-de-paris-1> .
+
+</universities/music-conservatories#citation-conservatoire-de-paris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Conservatoire_de_Paris> ;
+    dcterms:title "Conservatoire de Paris - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-eastman-school-of-music> a graphlist:SelectionEntry ;
+    graphlist:entity </university/eastman-school-of-music#id> ;
+    graphlist:rationale "The music school of the University of Rochester, established in 1921 by George Eastman as the first professional school of the university."@en ;
+    graphlist:citation </universities/music-conservatories#citation-eastman-school-of-music-1> .
+
+</universities/music-conservatories#citation-eastman-school-of-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Eastman_School_of_Music> ;
+    dcterms:title "Eastman School of Music - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-franz-liszt-academy-of-music> a graphlist:SelectionEntry ;
+    graphlist:entity </university/franz-liszt-academy-of-music#id> ;
+    graphlist:rationale "A music university and concert hall in Budapest, founded by Franz Liszt himself."@en ;
+    graphlist:citation </universities/music-conservatories#citation-franz-liszt-academy-of-music-1> .
+
+</universities/music-conservatories#citation-franz-liszt-academy-of-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Franz_Liszt_Academy_of_Music> ;
+    dcterms:title "Franz Liszt Academy of Music - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-juilliard-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/juilliard-school#id> ;
+    graphlist:rationale "A private conservatory for dance, drama and music in New York City, whose alumni have won 105 Grammy Awards, 62 Tony Awards and 24 Academy Awards."@en ;
+    graphlist:citation </universities/music-conservatories#citation-juilliard-school-1> .
+
+</universities/music-conservatories#citation-juilliard-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Juilliard_School> ;
+    dcterms:title "Juilliard School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-royal-academy-of-music> a graphlist:SelectionEntry ;
+    graphlist:entity </university/royal-academy-of-music#id> ;
+    graphlist:rationale "One of the oldest music schools in the United Kingdom, founded in 1822 and granted its royal charter in 1830 by King George IV."@en ;
+    graphlist:citation </universities/music-conservatories#citation-royal-academy-of-music-1> .
+
+</universities/music-conservatories#citation-royal-academy-of-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_Academy_of_Music> ;
+    dcterms:title "Royal Academy of Music - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-royal-college-of-music> a graphlist:SelectionEntry ;
+    graphlist:entity </university/royal-college-of-music#id> ;
+    graphlist:rationale "A conservatoire in South Kensington, London, established by royal charter in 1882, one of the four conservatories of the Associated Board of the Royal Schools of Music."@en ;
+    graphlist:citation </universities/music-conservatories#citation-royal-college-of-music-1> .
+
+</universities/music-conservatories#citation-royal-college-of-music-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_College_of_Music> ;
+    dcterms:title "Royal College of Music - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-sibelius-academy> a graphlist:SelectionEntry ;
+    graphlist:entity </university/sibelius-academy#id> ;
+    graphlist:rationale "Part of the University of the Arts Helsinki, the only music university in Finland, and an organizer of the International Jean Sibelius Violin Competition."@en ;
+    graphlist:citation </universities/music-conservatories#citation-sibelius-academy-1> .
+
+</universities/music-conservatories#citation-sibelius-academy-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sibelius_Academy> ;
+    dcterms:title "Sibelius Academy - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-university-of-music-and-performing-arts-vienna> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-music-and-performing-arts-vienna#id> ;
+    graphlist:rationale "An Austrian university established in Vienna in 1817 by the Society for the Friends of Music."@en ;
+    graphlist:citation </universities/music-conservatories#citation-university-of-music-and-performing-arts-vienna-1> .
+
+</universities/music-conservatories#citation-university-of-music-and-performing-arts-vienna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Music_and_Performing_Arts_Vienna> ;
+    dcterms:title "University of Music and Performing Arts Vienna - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/music-conservatories#entry-university-of-music-and-theatre-leipzig> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-music-and-theatre-leipzig#id> ;
+    graphlist:rationale "A public university founded in 1843 by Felix Mendelssohn as the Conservatory of Music, the oldest university school of music in Germany."@en ;
+    graphlist:citation </universities/music-conservatories#citation-university-of-music-and-theatre-leipzig-1> .
+
+</universities/music-conservatories#citation-university-of-music-and-theatre-leipzig-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Music_and_Theatre_Leipzig> ;
+    dcterms:title "University of Music and Theatre Leipzig - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

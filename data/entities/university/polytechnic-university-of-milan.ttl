@@ -1,0 +1,3 @@
+</university/polytechnic-university-of-milan#id> a schema:CollegeOrUniversity ;
+    schema:name "Polytechnic University of Milan"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q392904> .

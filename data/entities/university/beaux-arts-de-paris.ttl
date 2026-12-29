@@ -1,0 +1,3 @@
+</university/beaux-arts-de-paris#id> a schema:CollegeOrUniversity ;
+    schema:name "Beaux-Arts de Paris"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q273593> .

@@ -1,0 +1,124 @@
+</universities/medical-schools#id> a graphlist:Category ;
+    skos:prefLabel "Medical Schools"@en ;
+    schema:description "Medical schools with a founding role or Nobel recognition, from Edinburgh and Penn to the Karolinska Institute. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Professional schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q494230> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/medical-schools#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/medical-schools#id> ;
+    graphlist:inclusionCriteria "Medical schools recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/medical-schools#entry-charite> ,
+                 </universities/medical-schools#entry-columbia-vagelos-college-of-physicians-and-surgeons> ,
+                 </universities/medical-schools#entry-edinburgh-medical-school> ,
+                 </universities/medical-schools#entry-harvard-medical-school> ,
+                 </universities/medical-schools#entry-johns-hopkins-school-of-medicine> ,
+                 </universities/medical-schools#entry-karolinska-institute> ,
+                 </universities/medical-schools#entry-london-school-of-hygiene-and-tropical-medicine> ,
+                 </universities/medical-schools#entry-peking-union-medical-college> ,
+                 </universities/medical-schools#entry-perelman-school-of-medicine> ,
+                 </universities/medical-schools#entry-ucsf-school-of-medicine> .
+
+</universities/medical-schools#entry-charite> a graphlist:SelectionEntry ;
+    graphlist:entity </university/charite#id> ;
+    graphlist:rationale "A public medical school and hospital in Berlin, where more than half of all German Nobel Prize winners in Physiology or Medicine, including Robert Koch and Paul Ehrlich, have worked."@en ;
+    graphlist:citation </universities/medical-schools#citation-charite-1> .
+
+</universities/medical-schools#citation-charite-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Charit%C3%A9> ;
+    dcterms:title "Charité - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-columbia-vagelos-college-of-physicians-and-surgeons> a graphlist:SelectionEntry ;
+    graphlist:entity </university/columbia-vagelos-college-of-physicians-and-surgeons#id> ;
+    graphlist:rationale "The medical school of Columbia University, founded in 1767 by Samuel Bard, the first medical school in the Thirteen Colonies to award the Doctor of Medicine (MD) degree."@en ;
+    graphlist:citation </universities/medical-schools#citation-columbia-vagelos-college-of-physicians-and-surgeons-1> .
+
+</universities/medical-schools#citation-columbia-vagelos-college-of-physicians-and-surgeons-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbia_University_College_of_Physicians_and_Surgeons> ;
+    dcterms:title "Columbia University College of Physicians and Surgeons - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-edinburgh-medical-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/edinburgh-medical-school#id> ;
+    graphlist:rationale "The medical school of the University of Edinburgh, established in 1726, the oldest medical school in the English-speaking world, associated with 13 Nobel Prize laureates."@en ;
+    graphlist:citation </universities/medical-schools#citation-edinburgh-medical-school-1> .
+
+</universities/medical-schools#citation-edinburgh-medical-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Edinburgh_Medical_School> ;
+    dcterms:title "University of Edinburgh Medical School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-harvard-medical-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/harvard-medical-school#id> ;
+    graphlist:rationale "The medical school of Harvard University, founded in 1782, the third oldest medical school in the United States."@en ;
+    graphlist:citation </universities/medical-schools#citation-harvard-medical-school-1> .
+
+</universities/medical-schools#citation-harvard-medical-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvard_Medical_School> ;
+    dcterms:title "Harvard Medical School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-johns-hopkins-school-of-medicine> a graphlist:SelectionEntry ;
+    graphlist:entity </university/johns-hopkins-school-of-medicine#id> ;
+    graphlist:rationale "The medical school of Johns Hopkins University in Baltimore, established in 1893, which became a model for modern medical education."@en ;
+    graphlist:citation </universities/medical-schools#citation-johns-hopkins-school-of-medicine-1> .
+
+</universities/medical-schools#citation-johns-hopkins-school-of-medicine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Johns_Hopkins_School_of_Medicine> ;
+    dcterms:title "Johns Hopkins School of Medicine - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-karolinska-institute> a graphlist:SelectionEntry ;
+    graphlist:entity </university/karolinska-institute#id> ;
+    graphlist:rationale "A research-led medical school in the Stockholm area, founded in 1810, whose Nobel Assembly awards the Nobel Prize in Physiology or Medicine."@en ;
+    graphlist:citation </universities/medical-schools#citation-karolinska-institute-1> .
+
+</universities/medical-schools#citation-karolinska-institute-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Karolinska_Institute> ;
+    dcterms:title "Karolinska Institute - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-london-school-of-hygiene-and-tropical-medicine> a graphlist:SelectionEntry ;
+    graphlist:entity </university/london-school-of-hygiene-and-tropical-medicine#id> ;
+    graphlist:rationale "A public research university in London specialising in public health, founded in 1899 by the physician Sir Patrick Manson and granted its Royal Charter in 1924."@en ;
+    graphlist:citation </universities/medical-schools#citation-london-school-of-hygiene-and-tropical-medicine-1> .
+
+</universities/medical-schools#citation-london-school-of-hygiene-and-tropical-medicine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/London_School_of_Hygiene_and_Tropical_Medicine> ;
+    dcterms:title "London School of Hygiene and Tropical Medicine - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-peking-union-medical-college> a graphlist:SelectionEntry ;
+    graphlist:entity </university/peking-union-medical-college#id> ;
+    graphlist:rationale "A public medical college in Beijing, also the Chinese Academy of Medical Sciences, whose predecessor was founded by the Rockefeller Foundation in 1917."@en ;
+    graphlist:citation </universities/medical-schools#citation-peking-union-medical-college-1> .
+
+</universities/medical-schools#citation-peking-union-medical-college-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Peking_Union_Medical_College> ;
+    dcterms:title "Peking Union Medical College - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-perelman-school-of-medicine> a graphlist:SelectionEntry ;
+    graphlist:entity </university/perelman-school-of-medicine#id> ;
+    graphlist:rationale "The medical school of the University of Pennsylvania, founded in 1765, the oldest medical school in the United States."@en ;
+    graphlist:citation </universities/medical-schools#citation-perelman-school-of-medicine-1> .
+
+</universities/medical-schools#citation-perelman-school-of-medicine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Perelman_School_of_Medicine> ;
+    dcterms:title "Perelman School of Medicine - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/medical-schools#entry-ucsf-school-of-medicine> a graphlist:SelectionEntry ;
+    graphlist:entity </university/ucsf-school-of-medicine#id> ;
+    graphlist:rationale "The medical school of the University of California, San Francisco, founded in 1864 by Hugh Toland, the oldest medical school in California and in the western United States."@en ;
+    graphlist:citation </universities/medical-schools#citation-ucsf-school-of-medicine-1> .
+
+</universities/medical-schools#citation-ucsf-school-of-medicine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UCSF_School_of_Medicine> ;
+    dcterms:title "UCSF School of Medicine - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

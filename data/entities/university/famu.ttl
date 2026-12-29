@@ -1,0 +1,3 @@
+</university/famu#id> a schema:CollegeOrUniversity ;
+    schema:name "FAMU"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1414256> .

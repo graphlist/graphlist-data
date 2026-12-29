@@ -1,0 +1,3 @@
+</university/columbia-law-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Columbia Law School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1149089> .

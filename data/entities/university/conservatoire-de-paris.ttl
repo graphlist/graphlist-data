@@ -1,0 +1,3 @@
+</university/conservatoire-de-paris#id> a schema:CollegeOrUniversity ;
+    schema:name "Conservatoire de Paris"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q463055> .

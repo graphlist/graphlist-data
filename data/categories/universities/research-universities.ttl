@@ -1,0 +1,146 @@
+</universities/research-universities#id> a graphlist:Category ;
+    skos:prefLabel "Research Universities"@en ;
+    schema:description "Research universities with a documented founding role, from Bologna and Oxford to Tokyo and Cape Town. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Universities"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q3918> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/research-universities#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/research-universities#id> ;
+    graphlist:inclusionCriteria "Research universities recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/research-universities#entry-harvard-university> ,
+                 </universities/research-universities#entry-heidelberg-university> ,
+                 </universities/research-universities#entry-leiden-university> ,
+                 </universities/research-universities#entry-peking-university> ,
+                 </universities/research-universities#entry-university-of-al-qarawiyyin> ,
+                 </universities/research-universities#entry-university-of-bologna> ,
+                 </universities/research-universities#entry-university-of-cambridge> ,
+                 </universities/research-universities#entry-university-of-cape-town> ,
+                 </universities/research-universities#entry-university-of-melbourne> ,
+                 </universities/research-universities#entry-university-of-oxford> ,
+                 </universities/research-universities#entry-university-of-tokyo> ,
+                 </universities/research-universities#entry-university-of-toronto> .
+
+</universities/research-universities#entry-harvard-university> a graphlist:SelectionEntry ;
+    graphlist:entity </university/harvard-university#id> ;
+    graphlist:rationale "A private Ivy League research university in Cambridge, Massachusetts, founded in 1636, the oldest institution of higher learning in the United States."@en ;
+    graphlist:citation </universities/research-universities#citation-harvard-university-1> .
+
+</universities/research-universities#citation-harvard-university-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvard_University> ;
+    dcterms:title "Harvard University - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-heidelberg-university> a graphlist:SelectionEntry ;
+    graphlist:entity </university/heidelberg-university#id> ;
+    graphlist:rationale "Germany's oldest university, founded in 1386, a German Excellence University and a founding member of the League of European Research Universities."@en ;
+    graphlist:citation </universities/research-universities#citation-heidelberg-university-1> .
+
+</universities/research-universities#citation-heidelberg-university-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Heidelberg_University> ;
+    dcterms:title "Heidelberg University - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-leiden-university> a graphlist:SelectionEntry ;
+    graphlist:entity </university/leiden-university#id> ;
+    graphlist:rationale "The oldest surviving university in the Netherlands, established in 1575 by William, Prince of Orange, and a founding member of the League of European Research Universities."@en ;
+    graphlist:citation </universities/research-universities#citation-leiden-university-1> .
+
+</universities/research-universities#citation-leiden-university-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leiden_University> ;
+    dcterms:title "Leiden University - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-peking-university> a graphlist:SelectionEntry ;
+    graphlist:entity </university/peking-university#id> ;
+    graphlist:rationale "A public university in Beijing, founded in 1898 as the Imperial University of Peking by royal charter from the Guangxu Emperor, and a member of the C9 League."@en ;
+    graphlist:citation </universities/research-universities#citation-peking-university-1> .
+
+</universities/research-universities#citation-peking-university-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Peking_University> ;
+    dcterms:title "Peking University - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-al-qarawiyyin> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-al-qarawiyyin#id> ;
+    graphlist:rationale "A university in Fez, Morocco, founded as a mosque by Fatima al-Fihri in 857–859, cited by UNESCO and Guinness World Records as the oldest university or oldest continually operating higher learning institution in the world."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-al-qarawiyyin-1> .
+
+</universities/research-universities#citation-university-of-al-qarawiyyin-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin> ;
+    dcterms:title "University of al-Qarawiyyin - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-bologna> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-bologna#id> ;
+    graphlist:rationale "A public research university in Bologna, Italy, the oldest university in continuous operation in the world and the first degree-awarding institution of higher learning."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-bologna-1> .
+
+</universities/research-universities#citation-university-of-bologna-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Bologna> ;
+    dcterms:title "University of Bologna - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-cambridge> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-cambridge#id> ;
+    graphlist:rationale "A collegiate research university founded in 1209, whose alumni, academics and affiliates have won 126 Nobel Prizes, and home to the oldest university press in the world."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-cambridge-1> .
+
+</universities/research-universities#citation-university-of-cambridge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Cambridge> ;
+    dcterms:title "University of Cambridge - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-cape-town> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-cape-town#id> ;
+    graphlist:rationale "A public research university established in 1829 as the South African College, the oldest university in South Africa."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-cape-town-1> .
+
+</universities/research-universities#citation-university-of-cape-town-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Cape_Town> ;
+    dcterms:title "University of Cape Town - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-melbourne> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-melbourne#id> ;
+    graphlist:rationale "A public research university founded in 1853, the oldest in the state of Victoria and a member of the Group of Eight."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-melbourne-1> .
+
+</universities/research-universities#citation-university-of-melbourne-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Melbourne> ;
+    dcterms:title "University of Melbourne - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-oxford> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-oxford#id> ;
+    graphlist:rationale "A collegiate research university with evidence of teaching as early as 1096, the oldest university in the English-speaking world."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-oxford-1> .
+
+</universities/research-universities#citation-university-of-oxford-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Oxford> ;
+    dcterms:title "University of Oxford - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-tokyo> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-tokyo#id> ;
+    graphlist:rationale "A public research university founded in 1877 as Japan's first modern university, whose alumni and faculty include 22 Nobel Prize laureates."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-tokyo-1> .
+
+</universities/research-universities#citation-university-of-tokyo-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Tokyo> ;
+    dcterms:title "University of Tokyo - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/research-universities#entry-university-of-toronto> a graphlist:SelectionEntry ;
+    graphlist:entity </university/university-of-toronto#id> ;
+    graphlist:rationale "A public research university, the oldest institution of higher learning in Ontario, founded by royal charter in 1827 as King's College."@en ;
+    graphlist:citation </universities/research-universities#citation-university-of-toronto-1> .
+
+</universities/research-universities#citation-university-of-toronto-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Toronto> ;
+    dcterms:title "University of Toronto - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

@@ -1,0 +1,124 @@
+</universities/law-schools#id> a graphlist:Category ;
+    skos:prefLabel "Law Schools"@en ;
+    schema:description "Law schools with a documented founding role, from Oxford, Cambridge and Leiden to Harvard and Melbourne. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Professional schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1321960> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/law-schools#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/law-schools#id> ;
+    graphlist:inclusionCriteria "Law schools recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/law-schools#entry-bucerius-law-school> ,
+                 </universities/law-schools#entry-cambridge-faculty-of-law> ,
+                 </universities/law-schools#entry-columbia-law-school> ,
+                 </universities/law-schools#entry-harvard-law-school> ,
+                 </universities/law-schools#entry-leiden-law-school> ,
+                 </universities/law-schools#entry-melbourne-law-school> ,
+                 </universities/law-schools#entry-nyu-school-of-law> ,
+                 </universities/law-schools#entry-oxford-faculty-of-law> ,
+                 </universities/law-schools#entry-stanford-law-school> ,
+                 </universities/law-schools#entry-yale-law-school> .
+
+</universities/law-schools#entry-bucerius-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/bucerius-law-school#id> ;
+    graphlist:rationale "A private law school in Hamburg, the first private school to teach law in Germany."@en ;
+    graphlist:citation </universities/law-schools#citation-bucerius-law-school-1> .
+
+</universities/law-schools#citation-bucerius-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bucerius_Law_School> ;
+    dcterms:title "Bucerius Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-cambridge-faculty-of-law> a graphlist:SelectionEntry ;
+    graphlist:entity </university/cambridge-faculty-of-law#id> ;
+    graphlist:rationale "The law school of the University of Cambridge, home to the oldest law professorship in the English-speaking world, the Regius Professorship of Civil Law founded by Henry VIII in 1540."@en ;
+    graphlist:citation </universities/law-schools#citation-cambridge-faculty-of-law-1> .
+
+</universities/law-schools#citation-cambridge-faculty-of-law-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Faculty_of_Law,_University_of_Cambridge> ;
+    dcterms:title "Faculty of Law, University of Cambridge - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-columbia-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/columbia-law-school#id> ;
+    graphlist:rationale "The law school of Columbia University, founded in 1858; graduates of its colonial predecessor include John Jay, the first chief justice of the United States."@en ;
+    graphlist:citation </universities/law-schools#citation-columbia-law-school-1> .
+
+</universities/law-schools#citation-columbia-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbia_Law_School> ;
+    dcterms:title "Columbia Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-harvard-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/harvard-law-school#id> ;
+    graphlist:rationale "The law school of Harvard University, founded in 1817, the oldest law school in continuous operation in the United States."@en ;
+    graphlist:citation </universities/law-schools#citation-harvard-law-school-1> .
+
+</universities/law-schools#citation-harvard-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvard_Law_School> ;
+    dcterms:title "Harvard Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-leiden-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/leiden-law-school#id> ;
+    graphlist:rationale "The law school of Leiden University, where instruction in law began with the university's founding in 1575."@en ;
+    graphlist:citation </universities/law-schools#citation-leiden-law-school-1> .
+
+</universities/law-schools#citation-leiden-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Leiden_Law_School> ;
+    dcterms:title "Leiden Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-melbourne-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/melbourne-law-school#id> ;
+    graphlist:rationale "A professional graduate school of the University of Melbourne, established in 1857, Australia's oldest law school."@en ;
+    graphlist:citation </universities/law-schools#citation-melbourne-law-school-1> .
+
+</universities/law-schools#citation-melbourne-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Melbourne_Law_School> ;
+    dcterms:title "Melbourne Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-nyu-school-of-law> a graphlist:SelectionEntry ;
+    graphlist:entity </university/nyu-school-of-law#id> ;
+    graphlist:rationale "The law school of New York University, established in 1835, the first law school in New York City and the oldest extant law school in New York State."@en ;
+    graphlist:citation </universities/law-schools#citation-nyu-school-of-law-1> .
+
+</universities/law-schools#citation-nyu-school-of-law-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_York_University_School_of_Law> ;
+    dcterms:title "New York University School of Law - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-oxford-faculty-of-law> a graphlist:SelectionEntry ;
+    graphlist:entity </university/oxford-faculty-of-law#id> ;
+    graphlist:rationale "The law school of the University of Oxford, with a history of over 800 years in the teaching of law and instruction through personalised tutorials."@en ;
+    graphlist:citation </universities/law-schools#citation-oxford-faculty-of-law-1> .
+
+</universities/law-schools#citation-oxford-faculty-of-law-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Faculty_of_Law,_University_of_Oxford> ;
+    dcterms:title "Faculty of Law, University of Oxford - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-stanford-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/stanford-law-school#id> ;
+    graphlist:rationale "The law school of Stanford University, established in 1893, home to the nation's first Supreme Court litigation clinic."@en ;
+    graphlist:citation </universities/law-schools#citation-stanford-law-school-1> .
+
+</universities/law-schools#citation-stanford-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stanford_Law_School> ;
+    dcterms:title "Stanford Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/law-schools#entry-yale-law-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/yale-law-school#id> ;
+    graphlist:rationale "The law school of Yale University, an Ivy League research university in New Haven, established in 1824."@en ;
+    graphlist:citation </universities/law-schools#citation-yale-law-school-1> .
+
+</universities/law-schools#citation-yale-law-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Yale_Law_School> ;
+    dcterms:title "Yale Law School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

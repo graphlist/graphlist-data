@@ -1,0 +1,3 @@
+</university/melbourne-law-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Melbourne Law School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6811823> .

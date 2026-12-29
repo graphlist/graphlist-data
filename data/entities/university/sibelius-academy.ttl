@@ -1,0 +1,3 @@
+</university/sibelius-academy#id> a schema:CollegeOrUniversity ;
+    schema:name "Sibelius Academy"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q518851> .

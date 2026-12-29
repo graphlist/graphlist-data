@@ -1,0 +1,3 @@
+</university/peking-union-medical-college#id> a schema:CollegeOrUniversity ;
+    schema:name "Peking Union Medical College"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3372325> .

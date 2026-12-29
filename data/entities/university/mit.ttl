@@ -1,0 +1,3 @@
+</university/mit#id> a schema:CollegeOrUniversity ;
+    schema:name "Massachusetts Institute of Technology"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49108> .

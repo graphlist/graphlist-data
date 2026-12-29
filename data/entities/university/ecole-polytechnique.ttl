@@ -1,0 +1,3 @@
+</university/ecole-polytechnique#id> a schema:CollegeOrUniversity ;
+    schema:name "École polytechnique"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q273626> .

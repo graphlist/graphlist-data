@@ -134950,6 +134950,5331 @@
       "label": "Wild Wild Country",
       "retrieved": "2026-12-27",
       "wikidata": "Q50822507"
+    },
+    "university/accademia-di-belle-arti-di-firenze": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2044",
+            "label": "Florence"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1784"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 43.776907,
+            "longitude": 11.258475
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01ym43775"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.accademia.firenze.it"
+          }
+        ]
+      },
+      "label": "Academy of Fine Arts, Florence",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4585397"
+    },
+    "university/bauhaus-university-weimar": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3955",
+            "label": "Weimar"
+          },
+          {
+            "id": "Q1205",
+            "label": "Thuringia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "4072"
+          },
+          {
+            "value": "4479"
+          },
+          {
+            "value": "4493"
+          },
+          {
+            "value": "4397"
+          },
+          {
+            "value": "4591"
+          },
+          {
+            "value": "4627"
+          },
+          {
+            "value": "4640"
+          },
+          {
+            "value": "4015"
+          },
+          {
+            "value": "3600"
+          },
+          {
+            "value": "3795"
+          },
+          {
+            "value": "3579"
+          },
+          {
+            "value": "3445"
+          },
+          {
+            "value": "3679"
+          },
+          {
+            "value": "3810"
+          },
+          {
+            "value": "4019"
+          },
+          {
+            "value": "4172"
+          },
+          {
+            "value": "4337"
+          },
+          {
+            "value": "4132"
+          },
+          {
+            "value": "4083"
+          },
+          {
+            "value": "3781"
+          },
+          {
+            "value": "3743"
+          },
+          {
+            "value": "3735"
+          },
+          {
+            "value": "3890"
+          },
+          {
+            "value": "4065"
+          },
+          {
+            "value": "3988"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q14863645",
+            "label": "Bauhaus and its Sites in Weimar, Dessau and Bernau"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2514863",
+            "label": "Verein zur Förderung eines Deutschen Forschungsnetzes"
+          },
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          },
+          {
+            "id": "Q1618604",
+            "label": "German University Sports Federation"
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          },
+          {
+            "id": "Q190593",
+            "label": "OCLC, Inc."
+          },
+          {
+            "id": "Q1201755",
+            "label": "Franco-German University"
+          },
+          {
+            "id": "Q61658497",
+            "label": "German National Research Data Infrastructure"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q135107702",
+            "label": "BAUHAUS4EU"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1860"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 50.9745,
+            "longitude": 11.3291
+          }
+        ],
+        "P6782": [
+          {
+            "value": "033bb5z47"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.uni-weimar.de/"
+          }
+        ]
+      },
+      "label": "Bauhaus-Universität Weimar",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q573975"
+    },
+    "university/beaux-arts-de-paris": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q90",
+            "label": "Paris"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2992903",
+            "label": "Conférence des Grandes Écoles"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1797-04-20"
+          },
+          {
+            "time": "1648"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.85680555555555,
+            "longitude": 2.333277777777778
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01cdn3r29"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.beauxartsparis.fr/en"
+          },
+          {
+            "value": "https://www.beauxartsparis.fr"
+          }
+        ]
+      },
+      "label": "Beaux-Arts de Paris",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q273593"
+    },
+    "university/bucerius-law-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1626",
+            "label": "Hamburg-Mitte"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "670"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q142421245"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          },
+          {
+            "id": "Q1618604",
+            "label": "German University Sports Federation"
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          }
+        ],
+        "P571": [
+          {
+            "time": "2000"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 53.55951,
+            "longitude": 9.98267
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05c11k793"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law-school.de/"
+          }
+        ]
+      },
+      "label": "Bucerius Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q470487"
+    },
+    "university/caltech": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q485176",
+            "label": "Pasadena"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "2238"
+          },
+          {
+            "value": "2397"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q5275906",
+            "label": "Digital Library Federation"
+          },
+          {
+            "id": "Q6458663",
+            "label": "LIGO Scientific Collaboration"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q743812",
+            "label": "Association of American Universities"
+          },
+          {
+            "id": "Q2842325",
+            "label": "American Council on Education"
+          },
+          {
+            "id": "Q123938901",
+            "label": "Higher Education Leadership Initiative for Open Scholarship"
+          },
+          {
+            "id": "Q25338539",
+            "label": "Research Data Alliance"
+          },
+          {
+            "id": "Q5137944",
+            "label": "Coalition for Networked Information"
+          },
+          {
+            "id": "Q60607639",
+            "label": "National Digital Stewardship Alliance"
+          },
+          {
+            "id": "Q116153205",
+            "label": "Council on Governmental Relations"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1891"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.1385,
+            "longitude": -118.1244
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05dxps055"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://caltech.edu"
+          }
+        ]
+      },
+      "label": "California Institute of Technology",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q161562"
+    },
+    "university/cambridge-faculty-of-law": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q21713103",
+            "label": "Cambridge"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.2017,
+            "longitude": 0.1096
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law.cam.ac.uk"
+          }
+        ]
+      },
+      "label": "Faculty of Law, Cambridge",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5429000"
+    },
+    "university/ceibs": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q8686",
+            "label": "Shanghai"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1994"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 31.200833,
+            "longitude": 121.429722
+          }
+        ],
+        "P6782": [
+          {
+            "value": "00c3bg218"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.ceibs.edu/"
+          },
+          {
+            "value": "https://cn.ceibs.edu/"
+          }
+        ]
+      },
+      "label": "China Europe International Business School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1073268"
+    },
+    "university/centro-sperimentale-di-cinematografia": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q220",
+            "label": "Rome"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1935"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.851021,
+            "longitude": 12.499566
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.fondazionecsc.it/"
+          }
+        ]
+      },
+      "label": "Experimental Centre of Cinematography",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q680971"
+    },
+    "university/charite": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q64",
+            "label": "Berlin"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "9340"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q152087",
+            "label": "Humboldt-Universität zu Berlin"
+          },
+          {
+            "id": "Q153006",
+            "label": "Freie Universität Berlin"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q2513860",
+            "label": "Verband der Universitätsklinika Deutschlands"
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          },
+          {
+            "id": "Q1780343",
+            "label": "Kommunaler Arbeitgeberverband Berlin"
+          },
+          {
+            "id": "Q705657",
+            "label": "German Universities Excellence Initiative"
+          },
+          {
+            "id": "Q85746670",
+            "label": "Berlin University Alliance"
+          },
+          {
+            "id": "Q61658497",
+            "label": "German National Research Data Infrastructure"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q125499293",
+            "label": "European Open Science Cloud Association"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1710"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.526944,
+            "longitude": 13.377222
+          }
+        ],
+        "P6782": [
+          {
+            "value": "001w7jn25"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.charite.de/"
+          }
+        ]
+      },
+      "label": "Charité",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q162684"
+    },
+    "university/chicago-booth": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1297",
+            "label": "Chicago"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1307"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q131252",
+            "label": "University of Chicago"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1898"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.78916666666667,
+            "longitude": -87.59555555555555
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://chicagobooth.edu"
+          }
+        ]
+      },
+      "label": "Booth School of Business",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2963304"
+    },
+    "university/columbia-business-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1512"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49088",
+            "label": "Columbia University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1916"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.80998,
+            "longitude": -73.96096
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://business.columbia.edu"
+          }
+        ]
+      },
+      "label": "Columbia Business School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q907481"
+    },
+    "university/columbia-law-school": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1244"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49088",
+            "label": "Columbia University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1858"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.806944444444,
+            "longitude": -73.960277777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.law.columbia.edu/"
+          }
+        ]
+      },
+      "label": "Columbia Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1149089"
+    },
+    "university/columbia-vagelos-college-of-physicians-and-surgeons": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1520"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49088",
+            "label": "Columbia University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1767"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.841519,
+            "longitude": -73.941139
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://ps.columbia.edu"
+          },
+          {
+            "value": "https://vagelos.columbia.edu"
+          }
+        ]
+      },
+      "label": "Columbia University Vagelos College of Physicians and Surgeons",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2154182"
+    },
+    "university/conservatoire-de-paris": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1339"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q1163431",
+            "label": "PSL Research University"
+          },
+          {
+            "id": "Q9256366",
+            "label": "Association européenne des conservatoires, académies de musique et Musikhochschulen"
+          },
+          {
+            "id": "Q135107537",
+            "label": "In.Tune Alliance"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1795-08-03"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.888888888889,
+            "longitude": 2.3908333333333
+          }
+        ],
+        "P6782": [
+          {
+            "value": "030h5jp79"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.conservatoiredeparis.fr/"
+          }
+        ]
+      },
+      "label": "Conservatoire de Paris",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q463055"
+    },
+    "university/cranbrook-academy-of-art": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q885355",
+            "label": "Bloomfield Hills"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q906437",
+            "label": "Cranbrook Educational Community"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1932"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.567788874683096,
+            "longitude": -83.25154634187616
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://cranbrookart.edu/"
+          }
+        ]
+      },
+      "label": "Cranbrook Academy of Art",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q29075482"
+    },
+    "university/delft-university-of-technology": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q690",
+            "label": "Delft"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "24703"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2574590",
+            "label": "Association of Universities in the Netherlands"
+          },
+          {
+            "id": "Q3212092",
+            "label": "Academic Heritage Foundation"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q122086043",
+            "label": "Global Spatial Data Infrastructure Association"
+          },
+          {
+            "id": "Q25338539",
+            "label": "Research Data Alliance"
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q125499293",
+            "label": "European Open Science Cloud Association"
+          },
+          {
+            "id": "Q126209782",
+            "label": "ENHANCE Alliance"
+          },
+          {
+            "id": "Q136349390",
+            "label": "Leiden-Delft-Erasmus Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1842"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.001666666667,
+            "longitude": 4.3725
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02e2c7k09"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.tudelft.nl/"
+          },
+          {
+            "value": "https://www.tudelft.nl/en/"
+          }
+        ]
+      },
+      "label": "Delft University of Technology",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q752663"
+    },
+    "university/eastman-school-of-music": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q49218",
+            "label": "Rochester"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "900"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1921"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 43.157675,
+            "longitude": -77.601438888889
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.esm.rochester.edu"
+          }
+        ]
+      },
+      "label": "Eastman School of Music",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1278284"
+    },
+    "university/ecole-polytechnique": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "2790"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2992903",
+            "label": "Conférence des Grandes Écoles"
+          },
+          {
+            "id": "Q2992899",
+            "label": "Conference of the Directors of French Engineering Schools"
+          },
+          {
+            "id": "Q2994760",
+            "label": "Couperin Consortium"
+          },
+          {
+            "id": "Q3304004",
+            "label": "Medicen Paris Region"
+          },
+          {
+            "id": "Q3456896",
+            "label": "Renater"
+          },
+          {
+            "id": "Q123364753",
+            "label": "EuroTeQ"
+          },
+          {
+            "id": "Q2826718",
+            "label": "Agence universitaire de la Francophonie"
+          },
+          {
+            "id": "Q105477421",
+            "label": "EuroTech Universities Alliance"
+          },
+          {
+            "id": "Q3456631",
+            "label": "Network of Excellence in Engineering Sciences of the French-speaking Community"
+          },
+          {
+            "id": "Q2992908",
+            "label": "France Universités"
+          },
+          {
+            "id": "Q112581819",
+            "label": "PAUSE Program"
+          },
+          {
+            "id": "Q125499967"
+          },
+          {
+            "id": "Q18745224",
+            "label": "High Council for the Evaluation of Research and Higher Education"
+          },
+          {
+            "id": "Q2986590",
+            "label": "Commission des Titres d'Ingénieur"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1794-09-28"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.7125,
+            "longitude": 2.21
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05hy3tk52"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.polytechnique.edu/"
+          }
+        ]
+      },
+      "label": "École polytechnique",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q273626"
+    },
+    "university/edinburgh-medical-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2379199",
+            "label": "City of Edinburgh"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q160302",
+            "label": "University of Edinburgh"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1726"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 55.9221,
+            "longitude": -3.13663
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.ed.ac.uk/medicine-vet-medicine/edinburgh-medical-school"
+          }
+        ]
+      },
+      "label": "University of Edinburgh Medical School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2635089"
+    },
+    "university/epfl": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q807",
+            "label": "Lausanne"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q39",
+            "label": "Switzerland"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "12576"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q664875",
+            "label": "ETH Domain"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q23783835",
+            "label": "swissuniversities"
+          },
+          {
+            "id": "Q1351882",
+            "label": "Top International Managers in Engineering"
+          },
+          {
+            "id": "Q2826718",
+            "label": "Agence universitaire de la Francophonie"
+          },
+          {
+            "id": "Q35677307",
+            "label": "IIIF Consortium"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q48789578",
+            "label": "Confederation of Open Access Repositories"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          }
+        ],
+        "P571": [
+          {
+            "time": "1969"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 46.520277777778,
+            "longitude": 6.5655555555556
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02s376052"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.epfl.ch/"
+          }
+        ]
+      },
+      "label": "École polytechnique fédérale de Lausanne",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q262760"
+    },
+    "university/eth-zurich": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q72",
+            "label": "Zurich"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q39",
+            "label": "Switzerland"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "19233"
+          },
+          {
+            "value": "23420"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q664875",
+            "label": "ETH Domain"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q23783835",
+            "label": "swissuniversities"
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q1076779",
+            "label": "Conference of European Schools for Advanced Engineering Education and Research"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q120716541",
+            "label": "LUMI consortium"
+          },
+          {
+            "id": "Q821542",
+            "label": "DataCite"
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q126209782",
+            "label": "ENHANCE Alliance"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1855-10-16"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 47.37645,
+            "longitude": 8.54785
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05a28rw58"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.ethz.ch/"
+          }
+        ]
+      },
+      "label": "ETH Zurich",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q11942"
+    },
+    "university/famu": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1085",
+            "label": "Prague"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q213",
+            "label": "Czech Republic"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q414221",
+            "label": "Academy of Performing Arts"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1946"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 50.081666666667,
+            "longitude": 14.413333333333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://famu.cz"
+          }
+        ]
+      },
+      "label": "Film and TV School of the Academy of Performing Arts in Prague",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1414256"
+    },
+    "university/film-and-television-institute-of-india": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1538",
+            "label": "Pune"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q668",
+            "label": "India"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1960"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 18.513226,
+            "longitude": 73.826473
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.ftii.ac.in/"
+          }
+        ]
+      },
+      "label": "Film and Television Institute of India",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1414326"
+    },
+    "university/franz-liszt-academy-of-music": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1781",
+            "label": "Budapest"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q28",
+            "label": "Hungary"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1875-11-14"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 47.503056,
+            "longitude": 19.06444
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02376g836"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://zeneakademia.hu"
+          }
+        ]
+      },
+      "label": "Franz Liszt Academy of Music",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q847099"
+    },
+    "university/glasgow-school-of-art": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q55934339",
+            "label": "Glasgow City"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1600"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1845"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 55.8660504111646,
+            "longitude": -4.26374637969825
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01s033b11"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.gsa.ac.uk/"
+          }
+        ]
+      },
+      "label": "Glasgow School of Art",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q748106"
+    },
+    "university/harvard-business-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q771",
+            "label": "Massachusetts"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1953"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q13371",
+            "label": "Harvard University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1908"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.367222222222225,
+            "longitude": -71.1225
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://hbs.edu"
+          }
+        ]
+      },
+      "label": "Harvard Business School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q49126"
+    },
+    "university/harvard-law-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q49111",
+            "label": "Cambridge"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1990"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q13371",
+            "label": "Harvard University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1817"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.377972222222,
+            "longitude": -71.1185
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://hls.harvard.edu"
+          }
+        ]
+      },
+      "label": "Harvard Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q49122"
+    },
+    "university/harvard-medical-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q100",
+            "label": "Boston"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1563"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q13371",
+            "label": "Harvard University"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          }
+        ],
+        "P571": [
+          {
+            "time": "1782"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.33694444444444,
+            "longitude": -71.10388888888889
+          }
+        ],
+        "P6782": [
+          {
+            "value": "03wevmz92"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://hms.harvard.edu/"
+          }
+        ]
+      },
+      "label": "Harvard Medical School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q49121"
+    },
+    "university/harvard-university": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q49111",
+            "label": "Cambridge"
+          },
+          {
+            "id": "Q771",
+            "label": "Massachusetts"
+          },
+          {
+            "id": "Q54073",
+            "label": "Middlesex County"
+          },
+          {
+            "id": "Q100",
+            "label": "Boston"
+          },
+          {
+            "id": "Q54072",
+            "label": "Suffolk County"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "24555"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q49113",
+            "label": "Ivy League"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q5275906",
+            "label": "Digital Library Federation"
+          },
+          {
+            "id": "Q4810036",
+            "label": "Association of Research Libraries"
+          },
+          {
+            "id": "Q35677307",
+            "label": "IIIF Consortium"
+          },
+          {
+            "id": "Q49093087",
+            "label": "Coalition of Open Access Policy Institutions"
+          },
+          {
+            "id": "Q101483295",
+            "label": "Consortium of Social Science Associations"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q117746046",
+            "label": "Northeast University Semiconductor Network"
+          },
+          {
+            "id": "Q64005076",
+            "label": "The Research Collections And Preservation Consortium"
+          },
+          {
+            "id": "Q743812",
+            "label": "Association of American Universities"
+          },
+          {
+            "id": "Q4809602",
+            "label": "Association of American Colleges and Universities"
+          },
+          {
+            "id": "Q2842325",
+            "label": "American Council on Education"
+          },
+          {
+            "id": "Q124358776",
+            "label": "National Humanities Alliance"
+          },
+          {
+            "id": "Q123938901",
+            "label": "Higher Education Leadership Initiative for Open Scholarship"
+          },
+          {
+            "id": "Q5137944",
+            "label": "Coalition for Networked Information"
+          },
+          {
+            "id": "Q5059850",
+            "label": "Center for Research Libraries"
+          },
+          {
+            "id": "Q647039",
+            "label": "Scholarly Publishing and Academic Resources Coalition"
+          },
+          {
+            "id": "Q123580836",
+            "label": "Massachusetts Nonprofit Network"
+          },
+          {
+            "id": "Q116153205",
+            "label": "Council on Governmental Relations"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1636-09-08"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.374443888889,
+            "longitude": -71.116943888889
+          }
+        ],
+        "P6782": [
+          {
+            "value": "03vek6s52"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.harvard.edu"
+          }
+        ]
+      },
+      "label": "Harvard University",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q13371"
+    },
+    "university/heidelberg-university": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2966",
+            "label": "Heidelberg"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "28413"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q211620",
+            "label": "Coimbra Group"
+          },
+          {
+            "id": "Q2514863",
+            "label": "Verein zur Förderung eines Deutschen Forschungsnetzes"
+          },
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          },
+          {
+            "id": "Q1618604",
+            "label": "German University Sports Federation"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          },
+          {
+            "id": "Q72936141",
+            "label": "International GLAM Labs Community"
+          },
+          {
+            "id": "Q1201755",
+            "label": "Franco-German University"
+          },
+          {
+            "id": "Q63171242",
+            "label": "4EU+ Alliance"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q61658497",
+            "label": "German National Research Data Infrastructure"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q109496585",
+            "label": "ELIXIR Germany"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q2699438",
+            "label": "German U15"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1386"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 49.410277777778,
+            "longitude": 8.7063888888889
+          }
+        ],
+        "P6782": [
+          {
+            "value": "038t36y30"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.uni-heidelberg.de/"
+          }
+        ]
+      },
+      "label": "Heidelberg University",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q151510"
+    },
+    "university/iese-business-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1492",
+            "label": "Barcelona"
+          },
+          {
+            "id": "Q2562684",
+            "label": "Pedralbes"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          },
+          {
+            "id": "Q183",
+            "label": "Germany"
+          },
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q926068",
+            "label": "University of Navarre"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q123364753",
+            "label": "EuroTeQ"
+          },
+          {
+            "id": "Q15805570",
+            "label": "Deutscher Fundraising Verband"
+          },
+          {
+            "id": "Q31836766",
+            "label": "Bundesverband der Vertriebsmanager"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1958"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.39368611,
+            "longitude": 2.10785
+          }
+        ],
+        "P6782": [
+          {
+            "value": "00v9d4z37"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.iese.edu/"
+          },
+          {
+            "value": "https://www.iese.edu/es"
+          }
+        ]
+      },
+      "label": "IESE Business School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q705316"
+    },
+    "university/iim-ahmedabad": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q401686",
+            "label": "Ahmedabad district"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q668",
+            "label": "India"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q46026",
+            "label": "Indian Institutes of Management"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q76612397",
+            "label": "e-ShodhSindhu"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1961"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 23.031666666666666,
+            "longitude": 72.53611111111111
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02egcpy68"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.iima.ac.in"
+          }
+        ]
+      },
+      "label": "Indian Institute of Management Ahmedabad",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q46027"
+    },
+    "university/iit-bombay": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1156",
+            "label": "Mumbai"
+          },
+          {
+            "id": "Q2341660",
+            "label": "Mumbai City district"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q668",
+            "label": "India"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "4800"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q622358",
+            "label": "Indian Institutes of Technology"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q76612397",
+            "label": "e-ShodhSindhu"
+          },
+          {
+            "id": "Q1334284",
+            "label": "International Federation of Library Associations and Institutions"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1958"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 19.13361111111111,
+            "longitude": 72.91694444444444
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02qyf5152"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.iitb.ac.in"
+          }
+        ]
+      },
+      "label": "Indian Institute of Technology Bombay",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1661242"
+    },
+    "university/imperial-college-london": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q188801",
+            "label": "Royal Borough of Kensington and Chelsea"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "17565"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q5583848",
+            "label": "Oak Ridge Associated Universities"
+          },
+          {
+            "id": "Q590631",
+            "label": "Russell Group"
+          },
+          {
+            "id": "Q1073858",
+            "label": "golden triangle"
+          },
+          {
+            "id": "Q37033",
+            "label": "World Wide Web Consortium"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q109496493",
+            "label": "ELIXIR UK"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1907"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.498308,
+            "longitude": -0.176882
+          }
+        ],
+        "P6782": [
+          {
+            "value": "041kmwe10"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.imperial.ac.uk/"
+          }
+        ]
+      },
+      "label": "Imperial College London",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q189022"
+    },
+    "university/johns-hopkins-school-of-medicine": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q5092",
+            "label": "Baltimore"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q193727",
+            "label": "Johns Hopkins University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1893"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.2989,
+            "longitude": -76.5942
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02nfzhn33"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.hopkinsmedicine.org/som/index.html"
+          }
+        ]
+      },
+      "label": "Johns Hopkins School of Medicine",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q858729"
+    },
+    "university/juilliard-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q60",
+            "label": "New York City"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "800"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1905"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.773871,
+            "longitude": -73.983178
+          }
+        ],
+        "P6782": [
+          {
+            "value": "04g449w06"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.juilliard.edu"
+          }
+        ]
+      },
+      "label": "Juilliard School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q503246"
+    },
+    "university/kaist": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q20921",
+            "label": "Daejeon"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q884",
+            "label": "South Korea"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "10249"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q1074688",
+            "label": "Association of Pacific Rim Universities"
+          },
+          {
+            "id": "Q76612452",
+            "label": "KESLI Consortium"
+          },
+          {
+            "id": "Q842988",
+            "label": "Association of East Asian Research Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1971-02-16"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 36.372,
+            "longitude": 127.363
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05apxxy63"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://kaist.ac.kr"
+          }
+        ]
+      },
+      "label": "KAIST",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q39949"
+    },
+    "university/karolinska-institute": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q109010",
+            "label": "Solna Municipality"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q34",
+            "label": "Sweden"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "6000"
+          },
+          {
+            "value": "8070"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q7433682",
+            "label": "SciLifeLab"
+          },
+          {
+            "id": "Q124398317",
+            "label": "RElations, Work and Health across the life-course - A Research Data infrastructure"
+          },
+          {
+            "id": "Q124428494",
+            "label": "Testbed Sweden Precision Health Cancer"
+          },
+          {
+            "id": "Q1334284",
+            "label": "International Federation of Library Associations and Institutions"
+          },
+          {
+            "id": "Q124626022",
+            "label": "Health Data Sweden"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q125499293",
+            "label": "European Open Science Cloud Association"
+          },
+          {
+            "id": "Q10686262",
+            "label": "Association of Swedish Higher Education Institutions"
+          },
+          {
+            "id": "Q109496585",
+            "label": "ELIXIR Germany"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q131844121",
+            "label": "University Alliance Stockholm trio"
+          },
+          {
+            "id": "Q135107528",
+            "label": "NeurotechEU"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1810"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 59.348888888889,
+            "longitude": 18.026666666667
+          }
+        ],
+        "P6782": [
+          {
+            "value": "056d84691"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://ki.se"
+          }
+        ]
+      },
+      "label": "Karolinska Institutet",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q219564"
+    },
+    "university/kunstakademie-dusseldorf": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1718",
+            "label": "Düsseldorf"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "608"
+          },
+          {
+            "value": "546"
+          },
+          {
+            "value": "531"
+          },
+          {
+            "value": "493"
+          },
+          {
+            "value": "482"
+          },
+          {
+            "value": "454"
+          },
+          {
+            "value": "447"
+          },
+          {
+            "value": "380"
+          },
+          {
+            "value": "356"
+          },
+          {
+            "value": "370"
+          },
+          {
+            "value": "434"
+          },
+          {
+            "value": "432"
+          },
+          {
+            "value": "458"
+          },
+          {
+            "value": "510"
+          },
+          {
+            "value": "567"
+          },
+          {
+            "value": "631"
+          },
+          {
+            "value": "633"
+          },
+          {
+            "value": "638"
+          },
+          {
+            "value": "636"
+          },
+          {
+            "value": "644"
+          },
+          {
+            "value": "618"
+          },
+          {
+            "value": "591"
+          },
+          {
+            "value": "577"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q105770388",
+            "label": "DH.NRW"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2514863",
+            "label": "Verein zur Förderung eines Deutschen Forschungsnetzes"
+          },
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1773"
+          },
+          {
+            "time": "1762"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.23054,
+            "longitude": 6.77365
+          }
+        ],
+        "P6782": [
+          {
+            "value": "040d40q10"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.kunstakademie-duesseldorf.de/"
+          }
+        ]
+      },
+      "label": "Kunstakademie Düsseldorf",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q662355"
+    },
+    "university/la-femis": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "192"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1986"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.890294445340814,
+            "longitude": 2.3426936957377755
+          }
+        ],
+        "P6782": [
+          {
+            "value": "032q0qd45"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.femis.fr/"
+          }
+        ]
+      },
+      "label": "La Fémis",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1138556"
+    },
+    "university/leiden-law-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q43631",
+            "label": "Leiden"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q156598",
+            "label": "Leiden University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1575"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.15611111111111,
+            "longitude": 4.489722222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.universiteitleiden.nl/en/law/"
+          },
+          {
+            "value": "https://www.universiteitleiden.nl/rechtsgeleerdheid"
+          }
+        ]
+      },
+      "label": "Leiden Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q55616739"
+    },
+    "university/leiden-university": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q43631",
+            "label": "Leiden"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "33474"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q109496389",
+            "label": "ELIXIR-NL"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q211620",
+            "label": "Coimbra Group"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q2574590",
+            "label": "Association of Universities in the Netherlands"
+          },
+          {
+            "id": "Q3212092",
+            "label": "Academic Heritage Foundation"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q5153090",
+            "label": "Committee on Publication Ethics"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q97293368",
+            "label": "Una Europa"
+          },
+          {
+            "id": "Q136349390",
+            "label": "Leiden-Delft-Erasmus Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1575-02-08"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.15694444444444,
+            "longitude": 4.485277777777778
+          }
+        ],
+        "P6782": [
+          {
+            "value": "027bh9e22"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.universiteitleiden.nl/"
+          }
+        ]
+      },
+      "label": "Leiden University",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q156598"
+    },
+    "university/lodz-film-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q580",
+            "label": "Łódź"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q36",
+            "label": "Poland"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1948-03-16"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.757778,
+            "longitude": 19.4725
+          }
+        ],
+        "P6782": [
+          {
+            "value": "000vknf06"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://filmschool.lodz.pl/"
+          },
+          {
+            "value": "http://filmschool.lodz.pl/en/"
+          }
+        ]
+      },
+      "label": "National Film School in Łódź",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1458675"
+    },
+    "university/london-business-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q179351",
+            "label": "City of Westminster"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q821542",
+            "label": "DataCite"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1964"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.526388888889,
+            "longitude": -0.16083333333333
+          }
+        ],
+        "P6782": [
+          {
+            "value": "001c2sn75"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://london.edu"
+          }
+        ]
+      },
+      "label": "London Business School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1481050"
+    },
+    "university/london-film-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q179351",
+            "label": "City of Westminster"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1956"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.513547,
+            "longitude": -0.125551
+          }
+        ],
+        "P6782": [
+          {
+            "value": "0538axx89"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.lfs.org.uk"
+          }
+        ]
+      },
+      "label": "London Film School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q931716"
+    },
+    "university/london-school-of-hygiene-and-tropical-medicine": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q150120",
+            "label": "Bloomsbury"
+          },
+          {
+            "id": "Q202088",
+            "label": "London Borough of Camden"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q5275956",
+            "label": "Digital Preservation Coalition"
+          },
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1899"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.520978,
+            "longitude": -0.130396
+          }
+        ],
+        "P6782": [
+          {
+            "value": "00a0jsq62"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://lshtm.ac.uk/"
+          }
+        ]
+      },
+      "label": "London School of Hygiene and Tropical Medicine",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1126189"
+    },
+    "university/melbourne-law-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q36687",
+            "label": "Victoria"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q408",
+            "label": "Australia"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q319078",
+            "label": "University of Melbourne"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q6503084",
+            "label": "Law School Admission Council"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1857"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -37.8022,
+            "longitude": 144.96
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law.unimelb.edu.au/"
+          }
+        ]
+      },
+      "label": "Melbourne Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q6811823"
+    },
+    "university/mit": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q49111",
+            "label": "Cambridge"
+          },
+          {
+            "id": "Q771",
+            "label": "Massachusetts"
+          },
+          {
+            "id": "Q54073",
+            "label": "Middlesex County"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "11574"
+          },
+          {
+            "value": "11836"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q5275906",
+            "label": "Digital Library Federation"
+          },
+          {
+            "id": "Q29658528",
+            "label": "DDI Alliance"
+          },
+          {
+            "id": "Q6458663",
+            "label": "LIGO Scientific Collaboration"
+          },
+          {
+            "id": "Q101483295",
+            "label": "Consortium of Social Science Associations"
+          },
+          {
+            "id": "Q105077092",
+            "label": "Shibboleth Consortium"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q117746046",
+            "label": "Northeast University Semiconductor Network"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q743812",
+            "label": "Association of American Universities"
+          },
+          {
+            "id": "Q2842325",
+            "label": "American Council on Education"
+          },
+          {
+            "id": "Q124358776",
+            "label": "National Humanities Alliance"
+          },
+          {
+            "id": "Q123938901",
+            "label": "Higher Education Leadership Initiative for Open Scholarship"
+          },
+          {
+            "id": "Q5137944",
+            "label": "Coalition for Networked Information"
+          },
+          {
+            "id": "Q4810015",
+            "label": "Association of Public and Land-grant Universities"
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q647039",
+            "label": "Scholarly Publishing and Academic Resources Coalition"
+          },
+          {
+            "id": "Q116153205",
+            "label": "Council on Governmental Relations"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1861-04-10"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 42.359722222222224,
+            "longitude": -71.09194444444445
+          }
+        ],
+        "P6782": [
+          {
+            "value": "042nb2s44"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://mit.edu"
+          }
+        ]
+      },
+      "label": "Massachusetts Institute of Technology",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q49108"
+    },
+    "university/nyu-school-of-law": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1700"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49210",
+            "label": "New York University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1835-06-02"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.7305,
+            "longitude": -73.9995
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law.nyu.edu/"
+          }
+        ]
+      },
+      "label": "New York University School of Law",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q846173"
+    },
+    "university/nyu-tisch-school-of-the-arts": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "4102"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49210",
+            "label": "New York University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1965"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.72922222,
+            "longitude": -73.99377778
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.tisch.nyu.edu/"
+          }
+        ]
+      },
+      "label": "New York University Tisch School of the Arts",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q797078"
+    },
+    "university/oxford-faculty-of-law": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q34433",
+            "label": "University of Oxford"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.757263,
+            "longitude": -1.248139
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law.ox.ac.uk/"
+          },
+          {
+            "value": "https://www.law.ox.ac.uk"
+          }
+        ]
+      },
+      "label": "Faculty of Law, University of Oxford",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q16992005"
+    },
+    "university/parsons-school-of-design": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          },
+          {
+            "id": "Q60",
+            "label": "New York City"
+          },
+          {
+            "id": "Q1384",
+            "label": "New York"
+          },
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q599316",
+            "label": "The New School"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2842325",
+            "label": "American Council on Education"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1896"
+          },
+          {
+            "time": "1936"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.735277777778,
+            "longitude": -73.994166666667
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02cmz8k74"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.newschool.edu/parsons/"
+          },
+          {
+            "value": "https://www.newschool.edu/parsons-paris/"
+          }
+        ]
+      },
+      "label": "Parsons School of Design",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1339626"
+    },
+    "university/peking-union-medical-college": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q855431",
+            "label": "Donghuamen Subdistrict"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q28408664",
+            "label": "Double First Class University Plan"
+          },
+          {
+            "id": "Q17035628",
+            "label": "Plan 111"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1917"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.90951,
+            "longitude": 116.40887
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.pumc.edu.cn"
+          }
+        ]
+      },
+      "label": "Peking Union Medical College",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q3372325"
+    },
+    "university/peking-university": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q956",
+            "label": "Beijing"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "44730"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2634906",
+            "label": "C9 League"
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q28408664",
+            "label": "Double First Class University Plan"
+          },
+          {
+            "id": "Q17035628",
+            "label": "Plan 111"
+          },
+          {
+            "id": "Q821542",
+            "label": "DataCite"
+          },
+          {
+            "id": "Q1074688",
+            "label": "Association of Pacific Rim Universities"
+          },
+          {
+            "id": "Q842988",
+            "label": "Association of East Asian Research Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1898-07-03"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.989722222222,
+            "longitude": 116.30527777778
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02v51f717"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://pku.edu.cn"
+          },
+          {
+            "value": "https://english.pku.edu.cn"
+          }
+        ]
+      },
+      "label": "Peking University",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q16952"
+    },
+    "university/perelman-school-of-medicine": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1345",
+            "label": "Philadelphia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49117",
+            "label": "University of Pennsylvania"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1765"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.94777777777778,
+            "longitude": -75.1925
+          }
+        ],
+        "P6782": [
+          {
+            "value": "041phzg73"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.med.upenn.edu/"
+          }
+        ]
+      },
+      "label": "Perelman School of Medicine at the University of Pennsylvania",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4120165"
+    },
+    "university/polytechnic-university-of-milan": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q490",
+            "label": "Milan"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q850927",
+            "label": "Mediterranean Universities Union"
+          },
+          {
+            "id": "Q3151430",
+            "label": "Innovative Multicultural Curricula for the Young European and US Engineers and Scientists"
+          },
+          {
+            "id": "Q1351882",
+            "label": "Top International Managers in Engineering"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q56063183",
+            "label": "Netval Research Universities Network"
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q125499293",
+            "label": "European Open Science Cloud Association"
+          },
+          {
+            "id": "Q17381953",
+            "label": "ASEAN European Academic University Network"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q126209782",
+            "label": "ENHANCE Alliance"
+          },
+          {
+            "id": "Q1586446",
+            "label": "Alps-Adriatic Rectors' Conference"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1863"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 45.478030555555556,
+            "longitude": 9.227319444444445
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01nffqt88"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.polimi.it"
+          }
+        ]
+      },
+      "label": "Polytechnic University of Milan",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q392904"
+    },
+    "university/rhode-island-school-of-design": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q18383",
+            "label": "Providence"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "2227"
+          },
+          {
+            "value": "2576"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2842325",
+            "label": "American Council on Education"
+          },
+          {
+            "id": "Q60607639",
+            "label": "National Digital Stewardship Alliance"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1877-03-22"
+          },
+          {
+            "time": "1877"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.825833333333,
+            "longitude": -71.407777777778
+          }
+        ],
+        "P6782": [
+          {
+            "value": "04mxsc976"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.risd.edu/"
+          }
+        ]
+      },
+      "label": "Rhode Island School of Design",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q49208"
+    },
+    "university/royal-academy-of-music": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q179351",
+            "label": "City of Westminster"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "730"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q170027",
+            "label": "University of London"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q6269240",
+            "label": "Jisc"
+          },
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1822"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.5233715,
+            "longitude": -0.1517215
+          }
+        ],
+        "P6782": [
+          {
+            "value": "045bx8592"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://ram.ac.uk"
+          }
+        ]
+      },
+      "label": "Royal Academy of Music",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1144673"
+    },
+    "university/royal-college-of-art": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q188801",
+            "label": "Royal Borough of Kensington and Chelsea"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "2150"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q6269240",
+            "label": "Jisc"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1837"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.501388888889,
+            "longitude": -0.17888888888889
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01egahc47"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.rca.ac.uk/"
+          }
+        ]
+      },
+      "label": "Royal College of Art",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1753535"
+    },
+    "university/royal-college-of-music": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q188801",
+            "label": "Royal Borough of Kensington and Chelsea"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q6269240",
+            "label": "Jisc"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1882"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.499722222222,
+            "longitude": -0.17694444444444
+          }
+        ],
+        "P6782": [
+          {
+            "value": "04kwn3124"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.rcm.ac.uk/"
+          }
+        ]
+      },
+      "label": "Royal College of Music",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q304985"
+    },
+    "university/school-of-the-art-institute-of-chicago": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1297",
+            "label": "Chicago"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "3132"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q5059850",
+            "label": "Center for Research Libraries"
+          },
+          {
+            "id": "Q130457292",
+            "label": "Chicago Collections Consortium"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1866"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.879444444444,
+            "longitude": -87.623888888889
+          }
+        ],
+        "P6782": [
+          {
+            "value": "04dh2y609"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.saic.edu"
+          }
+        ]
+      },
+      "label": "School of the Art Institute of Chicago",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q7432601"
+    },
+    "university/sibelius-academy": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1757",
+            "label": "Helsinki"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q33",
+            "label": "Finland"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "1400"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q4352418",
+            "label": "University of the Arts Helsinki"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1882"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 60.17166666666667,
+            "longitude": 24.9325
+          }
+        ],
+        "P6782": [
+          {
+            "value": "05qr2eq49"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.uniarts.fi/siba"
+          }
+        ]
+      },
+      "label": "Sibelius Academy",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q518851"
+    },
+    "university/stanford-law-school": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "572"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q41506",
+            "label": "Stanford University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1893"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.424166666667,
+            "longitude": -122.16777777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.law.stanford.edu/"
+          }
+        ]
+      },
+      "label": "Stanford Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q8012895"
+    },
+    "university/technical-university-of-munich": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1726",
+            "label": "Munich"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "44000"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q655015",
+            "label": "TU9"
+          },
+          {
+            "id": "Q3151430",
+            "label": "Innovative Multicultural Curricula for the Young European and US Engineers and Scientists"
+          },
+          {
+            "id": "Q1351882",
+            "label": "Top International Managers in Engineering"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q2514863",
+            "label": "Verein zur Förderung eines Deutschen Forschungsnetzes"
+          },
+          {
+            "id": "Q705657",
+            "label": "German Universities Excellence Initiative"
+          },
+          {
+            "id": "Q931399",
+            "label": "Elite Network of Bavaria"
+          },
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          },
+          {
+            "id": "Q1204711",
+            "label": "Deutscher Dialogmarketing Verband"
+          },
+          {
+            "id": "Q1618604",
+            "label": "German University Sports Federation"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q1559701",
+            "label": "Informationsdienst Wissenschaft"
+          },
+          {
+            "id": "Q152746",
+            "label": "Deutsches Institut für Normung"
+          },
+          {
+            "id": "Q1201755",
+            "label": "Franco-German University"
+          },
+          {
+            "id": "Q1504968",
+            "label": "RIPE Network Coordination Centre"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q492705",
+            "label": "Bluetooth Special Interest Group"
+          },
+          {
+            "id": "Q61658497",
+            "label": "German National Research Data Infrastructure"
+          },
+          {
+            "id": "Q123364753",
+            "label": "EuroTeQ"
+          },
+          {
+            "id": "Q135222830",
+            "label": "M1 – Munich Medicine Alliance"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1868"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.14805555555556,
+            "longitude": 11.568055555555556
+          }
+        ],
+        "P6782": [
+          {
+            "value": "02kkvpp62"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.tum.de/"
+          }
+        ]
+      },
+      "label": "Technical University of Munich",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q157808"
+    },
+    "university/technion": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q41621",
+            "label": "Haifa"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q801",
+            "label": "Israel"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "13703"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q850927",
+            "label": "Mediterranean Universities Union"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          }
+        ],
+        "P571": [
+          {
+            "time": "1924"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 32.7775,
+            "longitude": 35.021666666667
+          }
+        ],
+        "P6782": [
+          {
+            "value": "03qryx823"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://technion.ac.il"
+          }
+        ]
+      },
+      "label": "Technion – Israel Institute of Technology",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q333705"
+    },
+    "university/ucla-school-of-theater-film-and-television": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q65",
+            "label": "Los Angeles"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1947"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.076,
+            "longitude": -118.44
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.tft.ucla.edu/"
+          }
+        ]
+      },
+      "label": "UCLA School of Theater, Film and Television",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q7864046"
+    },
+    "university/ucsf-school-of-medicine": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q62",
+            "label": "San Francisco"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "3178"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1968"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.763042,
+            "longitude": -122.458508
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://medschool.ucsf.edu/"
+          }
+        ]
+      },
+      "label": "University of California, San Francisco School of Medicine",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q30265991"
+    },
+    "university/university-of-al-qarawiyyin": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q80985",
+            "label": "Fez"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q1028",
+            "label": "Morocco"
+          },
+          {
+            "id": "Q12536",
+            "label": "Abbasid Caliphate"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q2072102",
+            "label": "Medina of Fez"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q743769",
+            "label": "Association of African Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "0859"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.064444444444,
+            "longitude": -4.9733333333333
+          }
+        ],
+        "P6782": [
+          {
+            "value": "0343jym73"
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://uaq.ma/"
+          }
+        ]
+      },
+      "label": "University of al-Qarawiyyin",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q378014"
+    },
+    "university/university-of-bologna": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1891",
+            "label": "Bologna"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "96945"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q850927",
+            "label": "Mediterranean Universities Union"
+          },
+          {
+            "id": "Q39129",
+            "label": "Utrecht Network"
+          },
+          {
+            "id": "Q211620",
+            "label": "Coimbra Group"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q25828",
+            "label": "Europaeum"
+          },
+          {
+            "id": "Q868940",
+            "label": "European University Association"
+          },
+          {
+            "id": "Q59490097",
+            "label": "Guild of European Research-Intensive Universities"
+          },
+          {
+            "id": "Q3299083",
+            "label": "Partnership of a European Group of Aeronautics and Space Universities"
+          },
+          {
+            "id": "Q115682002",
+            "label": "Coalition for Advancing Research Assessment"
+          },
+          {
+            "id": "Q125499293",
+            "label": "European Open Science Cloud Association"
+          },
+          {
+            "id": "Q109496581",
+            "label": "ELIXIR Italy"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q97293368",
+            "label": "Una Europa"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1088"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 44.493888888889,
+            "longitude": 11.342777777778
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01111rn36"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.unibo.it"
+          }
+        ]
+      },
+      "label": "University of Bologna",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q131262"
+    },
+    "university/university-of-cambridge": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q23112",
+            "label": "Cambridgeshire"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "18977"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q590631",
+            "label": "Russell Group"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q6269240",
+            "label": "Jisc"
+          },
+          {
+            "id": "Q35677307",
+            "label": "IIIF Consortium"
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q5153090",
+            "label": "Committee on Publication Ethics"
+          },
+          {
+            "id": "Q109496493",
+            "label": "ELIXIR UK"
+          },
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1209"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.205355979757925,
+            "longitude": 0.11315726963968827
+          }
+        ],
+        "P6782": [
+          {
+            "value": "013meh722"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.cam.ac.uk/"
+          }
+        ]
+      },
+      "label": "University of Cambridge",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q35794"
+    },
+    "university/university-of-cape-town": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1185115",
+            "label": "City of Cape Town"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q258",
+            "label": "South Africa"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "23500"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q593768",
+            "label": "Association of Commonwealth Universities"
+          },
+          {
+            "id": "Q5034859",
+            "label": "Cape Higher Education Consortium"
+          },
+          {
+            "id": "Q5758119",
+            "label": "Universities South Africa"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q54879311",
+            "label": "South African National Library and Information Consortium"
+          },
+          {
+            "id": "Q2826718",
+            "label": "Agence universitaire de la Francophonie"
+          },
+          {
+            "id": "Q284199",
+            "label": "International Association of Universities"
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q743769",
+            "label": "Association of African Universities"
+          },
+          {
+            "id": "Q117005435",
+            "label": "African Research Universities Alliance"
+          },
+          {
+            "id": "Q1047645",
+            "label": "Worldwide Universities Network"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1829-10-01"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -33.9575,
+            "longitude": 18.460555555556
+          }
+        ],
+        "P6782": [
+          {
+            "value": "03p74gp79"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.uct.ac.za/"
+          }
+        ]
+      },
+      "label": "University of Cape Town",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q951305"
+    },
+    "university/university-of-melbourne": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3141",
+            "label": "Melbourne"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q408",
+            "label": "Australia"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "49000"
+          },
+          {
+            "value": "77162"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q1377311",
+            "label": "Group of Eight"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q56064698",
+            "label": "Open Access Australasia"
+          },
+          {
+            "id": "Q5275956",
+            "label": "Digital Preservation Coalition"
+          },
+          {
+            "id": "Q2396028",
+            "label": "sandstone universities"
+          },
+          {
+            "id": "Q48789578",
+            "label": "Confederation of Open Access Repositories"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q4824459",
+            "label": "Australian Research Data Commons"
+          },
+          {
+            "id": "Q821542",
+            "label": "DataCite"
+          },
+          {
+            "id": "Q1074688",
+            "label": "Association of Pacific Rim Universities"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1853"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -37.7963,
+            "longitude": 144.9614
+          }
+        ],
+        "P6782": [
+          {
+            "value": "01ej9dk98"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.unimelb.edu.au/"
+          }
+        ]
+      },
+      "label": "University of Melbourne",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q319078"
+    },
+    "university/university-of-music-and-performing-arts-vienna": {
+      "facts": {
+        "P17": [
+          {
+            "id": "Q40",
+            "label": "Austria"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "3026"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q17381953",
+            "label": "ASEAN European Academic University Network"
+          },
+          {
+            "id": "Q76612450",
+            "label": "Austrian Academic Library Consortium"
+          },
+          {
+            "id": "Q135107537",
+            "label": "In.Tune Alliance"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1819"
+          },
+          {
+            "time": "1817"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.201806,
+            "longitude": 16.384832
+          }
+        ],
+        "P6782": [
+          {
+            "value": "000ymgt65"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.mdw.ac.at/"
+          }
+        ]
+      },
+      "label": "University of Music and Performing Arts Vienna",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q686522"
+    },
+    "university/university-of-music-and-theatre-leipzig": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2079",
+            "label": "Leipzig"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "992"
+          },
+          {
+            "value": "720"
+          },
+          {
+            "value": "855"
+          },
+          {
+            "value": "846"
+          },
+          {
+            "value": "895"
+          },
+          {
+            "value": "862"
+          },
+          {
+            "value": "864"
+          },
+          {
+            "value": "821"
+          },
+          {
+            "value": "822"
+          },
+          {
+            "value": "827"
+          },
+          {
+            "value": "813"
+          },
+          {
+            "value": "837"
+          },
+          {
+            "value": "841"
+          },
+          {
+            "value": "830"
+          },
+          {
+            "value": "918"
+          },
+          {
+            "value": "946"
+          },
+          {
+            "value": "1042"
+          },
+          {
+            "value": "1127"
+          },
+          {
+            "value": "1151"
+          },
+          {
+            "value": "1129"
+          },
+          {
+            "value": "1163"
+          },
+          {
+            "value": "1091"
+          },
+          {
+            "value": "1084"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q2514863",
+            "label": "Verein zur Förderung eines Deutschen Forschungsnetzes"
+          },
+          {
+            "id": "Q28935377",
+            "label": "finc"
+          },
+          {
+            "id": "Q880981",
+            "label": "German Rectors' Conference"
+          },
+          {
+            "id": "Q2142432",
+            "label": "Rektorenkonferenz der deutschen Musikhochschulen"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1843-04-02"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.3333,
+            "longitude": 12.3681
+          }
+        ],
+        "P6782": [
+          {
+            "value": "04msbx814"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.hmt-leipzig.de/"
+          }
+        ]
+      },
+      "label": "University of Music and Theatre Leipzig",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q312578"
+    },
+    "university/university-of-oxford": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q34217",
+            "label": "Oxford"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "19791"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q590631",
+            "label": "Russell Group"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q6269240",
+            "label": "Jisc"
+          },
+          {
+            "id": "Q35677307",
+            "label": "IIIF Consortium"
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q5275956",
+            "label": "Digital Preservation Coalition"
+          },
+          {
+            "id": "Q37033",
+            "label": "World Wide Web Consortium"
+          },
+          {
+            "id": "Q105077092",
+            "label": "Shibboleth Consortium"
+          },
+          {
+            "id": "Q109259306",
+            "label": "Orbital Reef University Advisory Council"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q1152269",
+            "label": "League of European Research Universities"
+          },
+          {
+            "id": "Q109496493",
+            "label": "ELIXIR UK"
+          },
+          {
+            "id": "Q7894986",
+            "label": "University and College Union"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1096"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.755,
+            "longitude": -1.255
+          }
+        ],
+        "P6782": [
+          {
+            "value": "052gg0110"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://ox.ac.uk/"
+          }
+        ]
+      },
+      "label": "University of Oxford",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q34433"
+    },
+    "university/university-of-tokyo": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3108376",
+            "label": "Hongō"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q17",
+            "label": "Japan"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "28918"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q4129669",
+            "label": "Tokyo Big6"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q35677307",
+            "label": "IIIF Consortium"
+          },
+          {
+            "id": "Q1140056",
+            "label": "International Alliance of Research Universities"
+          },
+          {
+            "id": "Q11421246",
+            "label": "The Japan Association of National Universities"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q62073537",
+            "label": "Open Education Global"
+          },
+          {
+            "id": "Q842988",
+            "label": "Association of East Asian Research Universities"
+          },
+          {
+            "id": "Q84079891",
+            "label": "RU11"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1877-04-12"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 35.71339,
+            "longitude": 139.76232
+          }
+        ],
+        "P6782": [
+          {
+            "value": "057zh3y96"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.u-tokyo.ac.jp/ja/index.html"
+          },
+          {
+            "value": "https://www.u-tokyo.ac.jp/en/index.html"
+          },
+          {
+            "value": "https://www.u-tokyo.ac.jp/zh/index.html"
+          },
+          {
+            "value": "https://www.u-tokyo.ac.jp/ko/index.html"
+          }
+        ]
+      },
+      "label": "University of Tokyo",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q7842"
+    },
+    "university/university-of-toronto": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q172",
+            "label": "Toronto"
+          },
+          {
+            "id": "Q50816",
+            "label": "Mississauga"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q16",
+            "label": "Canada"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "95055"
+          },
+          {
+            "value": "27651"
+          },
+          {
+            "value": "102431"
+          }
+        ],
+        "P463": [
+          {
+            "id": "Q5275906",
+            "label": "Digital Library Federation"
+          },
+          {
+            "id": "Q593768",
+            "label": "Association of Commonwealth Universities"
+          },
+          {
+            "id": "Q4810036",
+            "label": "Association of Research Libraries"
+          },
+          {
+            "id": "Q1032048",
+            "label": "Canadian Association of Research Libraries"
+          },
+          {
+            "id": "Q774093",
+            "label": "U15 Canada"
+          },
+          {
+            "id": "Q1346473",
+            "label": "Universities Canada"
+          },
+          {
+            "id": "Q118398",
+            "label": "arXiv"
+          },
+          {
+            "id": "Q19861084",
+            "label": "ORCID, Inc."
+          },
+          {
+            "id": "Q743812",
+            "label": "Association of American Universities"
+          },
+          {
+            "id": "Q5137944",
+            "label": "Coalition for Networked Information"
+          },
+          {
+            "id": "Q5059850",
+            "label": "Center for Research Libraries"
+          },
+          {
+            "id": "Q647039",
+            "label": "Scholarly Publishing and Academic Resources Coalition"
+          },
+          {
+            "id": "Q111431873",
+            "label": "Digital Research Alliance of Canada"
+          },
+          {
+            "id": "Q5029983",
+            "label": "Canadian Federation for the Humanities and Social Sciences"
+          },
+          {
+            "id": "Q76609347",
+            "label": "Canadian Research Knowledge Network"
+          },
+          {
+            "id": "Q140270686",
+            "label": "Toronto Academic Health Science Network"
+          },
+          {
+            "id": "Q962467",
+            "label": "University of the Arctic"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1827-03-15"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 43.662917,
+            "longitude": -79.395746
+          }
+        ],
+        "P6782": [
+          {
+            "value": "03dbr7087"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.utoronto.ca/"
+          }
+        ]
+      },
+      "label": "University of Toronto",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q180865"
+    },
+    "university/usc-school-of-cinematic-arts": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q65",
+            "label": "Los Angeles"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1929"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.023716028033036,
+            "longitude": -118.28650119999999
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://cinema.usc.edu"
+          }
+        ]
+      },
+      "label": "USC School of Cinematic Arts",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1583249"
+    },
+    "university/vgik": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2366666",
+            "label": "Rostokino District"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q159",
+            "label": "Russia"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1919-09-01"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 55.835077,
+            "longitude": 37.637272
+          }
+        ],
+        "P6782": [
+          {
+            "value": "028023c94"
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://vgik.info"
+          }
+        ]
+      },
+      "label": "Gerasimov Institute of Cinematography",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1130457"
+    },
+    "university/wharton-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1345",
+            "label": "Philadelphia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "4962"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49117",
+            "label": "University of Pennsylvania"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1881"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.95333333333333,
+            "longitude": -75.19805555555556
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.wharton.upenn.edu/"
+          }
+        ]
+      },
+      "label": "The Wharton School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1329269"
+    },
+    "university/yale-law-school": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q49145",
+            "label": "New Haven"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2196": [
+          {
+            "value": "629"
+          }
+        ],
+        "P361": [
+          {
+            "id": "Q49112",
+            "label": "Yale University"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1824"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.311581,
+            "longitude": -72.928147
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://law.yale.edu/"
+          }
+        ]
+      },
+      "label": "Yale Law School",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1143289"
     }
   }
 }

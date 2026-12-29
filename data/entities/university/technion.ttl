@@ -1,0 +1,3 @@
+</university/technion#id> a schema:CollegeOrUniversity ;
+    schema:name "Technion – Israel Institute of Technology"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q333705> .

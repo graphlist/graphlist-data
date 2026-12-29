@@ -1,0 +1,3 @@
+</university/iim-ahmedabad#id> a schema:CollegeOrUniversity ;
+    schema:name "Indian Institute of Management Ahmedabad"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q46027> .

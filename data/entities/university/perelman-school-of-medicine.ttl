@@ -1,0 +1,3 @@
+</university/perelman-school-of-medicine#id> a schema:CollegeOrUniversity ;
+    schema:name "Perelman School of Medicine"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4120165> .

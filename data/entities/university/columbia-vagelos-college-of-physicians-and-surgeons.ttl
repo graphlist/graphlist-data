@@ -1,0 +1,3 @@
+</university/columbia-vagelos-college-of-physicians-and-surgeons#id> a schema:CollegeOrUniversity ;
+    schema:name "Columbia University College of Physicians and Surgeons"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2154182> .

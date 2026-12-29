@@ -1,0 +1,124 @@
+</universities/film-schools#id> a graphlist:Category ;
+    skos:prefLabel "Film Schools"@en ;
+    schema:description "Film schools with a founding role or prize-winning alumni, from VGIK, the first film school, to FAMU, Łódź and La Fémis. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Arts schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q380093> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/film-schools#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/film-schools#id> ;
+    graphlist:inclusionCriteria "Film and television schools recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/film-schools#entry-centro-sperimentale-di-cinematografia> ,
+                 </universities/film-schools#entry-famu> ,
+                 </universities/film-schools#entry-film-and-television-institute-of-india> ,
+                 </universities/film-schools#entry-la-femis> ,
+                 </universities/film-schools#entry-lodz-film-school> ,
+                 </universities/film-schools#entry-london-film-school> ,
+                 </universities/film-schools#entry-nyu-tisch-school-of-the-arts> ,
+                 </universities/film-schools#entry-ucla-school-of-theater-film-and-television> ,
+                 </universities/film-schools#entry-usc-school-of-cinematic-arts> ,
+                 </universities/film-schools#entry-vgik> .
+
+</universities/film-schools#entry-centro-sperimentale-di-cinematografia> a graphlist:SelectionEntry ;
+    graphlist:entity </university/centro-sperimentale-di-cinematografia#id> ;
+    graphlist:rationale "The Italian national film school, established in 1935 to promote the art and technique of cinematography and film."@en ;
+    graphlist:citation </universities/film-schools#citation-centro-sperimentale-di-cinematografia-1> .
+
+</universities/film-schools#citation-centro-sperimentale-di-cinematografia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Centro_Sperimentale_di_Cinematografia> ;
+    dcterms:title "Centro Sperimentale di Cinematografia - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-famu> a graphlist:SelectionEntry ;
+    graphlist:entity </university/famu#id> ;
+    graphlist:rationale "The film school of the Academy of Performing Arts in Prague, the fifth oldest film school in the world."@en ;
+    graphlist:citation </universities/film-schools#citation-famu-1> .
+
+</universities/film-schools#citation-famu-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Film_and_TV_School_of_the_Academy_of_Performing_Arts_in_Prague> ;
+    dcterms:title "Film and TV School of the Academy of Performing Arts in Prague - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-film-and-television-institute-of-india> a graphlist:SelectionEntry ;
+    graphlist:entity </university/film-and-television-institute-of-india#id> ;
+    graphlist:rationale "A film institute of the Government of India, established in 1960 and a member of the International Liaison Centre of Schools of Cinema and Television (CILECT)."@en ;
+    graphlist:citation </universities/film-schools#citation-film-and-television-institute-of-india-1> .
+
+</universities/film-schools#citation-film-and-television-institute-of-india-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Film_and_Television_Institute_of_India> ;
+    dcterms:title "Film and Television Institute of India - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-la-femis> a graphlist:SelectionEntry ;
+    graphlist:entity </university/la-femis#id> ;
+    graphlist:rationale "A French grande école and the film and television school of PSL Research University, whose alumni have won the Golden Palm, the Golden Lion and the Golden Bear 11 times."@en ;
+    graphlist:citation </universities/film-schools#citation-la-femis-1> .
+
+</universities/film-schools#citation-la-femis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/La_F%C3%A9mis> ;
+    dcterms:title "La Fémis - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-lodz-film-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/lodz-film-school#id> ;
+    graphlist:rationale "The Polish National Film, Television and Theatre School, founded on 8 March 1948 in Łódź."@en ;
+    graphlist:citation </universities/film-schools#citation-lodz-film-school-1> .
+
+</universities/film-schools#citation-lodz-film-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA_Film_School> ;
+    dcterms:title "Łódź Film School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-london-film-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/london-film-school#id> ;
+    graphlist:rationale "The oldest film school in the UK, founded in 1956 by Gilmore Roberts as the London School of Film Technique."@en ;
+    graphlist:citation </universities/film-schools#citation-london-film-school-1> .
+
+</universities/film-schools#citation-london-film-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/London_Film_School> ;
+    dcterms:title "London Film School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-nyu-tisch-school-of-the-arts> a graphlist:SelectionEntry ;
+    graphlist:entity </university/nyu-tisch-school-of-the-arts#id> ;
+    graphlist:rationale "The performing, cinematic and media arts school of New York University, founded in 1965, affiliated with 22 Academy Award winners among its alumni and faculty."@en ;
+    graphlist:citation </universities/film-schools#citation-nyu-tisch-school-of-the-arts-1> .
+
+</universities/film-schools#citation-nyu-tisch-school-of-the-arts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/New_York_University_Tisch_School_of_the_Arts> ;
+    dcterms:title "New York University Tisch School of the Arts - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-ucla-school-of-theater-film-and-television> a graphlist:SelectionEntry ;
+    graphlist:entity </university/ucla-school-of-theater-film-and-television#id> ;
+    graphlist:rationale "A school of the University of California, Los Angeles, the first time a leading university combined the study of theater, filmmaking and television production in a single administration."@en ;
+    graphlist:citation </universities/film-schools#citation-ucla-school-of-theater-film-and-television-1> .
+
+</universities/film-schools#citation-ucla-school-of-theater-film-and-television-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/UCLA_School_of_Theater,_Film_and_Television> ;
+    dcterms:title "UCLA School of Theater, Film and Television - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-usc-school-of-cinematic-arts> a graphlist:SelectionEntry ;
+    graphlist:entity </university/usc-school-of-cinematic-arts#id> ;
+    graphlist:rationale "The film and media school of the University of Southern California in Los Angeles, founded in 1929."@en ;
+    graphlist:citation </universities/film-schools#citation-usc-school-of-cinematic-arts-1> .
+
+</universities/film-schools#citation-usc-school-of-cinematic-arts-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/USC_School_of_Cinematic_Arts> ;
+    dcterms:title "USC School of Cinematic Arts - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/film-schools#entry-vgik> a graphlist:SelectionEntry ;
+    graphlist:entity </university/vgik#id> ;
+    graphlist:rationale "A film school in Moscow, widely regarded as the first and oldest film school in the world."@en ;
+    graphlist:citation </universities/film-schools#citation-vgik-1> .
+
+</universities/film-schools#citation-vgik-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Gerasimov_Institute_of_Cinematography> ;
+    dcterms:title "Gerasimov Institute of Cinematography - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

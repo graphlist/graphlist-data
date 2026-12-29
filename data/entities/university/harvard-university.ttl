@@ -1,0 +1,3 @@
+</university/harvard-university#id> a schema:CollegeOrUniversity ;
+    schema:name "Harvard University"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13371> .

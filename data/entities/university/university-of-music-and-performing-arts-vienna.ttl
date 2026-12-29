@@ -1,0 +1,3 @@
+</university/university-of-music-and-performing-arts-vienna#id> a schema:CollegeOrUniversity ;
+    schema:name "University of Music and Performing Arts Vienna"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q686522> .
