@@ -1,0 +1,3 @@
+</university/ucsf-school-of-medicine#id> a schema:CollegeOrUniversity ;
+    schema:name "UCSF School of Medicine"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30265991> .

@@ -1,0 +1,3 @@
+</universities#id> a graphlist:Topic ;
+    skos:prefLabel "Universities"@en ;
+    schema:description "Universities and specialist schools with a documented founding role, memberships or prizes, listed A–Z and never ranked."@en .

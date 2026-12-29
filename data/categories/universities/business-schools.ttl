@@ -1,0 +1,102 @@
+</universities/business-schools#id> a graphlist:Category ;
+    skos:prefLabel "Business Schools"@en ;
+    schema:description "Business schools with a founding role or international accreditation, from Wharton to IESE and CEIBS. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Professional schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1143635> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/business-schools#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/business-schools#id> ;
+    graphlist:inclusionCriteria "Business schools recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/business-schools#entry-ceibs> ,
+                 </universities/business-schools#entry-chicago-booth> ,
+                 </universities/business-schools#entry-columbia-business-school> ,
+                 </universities/business-schools#entry-harvard-business-school> ,
+                 </universities/business-schools#entry-iese-business-school> ,
+                 </universities/business-schools#entry-iim-ahmedabad> ,
+                 </universities/business-schools#entry-london-business-school> ,
+                 </universities/business-schools#entry-wharton-school> .
+
+</universities/business-schools#entry-ceibs> a graphlist:SelectionEntry ;
+    graphlist:entity </university/ceibs#id> ;
+    graphlist:rationale "A business school in Shanghai founded in 1994 under an agreement between the Chinese government and the European Commission."@en ;
+    graphlist:citation </universities/business-schools#citation-ceibs-1> .
+
+</universities/business-schools#citation-ceibs-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/China_Europe_International_Business_School> ;
+    dcterms:title "China Europe International Business School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-chicago-booth> a graphlist:SelectionEntry ;
+    graphlist:entity </university/chicago-booth#id> ;
+    graphlist:rationale "The graduate business school of the University of Chicago, founded in 1898, the second-oldest business school in the U.S. and associated with 10 Nobel laureates in the Economic Sciences."@en ;
+    graphlist:citation </universities/business-schools#citation-chicago-booth-1> .
+
+</universities/business-schools#citation-chicago-booth-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/University_of_Chicago_Booth_School_of_Business> ;
+    dcterms:title "University of Chicago Booth School of Business - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-columbia-business-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/columbia-business-school#id> ;
+    graphlist:rationale "The business school of Columbia University, established in 1916, one of six Ivy League business schools and one of the oldest business schools in the world."@en ;
+    graphlist:citation </universities/business-schools#citation-columbia-business-school-1> .
+
+</universities/business-schools#citation-columbia-business-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Columbia_Business_School> ;
+    dcterms:title "Columbia Business School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-harvard-business-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/harvard-business-school#id> ;
+    graphlist:rationale "The graduate business school of Harvard University, one of six Ivy League business schools."@en ;
+    graphlist:citation </universities/business-schools#citation-harvard-business-school-1> .
+
+</universities/business-schools#citation-harvard-business-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvard_Business_School> ;
+    dcterms:title "Harvard Business School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-iese-business-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/iese-business-school#id> ;
+    graphlist:rationale "The graduate business school of the University of Navarra, established in Barcelona in 1958 and recognised by EQUIS and AACSB."@en ;
+    graphlist:citation </universities/business-schools#citation-iese-business-school-1> .
+
+</universities/business-schools#citation-iese-business-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IESE_Business_School> ;
+    dcterms:title "IESE Business School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-iim-ahmedabad> a graphlist:SelectionEntry ;
+    graphlist:entity </university/iim-ahmedabad#id> ;
+    graphlist:rationale "A public business school in Ahmedabad, established on 11 December 1961 and declared an Institute of National Importance under the Indian Institutes of Management Act, 2017."@en ;
+    graphlist:citation </universities/business-schools#citation-iim-ahmedabad-1> .
+
+</universities/business-schools#citation-iim-ahmedabad-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Indian_Institute_of_Management_Ahmedabad> ;
+    dcterms:title "Indian Institute of Management Ahmedabad - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-london-business-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/london-business-school#id> ;
+    graphlist:rationale "A business school and member institution of the University of London, established in 1964."@en ;
+    graphlist:citation </universities/business-schools#citation-london-business-school-1> .
+
+</universities/business-schools#citation-london-business-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/London_Business_School> ;
+    dcterms:title "London Business School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/business-schools#entry-wharton-school> a graphlist:SelectionEntry ;
+    graphlist:entity </university/wharton-school#id> ;
+    graphlist:rationale "The business school of the University of Pennsylvania, established in 1881 through a donation from Joseph Wharton, the world's oldest collegiate business school."@en ;
+    graphlist:citation </universities/business-schools#citation-wharton-school-1> .
+
+</universities/business-schools#citation-wharton-school-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Wharton_School> ;
+    dcterms:title "Wharton School - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

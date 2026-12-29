@@ -1,0 +1,3 @@
+</university/technical-university-of-munich#id> a schema:CollegeOrUniversity ;
+    schema:name "Technical University of Munich"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q157808> .

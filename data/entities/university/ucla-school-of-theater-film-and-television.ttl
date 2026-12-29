@@ -1,0 +1,3 @@
+</university/ucla-school-of-theater-film-and-television#id> a schema:CollegeOrUniversity ;
+    schema:name "UCLA School of Theater, Film and Television"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7864046> .

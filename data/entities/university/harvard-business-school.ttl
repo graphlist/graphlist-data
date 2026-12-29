@@ -1,0 +1,3 @@
+</university/harvard-business-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Harvard Business School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49126> .

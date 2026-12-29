@@ -1,0 +1,124 @@
+</universities/art-and-design-schools#id> a graphlist:Category ;
+    skos:prefLabel "Art and Design Schools"@en ;
+    schema:description "Art and design schools with a founding role in their field, from the Florence academy of 1563 to the Bauhaus and Parsons. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Arts schools"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q383092> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/art-and-design-schools#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/art-and-design-schools#id> ;
+    graphlist:inclusionCriteria "Art and design schools recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/art-and-design-schools#entry-accademia-di-belle-arti-di-firenze> ,
+                 </universities/art-and-design-schools#entry-bauhaus-university-weimar> ,
+                 </universities/art-and-design-schools#entry-beaux-arts-de-paris> ,
+                 </universities/art-and-design-schools#entry-cranbrook-academy-of-art> ,
+                 </universities/art-and-design-schools#entry-glasgow-school-of-art> ,
+                 </universities/art-and-design-schools#entry-kunstakademie-dusseldorf> ,
+                 </universities/art-and-design-schools#entry-parsons-school-of-design> ,
+                 </universities/art-and-design-schools#entry-rhode-island-school-of-design> ,
+                 </universities/art-and-design-schools#entry-royal-college-of-art> ,
+                 </universities/art-and-design-schools#entry-school-of-the-art-institute-of-chicago> .
+
+</universities/art-and-design-schools#entry-accademia-di-belle-arti-di-firenze> a graphlist:SelectionEntry ;
+    graphlist:entity </university/accademia-di-belle-arti-di-firenze#id> ;
+    graphlist:rationale "An art academy in Florence, founded by Cosimo I de' Medici in 1563 under the influence of Giorgio Vasari."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-accademia-di-belle-arti-di-firenze-1> .
+
+</universities/art-and-design-schools#citation-accademia-di-belle-arti-di-firenze-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Accademia_di_Belle_Arti_di_Firenze> ;
+    dcterms:title "Accademia di Belle Arti di Firenze - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-bauhaus-university-weimar> a graphlist:SelectionEntry ;
+    graphlist:entity </university/bauhaus-university-weimar#id> ;
+    graphlist:rationale "A university in Weimar established in 1860 as the Great Ducal Saxon Art School, renamed Bauhaus in 1919 by its new director Walter Gropius."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-bauhaus-university-weimar-1> .
+
+</universities/art-and-design-schools#citation-bauhaus-university-weimar-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Bauhaus_University_of_Weimar> ;
+    dcterms:title "Bauhaus University of Weimar - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-beaux-arts-de-paris> a graphlist:SelectionEntry ;
+    graphlist:entity </university/beaux-arts-de-paris#id> ;
+    graphlist:rationale "A French grande école founded in 1648 by Charles Le Brun as the Académie royale de peinture et de sculpture."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-beaux-arts-de-paris-1> .
+
+</universities/art-and-design-schools#citation-beaux-arts-de-paris-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Beaux-Arts_de_Paris> ;
+    dcterms:title "Beaux-Arts de Paris - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-cranbrook-academy-of-art> a graphlist:SelectionEntry ;
+    graphlist:entity </university/cranbrook-academy-of-art#id> ;
+    graphlist:rationale "A graduate school for architecture, art and design in Bloomfield Hills, Michigan, founded by George Gough Booth and Ellen Scripps Booth in 1932."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-cranbrook-academy-of-art-1> .
+
+</universities/art-and-design-schools#citation-cranbrook-academy-of-art-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cranbrook_Academy_of_Art> ;
+    dcterms:title "Cranbrook Academy of Art - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-glasgow-school-of-art> a graphlist:SelectionEntry ;
+    graphlist:entity </university/glasgow-school-of-art#id> ;
+    graphlist:rationale "An art school in Glasgow, one of whose buildings was designed by Charles Rennie Mackintosh and Margaret Macdonald Mackintosh between 1896 and 1909."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-glasgow-school-of-art-1> .
+
+</universities/art-and-design-schools#citation-glasgow-school-of-art-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Glasgow_School_of_Art> ;
+    dcterms:title "Glasgow School of Art - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-kunstakademie-dusseldorf> a graphlist:SelectionEntry ;
+    graphlist:entity </university/kunstakademie-dusseldorf#id> ;
+    graphlist:rationale "The academy of fine arts of North Rhine-Westphalia, where artists including Joseph Beuys, Gerhard Richter, Sigmar Polke and Andreas Gursky studied or taught."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-kunstakademie-dusseldorf-1> .
+
+</universities/art-and-design-schools#citation-kunstakademie-dusseldorf-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kunstakademie_D%C3%BCsseldorf> ;
+    dcterms:title "Kunstakademie Düsseldorf - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-parsons-school-of-design> a graphlist:SelectionEntry ;
+    graphlist:entity </university/parsons-school-of-design#id> ;
+    graphlist:rationale "An art and design college in New York City, founded in 1896, the first school to offer programs in fashion design, interior design, advertising and graphic design."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-parsons-school-of-design-1> .
+
+</universities/art-and-design-schools#citation-parsons-school-of-design-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Parsons_School_of_Design> ;
+    dcterms:title "Parsons School of Design - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-rhode-island-school-of-design> a graphlist:SelectionEntry ;
+    graphlist:entity </university/rhode-island-school-of-design#id> ;
+    graphlist:rationale "A private art school in Providence, founded in 1877 by Helen Adelia Rowe Metcalf to make design education more accessible to women."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-rhode-island-school-of-design-1> .
+
+</universities/art-and-design-schools#citation-rhode-island-school-of-design-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rhode_Island_School_of_Design> ;
+    dcterms:title "Rhode Island School of Design - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-royal-college-of-art> a graphlist:SelectionEntry ;
+    graphlist:entity </university/royal-college-of-art#id> ;
+    graphlist:rationale "A public research university in London, the only entirely postgraduate art and design university in the United Kingdom."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-royal-college-of-art-1> .
+
+</universities/art-and-design-schools#citation-royal-college-of-art-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Royal_College_of_Art> ;
+    dcterms:title "Royal College of Art - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/art-and-design-schools#entry-school-of-the-art-institute-of-chicago> a graphlist:SelectionEntry ;
+    graphlist:entity </university/school-of-the-art-institute-of-chicago#id> ;
+    graphlist:rationale "The art school of the Art Institute of Chicago, tracing its history to an art students' cooperative founded in 1866."@en ;
+    graphlist:citation </universities/art-and-design-schools#citation-school-of-the-art-institute-of-chicago-1> .
+
+</universities/art-and-design-schools#citation-school-of-the-art-institute-of-chicago-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/School_of_the_Art_Institute_of_Chicago> ;
+    dcterms:title "School of the Art Institute of Chicago - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

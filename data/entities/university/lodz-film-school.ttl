@@ -1,0 +1,3 @@
+</university/lodz-film-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Łódź Film School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1458675> .

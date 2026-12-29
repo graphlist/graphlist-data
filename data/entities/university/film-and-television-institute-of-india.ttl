@@ -1,0 +1,3 @@
+</university/film-and-television-institute-of-india#id> a schema:CollegeOrUniversity ;
+    schema:name "Film and Television Institute of India"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1414326> .

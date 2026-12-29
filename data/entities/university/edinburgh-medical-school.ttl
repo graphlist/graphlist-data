@@ -1,0 +1,3 @@
+</university/edinburgh-medical-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Edinburgh Medical School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2635089> .

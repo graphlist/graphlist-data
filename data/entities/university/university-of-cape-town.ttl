@@ -1,0 +1,3 @@
+</university/university-of-cape-town#id> a schema:CollegeOrUniversity ;
+    schema:name "University of Cape Town"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q951305> .

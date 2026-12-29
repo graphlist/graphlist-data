@@ -1,0 +1,3 @@
+</university/leiden-law-school#id> a schema:CollegeOrUniversity ;
+    schema:name "Leiden Law School"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q55616739> .

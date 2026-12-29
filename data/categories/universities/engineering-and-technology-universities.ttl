@@ -1,0 +1,147 @@
+</universities/engineering-and-technology-universities#id> a graphlist:Category ;
+    skos:prefLabel "Engineering and Technology Universities"@en ;
+    schema:description "Institutes of technology and polytechnics, from MIT and ETH Zurich to the Technion and IIT Bombay. Listed A–Z, not ranked."@en ;
+    graphlist:topic </universities#id> ;
+    graphlist:group "Universities"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q3918> ;
+    skos:related </universities/research-universities#id> ;
+    graphlist:memberType schema:CollegeOrUniversity .
+
+</universities/engineering-and-technology-universities#selection> a graphlist:Selection ;
+    graphlist:forCategory </universities/engineering-and-technology-universities#id> ;
+    graphlist:inclusionCriteria "Universities of engineering, science and technology recognized for a documented founding role or first, official memberships or accreditation, or prizes won by their members, as stated in independent sources. Not a ranking: listed A–Z."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </universities/engineering-and-technology-universities#entry-caltech> ,
+                 </universities/engineering-and-technology-universities#entry-delft-university-of-technology> ,
+                 </universities/engineering-and-technology-universities#entry-ecole-polytechnique> ,
+                 </universities/engineering-and-technology-universities#entry-epfl> ,
+                 </universities/engineering-and-technology-universities#entry-eth-zurich> ,
+                 </universities/engineering-and-technology-universities#entry-iit-bombay> ,
+                 </universities/engineering-and-technology-universities#entry-imperial-college-london> ,
+                 </universities/engineering-and-technology-universities#entry-kaist> ,
+                 </universities/engineering-and-technology-universities#entry-mit> ,
+                 </universities/engineering-and-technology-universities#entry-polytechnic-university-of-milan> ,
+                 </universities/engineering-and-technology-universities#entry-technical-university-of-munich> ,
+                 </universities/engineering-and-technology-universities#entry-technion> .
+
+</universities/engineering-and-technology-universities#entry-caltech> a graphlist:SelectionEntry ;
+    graphlist:entity </university/caltech#id> ;
+    graphlist:rationale "A private research university in Pasadena, California, founded by Amos G. Throop in 1891 and elected to the Association of American Universities in 1934."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-caltech-1> .
+
+</universities/engineering-and-technology-universities#citation-caltech-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/California_Institute_of_Technology> ;
+    dcterms:title "California Institute of Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-delft-university-of-technology> a graphlist:SelectionEntry ;
+    graphlist:entity </university/delft-university-of-technology#id> ;
+    graphlist:rationale "The oldest Dutch public technical university, established on 8 January 1842 by King William II as a royal academy."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-delft-university-of-technology-1> .
+
+</universities/engineering-and-technology-universities#citation-delft-university-of-technology-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Delft_University_of_Technology> ;
+    dcterms:title "Delft University of Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-ecole-polytechnique> a graphlist:SelectionEntry ;
+    graphlist:entity </university/ecole-polytechnique#id> ;
+    graphlist:rationale "A French grande école of science and engineering, founded in 1794 by the mathematician Gaspard Monge during the French Revolution."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-ecole-polytechnique-1> .
+
+</universities/engineering-and-technology-universities#citation-ecole-polytechnique-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%89cole_polytechnique> ;
+    dcterms:title "École polytechnique - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-epfl> a graphlist:SelectionEntry ;
+    graphlist:entity </university/epfl#id> ;
+    graphlist:rationale "A public research university in Lausanne, Switzerland, founded in 1969, whose members include a Nobel Prize laureate, two Fields Medalists and two Pritzker Architecture Prize winners."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-epfl-1> .
+
+</universities/engineering-and-technology-universities#citation-epfl-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique_F%C3%A9d%C3%A9rale_de_Lausanne> ;
+    dcterms:title "École Polytechnique Fédérale de Lausanne - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-eth-zurich> a graphlist:SelectionEntry ;
+    graphlist:entity </university/eth-zurich#id> ;
+    graphlist:rationale "A public university in Zurich founded by the Swiss federal government in 1854, whose affiliates include 22 Nobel laureates, among them Albert Einstein."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-eth-zurich-1> .
+
+</universities/engineering-and-technology-universities#citation-eth-zurich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/ETH_Zurich> ;
+    dcterms:title "ETH Zurich - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-iit-bombay> a graphlist:SelectionEntry ;
+    graphlist:entity </university/iit-bombay#id> ;
+    graphlist:rationale "A public research university and technical institute in Mumbai, one of the Indian Institutes of Technology created to be a Centre of Excellence for India in science, engineering and technology."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-iit-bombay-1> .
+
+</universities/engineering-and-technology-universities#citation-iit-bombay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/IIT_Bombay> ;
+    dcterms:title "IIT Bombay - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-imperial-college-london> a graphlist:SelectionEntry ;
+    graphlist:entity </university/imperial-college-london#id> ;
+    graphlist:rationale "A public research university in London whose graduates and academics include 14 Nobel Prize winners and three Fields Medal winners."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-imperial-college-london-1> .
+
+</universities/engineering-and-technology-universities#citation-imperial-college-london-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Imperial_College_London> ;
+    dcterms:title "Imperial College London - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-kaist> a graphlist:SelectionEntry ;
+    graphlist:entity </university/kaist#id> ;
+    graphlist:rationale "A national research university in Daejeon, established by the Korean government in 1971 as the nation's first public, research-oriented science and engineering institution."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-kaist-1> .
+
+</universities/engineering-and-technology-universities#citation-kaist-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/KAIST> ;
+    dcterms:title "KAIST - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-mit> a graphlist:SelectionEntry ;
+    graphlist:entity </university/mit#id> ;
+    graphlist:rationale "A private research university in Cambridge, Massachusetts, founded by William Barton Rogers in 1861, affiliated with 107 Nobel laureates and 26 Turing Award winners."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-mit-1> .
+
+</universities/engineering-and-technology-universities#citation-mit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology> ;
+    dcterms:title "Massachusetts Institute of Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-polytechnic-university-of-milan> a graphlist:SelectionEntry ;
+    graphlist:entity </university/polytechnic-university-of-milan#id> ;
+    graphlist:rationale "The oldest university in Milan, established in 1863 by Francesco Brioschi, whose alumni and professors include the Nobel laureate Giulio Natta."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-polytechnic-university-of-milan-1> .
+
+</universities/engineering-and-technology-universities#citation-polytechnic-university-of-milan-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Polytechnic_University_of_Milan> ;
+    dcterms:title "Polytechnic University of Milan - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-technical-university-of-munich> a graphlist:SelectionEntry ;
+    graphlist:entity </university/technical-university-of-munich#id> ;
+    graphlist:rationale "A public research university established in 1868 by King Ludwig II of Bavaria, a University of Excellence under the German Universities Excellence Initiative."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-technical-university-of-munich-1> .
+
+</universities/engineering-and-technology-universities#citation-technical-university-of-munich-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Technical_University_of_Munich> ;
+    dcterms:title "Technical University of Munich - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</universities/engineering-and-technology-universities#entry-technion> a graphlist:SelectionEntry ;
+    graphlist:entity </university/technion#id> ;
+    graphlist:rationale "A public research university in Haifa, established in 1912, the oldest university in Israel, whose faculty members include three Nobel Laureates in chemistry."@en ;
+    graphlist:citation </universities/engineering-and-technology-universities#citation-technion-1> .
+
+</universities/engineering-and-technology-universities#citation-technion-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Technion_%E2%80%93_Israel_Institute_of_Technology> ;
+    dcterms:title "Technion – Israel Institute of Technology - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

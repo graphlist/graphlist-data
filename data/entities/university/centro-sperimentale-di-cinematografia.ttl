@@ -1,0 +1,3 @@
+</university/centro-sperimentale-di-cinematografia#id> a schema:CollegeOrUniversity ;
+    schema:name "Centro Sperimentale di Cinematografia"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q680971> .

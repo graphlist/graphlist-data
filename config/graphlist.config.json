@@ -51,6 +51,7 @@
       "board-game": ["P287", "P123", "P577", "P1872", "P1873", "P2047", "P166", "P2339"],
       "play": ["P50", "P86", "P87", "P1191", "P4647", "P495", "P407", "P166", "P1219"],
       "place": ["P17", "P131", "P571", "P2046", "P1435", "P856", "P625"],
+      "university": ["P571", "P17", "P131", "P361", "P463", "P2196", "P856", "P625", "P6782"],
       "person": []
     },
     "qualifiers": { "P414": ["P249", "P582"] },
@@ -95,6 +96,23 @@
       ],
       "linksHeading": "Find this show",
       "links": [{ "label": "IBDB", "property": "P1219", "url": "https://www.ibdb.com/broadway-show/$1", "sameAs": true }]
+    },
+    "university": {
+      "rows": [
+        { "label": "Founded", "property": "P571", "kind": "year", "schema": "foundingDate" },
+        { "label": "Country", "property": "P17", "kind": "linked", "schema": "containedInPlace", "schemaClass": "Country" },
+        { "label": "Located in", "property": "P131", "kind": "linked", "schema": "containedInPlace", "schemaClass": "AdministrativeArea" },
+        { "label": "Part of", "property": "P361", "kind": "linked", "schema": "parentOrganization", "schemaClass": "Organization" },
+        { "label": "Member of", "property": "P463", "kind": "linked", "schema": "memberOf", "schemaClass": "Organization" },
+        { "label": "Students", "property": "P2196", "kind": "count" },
+        { "label": "Official website", "property": "P856", "kind": "url", "schema": "url" }
+      ],
+      "geo": "P625",
+      "linksHeading": "Find this institution",
+      "links": [
+        { "label": "ROR", "property": "P6782", "url": "https://ror.org/$1", "sameAs": true },
+        { "label": "OpenStreetMap", "property": "P625", "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=14/$lat/$lon" }
+      ]
     },
     "place": {
       "rows": [

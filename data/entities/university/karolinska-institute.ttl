@@ -1,0 +1,3 @@
+</university/karolinska-institute#id> a schema:CollegeOrUniversity ;
+    schema:name "Karolinska Institute"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q219564> .

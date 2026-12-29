@@ -1,0 +1,3 @@
+</university/university-of-toronto#id> a schema:CollegeOrUniversity ;
+    schema:name "University of Toronto"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180865> .

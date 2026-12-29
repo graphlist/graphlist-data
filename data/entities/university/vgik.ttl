@@ -1,0 +1,3 @@
+</university/vgik#id> a schema:CollegeOrUniversity ;
+    schema:name "Gerasimov Institute of Cinematography (VGIK)"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1130457> .

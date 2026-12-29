@@ -1,0 +1,3 @@
+</university/university-of-music-and-theatre-leipzig#id> a schema:CollegeOrUniversity ;
+    schema:name "University of Music and Theatre Leipzig"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q312578> .
