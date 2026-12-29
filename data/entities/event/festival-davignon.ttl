@@ -1,0 +1,3 @@
+</event/festival-davignon#id> a schema:Event, schema:Festival ;
+    schema:name "Festival d'Avignon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q473423> .

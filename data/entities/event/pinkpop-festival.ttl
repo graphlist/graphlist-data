@@ -1,0 +1,3 @@
+</event/pinkpop-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Pinkpop Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1151125> .

@@ -1,0 +1,3 @@
+</event/cairo-international-film-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Cairo International Film Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1025968> .

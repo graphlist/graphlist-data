@@ -1,0 +1,3 @@
+</event/berlin-international-film-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Berlin International Film Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q130871> .

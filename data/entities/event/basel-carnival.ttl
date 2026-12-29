@@ -1,0 +1,3 @@
+</event/basel-carnival#id> a schema:Event, schema:Festival ;
+    schema:name "Basel Carnival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q35281> .

@@ -1,0 +1,3 @@
+</event/up-helly-aa#id> a schema:Event, schema:Festival ;
+    schema:name "Up Helly Aa"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1418486> .

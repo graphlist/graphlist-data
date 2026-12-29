@@ -1,0 +1,135 @@
+</events/carnivals-and-traditional-festivals#id> a graphlist:Category ;
+    skos:prefLabel "Carnivals and Traditional Festivals"@en ;
+    schema:description "Carnivals and traditional festivals on UNESCO's intangible heritage lists or with centuries of history, from Binche and Barranquilla to Rio."@en ;
+    graphlist:topic </events#id> ;
+    graphlist:group "Traditions"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q4618> ;
+    graphlist:memberType schema:Event .
+
+</events/carnivals-and-traditional-festivals#selection> a graphlist:Selection ;
+    graphlist:forCategory </events/carnivals-and-traditional-festivals#id> ;
+    graphlist:inclusionCriteria "Long-running carnivals and traditional festivals, founded at least 25 years ago and still held, recognized by a documented founding role or first, an official accreditation or a UNESCO or national heritage designation, as stated in independent sources. No attendance figures."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </events/carnivals-and-traditional-festivals#entry-barranquilla-carnival> ,
+                 </events/carnivals-and-traditional-festivals#entry-basel-carnival> ,
+                 </events/carnivals-and-traditional-festivals#entry-carnival-of-binche> ,
+                 </events/carnivals-and-traditional-festivals#entry-carnival-of-venice> ,
+                 </events/carnivals-and-traditional-festivals#entry-fallas> ,
+                 </events/carnivals-and-traditional-festivals#entry-notting-hill-carnival> ,
+                 </events/carnivals-and-traditional-festivals#entry-oktoberfest> ,
+                 </events/carnivals-and-traditional-festivals#entry-patum-de-berga> ,
+                 </events/carnivals-and-traditional-festivals#entry-rio-carnival> ,
+                 </events/carnivals-and-traditional-festivals#entry-trinidad-and-tobago-carnival> ,
+                 </events/carnivals-and-traditional-festivals#entry-up-helly-aa> .
+
+</events/carnivals-and-traditional-festivals#entry-barranquilla-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/barranquilla-carnival#id> ;
+    graphlist:rationale "A carnival in Barranquilla, proclaimed a Cultural Masterpiece of the Nation by Colombia's National Congress in 2002 and declared by UNESCO in 2003 one of the Masterpieces of the Oral and Intangible Heritage of Humanity."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-barranquilla-carnival-1> .
+
+</events/carnivals-and-traditional-festivals#citation-barranquilla-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Barranquilla_Carnival> ;
+    dcterms:title "Barranquilla Carnival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-basel-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/basel-carnival#id> ;
+    graphlist:rationale "A carnival in Basel, Switzerland, included in UNESCO's intangible cultural heritage since 2017."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-basel-carnival-1> .
+
+</events/carnivals-and-traditional-festivals#citation-basel-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Basel_Carnival> ;
+    dcterms:title "Basel Carnival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-carnival-of-binche> a graphlist:SelectionEntry ;
+    graphlist:entity </event/carnival-of-binche#id> ;
+    graphlist:rationale "An annual festival in Binche, Belgium, held before Ash Wednesday, recognised by UNESCO since 2003 as a Masterpiece of the Oral and Intangible Heritage of Humanity."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-carnival-of-binche-1> .
+
+</events/carnivals-and-traditional-festivals#citation-carnival-of-binche-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carnival_of_Binche> ;
+    dcterms:title "Carnival of Binche - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-carnival-of-venice> a graphlist:SelectionEntry ;
+    graphlist:entity </event/carnival-of-venice#id> ;
+    graphlist:rationale "An annual festival in Venice known for its elaborate costumes and masks, with origins in the Middle Ages, abolished in 1797 and revived in 1979."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-carnival-of-venice-1> .
+
+</events/carnivals-and-traditional-festivals#citation-carnival-of-venice-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Carnival_of_Venice> ;
+    dcterms:title "Carnival of Venice - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-fallas> a graphlist:SelectionEntry ;
+    graphlist:entity </event/fallas#id> ;
+    graphlist:rationale "A traditional celebration held every year in Valencia, Spain, added to UNESCO's intangible cultural heritage of humanity list on 30 November 2016."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-fallas-1> .
+
+</events/carnivals-and-traditional-festivals#citation-fallas-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Fallas> ;
+    dcterms:title "Fallas - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-notting-hill-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/notting-hill-carnival#id> ;
+    graphlist:rationale "An annual Caribbean carnival held in London since 1966 on the streets of Notting Hill, led by members of the British Caribbean community."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-notting-hill-carnival-1> .
+
+</events/carnivals-and-traditional-festivals#citation-notting-hill-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Notting_Hill_Carnival> ;
+    dcterms:title "Notting Hill Carnival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-oktoberfest> a graphlist:SelectionEntry ;
+    graphlist:entity </event/oktoberfest#id> ;
+    graphlist:rationale "A festival held every year in Munich on the Theresienwiese, first held on 12 October 1810 to celebrate the wedding of Crown Prince Ludwig and Princess Therese of Saxony-Hildburghausen."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-oktoberfest-1> .
+
+</events/carnivals-and-traditional-festivals#citation-oktoberfest-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oktoberfest> ;
+    dcterms:title "Oktoberfest - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-patum-de-berga> a graphlist:SelectionEntry ;
+    graphlist:entity </event/patum-de-berga#id> ;
+    graphlist:rationale "A traditional festival in the Catalan city of Berga, declared a Traditional Festival of National Interest in 1983 and one of the Masterpieces of the Oral and Intangible Heritage of Humanity by UNESCO in 2005."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-patum-de-berga-1> .
+
+</events/carnivals-and-traditional-festivals#citation-patum-de-berga-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Patum_de_Berga> ;
+    dcterms:title "Patum de Berga - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-rio-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/rio-carnival#id> ;
+    graphlist:rationale "A festival held every year before Lent in Rio de Janeiro, where the first Carnival festival occurred in 1723, with parades by the samba schools of the city."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-rio-carnival-1> .
+
+</events/carnivals-and-traditional-festivals#citation-rio-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rio_Carnival> ;
+    dcterms:title "Rio Carnival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-trinidad-and-tobago-carnival> a graphlist:SelectionEntry ;
+    graphlist:entity </event/trinidad-and-tobago-carnival#id> ;
+    graphlist:rationale "An annual carnival in Trinidad and Tobago before Ash Wednesday, traditionally associated with calypso music, developed by Afro-Trinidadians."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-trinidad-and-tobago-carnival-1> .
+
+</events/carnivals-and-traditional-festivals#citation-trinidad-and-tobago-carnival-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Trinidad_and_Tobago_Carnival> ;
+    dcterms:title "Trinidad and Tobago Carnival - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</events/carnivals-and-traditional-festivals#entry-up-helly-aa> a graphlist:SelectionEntry ;
+    graphlist:entity </event/up-helly-aa#id> ;
+    graphlist:rationale "A fire festival held every year in communities in Shetland, Scotland, to mark the end of the Yule season, ending in the burning of an imitation Viking galley."@en ;
+    graphlist:citation </events/carnivals-and-traditional-festivals#citation-up-helly-aa-1> .
+
+</events/carnivals-and-traditional-festivals#citation-up-helly-aa-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Up_Helly_Aa> ;
+    dcterms:title "Up Helly Aa - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

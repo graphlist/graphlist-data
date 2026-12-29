@@ -1,0 +1,3 @@
+</event/ilkley-literature-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Ilkley Literature Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5998586> .

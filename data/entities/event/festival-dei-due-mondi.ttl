@@ -1,0 +1,3 @@
+</event/festival-dei-due-mondi#id> a schema:Event, schema:Festival ;
+    schema:name "Festival dei Due Mondi"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2738153> .

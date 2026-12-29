@@ -1,0 +1,3 @@
+</event/roskilde-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Roskilde Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q493819> .

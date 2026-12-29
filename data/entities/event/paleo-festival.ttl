@@ -1,0 +1,3 @@
+</event/paleo-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Paléo Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q143390> .

@@ -1,0 +1,3 @@
+</event/venice-film-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Venice Film Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q49024> .

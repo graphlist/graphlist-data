@@ -1,0 +1,3 @@
+</event/edinburgh-international-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Edinburgh International Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1151919> .

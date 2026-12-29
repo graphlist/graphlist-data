@@ -1,0 +1,3 @@
+</event/hay-festival#id> a schema:Event, schema:Festival ;
+    schema:name "Hay Festival"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3278820> .

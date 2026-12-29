@@ -34,7 +34,7 @@
     "course": ["https://schema.org/Course"],
     "university": ["https://schema.org/CollegeOrUniversity", "https://schema.org/School"],
     "place": ["https://schema.org/Place"],
-    "event": ["https://schema.org/Event"],
+    "event": ["https://schema.org/Event", "https://schema.org/Festival"],
     "person": ["https://schema.org/Person"]
   },
   "$reservedNamesComment": "Site page names. No list or sector slug may equal one of these, a topic or a thing type (slug rule 6).",
@@ -53,13 +53,14 @@
       "play": ["P50", "P86", "P87", "P1191", "P4647", "P495", "P407", "P166", "P1219"],
       "place": ["P17", "P131", "P571", "P2046", "P1435", "P856", "P625"],
       "podcast": ["P371", "P272", "P123", "P580", "P582", "P495", "P407", "P136", "P166", "P5842", "P5916"],
+      "event": ["P571", "P276", "P17", "P131", "P664", "P856", "P625"],
       "university": ["P571", "P17", "P131", "P361", "P463", "P2196", "P856", "P625", "P6782"],
       "person": []
     },
     "qualifiers": { "P414": ["P249", "P582"] },
     "referencedOnly": ["P414"]
   },
-  "$factsComment": "Config-driven facts box per thing type, read by the site (types without a block keep their hand-written site code). rows: label shown; Wikidata property (must be in wikidataFacts.properties); kind = linked (item names, linked to our page when we have one), text (names or strings), date or year (earliest value), count (largest whole number), duration (minutes), area (square kilometres), range (property to `to`, e.g. players), url (an http(s) address shown as a link); schema = the Schema.org property it maps to (left out: page only); schemaClass = for linked rows, the class of the Wikidata node (left out: a node with only its name, when the class varies, e.g. a performer may be a person or a band). geo: the coordinate property, published as schema:geo. links: plain links; url is the formatter URL stated on the property in Wikidata (P1630) with $1 for the ID, or for the geo property an OpenStreetMap map address with $lat and $lon; sameAs: also published as schema:sameAs (the linked page is about this exact thing). exclude: values whose name matches the pattern are left out (sales certifications such as \"SNEP gold album\" that Wikidata lists as awards).",
+  "$factsComment": "Config-driven facts box per thing type, read by the site (types without a block keep their hand-written site code). rows: label shown; Wikidata property (must be in wikidataFacts.properties); kind = linked (item names, linked to our page when we have one), text (names or strings), date or year (earliest value), count (largest whole number), duration (minutes), area (square kilometres), range (property to `to`, e.g. players), url (an http(s) address shown as a link); schema = the Schema.org property it maps to (left out: page only); schemaClass = for linked rows, the class of the Wikidata node (left out: a node with only its name, when the class varies, e.g. a performer may be a person or a band). geo: the coordinate property, published as schema:geo (geoSchema false: map link only, for types where Schema.org defines no geo, such as Event). links: plain links; url is the formatter URL stated on the property in Wikidata (P1630) with $1 for the ID, or for the geo property an OpenStreetMap map address with $lat and $lon; sameAs: also published as schema:sameAs (the linked page is about this exact thing). exclude: values whose name matches the pattern are left out (sales certifications such as \"SNEP gold album\" that Wikidata lists as awards).",
   "facts": {
     "album": {
       "rows": [
@@ -115,6 +116,22 @@
       "links": [
         { "label": "Apple Podcasts", "property": "P5842", "url": "https://podcasts.apple.com/podcast/id$1", "sameAs": true },
         { "label": "Spotify", "property": "P5916", "url": "https://open.spotify.com/show/$1", "sameAs": true }
+      ]
+    },
+    "event": {
+      "rows": [
+        { "label": "Founded", "property": "P571", "kind": "year" },
+        { "label": "Location", "property": "P276", "kind": "linked", "schema": "location", "schemaClass": "Place" },
+        { "label": "Country", "property": "P17", "kind": "linked" },
+        { "label": "Located in", "property": "P131", "kind": "linked" },
+        { "label": "Organizer", "property": "P664", "kind": "linked", "schema": "organizer", "schemaClass": "Organization" },
+        { "label": "Official website", "property": "P856", "kind": "url", "schema": "url" }
+      ],
+      "geo": "P625",
+      "geoSchema": false,
+      "linksHeading": "Find this festival",
+      "links": [
+        { "label": "OpenStreetMap", "property": "P625", "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=13/$lat/$lon" }
       ]
     },
     "university": {

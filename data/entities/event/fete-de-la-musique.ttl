@@ -1,0 +1,3 @@
+</event/fete-de-la-musique#id> a schema:Event, schema:Festival ;
+    schema:name "Fête de la Musique"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1129327> .

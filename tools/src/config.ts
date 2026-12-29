@@ -11,7 +11,7 @@ export type FactRowSpec = {
   exclude?: string;
 };
 export type FactLinkSpec = { label: string; property: string; url: string; sameAs?: boolean };
-export type TypeFactsSpec = { rows: FactRowSpec[]; geo?: string; linksHeading?: string; links?: FactLinkSpec[] };
+export type TypeFactsSpec = { rows: FactRowSpec[]; geo?: string; geoSchema?: boolean; linksHeading?: string; links?: FactLinkSpec[] };
 
 /** Problems in the `facts` block: each type is a thing type, each property is fetched for it. */
 export function factsErrors(facts: unknown, types: string[], fetched: Record<string, string[]>): string[] {
@@ -44,6 +44,7 @@ export function factsErrors(facts: unknown, types: string[], fetched: Record<str
       if (r.kind === 'area' && r.schema !== undefined) errors.push(`${w}: kind area is shown on the page only (no schema)`);
     });
     if (spec.geo !== undefined) known(spec.geo, `${at}.geo`);
+    if (spec.geoSchema !== undefined && (typeof spec.geoSchema !== 'boolean' || spec.geo === undefined)) errors.push(`${at}.geoSchema must be true or false, with geo set`);
     const links = spec.links ?? [];
     if (!Array.isArray(links)) { errors.push(`${at}.links must be an array`); continue; }
     if (links.length > 0 && (typeof spec.linksHeading !== 'string' || spec.linksHeading.trim() === '')) errors.push(`${at}.linksHeading is required with links`);
