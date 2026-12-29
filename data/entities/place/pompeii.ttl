@@ -1,0 +1,3 @@
+</place/pompeii#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Pompeii"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43332> .

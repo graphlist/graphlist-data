@@ -1,0 +1,3 @@
+</place/great-wall-of-china#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Great Wall of China"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12501> .

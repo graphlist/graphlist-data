@@ -1,0 +1,113 @@
+</places/history-museums#id> a graphlist:Category ;
+    skos:prefLabel "History Museums"@en ;
+    schema:description "Museums of human history and archaeology, from the British Museum to the Egyptian Museum and the Vasa Museum."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Museums"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q16735822> ;
+    graphlist:memberType schema:Place .
+
+</places/history-museums#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/history-museums#id> ;
+    graphlist:inclusionCriteria "Museums of history and archaeology recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/history-museums#entry-acropolis-museum> ,
+                 </places/history-museums#entry-anne-frank-house> ,
+                 </places/history-museums#entry-auschwitz-birkenau-state-museum> ,
+                 </places/history-museums#entry-british-museum> ,
+                 </places/history-museums#entry-egyptian-museum> ,
+                 </places/history-museums#entry-grand-egyptian-museum> ,
+                 </places/history-museums#entry-national-museum-of-anthropology> ,
+                 </places/history-museums#entry-pergamon-museum> ,
+                 </places/history-museums#entry-vasa-museum> .
+
+</places/history-museums#entry-acropolis-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/acropolis-museum#id> ;
+    graphlist:rationale "An archaeological museum in Athens focused on the findings of the archaeological site of the Acropolis, opened to the public on 20 June 2009."@en ;
+    graphlist:citation </places/history-museums#citation-acropolis-museum-1> .
+
+</places/history-museums#citation-acropolis-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Acropolis_Museum> ;
+    dcterms:title "Acropolis Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-anne-frank-house> a graphlist:SelectionEntry ;
+    graphlist:entity </place/anne-frank-house#id> ;
+    graphlist:rationale "A biographical museum in Amsterdam dedicated to the wartime diarist Anne Frank, opened on 3 May 1960, which preserves the hiding place known as the Secret Annex."@en ;
+    graphlist:citation </places/history-museums#citation-anne-frank-house-1> .
+
+</places/history-museums#citation-anne-frank-house-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Anne_Frank_House> ;
+    dcterms:title "Anne Frank House - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-auschwitz-birkenau-state-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/auschwitz-birkenau-state-museum#id> ;
+    graphlist:rationale "A museum on the site of the Auschwitz concentration camp in Oświęcim, Poland, which became a World Heritage Site in 1979."@en ;
+    graphlist:citation </places/history-museums#citation-auschwitz-birkenau-state-museum-1> .
+
+</places/history-museums#citation-auschwitz-birkenau-state-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Auschwitz-Birkenau_State_Museum> ;
+    dcterms:title "Auschwitz-Birkenau State Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-british-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/british-museum#id> ;
+    graphlist:rationale "A public museum of human history, art and culture in London, established in 1753 as the world's first public national museum."@en ;
+    graphlist:citation </places/history-museums#citation-british-museum-1> .
+
+</places/history-museums#citation-british-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/British_Museum> ;
+    dcterms:title "British Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-egyptian-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/egyptian-museum#id> ;
+    graphlist:rationale "A museum in Cairo that houses the largest collection of Egyptian antiquities in the world and was the first national museum established in the Middle East."@en ;
+    graphlist:citation </places/history-museums#citation-egyptian-museum-1> .
+
+</places/history-museums#citation-egyptian-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Egyptian_Museum> ;
+    dcterms:title "Egyptian Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-grand-egyptian-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/grand-egyptian-museum#id> ;
+    graphlist:rationale "A national archaeological museum in Giza, Egypt, which displays the complete King Tutankhamun collection, completed in 2023."@en ;
+    graphlist:citation </places/history-museums#citation-grand-egyptian-museum-1> .
+
+</places/history-museums#citation-grand-egyptian-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Grand_Egyptian_Museum> ;
+    dcterms:title "Grand Egyptian Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-national-museum-of-anthropology> a graphlist:SelectionEntry ;
+    graphlist:entity </place/national-museum-of-anthropology#id> ;
+    graphlist:rationale "A national museum of Mexico, managed by the National Institute of Anthropology and History."@en ;
+    graphlist:citation </places/history-museums#citation-national-museum-of-anthropology-1> .
+
+</places/history-museums#citation-national-museum-of-anthropology-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Mexico)> ;
+    dcterms:title "National Museum of Anthropology (Mexico) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-pergamon-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/pergamon-museum#id> ;
+    graphlist:rationale "A museum on the Museum Island in Berlin, added to the UNESCO World Heritage List in 1999 as part of the Museum Island complex."@en ;
+    graphlist:citation </places/history-museums#citation-pergamon-museum-1> .
+
+</places/history-museums#citation-pergamon-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Pergamon_Museum> ;
+    dcterms:title "Pergamon Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/history-museums#entry-vasa-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/vasa-museum#id> ;
+    graphlist:rationale "A maritime museum in Stockholm that displays the only almost fully intact 17th-century ship ever salvaged, the warship Vasa, which sank on her maiden voyage in 1628."@en ;
+    graphlist:citation </places/history-museums#citation-vasa-museum-1> .
+
+</places/history-museums#citation-vasa-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Vasa_Museum> ;
+    dcterms:title "Vasa Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

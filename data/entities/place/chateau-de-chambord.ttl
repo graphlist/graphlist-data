@@ -1,0 +1,3 @@
+</place/chateau-de-chambord#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Château de Chambord"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q205367> .

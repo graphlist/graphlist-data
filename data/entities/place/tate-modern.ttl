@@ -1,0 +1,3 @@
+</place/tate-modern#id> a schema:Place, schema:Museum ;
+    schema:name "Tate Modern"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193375> .

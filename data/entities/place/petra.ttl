@@ -1,0 +1,3 @@
+</place/petra#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Petra"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5788> .

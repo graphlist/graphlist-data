@@ -1,0 +1,124 @@
+</places/castles-and-palaces#id> a graphlist:Category ;
+    skos:prefLabel "Castles and Palaces"@en ;
+    schema:description "Royal palaces and historic castles, from Versailles and the Alhambra to Himeji Castle and the Tower of London."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Culture and history"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q23413> , <http://www.wikidata.org/entity/Q16560> ;
+    graphlist:memberType schema:Place .
+
+</places/castles-and-palaces#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/castles-and-palaces#id> ;
+    graphlist:inclusionCriteria "Castles, palaces and royal residences recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/castles-and-palaces#entry-alhambra> ,
+                 </places/castles-and-palaces#entry-chateau-de-chambord> ,
+                 </places/castles-and-palaces#entry-himeji-castle> ,
+                 </places/castles-and-palaces#entry-neuschwanstein-castle> ,
+                 </places/castles-and-palaces#entry-palace-of-versailles> ,
+                 </places/castles-and-palaces#entry-prague-castle> ,
+                 </places/castles-and-palaces#entry-schonbrunn-palace> ,
+                 </places/castles-and-palaces#entry-topkapi-palace> ,
+                 </places/castles-and-palaces#entry-tower-of-london> ,
+                 </places/castles-and-palaces#entry-windsor-castle> .
+
+</places/castles-and-palaces#entry-alhambra> a graphlist:SelectionEntry ;
+    graphlist:entity </place/alhambra#id> ;
+    graphlist:rationale "A palace and fortress complex in Granada, Spain, begun in 1238 by Muhammad I Ibn al-Ahmar, the first Nasrid ruler."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-alhambra-1> .
+
+</places/castles-and-palaces#citation-alhambra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Alhambra> ;
+    dcterms:title "Alhambra - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-chateau-de-chambord> a graphlist:SelectionEntry ;
+    graphlist:entity </place/chateau-de-chambord#id> ;
+    graphlist:rationale "A French Renaissance château in the Loire Valley, commissioned by Francis I of France and built between 1519 and 1547."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-chateau-de-chambord-1> .
+
+</places/castles-and-palaces#citation-chateau-de-chambord-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord> ;
+    dcterms:title "Château de Chambord - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-himeji-castle> a graphlist:SelectionEntry ;
+    graphlist:entity </place/himeji-castle#id> ;
+    graphlist:rationale "A hilltop Japanese castle complex in Hyōgo Prefecture, a designated Special Historic Site with five structures designated National Treasures."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-himeji-castle-1> .
+
+</places/castles-and-palaces#citation-himeji-castle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Himeji_Castle> ;
+    dcterms:title "Himeji Castle - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-neuschwanstein-castle> a graphlist:SelectionEntry ;
+    graphlist:entity </place/neuschwanstein-castle#id> ;
+    graphlist:rationale "A 19th-century palace in Bavaria built for King Ludwig II, part since 2025 of the UNESCO World Heritage Site \"The Palaces of King Ludwig II of Bavaria\"."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-neuschwanstein-castle-1> .
+
+</places/castles-and-palaces#citation-neuschwanstein-castle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Neuschwanstein_Castle> ;
+    dcterms:title "Neuschwanstein Castle - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-palace-of-versailles> a graphlist:SelectionEntry ;
+    graphlist:entity </place/palace-of-versailles#id> ;
+    graphlist:rationale "A château near Paris that was the principal residence of the French kings Louis XIV, Louis XV and Louis XVI, and influenced architecture and the decorative arts across Europe."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-palace-of-versailles-1> .
+
+</places/castles-and-palaces#citation-palace-of-versailles-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Palace_of_Versailles> ;
+    dcterms:title "Palace of Versailles - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-prague-castle> a graphlist:SelectionEntry ;
+    graphlist:entity </place/prague-castle#id> ;
+    graphlist:rationale "A castle complex built in the 9th century, the seat of kings of Bohemia and Holy Roman emperors, and today the official residence of the president of the Czech Republic."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-prague-castle-1> .
+
+</places/castles-and-palaces#citation-prague-castle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Prague_Castle> ;
+    dcterms:title "Prague Castle - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-schonbrunn-palace> a graphlist:SelectionEntry ;
+    graphlist:entity </place/schonbrunn-palace#id> ;
+    graphlist:rationale "The main summer residence of the Habsburg rulers in Vienna, a 1,441-room Baroque palace whose history and gardens span over 300 years."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-schonbrunn-palace-1> .
+
+</places/castles-and-palaces#citation-schonbrunn-palace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace> ;
+    dcterms:title "Schönbrunn Palace - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-topkapi-palace> a graphlist:SelectionEntry ;
+    graphlist:entity </place/topkapi-palace#id> ;
+    graphlist:rationale "A museum and library in Istanbul, part of the Historic Areas of Istanbul, which UNESCO recognized as a World Heritage Site in 1985."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-topkapi-palace-1> .
+
+</places/castles-and-palaces#citation-topkapi-palace-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Topkap%C4%B1_Palace> ;
+    dcterms:title "Topkapı Palace - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-tower-of-london> a graphlist:SelectionEntry ;
+    graphlist:entity </place/tower-of-london#id> ;
+    graphlist:rationale "A historic citadel and castle on the River Thames in London, founded toward the end of 1066 as part of the Norman Conquest."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-tower-of-london-1> .
+
+</places/castles-and-palaces#citation-tower-of-london-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tower_of_London> ;
+    dcterms:title "Tower of London - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/castles-and-palaces#entry-windsor-castle> a graphlist:SelectionEntry ;
+    graphlist:entity </place/windsor-castle#id> ;
+    graphlist:rationale "A royal residence in Berkshire, England, built in the 11th century and used by the monarch since the time of Henry I, the longest-occupied palace in Europe."@en ;
+    graphlist:citation </places/castles-and-palaces#citation-windsor-castle-1> .
+
+</places/castles-and-palaces#citation-windsor-castle-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Windsor_Castle> ;
+    dcterms:title "Windsor Castle - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

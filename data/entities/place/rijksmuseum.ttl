@@ -1,0 +1,3 @@
+</place/rijksmuseum#id> a schema:Place, schema:Museum ;
+    schema:name "Rijksmuseum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q190804> .

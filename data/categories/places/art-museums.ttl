@@ -1,0 +1,135 @@
+</places/art-museums#id> a graphlist:Category ;
+    skos:prefLabel "Art Museums"@en ;
+    schema:description "National and landmark art museums, from the Louvre and the Prado to the Met and Tate Modern."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Museums"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q207694> ;
+    graphlist:memberType schema:Place .
+
+</places/art-museums#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/art-museums#id> ;
+    graphlist:inclusionCriteria "Art museums with national collections or a founding role recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/art-museums#entry-guggenheim-museum-bilbao> ,
+                 </places/art-museums#entry-hermitage-museum> ,
+                 </places/art-museums#entry-louvre> ,
+                 </places/art-museums#entry-metropolitan-museum-of-art> ,
+                 </places/art-museums#entry-musee-dorsay> ,
+                 </places/art-museums#entry-museo-del-prado> ,
+                 </places/art-museums#entry-national-gallery> ,
+                 </places/art-museums#entry-rijksmuseum> ,
+                 </places/art-museums#entry-tate-modern> ,
+                 </places/art-museums#entry-uffizi> ,
+                 </places/art-museums#entry-van-gogh-museum> .
+
+</places/art-museums#entry-guggenheim-museum-bilbao> a graphlist:SelectionEntry ;
+    graphlist:entity </place/guggenheim-museum-bilbao#id> ;
+    graphlist:rationale "A museum of modern and contemporary art in Bilbao, Spain, in a building designed by Frank Gehry, inaugurated on 18 October 1997 by King Juan Carlos I."@en ;
+    graphlist:citation </places/art-museums#citation-guggenheim-museum-bilbao-1> .
+
+</places/art-museums#citation-guggenheim-museum-bilbao-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao> ;
+    dcterms:title "Guggenheim Museum Bilbao - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-hermitage-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/hermitage-museum#id> ;
+    graphlist:rationale "A museum of art and culture in Saint Petersburg, founded in 1764 when Empress Catherine the Great acquired a collection of paintings."@en ;
+    graphlist:citation </places/art-museums#citation-hermitage-museum-1> .
+
+</places/art-museums#citation-hermitage-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hermitage_Museum> ;
+    dcterms:title "Hermitage Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-louvre> a graphlist:SelectionEntry ;
+    graphlist:entity </place/louvre#id> ;
+    graphlist:rationale "A national art museum in Paris, which opened on 10 August 1793 with an exhibition of 537 paintings."@en ;
+    graphlist:citation </places/art-museums#citation-louvre-1> .
+
+</places/art-museums#citation-louvre-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Louvre> ;
+    dcterms:title "Louvre - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-metropolitan-museum-of-art> a graphlist:SelectionEntry ;
+    graphlist:entity </place/metropolitan-museum-of-art#id> ;
+    graphlist:rationale "An encyclopedic art museum in New York City, founded in 1870."@en ;
+    graphlist:citation </places/art-museums#citation-metropolitan-museum-of-art-1> .
+
+</places/art-museums#citation-metropolitan-museum-of-art-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art> ;
+    dcterms:title "Metropolitan Museum of Art - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-musee-dorsay> a graphlist:SelectionEntry ;
+    graphlist:entity </place/musee-dorsay#id> ;
+    graphlist:rationale "A museum in Paris housed in the former Gare d'Orsay railway station, which holds the largest collection of Impressionist and post-Impressionist masterpieces in the world."@en ;
+    graphlist:citation </places/art-museums#citation-musee-dorsay-1> .
+
+</places/art-museums#citation-musee-dorsay-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay> ;
+    dcterms:title "Musée d'Orsay - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-museo-del-prado> a graphlist:SelectionEntry ;
+    graphlist:entity </place/museo-del-prado#id> ;
+    graphlist:rationale "The main Spanish national art museum, in central Madrid, founded in 1819 and based on the former Spanish royal collection of European art."@en ;
+    graphlist:citation </places/art-museums#citation-museo-del-prado-1> .
+
+</places/art-museums#citation-museo-del-prado-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Museo_del_Prado> ;
+    dcterms:title "Museo del Prado - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-national-gallery> a graphlist:SelectionEntry ;
+    graphlist:entity </place/national-gallery#id> ;
+    graphlist:rationale "An art museum in Trafalgar Square, London, which opened to the public in 1838."@en ;
+    graphlist:citation </places/art-museums#citation-national-gallery-1> .
+
+</places/art-museums#citation-national-gallery-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Gallery> ;
+    dcterms:title "National Gallery - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-rijksmuseum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/rijksmuseum#id> ;
+    graphlist:rationale "The national museum of the Netherlands dedicated to Dutch arts and history, founded in The Hague in 1798 and moved to Amsterdam in 1808."@en ;
+    graphlist:citation </places/art-museums#citation-rijksmuseum-1> .
+
+</places/art-museums#citation-rijksmuseum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rijksmuseum> ;
+    dcterms:title "Rijksmuseum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-tate-modern> a graphlist:SelectionEntry ;
+    graphlist:entity </place/tate-modern#id> ;
+    graphlist:rationale "An art gallery in London housing the United Kingdom's national collection of international modern and contemporary art."@en ;
+    graphlist:citation </places/art-museums#citation-tate-modern-1> .
+
+</places/art-museums#citation-tate-modern-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tate_Modern> ;
+    dcterms:title "Tate Modern - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-uffizi> a graphlist:SelectionEntry ;
+    graphlist:entity </place/uffizi#id> ;
+    graphlist:rationale "An art museum in the Historic Centre of Florence, officially opened to the public in 1769 and registered as a museum in 1865."@en ;
+    graphlist:citation </places/art-museums#citation-uffizi-1> .
+
+</places/art-museums#citation-uffizi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Uffizi> ;
+    dcterms:title "Uffizi - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/art-museums#entry-van-gogh-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/van-gogh-museum#id> ;
+    graphlist:rationale "A Dutch art museum in Amsterdam dedicated to the works of Vincent van Gogh and his contemporaries, opened on 2 June 1973."@en ;
+    graphlist:citation </places/art-museums#citation-van-gogh-museum-1> .
+
+</places/art-museums#citation-van-gogh-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Van_Gogh_Museum> ;
+    dcterms:title "Van Gogh Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

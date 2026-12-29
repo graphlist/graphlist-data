@@ -1,0 +1,3 @@
+</place/national-museum-of-anthropology#id> a schema:Place, schema:Museum ;
+    schema:name "National Museum of Anthropology"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q524249> .

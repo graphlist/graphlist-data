@@ -1,0 +1,3 @@
+</place/vasa-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Vasa Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q901371> .

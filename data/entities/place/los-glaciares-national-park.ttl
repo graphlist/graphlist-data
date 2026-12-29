@@ -1,0 +1,3 @@
+</place/los-glaciares-national-park#id> a schema:Place, schema:Park ;
+    schema:name "Los Glaciares National Park"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q215992> .

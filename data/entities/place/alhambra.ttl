@@ -1,0 +1,3 @@
+</place/alhambra#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Alhambra"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q47476> .

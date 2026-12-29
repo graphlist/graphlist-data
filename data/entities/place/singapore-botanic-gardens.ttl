@@ -1,0 +1,3 @@
+</place/singapore-botanic-gardens#id> a schema:Place, schema:Park ;
+    schema:name "Singapore Botanic Gardens"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3046409> .

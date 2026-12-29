@@ -1,0 +1,3 @@
+</place/delphi#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Delphi"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q75459> .

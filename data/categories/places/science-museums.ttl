@@ -1,0 +1,113 @@
+</places/science-museums#id> a graphlist:Category ;
+    skos:prefLabel "Science Museums"@en ;
+    schema:description "Museums of science, technology and natural history, from the Deutsches Museum to the Smithsonian and the Exploratorium."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Museums"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q588140> ;
+    graphlist:memberType schema:Place .
+
+</places/science-museums#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/science-museums#id> ;
+    graphlist:inclusionCriteria "Museums of science, technology and natural history recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/science-museums#entry-american-museum-of-natural-history> ,
+                 </places/science-museums#entry-deutsches-museum> ,
+                 </places/science-museums#entry-exploratorium> ,
+                 </places/science-museums#entry-field-museum> ,
+                 </places/science-museums#entry-museum-of-science-and-industry> ,
+                 </places/science-museums#entry-national-air-and-space-museum> ,
+                 </places/science-museums#entry-national-museum-of-natural-history> ,
+                 </places/science-museums#entry-natural-history-museum-london> ,
+                 </places/science-museums#entry-science-museum-london> .
+
+</places/science-museums#entry-american-museum-of-natural-history> a graphlist:SelectionEntry ;
+    graphlist:entity </place/american-museum-of-natural-history#id> ;
+    graphlist:rationale "A natural history museum on the Upper West Side of Manhattan, which opened within Central Park's Arsenal on May 22, 1871."@en ;
+    graphlist:citation </places/science-museums#citation-american-museum-of-natural-history-1> .
+
+</places/science-museums#citation-american-museum-of-natural-history-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/American_Museum_of_Natural_History> ;
+    dcterms:title "American Museum of Natural History - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-deutsches-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/deutsches-museum#id> ;
+    graphlist:rationale "A museum of science and technology in Munich, founded on 28 June 1903 at a meeting of the Association of German Engineers as an initiative of Oskar von Miller."@en ;
+    graphlist:citation </places/science-museums#citation-deutsches-museum-1> .
+
+</places/science-museums#citation-deutsches-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Deutsches_Museum> ;
+    dcterms:title "Deutsches Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-exploratorium> a graphlist:SelectionEntry ;
+    graphlist:entity </place/exploratorium#id> ;
+    graphlist:rationale "A museum of science, technology and arts in San Francisco, founded by the physicist Frank Oppenheimer in 1969, where it founded Pi Day in 1988."@en ;
+    graphlist:citation </places/science-museums#citation-exploratorium-1> .
+
+</places/science-museums#citation-exploratorium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Exploratorium> ;
+    dcterms:title "Exploratorium - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-field-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/field-museum#id> ;
+    graphlist:rationale "A natural history museum in Chicago, named in honor of its first major benefactor, Marshall Field."@en ;
+    graphlist:citation </places/science-museums#citation-field-museum-1> .
+
+</places/science-museums#citation-field-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Field_Museum_of_Natural_History> ;
+    dcterms:title "Field Museum of Natural History - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-museum-of-science-and-industry> a graphlist:SelectionEntry ;
+    graphlist:entity </place/museum-of-science-and-industry#id> ;
+    graphlist:rationale "A science museum in Jackson Park, Chicago, which opened in 1933 during the Century of Progress Exposition."@en ;
+    graphlist:citation </places/science-museums#citation-museum-of-science-and-industry-1> .
+
+</places/science-museums#citation-museum-of-science-and-industry-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Museum_of_Science_and_Industry_(Chicago)> ;
+    dcterms:title "Museum of Science and Industry (Chicago) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-national-air-and-space-museum> a graphlist:SelectionEntry ;
+    graphlist:entity </place/national-air-and-space-museum#id> ;
+    graphlist:rationale "The Smithsonian Institution's museum of human flight and space exploration in Washington, D.C., whose collection includes the Apollo 11 Command Module Columbia."@en ;
+    graphlist:citation </places/science-museums#citation-national-air-and-space-museum-1> .
+
+</places/science-museums#citation-national-air-and-space-museum-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Air_and_Space_Museum> ;
+    dcterms:title "National Air and Space Museum - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-national-museum-of-natural-history> a graphlist:SelectionEntry ;
+    graphlist:entity </place/national-museum-of-natural-history#id> ;
+    graphlist:rationale "A natural history museum of the Smithsonian Institution on the National Mall in Washington, D.C., opened in 1910 as one of the first Smithsonian buildings built only for the national collections."@en ;
+    graphlist:citation </places/science-museums#citation-national-museum-of-natural-history-1> .
+
+</places/science-museums#citation-national-museum-of-natural-history-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/National_Museum_of_Natural_History> ;
+    dcterms:title "National Museum of Natural History - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-natural-history-museum-london> a graphlist:SelectionEntry ;
+    graphlist:entity </place/natural-history-museum-london#id> ;
+    graphlist:rationale "A museum in London whose life and earth science specimens comprise some 80 million items in five main collections: botany, entomology, mineralogy, palaeontology and zoology."@en ;
+    graphlist:citation </places/science-museums#citation-natural-history-museum-london-1> .
+
+</places/science-museums#citation-natural-history-museum-london-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Natural_History_Museum,_London> ;
+    dcterms:title "Natural History Museum, London - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/science-museums#entry-science-museum-london> a graphlist:SelectionEntry ;
+    graphlist:entity </place/science-museum-london#id> ;
+    graphlist:rationale "A major museum on Exhibition Road in South Kensington, London, founded in 1857."@en ;
+    graphlist:citation </places/science-museums#citation-science-museum-london-1> .
+
+</places/science-museums#citation-science-museum-london-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Science_Museum,_London> ;
+    dcterms:title "Science Museum, London - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

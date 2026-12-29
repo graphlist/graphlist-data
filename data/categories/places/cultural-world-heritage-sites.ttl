@@ -1,0 +1,124 @@
+</places/cultural-world-heritage-sites#id> a graphlist:Category ;
+    skos:prefLabel "Cultural World Heritage Sites"@en ;
+    schema:description "Monuments, temples, palaces and ancient cities inscribed on the UNESCO World Heritage List for their cultural value."@en ;
+    graphlist:topic </places#id> ;
+    graphlist:group "Culture and history"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q9259> ;
+    graphlist:memberType schema:Place .
+
+</places/cultural-world-heritage-sites#selection> a graphlist:Selection ;
+    graphlist:forCategory </places/cultural-world-heritage-sites#id> ;
+    graphlist:inclusionCriteria "Monuments, buildings and historic sites recognized by an official designation (such as a UNESCO World Heritage listing, a national park or a national monument) or by a documented first or founding role, as stated in independent sources. No visitor numbers or popularity."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </places/cultural-world-heritage-sites#entry-borobudur> ,
+                 </places/cultural-world-heritage-sites#entry-easter-island> ,
+                 </places/cultural-world-heritage-sites#entry-forbidden-city> ,
+                 </places/cultural-world-heritage-sites#entry-great-wall-of-china> ,
+                 </places/cultural-world-heritage-sites#entry-mohenjo-daro> ,
+                 </places/cultural-world-heritage-sites#entry-persepolis> ,
+                 </places/cultural-world-heritage-sites#entry-petra> ,
+                 </places/cultural-world-heritage-sites#entry-stonehenge> ,
+                 </places/cultural-world-heritage-sites#entry-taj-mahal> ,
+                 </places/cultural-world-heritage-sites#entry-tikal> .
+
+</places/cultural-world-heritage-sites#entry-borobudur> a graphlist:SelectionEntry ;
+    graphlist:entity </place/borobudur#id> ;
+    graphlist:rationale "A 9th-century Mahayana Buddhist temple in Central Java, Indonesia, listed as a UNESCO World Heritage Site after a restoration completed in 1983 by the Indonesian government and UNESCO."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-borobudur-1> .
+
+</places/cultural-world-heritage-sites#citation-borobudur-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Borobudur> ;
+    dcterms:title "Borobudur - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-easter-island> a graphlist:SelectionEntry ;
+    graphlist:entity </place/easter-island#id> ;
+    graphlist:rationale "An island and special territory of Chile in the southeastern Pacific, named a World Heritage Site by UNESCO in 1995, with much of the island protected within Rapa Nui National Park."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-easter-island-1> .
+
+</places/cultural-world-heritage-sites#citation-easter-island-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Easter_Island> ;
+    dcterms:title "Easter Island - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-forbidden-city> a graphlist:SelectionEntry ;
+    graphlist:entity </place/forbidden-city#id> ;
+    graphlist:rationale "The imperial palace complex in Beijing, residence of twenty-four Ming and Qing dynasty emperors, and a UNESCO World Heritage Site since 1987."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-forbidden-city-1> .
+
+</places/cultural-world-heritage-sites#citation-forbidden-city-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Forbidden_City> ;
+    dcterms:title "Forbidden City - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-great-wall-of-china> a graphlist:SelectionEntry ;
+    graphlist:entity </place/great-wall-of-china#id> ;
+    graphlist:rationale "A series of fortifications in China, whose first walls date to the 7th century BC, and a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-great-wall-of-china-1> .
+
+</places/cultural-world-heritage-sites#citation-great-wall-of-china-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Great_Wall_of_China> ;
+    dcterms:title "Great Wall of China - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-mohenjo-daro> a graphlist:SelectionEntry ;
+    graphlist:entity </place/mohenjo-daro#id> ;
+    graphlist:rationale "An archaeological site in Sindh, Pakistan, designated a UNESCO World Heritage Site in 1980, the first site in South Asia to be so designated."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-mohenjo-daro-1> .
+
+</places/cultural-world-heritage-sites#citation-mohenjo-daro-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Mohenjo-daro> ;
+    dcterms:title "Mohenjo-daro - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-persepolis> a graphlist:SelectionEntry ;
+    graphlist:entity </place/persepolis#id> ;
+    graphlist:rationale "The ceremonial capital of the Achaemenid Empire in Fars province, Iran, one of the key Iranian cultural heritage sites and a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-persepolis-1> .
+
+</places/cultural-world-heritage-sites#citation-persepolis-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Persepolis> ;
+    dcterms:title "Persepolis - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-petra> a graphlist:SelectionEntry ;
+    graphlist:entity </place/petra#id> ;
+    graphlist:rationale "An ancient city and archaeological site in southern Jordan, and a UNESCO World Heritage Site."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-petra-1> .
+
+</places/cultural-world-heritage-sites#citation-petra-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Petra> ;
+    dcterms:title "Petra - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-stonehenge> a graphlist:SelectionEntry ;
+    graphlist:entity </place/stonehenge#id> ;
+    graphlist:rationale "A prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, a legally protected scheduled monument since 1882 and added to UNESCO's list of World Heritage Sites in 1986."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-stonehenge-1> .
+
+</places/cultural-world-heritage-sites#citation-stonehenge-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Stonehenge> ;
+    dcterms:title "Stonehenge - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-taj-mahal> a graphlist:SelectionEntry ;
+    graphlist:entity </place/taj-mahal#id> ;
+    graphlist:rationale "An ivory-white marble mausoleum in Agra, India, designated a UNESCO World Heritage Site in 1983 as \"the jewel of Muslim art in India\"."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-taj-mahal-1> .
+
+</places/cultural-world-heritage-sites#citation-taj-mahal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Taj_Mahal> ;
+    dcterms:title "Taj Mahal - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</places/cultural-world-heritage-sites#entry-tikal> a graphlist:SelectionEntry ;
+    graphlist:entity </place/tikal#id> ;
+    graphlist:rationale "The ruin of an ancient Maya city in Guatemala, part of Tikal National Park, which was declared a UNESCO World Heritage Site in 1979."@en ;
+    graphlist:citation </places/cultural-world-heritage-sites#citation-tikal-1> .
+
+</places/cultural-world-heritage-sites#citation-tikal-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tikal> ;
+    dcterms:title "Tikal - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

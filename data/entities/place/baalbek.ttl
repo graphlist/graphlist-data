@@ -1,0 +1,3 @@
+</place/baalbek#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Baalbek"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q178835> .

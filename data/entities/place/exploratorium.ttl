@@ -1,0 +1,3 @@
+</place/exploratorium#id> a schema:Place, schema:Museum ;
+    schema:name "Exploratorium"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q206518> .

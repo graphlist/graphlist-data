@@ -1,0 +1,3 @@
+</place/palace-of-versailles#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Palace of Versailles"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2946> .

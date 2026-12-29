@@ -1,0 +1,3 @@
+</place/grand-egyptian-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Grand Egyptian Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2583681> .

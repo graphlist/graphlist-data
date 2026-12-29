@@ -1,0 +1,3 @@
+</place/guggenheim-museum-bilbao#id> a schema:Place, schema:Museum ;
+    schema:name "Guggenheim Museum Bilbao"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q179199> .

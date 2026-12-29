@@ -1,0 +1,3 @@
+</place/canterbury-cathedral#id> a schema:Place, schema:Church ;
+    schema:name "Canterbury Cathedral"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29265> .

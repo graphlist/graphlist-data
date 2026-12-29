@@ -1,0 +1,3 @@
+</place/natural-history-museum-london#id> a schema:Place, schema:Museum ;
+    schema:name "Natural History Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q309388> .

@@ -1,0 +1,3 @@
+</place/jardin-des-plantes#id> a schema:Place, schema:Park ;
+    schema:name "Jardin des Plantes"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q730948> .

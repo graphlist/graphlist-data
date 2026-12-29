@@ -1,0 +1,3 @@
+</place/jungfrau-aletsch-protected-area#id> a schema:Place ;
+    schema:name "Jungfrau-Aletsch protected area"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q616912> .

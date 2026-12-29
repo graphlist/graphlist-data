@@ -1,0 +1,3 @@
+</place/forbidden-city#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Forbidden City"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q80290> .

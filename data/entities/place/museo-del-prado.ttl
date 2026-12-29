@@ -1,0 +1,3 @@
+</place/museo-del-prado#id> a schema:Place, schema:Museum ;
+    schema:name "Museo del Prado"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q160112> .

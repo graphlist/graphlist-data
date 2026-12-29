@@ -1,0 +1,3 @@
+</place/giants-causeway#id> a schema:Place ;
+    schema:name "Giant's Causeway"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q106187> .

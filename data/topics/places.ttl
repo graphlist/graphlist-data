@@ -1,0 +1,3 @@
+</places#id> a graphlist:Topic ;
+    skos:prefLabel "Places"@en ;
+    schema:description "The best natural and cultural places, from national parks and World Heritage Sites to museums, recognized by official designations."@en .

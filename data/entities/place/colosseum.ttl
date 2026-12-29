@@ -1,0 +1,3 @@
+</place/colosseum#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Colosseum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10285> .

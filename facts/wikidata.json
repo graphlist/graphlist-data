@@ -122136,6 +122136,4716 @@
       "retrieved": "2026-12-27",
       "wikidata": "Q18940"
     },
+    "place/acropolis-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1224979",
+            "label": "Athens Municipality"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q41",
+            "label": "Greece"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "23000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "2009"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.968417,
+            "longitude": 23.728472
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.theacropolismuseum.gr/"
+          },
+          {
+            "value": "http://www.theacropolismuseum.gr"
+          }
+        ]
+      },
+      "label": "Acropolis Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q421084"
+    },
+    "place/alhambra": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q8810",
+            "label": "Granada"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q14946335",
+            "label": "Historic Garden"
+          },
+          {
+            "id": "Q101112804",
+            "label": "Zona Patrimonial"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          },
+          {
+            "id": "Q23712",
+            "label": "bien de interés cultural"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1239"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.17634,
+            "longitude": -3.58821
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.alhambra-patronato.es"
+          },
+          {
+            "value": "https://www.alhambra-patronato.es/en"
+          }
+        ]
+      },
+      "label": "Alhambra",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q47476"
+    },
+    "place/american-museum-of-natural-history": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q19558910",
+            "label": "National Register of Historic Places listed place"
+          },
+          {
+            "id": "Q19825927",
+            "label": "New York City Landmark"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1869-04-06"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.780833333333334,
+            "longitude": -73.97444444444444
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.amnh.org/"
+          }
+        ]
+      },
+      "label": "American Museum of Natural History",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q217717"
+    },
+    "place/anne-frank-house": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q9899",
+            "label": "Amsterdam"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1960-05-03"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.3751472,
+            "longitude": 4.8840398
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.annefrank.org/"
+          }
+        ]
+      },
+      "label": "Anne Frank House",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q165366"
+    },
+    "place/auschwitz-birkenau-state-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q7342",
+            "label": "Oświęcim"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q36",
+            "label": "Poland"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "191.97"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1947-07-02"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 50.035833,
+            "longitude": 19.178333
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.auschwitz.org.pl/"
+          }
+        ]
+      },
+      "label": "Auschwitz-Birkenau State Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q819729"
+    },
+    "place/baalbek": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q782804",
+            "label": "Baalbek District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q822",
+            "label": "Lebanon"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "37.420"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.006111111111,
+            "longitude": 36.208611111111
+          },
+          {
+            "latitude": 34.015363,
+            "longitude": 36.200556
+          }
+        ]
+      },
+      "label": "Baalbek",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q178835"
+    },
+    "place/banff-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q6007840",
+            "label": "Improvement District No. 09 (Banff National Park)"
+          },
+          {
+            "id": "Q58337",
+            "label": "Banff"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q16",
+            "label": "Canada"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "6641"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1885-11-25"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.166666666667,
+            "longitude": -115.55
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://parks.canada.ca/pn-np/ab/banff"
+          },
+          {
+            "value": "https://parcs.canada.ca/pn-np/ab/banff"
+          }
+        ]
+      },
+      "label": "Banff National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q41858"
+    },
+    "place/borobudur": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q10621",
+            "label": "Magelang"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q252",
+            "label": "Indonesia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "25.38"
+          },
+          {
+            "unit": "Q35852",
+            "value": "62.57"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -7.60793,
+            "longitude": 110.20384
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.borobudurpark.com"
+          }
+        ]
+      },
+      "label": "Borobudur",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q42798"
+    },
+    "place/british-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q202088",
+            "label": "London Borough of Camden"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1753"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.519444444444446,
+            "longitude": -0.12694444444444444
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.britishmuseum.org/"
+          },
+          {
+            "value": "http://britishmuseum.org/"
+          }
+        ]
+      },
+      "label": "British Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q6373"
+    },
+    "place/butchart-gardens": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1053984",
+            "label": "Central Saanich"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q1568567",
+            "label": "national historic site of Canada"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q16",
+            "label": "Canada"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "22"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1904"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.565277777778,
+            "longitude": -123.46944444444
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://fr.butchartgardens.com/"
+          },
+          {
+            "value": "https://www.butchartgardens.com"
+          }
+        ]
+      },
+      "label": "Butchart Gardens",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q336701"
+    },
+    "place/canterbury-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q29303",
+            "label": "Canterbury"
+          },
+          {
+            "id": "Q1094104",
+            "label": "Canterbury"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "9.15"
+          }
+        ],
+        "P571": [
+          {
+            "time": "0597"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.279811,
+            "longitude": 1.083001
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.canterbury-cathedral.org/"
+          }
+        ]
+      },
+      "label": "Canterbury Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q29265"
+    },
+    "place/chartres-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q130272",
+            "label": "Chartres"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q10387684",
+            "label": "classified historical monument"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "1.06"
+          },
+          {
+            "unit": "Q35852",
+            "value": "62.43"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1145"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.44777777777778,
+            "longitude": 1.4877777777777776
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.cathedrale-chartres.org/"
+          }
+        ]
+      },
+      "label": "Chartres Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q180274"
+    },
+    "place/chateau-de-chambord": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q628532",
+            "label": "Chambord"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q10387684",
+            "label": "classified historical monument"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1519"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 47.61611111111111,
+            "longitude": 1.5172222222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.chambord.org"
+          }
+        ]
+      },
+      "label": "Château de Chambord",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q205367"
+    },
+    "place/cologne-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3005",
+            "label": "Altstadt-Nord"
+          },
+          {
+            "id": "Q365",
+            "label": "Cologne"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q15632117",
+            "label": "architectural heritage monument in North Rhine-Westphalia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1248"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 50.94138888888889,
+            "longitude": 6.958333333333333
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.koelner-dom.de/"
+          }
+        ]
+      },
+      "label": "Cologne Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4176"
+    },
+    "place/colosseum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3940419",
+            "label": "Roma Capitale"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q26971668",
+            "label": "Italian national heritage"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "5000"
+          },
+          {
+            "unit": "Q25343",
+            "value": "30000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "0082"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.890277777778,
+            "longitude": 12.492222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://colosseo.it/area/colosseo/"
+          },
+          {
+            "value": "https://colosseo.it/en/area/the-colosseum/"
+          }
+        ]
+      },
+      "label": "Colosseum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q10285"
+    },
+    "place/delphi": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1021606",
+            "label": "Delfi Municipality"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q41",
+            "label": "Greece"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 38.482222222222,
+            "longitude": 22.501666666667
+          }
+        ]
+      },
+      "label": "Delphi",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q75459"
+    },
+    "place/deutsches-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q537044",
+            "label": "Ludwigsvorstadt-Isarvorstadt"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1903-06-28"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.13,
+            "longitude": 11.583333333333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.deutsches-museum.de/"
+          },
+          {
+            "value": "https://www.deutsches-museum.de/en/"
+          }
+        ]
+      },
+      "label": "Deutsches Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q131617"
+    },
+    "place/dolomites": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1243",
+            "label": "Veneto"
+          },
+          {
+            "id": "Q1237",
+            "label": "Trentino-South Tyrol"
+          },
+          {
+            "id": "Q16126",
+            "label": "Province of Belluno"
+          },
+          {
+            "id": "Q15124",
+            "label": "South Tyrol"
+          },
+          {
+            "id": "Q16289",
+            "label": "Trentino"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "15942"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 46.613056,
+            "longitude": 12.163056
+          }
+        ]
+      },
+      "label": "Dolomites",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1283"
+    },
+    "place/easter-island": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q9009773",
+            "label": "Isla de Pascua"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q298",
+            "label": "Chile"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "164"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -27.12,
+            "longitude": -109.35
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://dppisladepascua.dpp.gob.cl/"
+          }
+        ]
+      },
+      "label": "Easter Island",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q14452"
+    },
+    "place/egyptian-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q85",
+            "label": "Cairo"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q79",
+            "label": "Egypt"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1902"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 30.047778,
+            "longitude": 31.233333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://egyptianmuseumcairo.eg/"
+          },
+          {
+            "value": "https://egyptianmuseumcairo.eg/ar/"
+          }
+        ]
+      },
+      "label": "Egyptian Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q201219"
+    },
+    "place/ephesus": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q876176",
+            "label": "Selçuk"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q43",
+            "label": "Turkey"
+          },
+          {
+            "id": "Q389688",
+            "label": "Achaemenid Empire"
+          },
+          {
+            "id": "Q2277",
+            "label": "Roman Empire"
+          },
+          {
+            "id": "Q12544",
+            "label": "Byzantine Empire"
+          },
+          {
+            "id": "Q12560",
+            "label": "Ottoman Empire"
+          },
+          {
+            "id": "Q93180",
+            "label": "Seleucid Empire"
+          },
+          {
+            "id": "Q2320005",
+            "label": "Ptolemaic Kingdom"
+          },
+          {
+            "id": "Q2022162",
+            "label": "Kingdom of Pergamon"
+          },
+          {
+            "id": "Q3708094",
+            "label": "Seljuk Empire"
+          },
+          {
+            "id": "Q17167",
+            "label": "Roman Republic"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "614.76"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.94058,
+            "longitude": 27.33939
+          },
+          {
+            "latitude": 37.939722,
+            "longitude": 27.340833
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://muze.gov.tr/muze-detay?SectionId=EFS01&DistId=EFS"
+          }
+        ]
+      },
+      "label": "Ephesus",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q47611"
+    },
+    "place/exploratorium": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q62",
+            "label": "San Francisco"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1969"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.8014,
+            "longitude": -122.3976
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.exploratorium.edu/"
+          }
+        ]
+      },
+      "label": "Exploratorium",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q206518"
+    },
+    "place/field-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1297",
+            "label": "Chicago"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q19558910",
+            "label": "National Register of Historic Places listed place"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1893-09-16"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.866278,
+            "longitude": -87.617039
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.fieldmuseum.org/"
+          }
+        ]
+      },
+      "label": "Field Museum of Natural History",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1122595"
+    },
+    "place/fiordland-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q864971",
+            "label": "Southland Region"
+          },
+          {
+            "id": "Q613684",
+            "label": "Queenstown Lakes District"
+          },
+          {
+            "id": "Q1972706",
+            "label": "Southland District"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q664",
+            "label": "New Zealand"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "12500"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1952"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -45.386,
+            "longitude": 167.347
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/"
+          }
+        ]
+      },
+      "label": "Fiordland National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q877719"
+    },
+    "place/forbidden-city": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q855431",
+            "label": "Donghuamen Subdistrict"
+          },
+          {
+            "id": "Q394681",
+            "label": "Dongcheng District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q1188574",
+            "label": "Major Historical and Cultural Site Protected at the National Level"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "72"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1420"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 39.91583333333333,
+            "longitude": 116.39083333333333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.dpm.org.cn"
+          },
+          {
+            "value": "https://intl.dpm.org.cn"
+          },
+          {
+            "value": "https://intl.dpm.org.cn/?l=es"
+          },
+          {
+            "value": "https://intl.dpm.org.cn/?l=ru"
+          },
+          {
+            "value": "https://intl.dpm.org.cn/?l=jp"
+          },
+          {
+            "value": "https://intl.dpm.org.cn/?l=fr"
+          }
+        ]
+      },
+      "label": "Forbidden City",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q80290"
+    },
+    "place/giants-causeway": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q5054638",
+            "label": "Causeway Coast and Glens"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 55.240833333333,
+            "longitude": -6.5116666666667
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.giantscausewayofficialguide.com/Home.aspx"
+          }
+        ]
+      },
+      "label": "Giant's Causeway",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q106187"
+    },
+    "place/giza-pyramid-complex": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q30832",
+            "label": "Giza Governorate"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q79",
+            "label": "Egypt"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "16359"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 29.976111,
+            "longitude": 31.132778
+          }
+        ]
+      },
+      "label": "Giza pyramid complex",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q12508"
+    },
+    "place/gobekli-tepe": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q16841546",
+            "label": "Haliliye"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q43",
+            "label": "Turkey"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "126"
+          },
+          {
+            "unit": "Q35852",
+            "value": "461"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.223055555556,
+            "longitude": 38.9225
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://muze.gov.tr/muze-detay?sectionId=SGT01&distId=SGT"
+          }
+        ]
+      },
+      "label": "Göbekli Tepe",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q214944"
+    },
+    "place/grand-egyptian-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q30832",
+            "label": "Giza Governorate"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q79",
+            "label": "Egypt"
+          }
+        ],
+        "P571": [
+          {
+            "time": "2025"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 29.993611,
+            "longitude": 31.119722
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://gem.eg/"
+          },
+          {
+            "value": "https://gem.eg/ar/"
+          }
+        ]
+      },
+      "label": "Grand Egyptian Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2583681"
+    },
+    "place/great-barrier-reef": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q36074",
+            "label": "Queensland"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q20747146",
+            "label": "listed on the Australian National Heritage List"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q408",
+            "label": "Australia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "348000"
+          },
+          {
+            "unit": "Q712226",
+            "value": "344.400"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -16.4,
+            "longitude": 145.8
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.gbrmpa.gov.au/"
+          }
+        ]
+      },
+      "label": "Great Barrier Reef",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q7343"
+    },
+    "place/great-smoky-mountains-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1509",
+            "label": "Tennessee"
+          },
+          {
+            "id": "Q496197",
+            "label": "Swain County"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "2114.1866"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1934-06-15"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 35.611111111111114,
+            "longitude": -83.425
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://nps.gov/grsm"
+          }
+        ]
+      },
+      "label": "Great Smoky Mountains National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q464004"
+    },
+    "place/great-wall-of-china": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q21208",
+            "label": "Hebei"
+          },
+          {
+            "id": "Q956",
+            "label": "Beijing"
+          },
+          {
+            "id": "Q11736",
+            "label": "Tianjin"
+          },
+          {
+            "id": "Q46913",
+            "label": "Shanxi"
+          },
+          {
+            "id": "Q41079",
+            "label": "Inner Mongolia"
+          },
+          {
+            "id": "Q47974",
+            "label": "Shaanxi"
+          },
+          {
+            "id": "Q57448",
+            "label": "Ningxia"
+          },
+          {
+            "id": "Q42392",
+            "label": "Gansu"
+          },
+          {
+            "id": "Q34800",
+            "label": "Xinjiang"
+          },
+          {
+            "id": "Q43407",
+            "label": "Shandong"
+          },
+          {
+            "id": "Q43684",
+            "label": "Henan"
+          },
+          {
+            "id": "Q46862",
+            "label": "Hubei"
+          },
+          {
+            "id": "Q45761",
+            "label": "Hunan"
+          },
+          {
+            "id": "Q19770",
+            "label": "Sichuan"
+          },
+          {
+            "id": "Q45833",
+            "label": "Qinghai"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q1188574",
+            "label": "Major Historical and Cultural Site Protected at the National Level"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.43138888888889,
+            "longitude": 116.56444444444445
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.thegreatwall.com.cn/en"
+          }
+        ]
+      },
+      "label": "Great Wall of China",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q12501"
+    },
+    "place/guggenheim-museum-bilbao": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q8692",
+            "label": "Bilbao"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "24000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1997-10-18"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 43.26883,
+            "longitude": -2.934099
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.guggenheim-bilbao.eus/"
+          }
+        ]
+      },
+      "label": "Guggenheim Museum Bilbao",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q179199"
+    },
+    "place/ha-long-bay": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q33396",
+            "label": "Quảng Ninh"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q881",
+            "label": "Vietnam"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "150000"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 20.9,
+            "longitude": 107.2
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.halong.org.vn/index.asp?lan=en"
+          },
+          {
+            "value": "https://halongbay.com.vn/"
+          },
+          {
+            "value": "https://halongbay.com.vn/en"
+          }
+        ]
+      },
+      "label": "Hạ Long Bay",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q190128"
+    },
+    "place/hermitage-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q656",
+            "label": "Saint Petersburg"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q23668083",
+            "label": "federal cultural heritage site in Russia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q159",
+            "label": "Russia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "233000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1764"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 59.940555555555555,
+            "longitude": 30.31361111111111
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://hermitagemuseum.org"
+          }
+        ]
+      },
+      "label": "Hermitage Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q132783"
+    },
+    "place/himeji-castle": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q209801",
+            "label": "Himeji"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q1139795",
+            "label": "National Treasure of Japan"
+          },
+          {
+            "id": "Q30834580",
+            "label": "Historic Site of Japan"
+          },
+          {
+            "id": "Q26764449",
+            "label": "Special Historic Site"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q17",
+            "label": "Japan"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "107"
+          },
+          {
+            "unit": "Q35852",
+            "value": "143"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1347"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.839444444444446,
+            "longitude": 134.69361111111112
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.himejicastle.jp/"
+          }
+        ]
+      },
+      "label": "Himeji Castle",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q188754"
+    },
+    "place/jardin-des-plantes": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q238723",
+            "label": "5th arrondissement of Paris"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q10387684",
+            "label": "classified historical monument"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "23.5"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1635"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.843888888889,
+            "longitude": 2.3597222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.jardindesplantesdeparis.fr/"
+          }
+        ]
+      },
+      "label": "Jardin des plantes",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q730948"
+    },
+    "place/jiuzhaigou": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q19770",
+            "label": "Sichuan"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "72000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1978"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 33.2,
+            "longitude": 103.9
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.jiuzhai.com"
+          }
+        ]
+      },
+      "label": "Jiuzhaigou",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4111"
+    },
+    "place/jungfrau-aletsch-protected-area": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11911",
+            "label": "Canton of Berne"
+          },
+          {
+            "id": "Q834",
+            "label": "Canton of Valais"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q39",
+            "label": "Switzerland"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "82400"
+          }
+        ],
+        "P571": [
+          {
+            "time": "2001"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 46.5,
+            "longitude": 8.033333
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.jungfraualetsch.ch/en.html"
+          }
+        ]
+      },
+      "label": "Jungfrau-Aletsch protected area",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q616912"
+    },
+    "place/kirstenbosch-national-botanical-garden": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1185115",
+            "label": "City of Cape Town"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q258",
+            "label": "South Africa"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1913"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -33.9875,
+            "longitude": 18.4325
+          }
+        ]
+      },
+      "label": "Kirstenbosch National Botanical Garden",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q289277"
+    },
+    "place/knossos": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q12875662",
+            "label": "Heraklion Municipality"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q29048715",
+            "label": "archaeological site in Greece"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q41",
+            "label": "Greece"
+          }
+        ],
+        "P571": [
+          {
+            "time": "-7000"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 35.297961111111,
+            "longitude": 25.163155555556
+          },
+          {
+            "latitude": 35.297961,
+            "longitude": 25.163156
+          }
+        ]
+      },
+      "label": "Knossos",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q173527"
+    },
+    "place/komodo-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q14153",
+            "label": "West Manggarai"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q252",
+            "label": "Indonesia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "219322"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1980"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -8.651625,
+            "longitude": 119.576569
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.komodonationalpark.org"
+          }
+        ]
+      },
+      "label": "Komodo National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4520"
+    },
+    "place/kruger-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q132410",
+            "label": "Mpumalanga"
+          },
+          {
+            "id": "Q134907",
+            "label": "Limpopo"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q258",
+            "label": "South Africa"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "19623"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1926"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -24.011389,
+            "longitude": 31.485278
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.sanparks.org.za/parks/kruger/"
+          }
+        ]
+      },
+      "label": "Kruger National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q24451"
+    },
+    "place/lake-baikal": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q6809",
+            "label": "Buryatia"
+          },
+          {
+            "id": "Q6585",
+            "label": "Irkutsk Oblast"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q159",
+            "label": "Russia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "31722"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 53.30277778,
+            "longitude": 108.00472222
+          }
+        ]
+      },
+      "label": "Lake Baikal",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5513"
+    },
+    "place/los-glaciares-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1190713",
+            "label": "Lago Argentino Department"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q414",
+            "label": "Argentina"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "538550"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1937-05-11"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -50.330530387333056,
+            "longitude": -73.23416431472924
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares"
+          }
+        ]
+      },
+      "label": "Los Glaciares National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q215992"
+    },
+    "place/louvre": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2409554",
+            "label": "Saint-Germain-l'Auxerrois"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "210000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1793-08-10"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.861111111111114,
+            "longitude": 2.3358333333333334
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.louvre.fr/"
+          },
+          {
+            "value": "https://www.louvre.fr/en/"
+          },
+          {
+            "value": "https://www.louvre.fr/zh-hans"
+          },
+          {
+            "value": "https://www.louvre.fr/es"
+          }
+        ]
+      },
+      "label": "Louvre",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q19675"
+    },
+    "place/machu-picchu": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1771879",
+            "label": "Urubamba Province"
+          },
+          {
+            "id": "Q205057",
+            "label": "Cusco Department"
+          },
+          {
+            "id": "Q2702856",
+            "label": "Machupicchu District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q16617058",
+            "label": "cultural heritage of Peru"
+          },
+          {
+            "id": "Q56637937",
+            "label": "Historic Civil Engineering Landmark"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q419",
+            "label": "Peru"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "32500"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1450"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -13.163333333333334,
+            "longitude": -72.54555555555555
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.machupicchu.gob.pe/"
+          }
+        ]
+      },
+      "label": "Machu Picchu",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q676203"
+    },
+    "place/metropolitan-museum-of-art": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q11299",
+            "label": "Manhattan"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1870"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.779444444444444,
+            "longitude": -73.96333333333334
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.metmuseum.org/"
+          }
+        ]
+      },
+      "label": "Metropolitan Museum of Art",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q160236"
+    },
+    "place/milan-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q490",
+            "label": "Milan"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q26971668",
+            "label": "Italian national heritage"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1386"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 45.463968,
+            "longitude": 9.190578
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.duomomilano.it/it/"
+          }
+        ]
+      },
+      "label": "Milan Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q18068"
+    },
+    "place/mohenjo-daro": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2281289",
+            "label": "Larkana District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q843",
+            "label": "Pakistan"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "240"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 27.329166666667,
+            "longitude": 68.138888888889
+          }
+        ]
+      },
+      "label": "Mohenjo-daro",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5725"
+    },
+    "place/montreal-botanical-garden": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1571112",
+            "label": "Rosemont–La Petite-Patrie"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q1568567",
+            "label": "national historic site of Canada"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q16",
+            "label": "Canada"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "75"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1931-06-09"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 45.55987,
+            "longitude": -73.56396
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://espacepourlavie.ca/jardin-botanique"
+          },
+          {
+            "value": "https://espacepourlavie.ca/en/botanical-garden"
+          }
+        ]
+      },
+      "label": "Montreal Botanical Garden",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q894652"
+    },
+    "place/musee-dorsay": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q259463",
+            "label": "7th arrondissement of Paris"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1986"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.859972,
+            "longitude": 2.326527
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.musee-orsay.fr"
+          }
+        ]
+      },
+      "label": "Musée d'Orsay",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q23402"
+    },
+    "place/museo-del-prado": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2807",
+            "label": "Madrid"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q23712",
+            "label": "bien de interés cultural"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "41995"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1819"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.41388888888889,
+            "longitude": -3.692222222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.museodelprado.es/"
+          },
+          {
+            "value": "https://www.museodelprado.es/en/"
+          }
+        ]
+      },
+      "label": "Museo del Prado",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q160112"
+    },
+    "place/museum-of-science-and-industry": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1297",
+            "label": "Chicago"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q2222981",
+            "label": "Chicago Landmark"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1933"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.790555555556,
+            "longitude": -87.582777777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.msichicago.org/"
+          }
+        ]
+      },
+      "label": "Kenneth C. Griffin Museum of Science and Industry",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1414079"
+    },
+    "place/national-air-and-space-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q61",
+            "label": "Washington, D.C."
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1946"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 38.888333333333335,
+            "longitude": -77.02
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://airandspace.si.edu/"
+          }
+        ]
+      },
+      "label": "National Air and Space Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q752669"
+    },
+    "place/national-gallery": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q179351",
+            "label": "City of Westminster"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1824"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.50888888888889,
+            "longitude": -0.12833333333333333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.nationalgallery.org.uk"
+          }
+        ]
+      },
+      "label": "National Gallery",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q180788"
+    },
+    "place/national-museum-of-anthropology": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1832732",
+            "label": "Miguel Hidalgo"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q96",
+            "label": "Mexico"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "8"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1964"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 19.426111111111112,
+            "longitude": -99.18611111111112
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://mna.inah.gob.mx"
+          }
+        ]
+      },
+      "label": "National Museum of Anthropology",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q524249"
+    },
+    "place/national-museum-of-natural-history": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q61",
+            "label": "Washington, D.C."
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q73198230",
+            "label": "District of Columbia Inventory of Historic Sites"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1910-03-17"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 38.8913,
+            "longitude": -77.0259
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://naturalhistory.si.edu/"
+          }
+        ]
+      },
+      "label": "National Museum of Natural History",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q148554"
+    },
+    "place/natural-history-museum-london": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q188801",
+            "label": "Royal Borough of Kensington and Chelsea"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1881"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.496111111111,
+            "longitude": -0.17611111111111
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.nhm.ac.uk"
+          }
+        ]
+      },
+      "label": "Natural History Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q309388"
+    },
+    "place/neuschwanstein-castle": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q256547",
+            "label": "Schwangau"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q17297633",
+            "label": "architectural heritage monument in Bavaria"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "0.85"
+          },
+          {
+            "unit": "Q35852",
+            "value": "2114"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1869"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 47.5574885428434,
+            "longitude": 10.74944180794
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.neuschwanstein.com/"
+          }
+        ]
+      },
+      "label": "Neuschwanstein Castle",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q4152"
+    },
+    "place/new-york-botanical-garden": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q18426",
+            "label": "The Bronx"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q19558910",
+            "label": "National Register of Historic Places listed place"
+          },
+          {
+            "id": "Q624232",
+            "label": "National Historic Landmark"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q81292",
+            "value": "250"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1891"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.863611,
+            "longitude": -73.878333
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.nybg.org/"
+          }
+        ]
+      },
+      "label": "New York Botanical Garden",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q636275"
+    },
+    "place/ngorongoro-conservation-area": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q4301",
+            "label": "Arusha"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q924",
+            "label": "Tanzania"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "8292"
+          },
+          {
+            "unit": "Q35852",
+            "value": "809440"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1959"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -3.21,
+            "longitude": 35.46
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.ngorongorocratertanzania.org/"
+          }
+        ]
+      },
+      "label": "Ngorongoro Conservation Area",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1217726"
+    },
+    "place/notre-dame-de-paris": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q3413095",
+            "label": "Quartier Notre-Dame"
+          },
+          {
+            "id": "Q230127",
+            "label": "4th arrondissement of Paris"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q10387684",
+            "label": "classified historical monument"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "5500"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1163"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.853,
+            "longitude": 2.3498
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.notredamedeparis.fr/"
+          },
+          {
+            "value": "https://www.notredamedeparis.fr/en/"
+          }
+        ]
+      },
+      "label": "Notre-Dame de Paris",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2981"
+    },
+    "place/okavango-delta": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q171134",
+            "label": "Seronga"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q19683138",
+            "label": "Ramsar site"
+          },
+          {
+            "id": "Q1459900",
+            "label": "Tentative World Heritage Site"
+          },
+          {
+            "id": "Q117834546",
+            "label": "IUGS Geological Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q963",
+            "label": "Botswana"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "2023590"
+          },
+          {
+            "unit": "Q35852",
+            "value": "2286630"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -19.4,
+            "longitude": 22.9
+          }
+        ]
+      },
+      "label": "Okavango Delta",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q650872"
+    },
+    "place/orto-botanico-di-padova": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q617",
+            "label": "Padua"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q26971668",
+            "label": "Italian national heritage"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "22000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1545"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 45.39953,
+            "longitude": 11.880682
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.ortobotanicopd.it"
+          }
+        ]
+      },
+      "label": "Orto botanico di Padova",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q598892"
+    },
+    "place/palace-of-versailles": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q621",
+            "label": "Versailles"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q10387684",
+            "label": "classified historical monument"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "67000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1661"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.804722222222225,
+            "longitude": 2.120277777777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://en.chateauversailles.fr/"
+          },
+          {
+            "value": "https://www.chateauversailles.fr"
+          }
+        ]
+      },
+      "label": "Palace of Versailles",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2946"
+    },
+    "place/pergamon-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q163966",
+            "label": "Mitte"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q811165",
+            "label": "architectural heritage monument"
+          },
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q183",
+            "label": "Germany"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1910"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.521,
+            "longitude": 13.396
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/"
+          }
+        ]
+      },
+      "label": "Pergamon Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q157298"
+    },
+    "place/persepolis": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q15715927",
+            "label": "Kenareh Rural District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q5958900",
+            "label": "Iranian National Heritage"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q794",
+            "label": "Iran"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "12.5"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 29.935,
+            "longitude": 52.89
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://persepolis.ir"
+          }
+        ]
+      },
+      "label": "Persepolis",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q129072"
+    },
+    "place/petra": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q606340",
+            "label": "Ma'an Governorate"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q810",
+            "label": "Jordan"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "26171"
+          }
+        ],
+        "P571": [
+          {
+            "time": "-0800"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 30.328888888889,
+            "longitude": 35.440277777778
+          },
+          {
+            "latitude": 30.328611,
+            "longitude": 35.441944
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.visitpetra.jo/"
+          }
+        ]
+      },
+      "label": "Petra",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5788"
+    },
+    "place/plitvice-lakes-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q57071",
+            "label": "Karlovac County"
+          },
+          {
+            "id": "Q58081",
+            "label": "Lika-Senj County"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q224",
+            "label": "Croatia"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "296.85"
+          },
+          {
+            "unit": "Q35852",
+            "value": "29630.77"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1949-04-08"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 44.880445,
+            "longitude": 15.616035
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://np-plitvicka-jezera.hr"
+          }
+        ]
+      },
+      "label": "Plitvice Lakes National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q189849"
+    },
+    "place/pompeii": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q36471",
+            "label": "Pompei"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "98.05"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 40.75055555555556,
+            "longitude": 14.489722222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.pompeiisites.org"
+          }
+        ]
+      },
+      "label": "Pompeii",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q43332"
+    },
+    "place/prague-castle": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q744598",
+            "label": "Hradčany"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q649434",
+            "label": "national cultural monument of the Czech Republic"
+          },
+          {
+            "id": "Q30118401",
+            "label": "part of national cultural heritage site in the Czech Republic"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q213",
+            "label": "Czech Republic"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 50.09,
+            "longitude": 14.4
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.hrad.cz/"
+          },
+          {
+            "value": "https://www.hrad.cz/en"
+          }
+        ]
+      },
+      "label": "Prague Castle",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q193369"
+    },
+    "place/rijksmuseum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q9899",
+            "label": "Amsterdam"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1800"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.36,
+            "longitude": 4.885277777777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.rijksmuseum.nl/"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/en"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/de"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/fr"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/es"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/it"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/pt"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/ru"
+          },
+          {
+            "value": "https://www.rijksmuseum.nl/jp"
+          }
+        ]
+      },
+      "label": "Rijksmuseum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q190804"
+    },
+    "place/rio-de-janeiro-botanical-garden": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q8678",
+            "label": "Rio de Janeiro"
+          },
+          {
+            "id": "Q2383714",
+            "label": "Jardim Botânico"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q38080272",
+            "label": "Heritage of Portuguese Influence"
+          },
+          {
+            "id": "Q45823285",
+            "label": "heritage asset listed by IPHAN"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q155",
+            "label": "Brazil"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "145"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1808-06-13"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -22.9675,
+            "longitude": -43.223889
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.jbrj.gov.br"
+          }
+        ]
+      },
+      "label": "Rio de Janeiro Botanical Garden",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q45242"
+    },
+    "place/royal-botanic-gardens-kew": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q84",
+            "label": "London"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.47869444444444,
+            "longitude": -0.29561111111111116
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.kew.org/"
+          }
+        ]
+      },
+      "label": "Royal Botanic Gardens, Kew",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q18748726"
+    },
+    "place/sagrada-familia": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2470217",
+            "label": "Sagrada Família"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q23712",
+            "label": "bien de interés cultural"
+          },
+          {
+            "id": "Q1019352",
+            "label": "Cultural Asset of National Interest"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1882-03-19"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.40369,
+            "longitude": 2.17433
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://sagradafamilia.org/"
+          }
+        ]
+      },
+      "label": "Basilica and Expiatory Church of the Holy Family",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q48435"
+    },
+    "place/saint-basils-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2710104",
+            "label": "Tverskoy District"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q23668083",
+            "label": "federal cultural heritage site in Russia"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q159",
+            "label": "Russia"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1555"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 55.7525,
+            "longitude": 37.62305555555555
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.saintbasil.ru/"
+          },
+          {
+            "value": "https://shm.ru/museum/hvb/"
+          }
+        ]
+      },
+      "label": "St. Basil's Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q129846"
+    },
+    "place/schonbrunn-palace": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q636910",
+            "label": "Hietzing"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          },
+          {
+            "id": "Q1188447",
+            "label": "Listed objects in Austria"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q40",
+            "label": "Austria"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "186.28"
+          },
+          {
+            "unit": "Q35852",
+            "value": "260.64"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1638"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 48.18479,
+            "longitude": 16.31227
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.schoenbrunn.at/"
+          }
+        ]
+      },
+      "label": "Schönbrunn Palace",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q131330"
+    },
+    "place/science-museum-london": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1045096",
+            "label": "South Kensington"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1909-06-26"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.4975,
+            "longitude": -0.17472222222222
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.sciencemuseum.org.uk/"
+          }
+        ]
+      },
+      "label": "Science Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q674773"
+    },
+    "place/serengeti-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q458406",
+            "label": "Mara Region"
+          },
+          {
+            "id": "Q2787568",
+            "label": "Simiyu Region"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q924",
+            "label": "Tanzania"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "1476300"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1940"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -2.4,
+            "longitude": 34.6
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://serengetiwildebeestmigration.com/"
+          }
+        ]
+      },
+      "label": "Serengeti National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q11812902"
+    },
+    "place/seville-cathedral": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q8717",
+            "label": "Seville"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          },
+          {
+            "id": "Q23712",
+            "label": "bien de interés cultural"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q29",
+            "label": "Spain"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "2.4"
+          },
+          {
+            "unit": "Q35852",
+            "value": "68.34"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1402"
+          },
+          {
+            "time": "1410"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.3857421596313,
+            "longitude": -5.9930955622969
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.catedraldesevilla.es/"
+          }
+        ]
+      },
+      "label": "Seville Cathedral",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q231606"
+    },
+    "place/singapore-botanic-gardens": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q7683056",
+            "label": "Tanglin"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q334",
+            "label": "Singapore"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "49"
+          },
+          {
+            "unit": "Q35852",
+            "value": "137"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1859"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 1.3151,
+            "longitude": 103.8162
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.nparks.gov.sg/sbg/"
+          }
+        ]
+      },
+      "label": "Singapore Botanic Gardens",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q3046409"
+    },
+    "place/socotra": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q15728745",
+            "label": "Socotra Archipelago Governorate"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q805",
+            "label": "Yemen"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "3796"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 12.51,
+            "longitude": 53.92
+          }
+        ]
+      },
+      "label": "Socotra",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q82859"
+    },
+    "place/st-peters-basilica": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q237",
+            "label": "Vatican City"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q43113623",
+            "label": "part of UNESCO World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q237",
+            "label": "Vatican City"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1506-04-18"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.90222222222222,
+            "longitude": 12.453416666666667
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.basilicasanpietro.va/"
+          }
+        ]
+      },
+      "label": "St. Peter's Basilica",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q12512"
+    },
+    "place/stonehenge": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q470299",
+            "label": "Amesbury"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q219538",
+            "label": "scheduled monument"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.17888888888889,
+            "longitude": -1.826111111111111
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.english-heritage.org.uk/stonehenge"
+          }
+        ]
+      },
+      "label": "Stonehenge",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q39671"
+    },
+    "place/taj-mahal": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q42941",
+            "label": "Agra"
+          },
+          {
+            "id": "Q1498",
+            "label": "Uttar Pradesh"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q17047513",
+            "label": "Monument of National Importance"
+          },
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q668",
+            "label": "India"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "17"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1631"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 27.175,
+            "longitude": 78.04194444444444
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.tajmahal.gov.in/"
+          }
+        ]
+      },
+      "label": "Taj Mahal",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q9141"
+    },
+    "place/tate-modern": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q730706",
+            "label": "London Borough of Southwark"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "35000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1992"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.507777777777775,
+            "longitude": -0.09944444444444445
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.tate.org.uk/visit/tate-modern"
+          }
+        ]
+      },
+      "label": "Tate Modern",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q193375"
+    },
+    "place/teotihuacan": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q82112",
+            "label": "State of Mexico"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q26086651",
+            "label": "Cultural property under special protection"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q96",
+            "label": "Mexico"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "250"
+          },
+          {
+            "unit": "Q35852",
+            "value": "3118.15"
+          }
+        ],
+        "P571": [
+          {
+            "time": "-0180"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 19.6925,
+            "longitude": -98.843888888889
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan"
+          }
+        ]
+      },
+      "label": "Teotihuacan",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q172613"
+    },
+    "place/terracotta-army": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q194635",
+            "label": "Lintong District"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q148",
+            "label": "People's Republic of China"
+          }
+        ],
+        "P571": [
+          {
+            "time": "-0248"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 34.385,
+            "longitude": 109.27305555555556
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://bmy.com.cn"
+          },
+          {
+            "value": "http://www.bmy.com.cn/2015new/bmyweb/"
+          }
+        ]
+      },
+      "label": "Terracotta Army",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q47672"
+    },
+    "place/tikal": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q466061",
+            "label": "Petén Department"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q774",
+            "label": "Guatemala"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 17.222094444444,
+            "longitude": -89.623613888889
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.tikalpark.com/"
+          }
+        ]
+      },
+      "label": "Tikal",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q181172"
+    },
+    "place/topkapi-palace": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1767191",
+            "label": "Eminönü"
+          },
+          {
+            "id": "Q406",
+            "label": "Istanbul"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q43",
+            "label": "Turkey"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "350000"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1460"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 41.013,
+            "longitude": 28.984
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.millisaraylar.gov.tr/Lokasyon/2/topkapi-sarayi"
+          },
+          {
+            "value": "https://www.millisaraylar.gov.tr/en/palaces/topkapi-palace"
+          }
+        ]
+      },
+      "label": "Topkapı Palace",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q170495"
+    },
+    "place/torres-del-paine-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q200948",
+            "label": "Torres del Paine"
+          },
+          {
+            "id": "Q721769",
+            "label": "Última Esperanza Province"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q298",
+            "label": "Chile"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "181414"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1959-05-13"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -50.98305556,
+            "longitude": -72.96638889
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.parquetorresdelpaine.cl/en"
+          }
+        ]
+      },
+      "label": "Torres del Paine National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q901646"
+    },
+    "place/tower-of-london": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q208152",
+            "label": "London Borough of Tower Hamlets"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          },
+          {
+            "id": "Q219538",
+            "label": "scheduled monument"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1066"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.5082,
+            "longitude": -0.076198055555556
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.hrp.org.uk/tower-of-london/"
+          }
+        ]
+      },
+      "label": "Tower of London",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q62378"
+    },
+    "place/tsingy-de-bemaraha-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1514040",
+            "label": "Melaky"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q1019",
+            "label": "Madagascar"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "666"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1997"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": -18.9006,
+            "longitude": 44.814
+          },
+          {
+            "latitude": -18.90061111111111,
+            "longitude": 44.814
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.tsingy-madagascar.com/leparc.htm"
+          }
+        ]
+      },
+      "label": "Tsingy de Bemaraha National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1969107"
+    },
+    "place/uffizi": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q2044",
+            "label": "Florence"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q25343",
+            "value": "47515"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1560"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 43.76833333333333,
+            "longitude": 11.255277777777778
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.uffizi.it/"
+          },
+          {
+            "value": "https://www.uffizi.it/en"
+          }
+        ]
+      },
+      "label": "Uffizi Gallery",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q51252"
+    },
+    "place/van-gogh-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q9899",
+            "label": "Amsterdam"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q55",
+            "label": "Netherlands"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1973"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 52.358333333333,
+            "longitude": 4.8811111111111
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://www.vangoghmuseum.nl/"
+          }
+        ]
+      },
+      "label": "Van Gogh Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q224124"
+    },
+    "place/vasa-museum": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q506250",
+            "label": "Stockholm Municipality"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q34",
+            "label": "Sweden"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1990-06-15"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 59.32807,
+            "longitude": 18.09139
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.vasamuseet.se/"
+          }
+        ]
+      },
+      "label": "Vasa Museum",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q901371"
+    },
+    "place/westminster-abbey": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q179351",
+            "label": "City of Westminster"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1540"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.4994,
+            "longitude": -0.127367
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://westminster-abbey.org"
+          }
+        ]
+      },
+      "label": "Westminster Abbey",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5933"
+    },
+    "place/windsor-castle": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1368496",
+            "label": "Windsor and Maidenhead"
+          },
+          {
+            "id": "Q464955",
+            "label": "Windsor"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q15700818",
+            "label": "Grade I listed building"
+          },
+          {
+            "id": "Q219538",
+            "label": "scheduled monument"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1070"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 51.48388888888889,
+            "longitude": -0.6044444444444445
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://www.rct.uk/visit/windsorcastle"
+          }
+        ]
+      },
+      "label": "Windsor Castle",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q42646"
+    },
+    "place/yellowstone-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q1214",
+            "label": "Wyoming"
+          },
+          {
+            "id": "Q1221",
+            "label": "Idaho"
+          },
+          {
+            "id": "Q1212",
+            "label": "Montana"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q35852",
+            "value": "898349"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1872-03-01"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 44.6,
+            "longitude": -110.5
+          }
+        ],
+        "P856": [
+          {
+            "value": "http://nps.gov/yell"
+          }
+        ]
+      },
+      "label": "Yellowstone National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q351"
+    },
+    "place/yosemite-national-park": {
+      "facts": {
+        "P131": [
+          {
+            "id": "Q156346",
+            "label": "Tuolumne County"
+          },
+          {
+            "id": "Q156191",
+            "label": "Mariposa County"
+          },
+          {
+            "id": "Q109661",
+            "label": "Madera County"
+          },
+          {
+            "id": "Q99",
+            "label": "California"
+          }
+        ],
+        "P1435": [
+          {
+            "id": "Q9259",
+            "label": "World Heritage Site"
+          }
+        ],
+        "P17": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P2046": [
+          {
+            "unit": "Q712226",
+            "value": "3027.19"
+          },
+          {
+            "unit": "Q35852",
+            "value": "307934"
+          }
+        ],
+        "P571": [
+          {
+            "time": "1890-10-01"
+          }
+        ],
+        "P625": [
+          {
+            "latitude": 37.7425,
+            "longitude": -119.5375
+          }
+        ],
+        "P856": [
+          {
+            "value": "https://nps.gov/yose"
+          }
+        ]
+      },
+      "label": "Yosemite National Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q180402"
+    },
     "tv-series/24": {
       "facts": {
         "P1113": [

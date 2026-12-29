@@ -1,0 +1,3 @@
+</place/van-gogh-museum#id> a schema:Place, schema:Museum ;
+    schema:name "Van Gogh Museum"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q224124> .

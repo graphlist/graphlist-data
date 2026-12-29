@@ -1,0 +1,3 @@
+</place/stonehenge#id> a schema:Place, schema:LandmarksOrHistoricalBuildings ;
+    schema:name "Stonehenge"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q39671> .

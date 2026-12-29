@@ -1,0 +1,3 @@
+</place/ngorongoro-conservation-area#id> a schema:Place ;
+    schema:name "Ngorongoro Conservation Area"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1217726> .
