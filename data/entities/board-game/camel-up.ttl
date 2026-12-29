@@ -1,0 +1,3 @@
+</board-game/camel-up#id> a schema:Game ;
+    schema:name "Camel Up"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17622491> .

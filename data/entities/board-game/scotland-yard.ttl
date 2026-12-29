@@ -1,0 +1,3 @@
+</board-game/scotland-yard#id> a schema:Game ;
+    schema:name "Scotland Yard"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q670945> .

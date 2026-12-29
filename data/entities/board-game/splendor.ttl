@@ -1,0 +1,3 @@
+</board-game/splendor#id> a schema:Game ;
+    schema:name "Splendor"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20037103> .

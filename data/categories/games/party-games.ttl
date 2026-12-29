@@ -1,0 +1,73 @@
+</games/party-games#id> a graphlist:Category ;
+    skos:prefLabel "Party Games"@en ;
+    schema:description "Word, drawing and guessing games for groups that won the Spiel des Jahres, the As d'Or or other game awards."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Board and tabletop"@en ;
+    graphlist:memberType schema:Game .
+
+</games/party-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/party-games#id> ;
+    graphlist:inclusionCriteria "Board, card and tabletop games for groups, built around talking, guessing or drawing, that won major game awards (such as the Spiel des Jahres, the Kennerspiel des Jahres, the Deutscher Spiele Preis, the As d'Or or the Golden Geek Awards), as stated in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </games/party-games#entry-codenames> ,
+                 </games/party-games#entry-concept> ,
+                 </games/party-games#entry-cranium> ,
+                 </games/party-games#entry-dixit> ,
+                 </games/party-games#entry-just-one> .
+
+</games/party-games#entry-codenames> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/codenames#id> ;
+    graphlist:rationale "A 2015 party board game designed by Vlaada Chvátil and published by Czech Games Edition, which won the 2016 Spiel des Jahres award."@en ;
+    graphlist:citation </games/party-games#citation-codenames-1> .
+
+</games/party-games#citation-codenames-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Codenames_(board_game)> ;
+    dcterms:title "Codenames (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/party-games#entry-concept> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/concept#id> ;
+    graphlist:rationale "A deduction party board game released in 2013, which won the Jeu de l'Année prize in Cannes in 2014."@en ;
+    graphlist:citation </games/party-games#citation-concept-1> .
+
+</games/party-games#citation-concept-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Concept_(board_game)> ;
+    dcterms:title "Concept (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/party-games#entry-cranium> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/cranium#id> ;
+    graphlist:rationale "A party game created by Whit Alexander and Richard Tait in 1998, which, with its related titles, earned five Game of the Year awards from the Toy Industry Association."@en ;
+    graphlist:citation </games/party-games#citation-cranium-1> .
+
+</games/party-games#citation-cranium-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cranium_(board_game)> ;
+    dcterms:title "Cranium (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/party-games#entry-dixit> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/dixit#id> ;
+    graphlist:rationale "A French board game created by Jean-Louis Roubira and illustrated by Marie Cardouat, which won the 2010 Spiel des Jahres award."@en ;
+    graphlist:citation </games/party-games#citation-dixit-1> .
+
+</games/party-games#citation-dixit-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Dixit_(board_game)> ;
+    dcterms:title "Dixit (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/party-games#entry-just-one> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/just-one#id> ;
+    graphlist:rationale "A cooperative party game for 3 to 7 players designed by Ludovic Roudy and Bruno Sautter, which won the Spiel des Jahres in 2019."@en ;
+    graphlist:citation </games/party-games#citation-just-one-1> , </games/party-games#citation-just-one-2> .
+
+</games/party-games#citation-just-one-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Just_One_(board_game)> ;
+    dcterms:title "Just One (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/party-games#citation-just-one-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

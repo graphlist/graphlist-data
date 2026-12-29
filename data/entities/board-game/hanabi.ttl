@@ -1,0 +1,3 @@
+</board-game/hanabi#id> a schema:Game ;
+    schema:name "Hanabi"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13738509> .

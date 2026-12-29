@@ -1,0 +1,3 @@
+</board-game/kingdom-builder#id> a schema:Game ;
+    schema:name "Kingdom Builder"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1742108> .

@@ -1,0 +1,3 @@
+</board-game/cascadia#id> a schema:Game ;
+    schema:name "Cascadia"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q111340775> .

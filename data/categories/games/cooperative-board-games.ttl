@@ -1,0 +1,88 @@
+</games/cooperative-board-games#id> a graphlist:Category ;
+    skos:prefLabel "Cooperative Board Games"@en ;
+    schema:description "Board and card games where players win or lose together, winners of the Spiel des Jahres and the Kennerspiel des Jahres."@en ;
+    graphlist:topic </games#id> ;
+    graphlist:group "Board and tabletop"@en ;
+    graphlist:memberType schema:Game .
+
+</games/cooperative-board-games#selection> a graphlist:Selection ;
+    graphlist:forCategory </games/cooperative-board-games#id> ;
+    graphlist:inclusionCriteria "Board, card and tabletop games in which the players work together against the game that won major game awards (such as the Spiel des Jahres, the Kennerspiel des Jahres, the Deutscher Spiele Preis, the As d'Or or the Golden Geek Awards), as stated in independent sources."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-28"^^xsd:date ;
+    schema:lastReviewed "2026-12-28"^^xsd:date ;
+    graphlist:hasEntry </games/cooperative-board-games#entry-daybreak> ,
+                 </games/cooperative-board-games#entry-hanabi> ,
+                 </games/cooperative-board-games#entry-just-one> ,
+                 </games/cooperative-board-games#entry-sky-team> ,
+                 </games/cooperative-board-games#entry-the-crew-the-quest-for-planet-nine> .
+
+</games/cooperative-board-games#entry-daybreak> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/daybreak#id> ;
+    graphlist:rationale "A cooperative board game about the response to climate change, designed by Matt Leacock and Matteo Menapace, which won the Kennerspiel des Jahres in 2024."@en ;
+    graphlist:citation </games/cooperative-board-games#citation-daybreak-1> , </games/cooperative-board-games#citation-daybreak-2> .
+
+</games/cooperative-board-games#citation-daybreak-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Daybreak_(board_game)> ;
+    dcterms:title "Daybreak (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#citation-daybreak-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#entry-hanabi> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/hanabi#id> ;
+    graphlist:rationale "A cooperative card game created by the French game designer Antoine Bauza and published in 2010, which won the Spiel des Jahres in 2013."@en ;
+    graphlist:citation </games/cooperative-board-games#citation-hanabi-1> .
+
+</games/cooperative-board-games#citation-hanabi-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hanabi_(card_game)> ;
+    dcterms:title "Hanabi (card game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#entry-just-one> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/just-one#id> ;
+    graphlist:rationale "A cooperative party game designed by Ludovic Roudy and Bruno Sautter and published by Repos Production, which won the Spiel des Jahres in 2019."@en ;
+    graphlist:citation </games/cooperative-board-games#citation-just-one-1> , </games/cooperative-board-games#citation-just-one-2> .
+
+</games/cooperative-board-games#citation-just-one-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Just_One_(board_game)> ;
+    dcterms:title "Just One (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#citation-just-one-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#entry-sky-team> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/sky-team#id> ;
+    graphlist:rationale "A two-player board game in which the players act as pilot and co-pilot to land an airplane, designed by Luc Rémond, which won the Spiel des Jahres in 2024."@en ;
+    graphlist:citation </games/cooperative-board-games#citation-sky-team-1> , </games/cooperative-board-games#citation-sky-team-2> .
+
+</games/cooperative-board-games#citation-sky-team-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sky_Team_(board_game)> ;
+    dcterms:title "Sky Team (board game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#citation-sky-team-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#entry-the-crew-the-quest-for-planet-nine> a graphlist:SelectionEntry ;
+    graphlist:entity </board-game/the-crew-the-quest-for-planet-nine#id> ;
+    graphlist:rationale "A trick-taking cooperative card game designed by Thomas Sing and released in 2019, which won the Kennerspiel des Jahres in 2020."@en ;
+    graphlist:citation </games/cooperative-board-games#citation-the-crew-the-quest-for-planet-nine-1> , </games/cooperative-board-games#citation-the-crew-the-quest-for-planet-nine-2> .
+
+</games/cooperative-board-games#citation-the-crew-the-quest-for-planet-nine-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Crew_(card_game)> ;
+    dcterms:title "The Crew (card game) - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .
+
+</games/cooperative-board-games#citation-the-crew-the-quest-for-planet-nine-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Spiel_des_Jahres> ;
+    dcterms:title "Spiel des Jahres - Wikipedia" ;
+    graphlist:accessed "2026-12-28"^^xsd:date .

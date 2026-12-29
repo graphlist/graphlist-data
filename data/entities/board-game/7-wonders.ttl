@@ -1,0 +1,3 @@
+</board-game/7-wonders#id> a schema:Game ;
+    schema:name "7 Wonders"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17276> .

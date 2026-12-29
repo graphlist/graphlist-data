@@ -1,0 +1,3 @@
+</board-game/el-grande#id> a schema:Game ;
+    schema:name "El Grande"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1324206> .
