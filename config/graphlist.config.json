@@ -30,6 +30,7 @@
     "album": ["https://schema.org/MusicAlbum"],
     "board-game": ["https://schema.org/Game"],
     "play": ["https://schema.org/Play"],
+    "podcast": ["https://schema.org/PodcastSeries"],
     "course": ["https://schema.org/Course"],
     "university": ["https://schema.org/CollegeOrUniversity", "https://schema.org/School"],
     "place": ["https://schema.org/Place"],
@@ -51,6 +52,7 @@
       "board-game": ["P287", "P123", "P577", "P1872", "P1873", "P2047", "P166", "P2339"],
       "play": ["P50", "P86", "P87", "P1191", "P4647", "P495", "P407", "P166", "P1219"],
       "place": ["P17", "P131", "P571", "P2046", "P1435", "P856", "P625"],
+      "podcast": ["P371", "P272", "P123", "P580", "P582", "P495", "P407", "P136", "P166", "P5842", "P5916"],
       "university": ["P571", "P17", "P131", "P361", "P463", "P2196", "P856", "P625", "P6782"],
       "person": []
     },
@@ -96,6 +98,24 @@
       ],
       "linksHeading": "Find this show",
       "links": [{ "label": "IBDB", "property": "P1219", "url": "https://www.ibdb.com/broadway-show/$1", "sameAs": true }]
+    },
+    "podcast": {
+      "rows": [
+        { "label": "Presenter", "property": "P371", "kind": "linked", "schema": "actor", "schemaClass": "Person" },
+        { "label": "Produced by", "property": "P272", "kind": "linked", "schema": "producer", "schemaClass": "Organization" },
+        { "label": "Publisher", "property": "P123", "kind": "linked", "schema": "publisher", "schemaClass": "Organization" },
+        { "label": "First released", "property": "P580", "kind": "date", "schema": "startDate" },
+        { "label": "Last released", "property": "P582", "kind": "date", "schema": "endDate" },
+        { "label": "Country", "property": "P495", "kind": "linked", "schema": "countryOfOrigin", "schemaClass": "Country" },
+        { "label": "Language", "property": "P407", "kind": "text", "schema": "inLanguage" },
+        { "label": "Genre", "property": "P136", "kind": "text", "schema": "genre", "capitalize": true },
+        { "label": "Awards", "property": "P166", "kind": "text", "schema": "award" }
+      ],
+      "linksHeading": "Listen on",
+      "links": [
+        { "label": "Apple Podcasts", "property": "P5842", "url": "https://podcasts.apple.com/podcast/id$1", "sameAs": true },
+        { "label": "Spotify", "property": "P5916", "url": "https://open.spotify.com/show/$1", "sameAs": true }
+      ]
     },
     "university": {
       "rows": [

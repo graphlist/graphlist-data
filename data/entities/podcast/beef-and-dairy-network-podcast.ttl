@@ -1,0 +1,3 @@
+</podcast/beef-and-dairy-network-podcast#id> a schema:PodcastSeries ;
+    schema:name "Beef and Dairy Network Podcast"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q65091796> .

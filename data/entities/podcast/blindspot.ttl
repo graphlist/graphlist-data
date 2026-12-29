@@ -1,0 +1,3 @@
+</podcast/blindspot#id> a schema:PodcastSeries ;
+    schema:name "Blindspot"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q118904464> .

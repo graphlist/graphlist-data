@@ -1,0 +1,3 @@
+</podcast/no-such-thing-as-a-fish#id> a schema:PodcastSeries ;
+    schema:name "No Such Thing as a Fish"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17015971> .

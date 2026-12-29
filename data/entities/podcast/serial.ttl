@@ -1,0 +1,3 @@
+</podcast/serial#id> a schema:PodcastSeries ;
+    schema:name "Serial"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18357077> .

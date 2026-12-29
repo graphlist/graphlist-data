@@ -1,0 +1,3 @@
+</podcast/blood-ties#id> a schema:PodcastSeries ;
+    schema:name "Blood Ties"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110574835> .

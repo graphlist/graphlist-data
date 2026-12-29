@@ -1,0 +1,3 @@
+</podcast/the-promise#id> a schema:PodcastSeries ;
+    schema:name "The Promise: Life, Death and Change in the Projects"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q119831744> .

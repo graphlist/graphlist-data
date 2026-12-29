@@ -1,0 +1,3 @@
+</podcast/im-not-a-monster#id> a schema:PodcastSeries ;
+    schema:name "I'm Not A Monster"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q110581329> .

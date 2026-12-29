@@ -1,0 +1,3 @@
+</podcast/my-dad-wrote-a-porno#id> a schema:PodcastSeries ;
+    schema:name "My Dad Wrote a Porno"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28055822> .

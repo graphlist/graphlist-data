@@ -1,0 +1,3 @@
+</podcast/the-retrievals#id> a schema:PodcastSeries ;
+    schema:name "The Retrievals"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q123243837> .
