@@ -1,0 +1,3 @@
+</play/a-chorus-line#id> a schema:Play ;
+    schema:name "A Chorus Line"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q189427> .

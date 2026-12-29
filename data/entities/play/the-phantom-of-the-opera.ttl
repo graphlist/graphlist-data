@@ -1,0 +1,3 @@
+</play/the-phantom-of-the-opera#id> a schema:Play ;
+    schema:name "The Phantom of the Opera"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q382353> .

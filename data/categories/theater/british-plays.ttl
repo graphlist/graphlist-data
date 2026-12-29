@@ -1,0 +1,133 @@
+</theater/british-plays#id> a graphlist:Category ;
+    skos:prefLabel "British Plays"@en ;
+    schema:description "Plays by British playwrights that won the Olivier Award for Best New Play or the Tony Award for Best Play."@en ;
+    graphlist:topic </theater#id> ;
+    graphlist:group "Plays"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q25379> ;
+    skos:related </theater/american-plays#id> ;
+    graphlist:memberType schema:Play .
+
+</theater/british-plays#selection> a graphlist:Selection ;
+    graphlist:forCategory </theater/british-plays#id> ;
+    graphlist:inclusionCriteria "Plays by British playwrights that won a major theater award (the Tony Awards, the Laurence Olivier Awards, the Pulitzer Prize for Drama or the New York Drama Critics' Circle Award) or hold a documented place in theater history, as stated in independent sources. Box office and length of run are not used."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </theater/british-plays#entry-amadeus> ,
+                 </theater/british-plays#entry-arcadia> ,
+                 </theater/british-plays#entry-harry-potter-and-the-cursed-child> ,
+                 </theater/british-plays#entry-look-back-in-anger> ,
+                 </theater/british-plays#entry-the-curious-incident-of-the-dog-in-the-night-time> ,
+                 </theater/british-plays#entry-the-ferryman> ,
+                 </theater/british-plays#entry-the-history-boys> ,
+                 </theater/british-plays#entry-war-horse> .
+
+</theater/british-plays#entry-amadeus> a graphlist:SelectionEntry ;
+    graphlist:entity </play/amadeus#id> ;
+    graphlist:rationale "A 1979 play by Peter Shaffer about the composers Mozart and Salieri, which won the 1981 Tony Award for Best Play."@en ;
+    graphlist:citation </theater/british-plays#citation-amadeus-1> .
+
+</theater/british-plays#citation-amadeus-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Amadeus_(play)> ;
+    dcterms:title "Amadeus (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-arcadia> a graphlist:SelectionEntry ;
+    graphlist:entity </play/arcadia#id> ;
+    graphlist:rationale "A 1993 stage play by Tom Stoppard, which won Play of the Year at the 1994 Laurence Olivier Awards."@en ;
+    graphlist:citation </theater/british-plays#citation-arcadia-1> , </theater/british-plays#citation-arcadia-2> .
+
+</theater/british-plays#citation-arcadia-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Arcadia_(play)> ;
+    dcterms:title "Arcadia (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-arcadia-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurence_Olivier_Award_for_Best_New_Play> ;
+    dcterms:title "Laurence Olivier Award for Best New Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-harry-potter-and-the-cursed-child> a graphlist:SelectionEntry ;
+    graphlist:entity </play/harry-potter-and-the-cursed-child#id> ;
+    graphlist:rationale "A play by Jack Thorne from a story by Thorne, J. K. Rowling and John Tiffany, whose West End production won nine Olivier Awards and whose Broadway production won Best Play at the 2018 Tony Awards."@en ;
+    graphlist:citation </theater/british-plays#citation-harry-potter-and-the-cursed-child-1> .
+
+</theater/british-plays#citation-harry-potter-and-the-cursed-child-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child> ;
+    dcterms:title "Harry Potter and the Cursed Child - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-look-back-in-anger> a graphlist:SelectionEntry ;
+    graphlist:entity </play/look-back-in-anger#id> ;
+    graphlist:rationale "A 1956 realist play by John Osborne, considered one of the first examples of kitchen sink drama, which won him the Evening Standard Drama Award as the most promising playwright of 1956."@en ;
+    graphlist:citation </theater/british-plays#citation-look-back-in-anger-1> .
+
+</theater/british-plays#citation-look-back-in-anger-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Look_Back_in_Anger> ;
+    dcterms:title "Look Back in Anger - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-the-curious-incident-of-the-dog-in-the-night-time> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-curious-incident-of-the-dog-in-the-night-time#id> ;
+    graphlist:rationale "A play by Simon Stephens based on Mark Haddon's novel, which won seven Olivier Awards in 2013, including Best New Play."@en ;
+    graphlist:citation </theater/british-plays#citation-the-curious-incident-of-the-dog-in-the-night-time-1> .
+
+</theater/british-plays#citation-the-curious-incident-of-the-dog-in-the-night-time-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Curious_Incident_of_the_Dog_in_the_Night-Time_(play)> ;
+    dcterms:title "The Curious Incident of the Dog in the Night-Time (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-the-ferryman> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-ferryman#id> ;
+    graphlist:rationale "A 2017 play by Jez Butterworth, which won the Laurence Olivier Award for Best New Play in 2018 and the Tony Award for Best Play in 2019."@en ;
+    graphlist:citation </theater/british-plays#citation-the-ferryman-1> , </theater/british-plays#citation-the-ferryman-2> , </theater/british-plays#citation-the-ferryman-3> .
+
+</theater/british-plays#citation-the-ferryman-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Ferryman_(play)> ;
+    dcterms:title "The Ferryman (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-the-ferryman-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurence_Olivier_Award_for_Best_New_Play> ;
+    dcterms:title "Laurence Olivier Award for Best New Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-the-ferryman-3> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tony_Award_for_Best_Play> ;
+    dcterms:title "Tony Award for Best Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-the-history-boys> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-history-boys#id> ;
+    graphlist:rationale "A play by Alan Bennett, first staged at the Royal National Theatre in 2004, which won the Laurence Olivier Award for Best New Play in 2005 and the Tony Award for Best Play in 2006."@en ;
+    graphlist:citation </theater/british-plays#citation-the-history-boys-1> , </theater/british-plays#citation-the-history-boys-2> , </theater/british-plays#citation-the-history-boys-3> .
+
+</theater/british-plays#citation-the-history-boys-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_History_Boys> ;
+    dcterms:title "The History Boys - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-the-history-boys-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurence_Olivier_Award_for_Best_New_Play> ;
+    dcterms:title "Laurence Olivier Award for Best New Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-the-history-boys-3> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tony_Award_for_Best_Play> ;
+    dcterms:title "Tony Award for Best Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#entry-war-horse> a graphlist:SelectionEntry ;
+    graphlist:entity </play/war-horse#id> ;
+    graphlist:rationale "A play adapted for the stage by Nick Stafford from Michael Morpurgo's book, which won the Tony Award for Best Play in 2011."@en ;
+    graphlist:citation </theater/british-plays#citation-war-horse-1> , </theater/british-plays#citation-war-horse-2> .
+
+</theater/british-plays#citation-war-horse-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/War_Horse_(play)> ;
+    dcterms:title "War Horse (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/british-plays#citation-war-horse-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tony_Award_for_Best_Play> ;
+    dcterms:title "Tony Award for Best Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

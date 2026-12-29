@@ -1,0 +1,84 @@
+</theater/comedies#id> a graphlist:Category ;
+    skos:prefLabel "Comedies"@en ;
+    schema:description "Stage comedies that won the Olivier Award for Best New Comedy or the Pulitzer Prize for Drama, from Harvey to Noises Off."@en ;
+    graphlist:topic </theater#id> ;
+    graphlist:group "Plays"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q5151421> ;
+    graphlist:memberType schema:Play .
+
+</theater/comedies#selection> a graphlist:Selection ;
+    graphlist:forCategory </theater/comedies#id> ;
+    graphlist:inclusionCriteria "Stage comedies and farces that won a major theater award (the Tony Awards, the Laurence Olivier Awards, the Pulitzer Prize for Drama or the New York Drama Critics' Circle Award) or hold a documented place in theater history, as stated in independent sources. Box office and length of run are not used."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </theater/comedies#entry-art> ,
+                 </theater/comedies#entry-harvey> ,
+                 </theater/comedies#entry-noises-off> ,
+                 </theater/comedies#entry-the-play-that-goes-wrong> ,
+                 </theater/comedies#entry-you-cant-take-it-with-you> .
+
+</theater/comedies#entry-art> a graphlist:SelectionEntry ;
+    graphlist:entity </play/art#id> ;
+    graphlist:rationale "A French-language play by Yasmina Reza, first staged in Paris in 1994, which won Best Comedy at the 1997 Laurence Olivier Awards and the Tony Award for Best Play in 1998."@en ;
+    graphlist:citation </theater/comedies#citation-art-1> , </theater/comedies#citation-art-2> , </theater/comedies#citation-art-3> .
+
+</theater/comedies#citation-art-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Art_(play)> ;
+    dcterms:title "Art (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#citation-art-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurence_Olivier_Award_for_Best_Entertainment_or_Comedy_Play> ;
+    dcterms:title "Laurence Olivier Award for Best Entertainment or Comedy Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#citation-art-3> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Tony_Award_for_Best_Play> ;
+    dcterms:title "Tony Award for Best Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#entry-harvey> a graphlist:SelectionEntry ;
+    graphlist:entity </play/harvey#id> ;
+    graphlist:rationale "A 1944 play by Mary Chase, who received the Pulitzer Prize for Drama for the work in 1945."@en ;
+    graphlist:citation </theater/comedies#citation-harvey-1> .
+
+</theater/comedies#citation-harvey-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Harvey_(play)> ;
+    dcterms:title "Harvey (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#entry-noises-off> a graphlist:SelectionEntry ;
+    graphlist:entity </play/noises-off#id> ;
+    graphlist:rationale "A 1982 farce by Michael Frayn, which won Comedy of the Year at the 1982 awards, renamed the Laurence Olivier Awards in 1984."@en ;
+    graphlist:citation </theater/comedies#citation-noises-off-1> , </theater/comedies#citation-noises-off-2> .
+
+</theater/comedies#citation-noises-off-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Noises_Off> ;
+    dcterms:title "Noises Off - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#citation-noises-off-2> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Laurence_Olivier_Award_for_Best_Entertainment_or_Comedy_Play> ;
+    dcterms:title "Laurence Olivier Award for Best Entertainment or Comedy Play - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#entry-the-play-that-goes-wrong> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-play-that-goes-wrong#id> ;
+    graphlist:rationale "A play by Henry Lewis, Jonathan Sayer and Henry Shields of Mischief Theatre, which won Best New Comedy at the 2015 Laurence Olivier Awards."@en ;
+    graphlist:citation </theater/comedies#citation-the-play-that-goes-wrong-1> .
+
+</theater/comedies#citation-the-play-that-goes-wrong-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong> ;
+    dcterms:title "The Play That Goes Wrong - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/comedies#entry-you-cant-take-it-with-you> a graphlist:SelectionEntry ;
+    graphlist:entity </play/you-cant-take-it-with-you#id> ;
+    graphlist:rationale "A comedic play in three acts by George S. Kaufman and Moss Hart, which won the 1937 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/comedies#citation-you-cant-take-it-with-you-1> .
+
+</theater/comedies#citation-you-cant-take-it-with-you-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/You_Can't_Take_It_with_You_(play)> ;
+    dcterms:title "You Can't Take It with You (play) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

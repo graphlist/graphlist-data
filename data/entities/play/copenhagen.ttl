@@ -1,0 +1,3 @@
+</play/copenhagen#id> a schema:Play ;
+    schema:name "Copenhagen"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1561910> .

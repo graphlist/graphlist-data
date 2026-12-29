@@ -1,0 +1,146 @@
+</theater/musicals#id> a graphlist:Category ;
+    skos:prefLabel "Musicals"@en ;
+    schema:description "Musicals that won the Tony Award for Best Musical, the Olivier Award or the Pulitzer Prize for Drama, from Oklahoma! to Hamilton."@en ;
+    graphlist:topic </theater#id> ;
+    graphlist:group "Musicals"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q2743> ;
+    graphlist:memberType schema:Play .
+
+</theater/musicals#selection> a graphlist:Selection ;
+    graphlist:forCategory </theater/musicals#id> ;
+    graphlist:inclusionCriteria "Stage musicals that won a major theater award (the Tony Awards, the Laurence Olivier Awards, the Pulitzer Prize for Drama or the New York Drama Critics' Circle Award) or hold a documented place in theater history, as stated in independent sources. Box office and length of run are not used."@en ;
+    prov:wasAttributedTo </about#curator-marius-pui> ;
+    dcterms:created "2026-12-29"^^xsd:date ;
+    schema:lastReviewed "2026-12-29"^^xsd:date ;
+    graphlist:hasEntry </theater/musicals#entry-a-chorus-line> ,
+                 </theater/musicals#entry-a-strange-loop> ,
+                 </theater/musicals#entry-cabaret> ,
+                 </theater/musicals#entry-hamilton> ,
+                 </theater/musicals#entry-kiss-me-kate> ,
+                 </theater/musicals#entry-matilda-the-musical> ,
+                 </theater/musicals#entry-my-fair-lady> ,
+                 </theater/musicals#entry-oklahoma> ,
+                 </theater/musicals#entry-rent> ,
+                 </theater/musicals#entry-sweeney-todd> ,
+                 </theater/musicals#entry-the-book-of-mormon> ,
+                 </theater/musicals#entry-the-phantom-of-the-opera> .
+
+</theater/musicals#entry-a-chorus-line> a graphlist:SelectionEntry ;
+    graphlist:entity </play/a-chorus-line#id> ;
+    graphlist:rationale "A 1975 musical conceived by Michael Bennett, with music by Marvin Hamlisch, which won nine Tony Awards and the 1976 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/musicals#citation-a-chorus-line-1> .
+
+</theater/musicals#citation-a-chorus-line-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Chorus_Line> ;
+    dcterms:title "A Chorus Line - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-a-strange-loop> a graphlist:SelectionEntry ;
+    graphlist:entity </play/a-strange-loop#id> ;
+    graphlist:rationale "A musical by Michael R. Jackson, which won the 2020 Pulitzer Prize for Drama and Best Musical at the 75th Tony Awards."@en ;
+    graphlist:citation </theater/musicals#citation-a-strange-loop-1> .
+
+</theater/musicals#citation-a-strange-loop-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/A_Strange_Loop> ;
+    dcterms:title "A Strange Loop - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-cabaret> a graphlist:SelectionEntry ;
+    graphlist:entity </play/cabaret#id> ;
+    graphlist:rationale "A musical with music by John Kander, lyrics by Fred Ebb and a book by Joe Masteroff, whose original production won eight Tony Awards."@en ;
+    graphlist:citation </theater/musicals#citation-cabaret-1> .
+
+</theater/musicals#citation-cabaret-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Cabaret_(musical)> ;
+    dcterms:title "Cabaret (musical) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-hamilton> a graphlist:SelectionEntry ;
+    graphlist:entity </play/hamilton#id> ;
+    graphlist:rationale "A sung-and-rapped-through musical by Lin-Manuel Miranda, which won 11 Tony Awards, including Best Musical, and the 2016 Pulitzer Prize for Drama."@en ;
+    graphlist:citation </theater/musicals#citation-hamilton-1> .
+
+</theater/musicals#citation-hamilton-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Hamilton_(musical)> ;
+    dcterms:title "Hamilton (musical) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-kiss-me-kate> a graphlist:SelectionEntry ;
+    graphlist:entity </play/kiss-me-kate#id> ;
+    graphlist:rationale "A musical with music and lyrics by Cole Porter, which in 1949 won the first Tony Award for Best Musical."@en ;
+    graphlist:citation </theater/musicals#citation-kiss-me-kate-1> .
+
+</theater/musicals#citation-kiss-me-kate-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Kiss_Me,_Kate> ;
+    dcterms:title "Kiss Me, Kate - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-matilda-the-musical> a graphlist:SelectionEntry ;
+    graphlist:entity </play/matilda-the-musical#id> ;
+    graphlist:rationale "A musical with music and lyrics by Tim Minchin and a book by Dennis Kelly, which won seven 2012 Olivier Awards, including Best New Musical."@en ;
+    graphlist:citation </theater/musicals#citation-matilda-the-musical-1> .
+
+</theater/musicals#citation-matilda-the-musical-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Matilda_the_Musical> ;
+    dcterms:title "Matilda the Musical - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-my-fair-lady> a graphlist:SelectionEntry ;
+    graphlist:entity </play/my-fair-lady#id> ;
+    graphlist:rationale "A musical by Alan Jay Lerner and Frederick Loewe, whose 1956 Broadway production won six Tony Awards, including Best Musical."@en ;
+    graphlist:citation </theater/musicals#citation-my-fair-lady-1> .
+
+</theater/musicals#citation-my-fair-lady-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/My_Fair_Lady> ;
+    dcterms:title "My Fair Lady - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-oklahoma> a graphlist:SelectionEntry ;
+    graphlist:entity </play/oklahoma#id> ;
+    graphlist:rationale "Rodgers and Hammerstein's first musical together, which won a special Pulitzer Prize in 1944."@en ;
+    graphlist:citation </theater/musicals#citation-oklahoma-1> .
+
+</theater/musicals#citation-oklahoma-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Oklahoma!> ;
+    dcterms:title "Oklahoma! - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-rent> a graphlist:SelectionEntry ;
+    graphlist:entity </play/rent#id> ;
+    graphlist:rationale "A rock musical by Jonathan Larson, which won the Pulitzer Prize for Drama and the Tony Award for Best Musical."@en ;
+    graphlist:citation </theater/musicals#citation-rent-1> .
+
+</theater/musicals#citation-rent-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Rent_(musical)> ;
+    dcterms:title "Rent (musical) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-sweeney-todd> a graphlist:SelectionEntry ;
+    graphlist:entity </play/sweeney-todd#id> ;
+    graphlist:rationale "A 1979 musical by Stephen Sondheim and Hugh Wheeler, which won the Tony Award for Best Musical and the Olivier Award for Best New Musical."@en ;
+    graphlist:citation </theater/musicals#citation-sweeney-todd-1> .
+
+</theater/musicals#citation-sweeney-todd-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/Sweeney_Todd:_The_Demon_Barber_of_Fleet_Street> ;
+    dcterms:title "Sweeney Todd: The Demon Barber of Fleet Street - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-the-book-of-mormon> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-book-of-mormon#id> ;
+    graphlist:rationale "A musical comedy by Trey Parker, Robert Lopez and Matt Stone, which won nine Tony Awards, including Best Musical, and a Grammy Award for Best Musical Theater Album."@en ;
+    graphlist:citation </theater/musicals#citation-the-book-of-mormon-1> .
+
+</theater/musicals#citation-the-book-of-mormon-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Book_of_Mormon_(musical)> ;
+    dcterms:title "The Book of Mormon (musical) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .
+
+</theater/musicals#entry-the-phantom-of-the-opera> a graphlist:SelectionEntry ;
+    graphlist:entity </play/the-phantom-of-the-opera#id> ;
+    graphlist:rationale "A musical by Andrew Lloyd Webber, which won the 1986 Olivier Award and the 1988 Tony Award for Best Musical."@en ;
+    graphlist:citation </theater/musicals#citation-the-phantom-of-the-opera-1> .
+
+</theater/musicals#citation-the-phantom-of-the-opera-1> a graphlist:Citation ;
+    graphlist:source <https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)> ;
+    dcterms:title "The Phantom of the Opera (musical) - Wikipedia" ;
+    graphlist:accessed "2026-12-29"^^xsd:date .

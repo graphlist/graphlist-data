@@ -183,3 +183,9 @@ graphlist:previousSlug a owl:DatatypeProperty ;
     rdfs:range xsd:string ;
     rdfs:label "previous slug"@en ;
     rdfs:comment "A slug formerly used in the address of a Category or Entity. Requests for the old address are permanently redirected to the current one."@en .
+
+graphlist:previousTopic a owl:DatatypeProperty ;
+    rdfs:domain graphlist:Category ;
+    rdfs:range xsd:string ;
+    rdfs:label "previous topic"@en ;
+    rdfs:comment "A topic segment formerly used in the address of a Category, for example books before the list moved to theater. Requests for the old address are permanently redirected to the current one."@en .

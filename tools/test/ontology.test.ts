@@ -19,7 +19,7 @@ beforeAll(async () => {
 const CLASSES = ['Category', 'Selection', 'SelectionEntry', 'Citation', 'Topic', 'Sector'];
 const PROPERTIES = [
   'forCategory', 'hasEntry', 'entity', 'citation', 'source', 'memberType', 'topic', 'sector',
-  'inclusionCriteria', 'rationale', 'accessed', 'previousSlug', 'group', 'countryCode', 'previousType',
+  'inclusionCriteria', 'rationale', 'accessed', 'previousSlug', 'group', 'countryCode', 'previousType', 'previousTopic',
   'priceModel', 'priceModelChecked',
 ];
 

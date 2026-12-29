@@ -1,0 +1,3 @@
+</play/war-horse#id> a schema:Play ;
+    schema:name "War Horse"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1328934> .

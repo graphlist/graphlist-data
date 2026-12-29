@@ -1,3 +1,4 @@
-</book/angels-in-america#id> a schema:Book ;
+</play/angels-in-america#id> a schema:Play ;
     schema:name "Angels in America"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q2337685> .

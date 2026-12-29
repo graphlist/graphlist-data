@@ -1,0 +1,3 @@
+</play/the-history-boys#id> a schema:Play ;
+    schema:name "The History Boys"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5572447> .

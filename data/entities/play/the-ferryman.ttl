@@ -1,0 +1,3 @@
+</play/the-ferryman#id> a schema:Play ;
+    schema:name "The Ferryman"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61777432> .

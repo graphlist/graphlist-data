@@ -60,7 +60,10 @@ gls:CategoryShape a sh:NodeShape ;
         sh:path graphlist:countryCode ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[a-z]{2}$" ;
         sh:message "graphlist:countryCode must be one lowercase two-letter ISO 3166-1 code, as a string." ] ;
     sh:property gls:CloseMatchProperty ;
-    sh:property gls:PreviousSlugProperty .
+    sh:property gls:PreviousSlugProperty ;
+    sh:property [
+        sh:path graphlist:previousTopic ; sh:datatype xsd:string ; sh:pattern "^[a-z0-9]+(-[a-z0-9]+)*$" ;
+        sh:message "A previous topic may contain only a-z, 0-9 and single hyphens." ] .
 
 gls:CloseMatchProperty
     sh:path skos:closeMatch ; sh:nodeKind sh:IRI ; sh:pattern "^https?://" ;

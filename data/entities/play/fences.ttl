@@ -1,3 +1,4 @@
-</book/fences#id> a schema:Book ;
+</play/fences#id> a schema:Play ;
     schema:name "Fences"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q5442998> .

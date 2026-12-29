@@ -1,0 +1,3 @@
+</play/glengarry-glen-ross#id> a schema:Play ;
+    schema:name "Glengarry Glen Ross"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3039787> .

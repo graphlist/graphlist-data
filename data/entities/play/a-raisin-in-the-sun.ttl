@@ -1,3 +1,4 @@
-</book/a-raisin-in-the-sun#id> a schema:Book ;
+</play/a-raisin-in-the-sun#id> a schema:Play ;
     schema:name "A Raisin in the Sun"@en ;
+    graphlist:previousType "book" ;
     owl:sameAs <http://www.wikidata.org/entity/Q300532> .

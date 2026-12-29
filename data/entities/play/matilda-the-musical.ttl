@@ -1,0 +1,3 @@
+</play/matilda-the-musical#id> a schema:Play ;
+    schema:name "Matilda the Musical"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1407282> .

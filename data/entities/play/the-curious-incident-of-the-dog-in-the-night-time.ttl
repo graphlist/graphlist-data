@@ -1,0 +1,3 @@
+</play/the-curious-incident-of-the-dog-in-the-night-time#id> a schema:Play ;
+    schema:name "The Curious Incident of the Dog in the Night-Time"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q14956953> .

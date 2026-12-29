@@ -1,0 +1,3 @@
+</play/clybourne-park#id> a schema:Play ;
+    schema:name "Clybourne Park"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q303084> .

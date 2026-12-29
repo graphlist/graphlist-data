@@ -1,0 +1,3 @@
+</play/the-book-of-mormon#id> a schema:Play ;
+    schema:name "The Book of Mormon"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1064850> .

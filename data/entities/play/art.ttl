@@ -1,0 +1,3 @@
+</play/art#id> a schema:Play ;
+    schema:name "'Art'"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1239456> .

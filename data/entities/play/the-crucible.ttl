@@ -1,0 +1,3 @@
+</play/the-crucible#id> a schema:Play ;
+    schema:name "The Crucible"@en ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1183443> .

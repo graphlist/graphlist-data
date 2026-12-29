@@ -14778,37 +14778,6 @@
       "retrieved": "2026-12-17",
       "wikidata": "Q19364472"
     },
-    "book/a-raisin-in-the-sun": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q25372",
-            "label": "drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q461758",
-            "label": "Lorraine Hansberry"
-          }
-        ]
-      },
-      "label": "A Raisin in the Sun",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q300532"
-    },
     "book/a-sand-county-almanac": {
       "facts": {
         "P136": [
@@ -15636,80 +15605,6 @@
       "retrieved": "2026-12-16",
       "wikidata": "Q892456"
     },
-    "book/angels-in-america": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q110022526",
-            "label": "gay drama"
-          },
-          {
-            "id": "Q102711921",
-            "label": "magic realist play"
-          },
-          {
-            "id": "Q101509260",
-            "label": "biographical play"
-          },
-          {
-            "id": "Q7210294",
-            "label": "political drama"
-          },
-          {
-            "id": "Q110024700",
-            "label": "fantasy drama"
-          },
-          {
-            "id": "Q110025156",
-            "label": "ghost play"
-          },
-          {
-            "id": "Q121423554",
-            "label": "medical drama"
-          },
-          {
-            "id": "Q142187188",
-            "label": "tragedy play"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          },
-          {
-            "id": "Q1799442",
-            "label": "Tony Award for Best Play"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q7976",
-            "label": "American English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q704433",
-            "label": "Tony Kushner"
-          }
-        ],
-        "P577": [
-          {
-            "time": "1990"
-          }
-        ]
-      },
-      "label": "Angels in America",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q2337685"
-    },
     "book/anna-karenina": {
       "facts": {
         "P136": [
@@ -16016,43 +15911,6 @@
       "label": "Attack on Titan",
       "retrieved": "2026-12-16",
       "wikidata": "Q586025"
-    },
-    "book/august-osage-county": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q192881",
-            "label": "tragicomedy"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q984572",
-            "label": "Tracy Letts"
-          }
-        ]
-      },
-      "label": "August: Osage County",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q2944381"
     },
     "book/bad-blood": {
       "facts": {
@@ -17331,53 +17189,6 @@
       "retrieved": "2026-12-19",
       "wikidata": "Q5247576"
     },
-    "book/death-of-a-salesman": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q80930",
-            "label": "tragedy"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q80596",
-            "label": "Arthur Miller"
-          }
-        ],
-        "P577": [
-          {
-            "time": "1949"
-          }
-        ],
-        "P648": [
-          {
-            "value": "OL66346W"
-          }
-        ]
-      },
-      "label": "Death of a Salesman",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q820862"
-    },
     "book/deep-learning": {
       "facts": {
         "P136": [
@@ -17669,36 +17480,6 @@
       "label": "Don Quixote",
       "retrieved": "2026-12-16",
       "wikidata": "Q480"
-    },
-    "book/doubt": {
-      "facts": {
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q1349456",
-            "label": "John Patrick Shanley"
-          }
-        ],
-        "P577": [
-          {
-            "time": "2004-11-23"
-          }
-        ]
-      },
-      "label": "Doubt: A Parable",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q3793880"
     },
     "book/dracula": {
       "facts": {
@@ -18029,31 +17810,6 @@
       "label": "Fat (cookbook)",
       "retrieved": "2026-12-17",
       "wikidata": "Q5437147"
-    },
-    "book/fences": {
-      "facts": {
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q764812",
-            "label": "August Wilson"
-          }
-        ]
-      },
-      "label": "Fences",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q5442998"
     },
     "book/fermats-last-theorem": {
       "facts": {
@@ -20516,53 +20272,6 @@
       "retrieved": "2026-12-16",
       "wikidata": "Q2906934"
     },
-    "book/long-days-journey-into-night": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q4184",
-            "label": "autobiography"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q93157",
-            "label": "Eugene O'Neill"
-          }
-        ],
-        "P577": [
-          {
-            "time": "1956"
-          }
-        ],
-        "P648": [
-          {
-            "value": "OL8026147W"
-          }
-        ]
-      },
-      "label": "Long Day's Journey into Night",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q618430"
-    },
     "book/looking-for-alaska": {
       "facts": {
         "P136": [
@@ -22557,51 +22266,6 @@
       "label": "One Piece",
       "retrieved": "2026-12-16",
       "wikidata": "Q28667972"
-    },
-    "book/our-town": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q39892385",
-            "label": "spoken drama"
-          },
-          {
-            "id": "Q21010853",
-            "label": "drama fiction"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q289214",
-            "label": "Pulitzer Prize for Drama"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q1860",
-            "label": "English"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q155087",
-            "label": "Thornton Wilder"
-          }
-        ],
-        "P577": [
-          {
-            "time": "1938"
-          }
-        ],
-        "P648": [
-          {
-            "value": "OL482841W"
-          }
-        ]
-      },
-      "label": "Our Town",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q1755219"
     },
     "book/outlander": {
       "facts": {
@@ -29134,53 +28798,6 @@
       "retrieved": "2026-12-17",
       "wikidata": "Q28450722"
     },
-    "book/waiting-for-godot": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q191760",
-            "label": "theatre of the absurd"
-          }
-        ],
-        "P166": [
-          {
-            "id": "Q40734",
-            "label": "Le Monde's 100 Books of the Century"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q150",
-            "label": "French"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q142",
-            "label": "France"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q37327",
-            "label": "Samuel Beckett"
-          }
-        ],
-        "P577": [
-          {
-            "time": "1952"
-          }
-        ],
-        "P648": [
-          {
-            "value": "OL15164672W"
-          }
-        ]
-      },
-      "label": "Waiting for Godot",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q19871"
-    },
     "book/war-and-peace": {
       "facts": {
         "P136": [
@@ -29529,42 +29146,6 @@
       "label": "Where Things Come Back",
       "retrieved": "2026-12-16",
       "wikidata": "Q133267664"
-    },
-    "book/whos-afraid-of-virginia-woolf": {
-      "facts": {
-        "P136": [
-          {
-            "id": "Q21010853",
-            "label": "drama fiction"
-          }
-        ],
-        "P407": [
-          {
-            "id": "Q7976",
-            "label": "American English"
-          }
-        ],
-        "P495": [
-          {
-            "id": "Q30",
-            "label": "United States"
-          }
-        ],
-        "P50": [
-          {
-            "id": "Q219420",
-            "label": "Edward Albee"
-          }
-        ],
-        "P648": [
-          {
-            "value": "OL2460221W"
-          }
-        ]
-      },
-      "label": "Who's Afraid of Virginia Woolf?",
-      "retrieved": "2026-12-17",
-      "wikidata": "Q856274"
     },
     "book/wolf-hall": {
       "facts": {
@@ -128673,6 +128254,1999 @@
       "label": "Yosemite National Park",
       "retrieved": "2026-12-29",
       "wikidata": "Q180402"
+    },
+    "play/a-chorus-line": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1975-04-15"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1058"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          },
+          {
+            "id": "Q5305717",
+            "label": "Drama Desk Award for Outstanding Music"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q337206",
+            "label": "Marvin Hamlisch"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q3110308",
+            "label": "James Kirkwood, Jr."
+          }
+        ]
+      },
+      "label": "A Chorus Line",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q189427"
+    },
+    "play/a-raisin-in-the-sun": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1959-03-11"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1252"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q5403074",
+            "label": "Ethel Barrymore Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q461758",
+            "label": "Lorraine Hansberry"
+          }
+        ]
+      },
+      "label": "A Raisin in the Sun",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q300532"
+    },
+    "play/a-strange-loop": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2019-05-24"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "533374"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          },
+          {
+            "id": "Q1780176",
+            "label": "Tony Award for Best Musical"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q66622353",
+            "label": "Michael R. Jackson"
+          }
+        ]
+      },
+      "label": "A Strange Loop",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q93289802"
+    },
+    "play/amadeus": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1979-11-02"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1502"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q511108",
+            "label": "Royal National Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q318188",
+            "label": "Peter Shaffer"
+          }
+        ]
+      },
+      "label": "Amadeus",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q451831"
+    },
+    "play/angels-in-america": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1991-05"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1596"
+          },
+          {
+            "value": "1597"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          },
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q5411249",
+            "label": "Eureka Theatre Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q704433",
+            "label": "Tony Kushner"
+          }
+        ]
+      },
+      "label": "Angels in America",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2337685"
+    },
+    "play/arcadia": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1993-04-13"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1663"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q511108",
+            "label": "Royal National Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q294773",
+            "label": "Tom Stoppard"
+          }
+        ]
+      },
+      "label": "Arcadia",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q672288"
+    },
+    "play/art": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1994"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "1693"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q150",
+            "label": "French"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q90",
+            "label": "Paris"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q297794",
+            "label": "Yasmina Reza"
+          }
+        ]
+      },
+      "label": "Art",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1239456"
+    },
+    "play/august-osage-county": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2007-06-28"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "467753"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q7611082",
+            "label": "Steppenwolf Theatre Company"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q984572",
+            "label": "Tracy Letts"
+          }
+        ]
+      },
+      "label": "August: Osage County",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2944381"
+    },
+    "play/cabaret": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1966-11-20"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "2338"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q4972203",
+            "label": "Broadhurst Theatre"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q1685876",
+            "label": "John Kander"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q1691522",
+            "label": "Joe Masteroff"
+          }
+        ]
+      },
+      "label": "Cabaret",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1024739"
+    },
+    "play/cat-on-a-hot-tin-roof": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1955-03-24"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "2442"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          },
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q6913281",
+            "label": "Morosco Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q134262",
+            "label": "Tennessee Williams"
+          }
+        ]
+      },
+      "label": "Cat on a Hot Tin Roof",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q606930"
+    },
+    "play/clybourne-park": {
+      "facts": {
+        "P1219": [
+          {
+            "value": "491758"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q164980",
+            "label": "Playwrights Horizons"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q991754",
+            "label": "Bruce Norris"
+          }
+        ]
+      },
+      "label": "Clybourne Park",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q303084"
+    },
+    "play/copenhagen": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1998"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "10290"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q5416631",
+            "label": "Evening Standard Theatre Awards"
+          },
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q84",
+            "label": "London"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q506231",
+            "label": "Michael Frayn"
+          }
+        ]
+      },
+      "label": "Copenhagen",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1561910"
+    },
+    "play/death-of-a-salesman": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1949-02-10"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "2999"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q235065",
+            "label": "Broadway theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q80596",
+            "label": "Arthur Miller"
+          }
+        ]
+      },
+      "label": "Death of a Salesman",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q820862"
+    },
+    "play/doubt": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2004-11-23"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "392483"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q6749316",
+            "label": "Manhattan Theatre Club"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q1349456",
+            "label": "John Patrick Shanley"
+          }
+        ]
+      },
+      "label": "Doubt: A Parable",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q3793880"
+    },
+    "play/fences": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1985"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "3507"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q5407591",
+            "label": "Eugene O'Neill Theater Center"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q764812",
+            "label": "August Wilson"
+          }
+        ]
+      },
+      "label": "Fences",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5442998"
+    },
+    "play/glengarry-glen-ross": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1983"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "3934"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q84",
+            "label": "London"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q269927",
+            "label": "David Mamet"
+          }
+        ]
+      },
+      "label": "Glengarry Glen Ross",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q3039787"
+    },
+    "play/hamilton": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2015-02-17"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "499520"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          },
+          {
+            "id": "Q1780176",
+            "label": "Tony Award for Best Musical"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q3048768",
+            "label": "The Public Theater"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q1646482",
+            "label": "Lin-Manuel Miranda"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q1646482",
+            "label": "Lin-Manuel Miranda"
+          }
+        ]
+      },
+      "label": "Hamilton",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q19320959"
+    },
+    "play/harry-potter-and-the-cursed-child": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2016-07-30"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "514843"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q6500798",
+            "label": "Laurence Olivier Award for Best New Play"
+          },
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q4592132",
+            "label": "Palace Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q6115483",
+            "label": "Jack Thorne"
+          },
+          {
+            "id": "Q34660",
+            "label": "J. K. Rowling"
+          },
+          {
+            "id": "Q6260836",
+            "label": "John Tiffany"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q230484",
+            "label": "Imogen Heap"
+          }
+        ]
+      },
+      "label": "Harry Potter and the Cursed Child",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q20711488"
+    },
+    "play/harvey": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1944-01-01"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "4234"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q4638707",
+            "label": "48th Street Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q1906238",
+            "label": "Mary Chase"
+          }
+        ]
+      },
+      "label": "Harvey",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1613041"
+    },
+    "play/kiss-me-kate": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1948-12-30"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "5083"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q215120",
+            "label": "Cole Porter"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q11844123",
+            "label": "Samuel and Bella Spewack"
+          }
+        ]
+      },
+      "label": "Kiss Me, Kate",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1330969"
+    },
+    "play/long-days-journey-into-night": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1956-02-02"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "5526"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q1140265",
+            "label": "Royal Dramatic Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q93157",
+            "label": "Eugene O'Neill"
+          }
+        ]
+      },
+      "label": "Long Day's Journey into Night",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q618430"
+    },
+    "play/look-back-in-anger": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1956-05-08"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "5534"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q84",
+            "label": "London"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q313841",
+            "label": "John Osborne"
+          }
+        ]
+      },
+      "label": "Look Back in Anger",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q884005"
+    },
+    "play/matilda-the-musical": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2011-11-24"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "493193"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q5178795",
+            "label": "Courtyard Theatre"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q23527",
+            "label": "Tim Minchin"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q1189253",
+            "label": "Dennis Kelly"
+          }
+        ]
+      },
+      "label": "Matilda the Musical",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1407282"
+    },
+    "play/my-fair-lady": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1956-03-15"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "6369"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q191874",
+            "label": "Tony Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q551678",
+            "label": "Frederick Loewe"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q961893",
+            "label": "Alan Jay Lerner"
+          }
+        ]
+      },
+      "label": "My Fair Lady",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q591943"
+    },
+    "play/noises-off": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1982"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "6602"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q12061418",
+            "label": "Lyric Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q506231",
+            "label": "Michael Frayn"
+          }
+        ]
+      },
+      "label": "Noises Off",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q2335348"
+    },
+    "play/oklahoma": {
+      "facts": {
+        "P1219": [
+          {
+            "value": "6697"
+          },
+          {
+            "value": "10850"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q269094",
+            "label": "Richard Rodgers"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q319693",
+            "label": "Oscar Hammerstein II"
+          }
+        ]
+      },
+      "label": "Oklahoma!",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1364648"
+    },
+    "play/our-town": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1938-01-22"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "6845"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q4453426",
+            "label": "McCarter Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q155087",
+            "label": "Thornton Wilder"
+          }
+        ]
+      },
+      "label": "Our Town",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1755219"
+    },
+    "play/proof": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2000-05-23"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "10304"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q6749316",
+            "label": "Manhattan Theatre Club"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q57061",
+            "label": "David Auburn"
+          }
+        ]
+      },
+      "label": "Proof",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q3211925"
+    },
+    "play/rent": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1996"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "7448"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1780176",
+            "label": "Tony Award for Best Musical"
+          },
+          {
+            "id": "Q5305719",
+            "label": "Drama Desk Award for Outstanding Musical"
+          },
+          {
+            "id": "Q5305705",
+            "label": "Drama Desk Award for Outstanding Book of a Musical"
+          },
+          {
+            "id": "Q5305717",
+            "label": "Drama Desk Award for Outstanding Music"
+          },
+          {
+            "id": "Q5305716",
+            "label": "Drama Desk Award for Outstanding Lyrics"
+          },
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q12063942",
+            "label": "New York Theatre Workshop"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q449002",
+            "label": "Jonathan Larson"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q449002",
+            "label": "Jonathan Larson"
+          }
+        ]
+      },
+      "label": "Rent",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q553890"
+    },
+    "play/sweat": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2015"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "512125"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q541910",
+            "label": "Lynn Nottage"
+          }
+        ]
+      },
+      "label": "Sweat",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q30602216"
+    },
+    "play/sweeney-todd": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1979"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "8451"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          },
+          {
+            "id": "Q3113385",
+            "label": "Grammy Award for Best Musical Theater Album"
+          },
+          {
+            "id": "Q5593792",
+            "label": "Grammy Award for Best Engineered Album, Classical"
+          },
+          {
+            "id": "Q696998",
+            "label": "National Board of Review Award for Best Director"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q153579",
+            "label": "Stephen Sondheim"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q5171067",
+            "label": "Hugh Wheeler"
+          }
+        ]
+      },
+      "label": "Sweeney Todd: The Demon Barber of Fleet Street",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1326940"
+    },
+    "play/the-book-of-mormon": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2011-03-24"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "488720"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1780176",
+            "label": "Tony Award for Best Musical"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q5407593",
+            "label": "Eugene O'Neill Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q44414",
+            "label": "Trey Parker"
+          },
+          {
+            "id": "Q3435778",
+            "label": "Robert Lopez"
+          },
+          {
+            "id": "Q44410",
+            "label": "Matt Stone"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q44414",
+            "label": "Trey Parker"
+          },
+          {
+            "id": "Q3435778",
+            "label": "Robert Lopez"
+          },
+          {
+            "id": "Q44410",
+            "label": "Matt Stone"
+          }
+        ]
+      },
+      "label": "The Book of Mormon",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1064850"
+    },
+    "play/the-crucible": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1953-01-22"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "2847"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q235065",
+            "label": "Broadway theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q80596",
+            "label": "Arthur Miller"
+          }
+        ]
+      },
+      "label": "The Crucible",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1183443"
+    },
+    "play/the-curious-incident-of-the-dog-in-the-night-time": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2012-08-02"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "496543"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q511108",
+            "label": "Royal National Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q363488",
+            "label": "Simon Stephens"
+          }
+        ]
+      },
+      "label": "The Curious Incident of the Dog in the Night-Time",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q14956953"
+    },
+    "play/the-ferryman": {
+      "facts": {
+        "P1219": [
+          {
+            "value": "518067"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q1688756",
+            "label": "Jez Butterworth"
+          }
+        ]
+      },
+      "label": "The Ferryman",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q61777432"
+    },
+    "play/the-history-boys": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2004-05-18"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "400539"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q511108",
+            "label": "Royal National Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q654730",
+            "label": "Alan Bennett"
+          }
+        ]
+      },
+      "label": "The History Boys",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q5572447"
+    },
+    "play/the-lehman-trilogy": {
+      "facts": {
+        "P1219": [
+          {
+            "value": "524007"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q652",
+            "label": "Italian"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q38",
+            "label": "Italy"
+          }
+        ]
+      },
+      "label": "Lehman Trilogy",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q30888980"
+    },
+    "play/the-phantom-of-the-opera": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1986-10-09"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "7062"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q28470",
+            "label": "Laurence Olivier Awards"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q1155331",
+            "label": "His Majesty's Theatre"
+          }
+        ],
+        "P86": [
+          {
+            "id": "Q180975",
+            "label": "Andrew Lloyd Webber"
+          }
+        ],
+        "P87": [
+          {
+            "id": "Q4496084",
+            "label": "Charles Hart"
+          },
+          {
+            "id": "Q2150690",
+            "label": "Richard Stilgoe"
+          }
+        ]
+      },
+      "label": "The Phantom of the Opera",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q382353"
+    },
+    "play/the-play-that-goes-wrong": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2012"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "511409"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q7084824",
+            "label": "Old Red Lion"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q38458740",
+            "label": "Henry Shields"
+          }
+        ]
+      },
+      "label": "The Play That Goes Wrong",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q19803024"
+    },
+    "play/topdog-underdog": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2001-07-26"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "10998"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q3048768",
+            "label": "The Public Theater"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q511432",
+            "label": "Suzan-Lori Parks"
+          }
+        ]
+      },
+      "label": "Topdog/Underdog",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q7824793"
+    },
+    "play/waiting-for-godot": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1953-01-05"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "9133"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q40734",
+            "label": "Le Monde's 100 Books of the Century"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q150",
+            "label": "French"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q2430625",
+            "label": "Theatre de Babylone"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q142",
+            "label": "France"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q37327",
+            "label": "Samuel Beckett"
+          }
+        ]
+      },
+      "label": "Waiting for Godot",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q19871"
+    },
+    "play/war-horse": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "2007-10-17"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "488127"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q1799442",
+            "label": "Tony Award for Best Play"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q511108",
+            "label": "Royal National Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q145",
+            "label": "United Kingdom"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q7027972",
+            "label": "Nick Stafford"
+          }
+        ]
+      },
+      "label": "War Horse",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q1328934"
+    },
+    "play/whos-afraid-of-virginia-woolf": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1962-10-13"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "9341"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q7976",
+            "label": "American English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q12063656",
+            "label": "Nederlander Theatre"
+          }
+        ],
+        "P495": [
+          {
+            "id": "Q30",
+            "label": "United States"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q219420",
+            "label": "Edward Albee"
+          }
+        ]
+      },
+      "label": "Who's Afraid of Virginia Woolf?",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q856274"
+    },
+    "play/you-cant-take-it-with-you": {
+      "facts": {
+        "P1191": [
+          {
+            "time": "1936-12-14"
+          }
+        ],
+        "P1219": [
+          {
+            "value": "9527"
+          },
+          {
+            "value": "9741"
+          }
+        ],
+        "P166": [
+          {
+            "id": "Q289214",
+            "label": "Pulitzer Prize for Drama"
+          }
+        ],
+        "P407": [
+          {
+            "id": "Q1860",
+            "label": "English"
+          }
+        ],
+        "P4647": [
+          {
+            "id": "Q3527434",
+            "label": "Booth Theatre"
+          }
+        ],
+        "P50": [
+          {
+            "id": "Q163662",
+            "label": "George S. Kaufman"
+          },
+          {
+            "id": "Q728876",
+            "label": "Moss Hart"
+          }
+        ]
+      },
+      "label": "You Can't Take It with You",
+      "retrieved": "2026-12-29",
+      "wikidata": "Q15147779"
     },
     "podcast/beef-and-dairy-network-podcast": {
       "facts": {
