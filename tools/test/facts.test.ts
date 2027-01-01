@@ -135,6 +135,22 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
     expect(r.cache.things['company/bain']!.facts.P159).toEqual([{ id: 'Q100', label: 'Boston', country: { id: 'Q30', label: 'United States' } }]);
   });
 
+  it('keeps the item\'s English description, asks for it in the same request, and leaves it out when there is none', async () => {
+    const film = { id: 'Q1', labels: { en: { value: 'Casablanca' } }, descriptions: { en: { value: ' 1942 film by Michael Curtiz ' } }, claims: {} };
+    const bare = { id: 'Q2', labels: { en: { value: 'Untitled' } }, claims: {} };
+    const urls: string[] = [];
+    const fn: Fetch = async (url) => {
+      urls.push(url);
+      const ids = new URL(url).searchParams.get('ids')!.split('|');
+      const all: Record<string, unknown> = { Q1: film, Q2: bare };
+      return new Response(JSON.stringify({ entities: Object.fromEntries(ids.map((id) => [id, all[id] ?? { id, missing: '' }])) }));
+    };
+    const r = await fetchFacts(new Map([['film/casablanca', 'Q1'], ['film/untitled', 'Q2']]), await cfgFacts(), { date: '2027-01-01', fetch: fn });
+    expect(new URL(urls[0]!).searchParams.get('props')).toBe('labels|descriptions|claims');
+    expect(r.cache.things['film/casablanca']!.description).toBe('1942 film by Michael Curtiz');
+    expect('description' in r.cache.things['film/untitled']!).toBe(false);
+  });
+
   it('keeps the previous retrieval date when nothing changed, and updates it when a value changed', async () => {
     const cfg = await cfgFacts();
     const first = await fetchFacts(things, cfg, { date: '2026-12-13', fetch: recordedFetch().fn });
