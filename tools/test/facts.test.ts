@@ -20,6 +20,7 @@ function recordedFetch(overrides: Record<string, unknown> = {}) {
   const calls: { url: string; headers: Record<string, string> }[] = [];
   const fn: Fetch = async (url, init) => {
     calls.push({ url, headers: Object.fromEntries(new Headers(init?.headers).entries()) });
+    if (url.startsWith('https://commons.wikimedia.org/')) return new Response(JSON.stringify({ query: { pages: {} } }), { status: 200 });
     const u = new URL(url);
     const ids = u.searchParams.get('ids')!.split('|');
     const source = u.searchParams.get('props') === 'labels' ? recorded.labels.entities : { ...recorded.labels.entities, ...recorded.claims.entities, ...overrides };
@@ -100,7 +101,7 @@ describe('Facts_Cache (Req 7.12–7.16, task 24.2)', () => {
     // Only the properties configured for the type: no book properties on a company.
     expect(Object.keys(nvidia.facts).every((p) => ['P154', 'P571', 'P159', 'P17', 'P414', 'P112'].includes(p))).toBe(true);
     expect(calls.every((c) => c.headers['user-agent'] === USER_AGENT)).toBe(true);
-    expect(calls).toHaveLength(3); // claims, labels, headquarters (labels and claims, for their country)
+    expect(calls).toHaveLength(4); // claims, labels, people with their claims (for their image), headquarters (for their country)
     expect(r.changed).toEqual(['book/dune', 'company/nvidia']);
   });
 

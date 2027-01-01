@@ -18,151 +18,692 @@
     "sd": "http://www.w3.org/ns/sparql-service-description#"
   },
   "$topicsComment": "Top-level topics (plural): list addresses are /{topic}/{slug}[/{country}]. All are reserved; a topic is shown once it has a list. Never rename one after launch.",
-  "topics": ["companies", "books", "apps", "courses", "universities", "places", "events", "films", "series", "podcasts", "music", "games", "products", "theater"],
+  "topics": [
+    "companies",
+    "books",
+    "apps",
+    "courses",
+    "universities",
+    "places",
+    "events",
+    "films",
+    "series",
+    "podcasts",
+    "music",
+    "games",
+    "products",
+    "theater"
+  ],
   "$entityTypesComment": "Thing types (singular): thing addresses are /{type}/{slug}. Each type lists the Schema.org classes it stands for.",
   "entityTypes": {
-    "company": ["https://schema.org/Organization"],
-    "app": ["https://schema.org/SoftwareApplication", "https://schema.org/Service"],
-    "book": ["https://schema.org/Book"],
-    "film": ["https://schema.org/Movie"],
-    "tv-series": ["https://schema.org/TVSeries"],
-    "game": ["https://schema.org/VideoGame"],
-    "album": ["https://schema.org/MusicAlbum"],
-    "board-game": ["https://schema.org/Game"],
-    "play": ["https://schema.org/Play"],
-    "podcast": ["https://schema.org/PodcastSeries"],
-    "course": ["https://schema.org/Course"],
-    "university": ["https://schema.org/CollegeOrUniversity", "https://schema.org/School"],
-    "place": ["https://schema.org/Place"],
-    "event": ["https://schema.org/Event", "https://schema.org/Festival"],
-    "person": ["https://schema.org/Person"]
+    "company": [
+      "https://schema.org/Organization"
+    ],
+    "app": [
+      "https://schema.org/SoftwareApplication",
+      "https://schema.org/Service"
+    ],
+    "book": [
+      "https://schema.org/Book"
+    ],
+    "film": [
+      "https://schema.org/Movie"
+    ],
+    "tv-series": [
+      "https://schema.org/TVSeries"
+    ],
+    "game": [
+      "https://schema.org/VideoGame"
+    ],
+    "album": [
+      "https://schema.org/MusicAlbum"
+    ],
+    "board-game": [
+      "https://schema.org/Game"
+    ],
+    "play": [
+      "https://schema.org/Play"
+    ],
+    "podcast": [
+      "https://schema.org/PodcastSeries"
+    ],
+    "course": [
+      "https://schema.org/Course"
+    ],
+    "university": [
+      "https://schema.org/CollegeOrUniversity",
+      "https://schema.org/School"
+    ],
+    "place": [
+      "https://schema.org/Place"
+    ],
+    "event": [
+      "https://schema.org/Event",
+      "https://schema.org/Festival"
+    ],
+    "person": [
+      "https://schema.org/Person"
+    ]
   },
   "$reservedNamesComment": "Site page names. No list or sector slug may equal one of these, a topic or a thing type (slug rule 6).",
-  "reservedNames": ["about", "api", "best", "contact", "dataset", "entity", "legal", "methodology", "ontology", "open-data", "privacy", "robots", "search", "sectors", "shapes", "sitemap", "sparql", "templates"],
+  "reservedNames": [
+    "about",
+    "api",
+    "best",
+    "contact",
+    "dataset",
+    "entity",
+    "legal",
+    "methodology",
+    "ontology",
+    "open-data",
+    "privacy",
+    "robots",
+    "search",
+    "sectors",
+    "shapes",
+    "sitemap",
+    "sparql",
+    "templates"
+  ],
   "$wikidataFactsComment": "Wikidata properties fetched into facts/wikidata.json by `graphlist facts`, per thing type, as listed in each topic profile (spec profiles/). Qualifiers are kept only where listed (P414 stock exchange → P249 ticker, P582 end time for listings that ended). Headquarters (P159) values also get the headquarters' own country. referencedOnly: values kept only when Wikidata cites a source (stock listings, decided December 13, 2026).",
   "wikidataFacts": {
     "properties": {
-      "company": ["P154", "P571", "P159", "P17", "P414", "P112"],
-      "book": ["P50", "P577", "P407", "P495", "P136", "P166", "P648"],
-      "film": ["P57", "P577", "P495", "P364", "P136", "P2047", "P166", "P345", "P6127"],
-      "tv-series": ["P170", "P580", "P582", "P577", "P449", "P495", "P364", "P136", "P2437", "P1113", "P166", "P345"],
-      "game": ["P178", "P123", "P577", "P400", "P136", "P404", "P852", "P908", "P166", "P11688", "P1733"],
-      "app": ["P178", "P127", "P571", "P400", "P306", "P275", "P3861", "P3418", "P154"],
-      "album": ["P175", "P577", "P136", "P264", "P162", "P166", "P436"],
-      "board-game": ["P287", "P123", "P577", "P1872", "P1873", "P2047", "P166", "P2339"],
-      "play": ["P50", "P86", "P87", "P1191", "P4647", "P495", "P407", "P166", "P1219"],
-      "place": ["P17", "P131", "P571", "P2046", "P1435", "P856", "P625"],
-      "podcast": ["P371", "P272", "P123", "P580", "P582", "P495", "P407", "P136", "P166", "P5842", "P5916"],
-      "event": ["P571", "P276", "P17", "P131", "P664", "P856", "P625"],
-      "university": ["P571", "P17", "P131", "P361", "P463", "P2196", "P856", "P625", "P6782"],
+      "company": [
+        "P154",
+        "P571",
+        "P159",
+        "P17",
+        "P414",
+        "P112"
+      ],
+      "book": [
+        "P50",
+        "P577",
+        "P407",
+        "P495",
+        "P136",
+        "P166",
+        "P648"
+      ],
+      "film": [
+        "P57",
+        "P577",
+        "P495",
+        "P364",
+        "P136",
+        "P2047",
+        "P166",
+        "P345",
+        "P6127",
+        "P161",
+        "P144",
+        "P1411",
+        "P915",
+        "P3383",
+        "P1651"
+      ],
+      "tv-series": [
+        "P170",
+        "P580",
+        "P582",
+        "P577",
+        "P449",
+        "P495",
+        "P364",
+        "P136",
+        "P2437",
+        "P1113",
+        "P166",
+        "P345",
+        "P161",
+        "P144",
+        "P18"
+      ],
+      "game": [
+        "P178",
+        "P123",
+        "P577",
+        "P400",
+        "P136",
+        "P404",
+        "P852",
+        "P908",
+        "P166",
+        "P11688",
+        "P1733"
+      ],
+      "app": [
+        "P178",
+        "P127",
+        "P571",
+        "P400",
+        "P306",
+        "P275",
+        "P3861",
+        "P3418",
+        "P154"
+      ],
+      "album": [
+        "P175",
+        "P577",
+        "P136",
+        "P264",
+        "P162",
+        "P166",
+        "P436"
+      ],
+      "board-game": [
+        "P287",
+        "P123",
+        "P577",
+        "P1872",
+        "P1873",
+        "P2047",
+        "P166",
+        "P2339"
+      ],
+      "play": [
+        "P50",
+        "P86",
+        "P87",
+        "P1191",
+        "P4647",
+        "P495",
+        "P407",
+        "P166",
+        "P1219",
+        "P18"
+      ],
+      "place": [
+        "P17",
+        "P131",
+        "P571",
+        "P2046",
+        "P1435",
+        "P856",
+        "P625"
+      ],
+      "podcast": [
+        "P371",
+        "P272",
+        "P123",
+        "P580",
+        "P582",
+        "P495",
+        "P407",
+        "P136",
+        "P166",
+        "P5842",
+        "P5916"
+      ],
+      "event": [
+        "P571",
+        "P276",
+        "P17",
+        "P131",
+        "P664",
+        "P856",
+        "P625"
+      ],
+      "university": [
+        "P571",
+        "P17",
+        "P131",
+        "P361",
+        "P463",
+        "P2196",
+        "P856",
+        "P625",
+        "P6782"
+      ],
       "person": []
     },
-    "qualifiers": { "P414": ["P249", "P582"] },
-    "referencedOnly": ["P414"]
+    "qualifiers": {
+      "P414": [
+        "P249",
+        "P582"
+      ],
+      "P166": [
+        "P585"
+      ],
+      "P1411": [
+        "P585"
+      ]
+    },
+    "referencedOnly": [
+      "P414"
+    ],
+    "maxValues": {
+      "P161": 8
+    },
+    "linkedImages": [
+      "P50",
+      "P57",
+      "P86",
+      "P87",
+      "P112",
+      "P161",
+      "P162",
+      "P170",
+      "P175",
+      "P287",
+      "P371"
+    ],
+    "imageProperties": [
+      "P18",
+      "P3383"
+    ]
   },
   "$factsComment": "Config-driven facts box per thing type, read by the site (types without a block keep their hand-written site code). rows: label shown; Wikidata property (must be in wikidataFacts.properties); kind = linked (item names, linked to our page when we have one), text (names or strings), date or year (earliest value), count (largest whole number), duration (minutes), area (square kilometres), range (property to `to`, e.g. players), url (an http(s) address shown as a link); schema = the Schema.org property it maps to (left out: page only); schemaClass = for linked rows, the class of the Wikidata node (left out: a node with only its name, when the class varies, e.g. a performer may be a person or a band). geo: the coordinate property, published as schema:geo (geoSchema false: map link only, for types where Schema.org defines no geo, such as Event). links: plain links; url is the formatter URL stated on the property in Wikidata (P1630) with $1 for the ID, or for the geo property an OpenStreetMap map address with $lat and $lon; sameAs: also published as schema:sameAs (the linked page is about this exact thing). exclude: values whose name matches the pattern are left out (sales certifications such as \"SNEP gold album\" that Wikidata lists as awards).",
   "facts": {
     "album": {
       "rows": [
-        { "label": "Artist", "property": "P175", "kind": "linked", "schema": "byArtist" },
-        { "label": "Released", "property": "P577", "kind": "date", "schema": "datePublished" },
-        { "label": "Genre", "property": "P136", "kind": "text", "schema": "genre", "capitalize": true },
-        { "label": "Record label", "property": "P264", "kind": "linked", "schema": "recordLabel", "schemaClass": "Organization" },
-        { "label": "Producer", "property": "P162", "kind": "linked", "schema": "producer" },
-        { "label": "Awards", "property": "P166", "kind": "text", "schema": "award", "exclude": "\\b(gold|platinum|diamond)\\b" }
+        {
+          "label": "Artist",
+          "property": "P175",
+          "kind": "linked",
+          "schema": "byArtist"
+        },
+        {
+          "label": "Released",
+          "property": "P577",
+          "kind": "date",
+          "schema": "datePublished"
+        },
+        {
+          "label": "Genre",
+          "property": "P136",
+          "kind": "text",
+          "schema": "genre",
+          "capitalize": true
+        },
+        {
+          "label": "Record label",
+          "property": "P264",
+          "kind": "linked",
+          "schema": "recordLabel",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Producer",
+          "property": "P162",
+          "kind": "linked",
+          "schema": "producer"
+        },
+        {
+          "label": "Awards",
+          "property": "P166",
+          "kind": "text",
+          "schema": "award",
+          "exclude": "\\b(gold|platinum|diamond)\\b"
+        }
       ],
       "linksHeading": "Find this album",
-      "links": [{ "label": "MusicBrainz", "property": "P436", "url": "https://musicbrainz.org/release-group/$1", "sameAs": true }]
+      "links": [
+        {
+          "label": "MusicBrainz",
+          "property": "P436",
+          "url": "https://musicbrainz.org/release-group/$1",
+          "sameAs": true
+        }
+      ]
     },
     "board-game": {
       "rows": [
-        { "label": "Designer", "property": "P287", "kind": "linked", "schema": "creator", "schemaClass": "Person" },
-        { "label": "Publisher", "property": "P123", "kind": "linked", "schema": "publisher", "schemaClass": "Organization" },
-        { "label": "Published", "property": "P577", "kind": "date", "schema": "datePublished" },
-        { "label": "Players", "property": "P1872", "to": "P1873", "kind": "range", "schema": "numberOfPlayers" },
-        { "label": "Playing time", "property": "P2047", "kind": "duration", "schema": "timeRequired" },
-        { "label": "Awards", "property": "P166", "kind": "text", "schema": "award", "exclude": "\\b(gold|platinum|diamond)\\b" }
+        {
+          "label": "Designer",
+          "property": "P287",
+          "kind": "linked",
+          "schema": "creator",
+          "schemaClass": "Person"
+        },
+        {
+          "label": "Publisher",
+          "property": "P123",
+          "kind": "linked",
+          "schema": "publisher",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Published",
+          "property": "P577",
+          "kind": "date",
+          "schema": "datePublished"
+        },
+        {
+          "label": "Players",
+          "property": "P1872",
+          "to": "P1873",
+          "kind": "range",
+          "schema": "numberOfPlayers"
+        },
+        {
+          "label": "Playing time",
+          "property": "P2047",
+          "kind": "duration",
+          "schema": "timeRequired"
+        },
+        {
+          "label": "Awards",
+          "property": "P166",
+          "kind": "text",
+          "schema": "award",
+          "exclude": "\\b(gold|platinum|diamond)\\b"
+        }
       ],
       "linksHeading": "Find this game",
-      "links": [{ "label": "BoardGameGeek", "property": "P2339", "url": "https://boardgamegeek.com/boardgame/$1", "sameAs": true }]
+      "links": [
+        {
+          "label": "BoardGameGeek",
+          "property": "P2339",
+          "url": "https://boardgamegeek.com/boardgame/$1",
+          "sameAs": true
+        }
+      ]
     },
     "play": {
       "rows": [
-        { "label": "Written by", "property": "P50", "kind": "linked", "schema": "author", "schemaClass": "Person" },
-        { "label": "Music by", "property": "P86", "kind": "linked", "schema": "creator", "schemaClass": "Person" },
-        { "label": "Book by", "property": "P87", "kind": "linked", "schema": "creator", "schemaClass": "Person" },
-        { "label": "First performed", "property": "P1191", "kind": "date" },
-        { "label": "First venue", "property": "P4647", "kind": "linked" },
-        { "label": "Country", "property": "P495", "kind": "linked", "schema": "countryOfOrigin", "schemaClass": "Country" },
-        { "label": "Language", "property": "P407", "kind": "text", "schema": "inLanguage" },
-        { "label": "Awards", "property": "P166", "kind": "text", "schema": "award", "exclude": "\\b(gold|platinum|diamond)\\b" }
+        {
+          "label": "Written by",
+          "property": "P50",
+          "kind": "linked",
+          "schema": "author",
+          "schemaClass": "Person"
+        },
+        {
+          "label": "Music by",
+          "property": "P86",
+          "kind": "linked",
+          "schema": "creator",
+          "schemaClass": "Person"
+        },
+        {
+          "label": "Book by",
+          "property": "P87",
+          "kind": "linked",
+          "schema": "creator",
+          "schemaClass": "Person"
+        },
+        {
+          "label": "First performed",
+          "property": "P1191",
+          "kind": "date"
+        },
+        {
+          "label": "First venue",
+          "property": "P4647",
+          "kind": "linked"
+        },
+        {
+          "label": "Country",
+          "property": "P495",
+          "kind": "linked",
+          "schema": "countryOfOrigin",
+          "schemaClass": "Country"
+        },
+        {
+          "label": "Language",
+          "property": "P407",
+          "kind": "text",
+          "schema": "inLanguage"
+        },
+        {
+          "label": "Awards",
+          "property": "P166",
+          "kind": "text",
+          "schema": "award",
+          "exclude": "\\b(gold|platinum|diamond)\\b"
+        }
       ],
       "linksHeading": "Find this show",
-      "links": [{ "label": "IBDB", "property": "P1219", "url": "https://www.ibdb.com/broadway-show/$1", "sameAs": true }]
+      "links": [
+        {
+          "label": "IBDB",
+          "property": "P1219",
+          "url": "https://www.ibdb.com/broadway-show/$1",
+          "sameAs": true
+        }
+      ]
     },
     "podcast": {
       "rows": [
-        { "label": "Presenter", "property": "P371", "kind": "linked", "schema": "actor", "schemaClass": "Person" },
-        { "label": "Produced by", "property": "P272", "kind": "linked", "schema": "producer", "schemaClass": "Organization" },
-        { "label": "Publisher", "property": "P123", "kind": "linked", "schema": "publisher", "schemaClass": "Organization" },
-        { "label": "First released", "property": "P580", "kind": "date", "schema": "startDate" },
-        { "label": "Last released", "property": "P582", "kind": "date", "schema": "endDate" },
-        { "label": "Country", "property": "P495", "kind": "linked", "schema": "countryOfOrigin", "schemaClass": "Country" },
-        { "label": "Language", "property": "P407", "kind": "text", "schema": "inLanguage" },
-        { "label": "Genre", "property": "P136", "kind": "text", "schema": "genre", "capitalize": true },
-        { "label": "Awards", "property": "P166", "kind": "text", "schema": "award" }
+        {
+          "label": "Presenter",
+          "property": "P371",
+          "kind": "linked",
+          "schema": "actor",
+          "schemaClass": "Person"
+        },
+        {
+          "label": "Produced by",
+          "property": "P272",
+          "kind": "linked",
+          "schema": "producer",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Publisher",
+          "property": "P123",
+          "kind": "linked",
+          "schema": "publisher",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "First released",
+          "property": "P580",
+          "kind": "date",
+          "schema": "startDate"
+        },
+        {
+          "label": "Last released",
+          "property": "P582",
+          "kind": "date",
+          "schema": "endDate"
+        },
+        {
+          "label": "Country",
+          "property": "P495",
+          "kind": "linked",
+          "schema": "countryOfOrigin",
+          "schemaClass": "Country"
+        },
+        {
+          "label": "Language",
+          "property": "P407",
+          "kind": "text",
+          "schema": "inLanguage"
+        },
+        {
+          "label": "Genre",
+          "property": "P136",
+          "kind": "text",
+          "schema": "genre",
+          "capitalize": true
+        },
+        {
+          "label": "Awards",
+          "property": "P166",
+          "kind": "text",
+          "schema": "award"
+        }
       ],
       "linksHeading": "Listen on",
       "links": [
-        { "label": "Apple Podcasts", "property": "P5842", "url": "https://podcasts.apple.com/podcast/id$1", "sameAs": true },
-        { "label": "Spotify", "property": "P5916", "url": "https://open.spotify.com/show/$1", "sameAs": true }
+        {
+          "label": "Apple Podcasts",
+          "property": "P5842",
+          "url": "https://podcasts.apple.com/podcast/id$1",
+          "sameAs": true
+        },
+        {
+          "label": "Spotify",
+          "property": "P5916",
+          "url": "https://open.spotify.com/show/$1",
+          "sameAs": true
+        }
       ]
     },
     "event": {
       "rows": [
-        { "label": "Founded", "property": "P571", "kind": "year" },
-        { "label": "Location", "property": "P276", "kind": "linked", "schema": "location", "schemaClass": "Place" },
-        { "label": "Country", "property": "P17", "kind": "linked" },
-        { "label": "Located in", "property": "P131", "kind": "linked" },
-        { "label": "Organizer", "property": "P664", "kind": "linked", "schema": "organizer", "schemaClass": "Organization" },
-        { "label": "Official website", "property": "P856", "kind": "url", "schema": "url" }
+        {
+          "label": "Founded",
+          "property": "P571",
+          "kind": "year"
+        },
+        {
+          "label": "Location",
+          "property": "P276",
+          "kind": "linked",
+          "schema": "location",
+          "schemaClass": "Place"
+        },
+        {
+          "label": "Country",
+          "property": "P17",
+          "kind": "linked"
+        },
+        {
+          "label": "Located in",
+          "property": "P131",
+          "kind": "linked"
+        },
+        {
+          "label": "Organizer",
+          "property": "P664",
+          "kind": "linked",
+          "schema": "organizer",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Official website",
+          "property": "P856",
+          "kind": "url",
+          "schema": "url"
+        }
       ],
       "geo": "P625",
       "geoSchema": false,
       "linksHeading": "Find this festival",
       "links": [
-        { "label": "OpenStreetMap", "property": "P625", "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=13/$lat/$lon" }
+        {
+          "label": "OpenStreetMap",
+          "property": "P625",
+          "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=13/$lat/$lon"
+        }
       ]
     },
     "university": {
       "rows": [
-        { "label": "Founded", "property": "P571", "kind": "year", "schema": "foundingDate" },
-        { "label": "Country", "property": "P17", "kind": "linked", "schema": "containedInPlace", "schemaClass": "Country" },
-        { "label": "Located in", "property": "P131", "kind": "linked", "schema": "containedInPlace", "schemaClass": "AdministrativeArea" },
-        { "label": "Part of", "property": "P361", "kind": "linked", "schema": "parentOrganization", "schemaClass": "Organization" },
-        { "label": "Member of", "property": "P463", "kind": "linked", "schema": "memberOf", "schemaClass": "Organization" },
-        { "label": "Students", "property": "P2196", "kind": "count" },
-        { "label": "Official website", "property": "P856", "kind": "url", "schema": "url" }
+        {
+          "label": "Founded",
+          "property": "P571",
+          "kind": "year",
+          "schema": "foundingDate"
+        },
+        {
+          "label": "Country",
+          "property": "P17",
+          "kind": "linked",
+          "schema": "containedInPlace",
+          "schemaClass": "Country"
+        },
+        {
+          "label": "Located in",
+          "property": "P131",
+          "kind": "linked",
+          "schema": "containedInPlace",
+          "schemaClass": "AdministrativeArea"
+        },
+        {
+          "label": "Part of",
+          "property": "P361",
+          "kind": "linked",
+          "schema": "parentOrganization",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Member of",
+          "property": "P463",
+          "kind": "linked",
+          "schema": "memberOf",
+          "schemaClass": "Organization"
+        },
+        {
+          "label": "Students",
+          "property": "P2196",
+          "kind": "count"
+        },
+        {
+          "label": "Official website",
+          "property": "P856",
+          "kind": "url",
+          "schema": "url"
+        }
       ],
       "geo": "P625",
       "linksHeading": "Find this institution",
       "links": [
-        { "label": "ROR", "property": "P6782", "url": "https://ror.org/$1", "sameAs": true },
-        { "label": "OpenStreetMap", "property": "P625", "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=14/$lat/$lon" }
+        {
+          "label": "ROR",
+          "property": "P6782",
+          "url": "https://ror.org/$1",
+          "sameAs": true
+        },
+        {
+          "label": "OpenStreetMap",
+          "property": "P625",
+          "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=14/$lat/$lon"
+        }
       ]
     },
     "place": {
       "rows": [
-        { "label": "Country", "property": "P17", "kind": "linked", "schema": "containedInPlace", "schemaClass": "Country" },
-        { "label": "Located in", "property": "P131", "kind": "linked", "schema": "containedInPlace", "schemaClass": "AdministrativeArea" },
-        { "label": "Established", "property": "P571", "kind": "date" },
-        { "label": "Area", "property": "P2046", "kind": "area" },
-        { "label": "Heritage designation", "property": "P1435", "kind": "text" },
-        { "label": "Official website", "property": "P856", "kind": "url", "schema": "url" }
+        {
+          "label": "Country",
+          "property": "P17",
+          "kind": "linked",
+          "schema": "containedInPlace",
+          "schemaClass": "Country"
+        },
+        {
+          "label": "Located in",
+          "property": "P131",
+          "kind": "linked",
+          "schema": "containedInPlace",
+          "schemaClass": "AdministrativeArea"
+        },
+        {
+          "label": "Established",
+          "property": "P571",
+          "kind": "date"
+        },
+        {
+          "label": "Area",
+          "property": "P2046",
+          "kind": "area"
+        },
+        {
+          "label": "Heritage designation",
+          "property": "P1435",
+          "kind": "text"
+        },
+        {
+          "label": "Official website",
+          "property": "P856",
+          "kind": "url",
+          "schema": "url"
+        }
       ],
       "geo": "P625",
       "linksHeading": "Find this place",
-      "links": [{ "label": "OpenStreetMap", "property": "P625", "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=10/$lat/$lon" }]
+      "links": [
+        {
+          "label": "OpenStreetMap",
+          "property": "P625",
+          "url": "https://www.openstreetmap.org/?mlat=$lat&mlon=$lon#map=10/$lat/$lon"
+        }
+      ]
     }
   },
   "$classificationSchemesComment": "Allowed targets of skos:closeMatch and skos:exactMatch on lists, sectors and topics (Req 18.16), as IRI prefixes: NACE Rev. 2.1, CPV, ESCO ISCED-F, Library of Congress Genre/Form Terms, Wikidata.",
@@ -174,7 +715,14 @@
     "http://www.wikidata.org/entity/"
   ],
   "stalenessThresholdDays": 180,
-  "jargonList": ["ontology", "IRI", "triple", "RDF", "SPARQL", "Selection"],
+  "jargonList": [
+    "ontology",
+    "IRI",
+    "triple",
+    "RDF",
+    "SPARQL",
+    "Selection"
+  ],
   "dataRepositoryVisibility": "public",
   "dataRepositoryUrl": "https://github.com/graphlist/graphlist-data",
   "correctionEmail": "hello@graphlist.net",
