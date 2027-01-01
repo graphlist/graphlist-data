@@ -2,9 +2,10 @@
 # deploy hook URL is a secret: store it as VERCEL_DEPLOY_HOOK in this
 # repository's Actions secrets, never in a file.
 #
-# After the deploy is live, changed pages are sent to IndexNow (Bing, Yandex,
+# After the deploy is live, new and changed pages are sent to IndexNow (Bing, Yandex,
 # Seznam, Naver and others share submissions), so AI search tools that rely on
-# those indexes see new and corrected lists quickly. The IndexNow key is public
+# those indexes see new and corrected lists quickly. Each page is sent once per
+# change: a record of what was sent is kept in the Actions cache. The IndexNow key is public
 # by design: the site serves it at https://graphlist.net/<key>.txt.
 name: Deploy site
 
@@ -67,14 +68,25 @@ jobs:
           echo "::notice::The sitemap did not change within 25 minutes; nothing sent to IndexNow."
           echo "changed=false" >> "$GITHUB_OUTPUT"
 
+      # What was last sent to IndexNow (address → sitemap date), kept in the Actions cache.
+      # A run that is cancelled or fails saves nothing, so the next run still sends its pages.
+      - name: Restore the record of sent pages
+        if: steps.wait.outputs.changed == 'true' || inputs.submit_all
+        uses: actions/cache/restore@v4
+        with:
+          path: indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
+          restore-keys: indexnow-sent-
+
       - name: Send changed pages to IndexNow
+        id: send
         if: steps.wait.outputs.changed == 'true' || inputs.submit_all
         env:
           SUBMIT_ALL: ${{ inputs.submit_all }}
         run: |
           [ -s new-sitemap.xml ] || curl --silent --max-time 30 "${SITE}/sitemap.xml" > new-sitemap.xml
           python3 - <<'EOF'
-          import datetime, json, os, re, urllib.request
+          import json, os, re, urllib.request
           def entries(path):
               try: x = open(path, encoding='utf-8').read()
               except FileNotFoundError: return {}
@@ -84,22 +96,37 @@ jobs:
                   mod = re.search(r'<lastmod>([^<]+)</lastmod>', u)
                   if loc: out[loc.group(1)] = mod.group(1)[:10] if mod else ''
               return out
-          old, new = entries('old-sitemap.xml'), entries('new-sitemap.xml')
-          recent = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+          new = entries('new-sitemap.xml')
+          try: sent = json.load(open('indexnow-sent.json', encoding='utf-8'))
+          except (FileNotFoundError, ValueError): sent = None
           if os.environ.get('SUBMIT_ALL') == 'true':
               urls = sorted(new)
           else:
-              # New or changed pages, plus anything dated in the last two days (covers a run
-              # that a newer merge cancelled before it could send its pages).
-              urls = sorted(u for u, m in new.items() if old.get(u) != m or (m and m >= recent))
+              # Only pages that are new or whose date changed since they were last sent.
+              # Without a record yet (first run), compare with the sitemap before this deploy.
+              before = sent if sent is not None else entries('old-sitemap.xml')
+              urls = sorted(u for u, m in new.items() if before.get(u) != m)
           print(f'{len(urls)} of {len(new)} sitemap URLs to send.')
           site, key = os.environ['SITE'], os.environ['INDEXNOW_KEY']
           host = site.split('://', 1)[1]
+          ok = True
           for i in range(0, len(urls), 10000):
               body = json.dumps({'host': host, 'key': key, 'keyLocation': f'{site}/{key}.txt', 'urlList': urls[i:i + 10000]}).encode()
               req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
               try:
                   with urllib.request.urlopen(req, timeout=60) as r: print(f'IndexNow: HTTP {r.status} for {len(urls[i:i + 10000])} URLs.')
               except Exception as e:
+                  ok = False
                   print(f'::warning::IndexNow submission failed: {e}')
+          # Record what is now known to IndexNow: the pages just sent, and everything unchanged.
+          if ok:
+              json.dump(new, open('indexnow-sent.json', 'w', encoding='utf-8'), indent=0, sort_keys=True)
+              open(os.environ['GITHUB_OUTPUT'], 'a').write('saved=true\n')
           EOF
+
+      - name: Save the record of sent pages
+        if: steps.send.outputs.saved == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
