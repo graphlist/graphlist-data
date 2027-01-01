@@ -73,7 +73,15 @@ export type GraphlistConfig = {
   /** Site page names that no list or sector slug may use (slug rule 6). */
   reservedNames: string[];
   /** Wikidata properties for the Facts_Cache, per thing type (task 24.2). */
-  wikidataFacts: { properties: Record<string, string[]>; qualifiers?: Record<string, string[]>; referencedOnly?: string[] };
+  wikidataFacts: {
+    properties: Record<string, string[]>; qualifiers?: Record<string, string[]>; referencedOnly?: string[];
+    /** Most values kept per property, in Wikidata's order (a film's cast: the first 8 named). */
+    maxValues?: Record<string, number>;
+    /** Properties whose linked items (people) also get their Wikidata image (P18). */
+    linkedImages?: string[];
+    /** Thing properties that name a Commons file (photo, poster); their licenses are looked up. */
+    imageProperties?: string[];
+  };
   /** Config-driven facts box per thing type, read by the site (see $factsComment in the config). */
   facts?: Record<string, TypeFactsSpec>;
   /** IRI prefixes that skos:closeMatch / skos:exactMatch may point into (Req 18.16). */
