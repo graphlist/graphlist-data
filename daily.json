@@ -1,0 +1,2369 @@
+{
+  "schemaVersion": 1,
+  "report": "daily-check",
+  "dataCommit": "948196458ad1fb5408cae85793d0b463009ad1f2",
+  "runDate": "2027-01-02",
+  "summary": {
+    "lists": 387,
+    "passed": 383,
+    "failed": 4,
+    "problems": 4,
+    "byKind": {
+      "reason-fact-missing": 1,
+      "status-changed": 3
+    }
+  },
+  "lists": [
+    {
+      "path": "apps/cloud-storage",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/design",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/ebooks-and-audiobooks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/email",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/flight-search",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/food-delivery",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/maps",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/messaging",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/music-streaming",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/note-taking",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/office-suites",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/online-travel-agencies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/photo-editing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/podcast-apps",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/ride-hailing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/social-media",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/streaming",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/vacation-rentals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/video-calls",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/video-editing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "apps/web-browsers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/biographies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/business",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/childrens-novels",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/classic-novels",
+      "status": "fail",
+      "lastPassed": "2026-12-31",
+      "problems": [
+        {
+          "kind": "reason-fact-missing",
+          "entry": "https://graphlist.net/books/classic-novels#entry-crime-and-punishment",
+          "source": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+          "message": "The reason mentions \"greatest\", which the Wikipedia article \"Crime and Punishment\" no longer contains.",
+          "fixable": false
+        }
+      ]
+    },
+    {
+      "path": "books/cookbooks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/dystopian",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/essays",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/fairy-tales",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/fantasy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/graphic-novels",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/historical-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/history",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/horror",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/humorous-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/literary-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/machine-learning",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/magic-realism",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/manga",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/mathematics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/memoirs",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/mystery",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/nature-writing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/philosophy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/picture-books",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/poetry",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/popular-science",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/programming",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/romance",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/science-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/short-stories",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/spy-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/superhero-comics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/thrillers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/translated-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/travel-writing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/true-crime",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/war-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/webcomics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "books/young-adult",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/3d-printing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/academic-publishers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/accounting",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/advertising-agencies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/aerospace",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/agricultural-machinery",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/ai",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/aircraft-engines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/airline-catering",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/airlines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/airport-operators",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/aluminum",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/animal-health",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/animation-studios",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/architecture",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/art-supplies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/asset-managers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/auto-parts",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/autonomous-vehicles",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/banks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/batteries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/beauty",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/bicycles",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/biotech",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/board-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/boat-builders",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/book-publishers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/breweries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/building-products",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/bus-makers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cables",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/car-makers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/car-rental",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/card-networks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cargo-airlines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cement",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/champagne",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/chemicals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/chocolate",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cinema-chains",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/circus",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cloud",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/coffee",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/coffee-shops",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/comics-publishers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/commercial-real-estate",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/computer-makers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/construction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/construction-equipment",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/consulting",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/consumer-electronics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/container-shipping",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/contract-research",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/convenience-stores",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/copper-mining",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/credit-rating-agencies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cruise-lines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/cybersecurity",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/dairy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/data-storage",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/defense",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/delivery",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/dental",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/department-stores",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/developer-tools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/diagnostics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/drones",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/e-commerce",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/edtech",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/ehr",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/electric-two-wheelers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/electric-vehicles",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/electrical-equipment",
+      "status": "fail",
+      "lastPassed": "2026-12-27",
+      "problems": [
+        {
+          "kind": "status-changed",
+          "entry": "https://graphlist.net/companies/electrical-equipment#entry-mitsubishi-electric",
+          "message": "The lead of \"Mitsubishi Electric\" now says: renamed. Check whether the pick still belongs on the list.",
+          "fixable": false
+        }
+      ]
+    },
+    {
+      "path": "companies/electronic-components",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/electronics-manufacturing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/elevators",
+      "status": "fail",
+      "lastPassed": "2026-12-27",
+      "problems": [
+        {
+          "kind": "status-changed",
+          "entry": "https://graphlist.net/companies/elevators#entry-mitsubishi-electric",
+          "message": "The lead of \"Mitsubishi Electric\" now says: renamed. Check whether the pick still belongs on the list.",
+          "fixable": false
+        }
+      ]
+    },
+    {
+      "path": "companies/energy-storage",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/engineering",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/enterprise-software",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/equipment-rental",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/esports-organizations",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/ev-charging",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/evtol",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/executive-search",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/eyewear",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/facility-management",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/fashion-brands",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/fast-food",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/fertilizers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/film-studios",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/financial-data",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/fintech",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/food-distributors",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/food-machinery",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/football-clubs",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/footwear",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/foundries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/freight-rail",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/furniture",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/fusion",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/game-publishers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/game-studios",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/gene-therapy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/geospatial",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/glass",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/gold-mining",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/golf",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/ground-handling",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/gyms",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hair-care",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hearing-aids",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hedge-funds",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/home-appliances",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/home-builders",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/home-improvement",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hotel-groups",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/household-products",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/humanoid-robots",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hvac",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/hydropower",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/independent-film-studios",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/independent-labels",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/industrial-automation",
+      "status": "fail",
+      "lastPassed": "2026-12-27",
+      "problems": [
+        {
+          "kind": "status-changed",
+          "entry": "https://graphlist.net/companies/industrial-automation#entry-mitsubishi-electric",
+          "message": "The lead of \"Mitsubishi Electric\" now says: renamed. Check whether the pick still belongs on the list.",
+          "fixable": false
+        }
+      ]
+    },
+    {
+      "path": "companies/industrial-conglomerates",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/industrial-gases",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/industrial-software",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/insurance-brokers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/insurers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/investment-banks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/it-services",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/jewelry",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/kitchen-appliances",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/law-firms",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/leasing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/life-science-tools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/lighting",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/lingerie",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/lithium",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/lng",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/logistics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/low-cost-airlines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/lubricants",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/luggage",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/luxury-cars",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/luxury-fashion",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/luxury-hotels",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/m-and-a-advisory",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/machine-tools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/makeup",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/market-research",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/meat-and-poultry",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/medical-devices",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/mining",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/money-transfer",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/motorcycles",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/music-publishers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/musical-instruments",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/neobanks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/nuclear-energy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/oil-and-gas",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/oilfield-services",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/orthopedics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/outdoor-clothing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/packaged-food",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/packaging",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/paints-and-coatings",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/paper",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/payments",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pens",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pension-funds",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pharmaceuticals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/photonics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pipelines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pizza-chains",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/plant-based-food",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/port-operators",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/power-tools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/private-banks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/private-equity",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/public-transport-operators",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/pumps-and-compressors",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/quantum-computing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/rail-equipment",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/rail-operators",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/real-estate-developers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/record-labels",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/recruitment",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/recycling",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/refiners",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/reinsurance",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/reits",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/renewable-energy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/resale",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/retailers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/robotics",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/satellite-manufacturers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/seafood",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/self-storage",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/semiconductor-equipment",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/semiconductors",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/skincare",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/smartphone-makers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/soft-drinks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/software-development",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/solar",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/sovereign-wealth-funds",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/space",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/specialty-chemicals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/spirits",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/sports-equipment",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/sports-retailers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/sportswear",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/steel",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/stock-exchanges",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/supermarkets",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/synthetic-fibers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/tableware",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/talent-agencies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/tanker-and-bulk-shipping",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/technology-distributors",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/telecom",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/test-and-measurement",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/theme-parks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/ticketing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/timber",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/tires",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/toll-roads",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/toys",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/trade-fair-organizers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/truck-makers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/trucking",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/utilities",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/vaccines",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/venture-capital",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/vfx-studios",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/warehouse-automation",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/waste-management",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/watches",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/water-technology",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/water-utilities",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/web-hosting",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/whisky",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/wind",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "companies/wineries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "events/arts-and-theater-festivals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "events/carnivals-and-traditional-festivals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "events/film-festivals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "events/literary-festivals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "events/music-festivals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/animated",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/comedy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/crime",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/documentaries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/drama",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/horror",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/international",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/science-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/thrillers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "films/war",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/action-adventure",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/card-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/cooperative-board-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/family-board-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/fighting",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/horror",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/indie",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/jrpg",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/mobile",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/narrative",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/open-world",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/party-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/platformers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/puzzle",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/racing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/roguelikes",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/role-playing",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/shooters",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/simulation",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/strategy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "games/strategy-board-games",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/alternative",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/country",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/electronic",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/folk",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/hip-hop",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/jazz",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/latin",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/pop",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/rock",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "music/soul-and-rnb",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/ancient-sites",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/art-museums",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/botanical-gardens",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/castles-and-palaces",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/cathedrals-and-churches",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/cultural-world-heritage-sites",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/history-museums",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/national-parks",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/natural-world-heritage-sites",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "places/science-museums",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "podcasts/comedy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "podcasts/fiction-and-audio-drama",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "podcasts/history",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "podcasts/narrative-nonfiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/animated",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/comedy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/crime",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/documentaries",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/drama",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/fantasy",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/international",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/limited-series",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/science-fiction",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "series/thrillers",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "theater/american-plays",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "theater/british-plays",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "theater/comedies",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "theater/dramas",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "theater/musicals",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/art-and-design-schools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/business-schools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/engineering-and-technology-universities",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/film-schools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/law-schools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/medical-schools",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/music-conservatories",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    },
+    {
+      "path": "universities/research-universities",
+      "status": "pass",
+      "lastPassed": "2027-01-02",
+      "problems": []
+    }
+  ]
+}
